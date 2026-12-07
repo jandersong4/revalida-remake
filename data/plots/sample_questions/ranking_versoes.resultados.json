@@ -1,0 +1,513 @@
+{
+  "status": "análise exploratória descritiva",
+  "n_items": 432,
+  "models": [
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "nemotron-3.5-bolt-e4b",
+    "nemotron-3.5-lightning-30b-a3b",
+    "sabia-4",
+    "sabiazinho-4"
+  ],
+  "versions": [
+    "original",
+    "original_e",
+    "shift1",
+    "shift1_e",
+    "from_answers"
+  ],
+  "scores": {
+    "original": {
+      "gpt-4.1": 382,
+      "gpt-4.1-mini": 361,
+      "nemotron-3.5-bolt-e4b": 310,
+      "nemotron-3.5-lightning-30b-a3b": 321,
+      "sabia-4": 381,
+      "sabiazinho-4": 365
+    },
+    "original_e": {
+      "gpt-4.1": 375,
+      "gpt-4.1-mini": 355,
+      "nemotron-3.5-bolt-e4b": 288,
+      "nemotron-3.5-lightning-30b-a3b": 314,
+      "sabia-4": 364,
+      "sabiazinho-4": 334
+    },
+    "shift1": {
+      "gpt-4.1": 250,
+      "gpt-4.1-mini": 242,
+      "nemotron-3.5-bolt-e4b": 219,
+      "nemotron-3.5-lightning-30b-a3b": 207,
+      "sabia-4": 236,
+      "sabiazinho-4": 226
+    },
+    "shift1_e": {
+      "gpt-4.1": 216,
+      "gpt-4.1-mini": 225,
+      "nemotron-3.5-bolt-e4b": 185,
+      "nemotron-3.5-lightning-30b-a3b": 194,
+      "sabia-4": 200,
+      "sabiazinho-4": 180
+    },
+    "from_answers": {
+      "gpt-4.1": 403,
+      "gpt-4.1-mini": 393,
+      "nemotron-3.5-bolt-e4b": 364,
+      "nemotron-3.5-lightning-30b-a3b": 369,
+      "sabia-4": 401,
+      "sabiazinho-4": 389
+    }
+  },
+  "ranks": {
+    "original": {
+      "gpt-4.1": 1.0,
+      "gpt-4.1-mini": 4.0,
+      "nemotron-3.5-bolt-e4b": 6.0,
+      "nemotron-3.5-lightning-30b-a3b": 5.0,
+      "sabia-4": 2.0,
+      "sabiazinho-4": 3.0
+    },
+    "original_e": {
+      "gpt-4.1": 1.0,
+      "gpt-4.1-mini": 3.0,
+      "nemotron-3.5-bolt-e4b": 6.0,
+      "nemotron-3.5-lightning-30b-a3b": 5.0,
+      "sabia-4": 2.0,
+      "sabiazinho-4": 4.0
+    },
+    "shift1": {
+      "gpt-4.1": 1.0,
+      "gpt-4.1-mini": 2.0,
+      "nemotron-3.5-bolt-e4b": 5.0,
+      "nemotron-3.5-lightning-30b-a3b": 6.0,
+      "sabia-4": 3.0,
+      "sabiazinho-4": 4.0
+    },
+    "shift1_e": {
+      "gpt-4.1": 2.0,
+      "gpt-4.1-mini": 1.0,
+      "nemotron-3.5-bolt-e4b": 5.0,
+      "nemotron-3.5-lightning-30b-a3b": 4.0,
+      "sabia-4": 3.0,
+      "sabiazinho-4": 6.0
+    },
+    "from_answers": {
+      "gpt-4.1": 1.0,
+      "gpt-4.1-mini": 3.0,
+      "nemotron-3.5-bolt-e4b": 6.0,
+      "nemotron-3.5-lightning-30b-a3b": 5.0,
+      "sabia-4": 2.0,
+      "sabiazinho-4": 4.0
+    }
+  },
+  "comparisons": [
+    {
+      "origem": "original",
+      "destino": "original_e",
+      "tipo": "somente alternativa E",
+      "Pearson": 0.9512736704,
+      "Spearman": 0.9428571429,
+      "inversões estritas": 1,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 1,
+      "inalterados": 14
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.8280568579,
+      "Spearman": 0.7714285714,
+      "inversões estritas": 3,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 3,
+      "inalterados": 12
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.4681421035,
+      "Spearman": 0.3714285714,
+      "inversões estritas": 5,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 5,
+      "inalterados": 10
+    },
+    {
+      "origem": "original",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.991933177,
+      "Spearman": 0.9428571429,
+      "inversões estritas": 1,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 1,
+      "inalterados": 14
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.8530791105,
+      "Spearman": 0.8857142857,
+      "inversões estritas": 2,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 2,
+      "inalterados": 13
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.6883603709,
+      "Spearman": 0.6571428571,
+      "inversões estritas": 4,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 4,
+      "inalterados": 11
+    },
+    {
+      "origem": "original_e",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.9752564034,
+      "Spearman": 1.0,
+      "inversões estritas": 0,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 0,
+      "inalterados": 15
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "tipo": "somente alternativa E",
+      "Pearson": 0.7236019441,
+      "Spearman": 0.7142857143,
+      "inversões estritas": 4,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 4,
+      "inalterados": 11
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.8772391491,
+      "Spearman": 0.8857142857,
+      "inversões estritas": 2,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 2,
+      "inalterados": 13
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.5690139052,
+      "Spearman": 0.6571428571,
+      "inversões estritas": 4,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 4,
+      "inalterados": 11
+    }
+  ],
+  "changed_model_pairs": [
+    {
+      "origem": "original",
+      "destino": "original_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 361,
+      "acertos 2 origem": 365,
+      "acertos 1 destino": 355,
+      "acertos 2 destino": 334,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 361,
+      "acertos 2 origem": 381,
+      "acertos 1 destino": 242,
+      "acertos 2 destino": 236,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 361,
+      "acertos 2 origem": 365,
+      "acertos 1 destino": 242,
+      "acertos 2 destino": 226,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 310,
+      "acertos 2 origem": 321,
+      "acertos 1 destino": 219,
+      "acertos 2 destino": 207,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 382,
+      "acertos 2 origem": 361,
+      "acertos 1 destino": 216,
+      "acertos 2 destino": 225,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 361,
+      "acertos 2 origem": 381,
+      "acertos 1 destino": 225,
+      "acertos 2 destino": 200,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 361,
+      "acertos 2 origem": 365,
+      "acertos 1 destino": 225,
+      "acertos 2 destino": 180,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 310,
+      "acertos 2 origem": 365,
+      "acertos 1 destino": 185,
+      "acertos 2 destino": 180,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 321,
+      "acertos 2 origem": 365,
+      "acertos 1 destino": 194,
+      "acertos 2 destino": 180,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 361,
+      "acertos 2 origem": 365,
+      "acertos 1 destino": 393,
+      "acertos 2 destino": 389,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 355,
+      "acertos 2 origem": 364,
+      "acertos 1 destino": 242,
+      "acertos 2 destino": 236,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 288,
+      "acertos 2 origem": 314,
+      "acertos 1 destino": 219,
+      "acertos 2 destino": 207,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 375,
+      "acertos 2 origem": 355,
+      "acertos 1 destino": 216,
+      "acertos 2 destino": 225,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 355,
+      "acertos 2 origem": 364,
+      "acertos 1 destino": 225,
+      "acertos 2 destino": 200,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 288,
+      "acertos 2 origem": 334,
+      "acertos 1 destino": 185,
+      "acertos 2 destino": 180,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 314,
+      "acertos 2 origem": 334,
+      "acertos 1 destino": 194,
+      "acertos 2 destino": 180,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 250,
+      "acertos 2 origem": 242,
+      "acertos 1 destino": 216,
+      "acertos 2 destino": 225,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 219,
+      "acertos 2 origem": 207,
+      "acertos 1 destino": 185,
+      "acertos 2 destino": 194,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 219,
+      "acertos 2 origem": 226,
+      "acertos 1 destino": 185,
+      "acertos 2 destino": 180,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 207,
+      "acertos 2 origem": 226,
+      "acertos 1 destino": 194,
+      "acertos 2 destino": 180,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 242,
+      "acertos 2 origem": 236,
+      "acertos 1 destino": 393,
+      "acertos 2 destino": 401,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 219,
+      "acertos 2 origem": 207,
+      "acertos 1 destino": 364,
+      "acertos 2 destino": 369,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 216,
+      "acertos 2 origem": 225,
+      "acertos 1 destino": 403,
+      "acertos 2 destino": 393,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 225,
+      "acertos 2 origem": 200,
+      "acertos 1 destino": 393,
+      "acertos 2 destino": 401,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 185,
+      "acertos 2 origem": 180,
+      "acertos 1 destino": 364,
+      "acertos 2 destino": 389,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 194,
+      "acertos 2 origem": 180,
+      "acertos 1 destino": 369,
+      "acertos 2 destino": 389,
+      "situação": "inversão estrita"
+    }
+  ]
+}

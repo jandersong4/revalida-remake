@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:48.359964+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_13",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a085c4d6e23ada8f9a9e673db3cd33617c7b9b8a5d327f36c0c85ea26bbbb714",
+  "elapsed_seconds": 4.657,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta uma emergência hipertensiva com sinais de lesão cerebral aguda (confusão, amaurose bilateral, cefaleia intensa) e hipertensão grave (240x160 mmHg). O objetivo inicial do tratamento é a redução gradual e controlada da pressão arterial para evitar isquemia cerebral, mas de forma rápida o suficiente para reverter os sintomas neurológicos. A meta de redução da PA em emergências hipertensivas não é atingir a normalização em 2 horas (opção A), mas sim uma redução controlada (geralmente 10-25% na primeira hora). A presença de um sopro abdominal sugere um adenoma adrenocortical (feocromocitoma), mas o quadro agudo é de emergência hipertensiva secundária à descompensação, não primariamente um tumor que necessite de ressecção imediata (opção B). A TC e RM mostram lesões isquêmicas/edema occipital, não trombose da artéria basilar (opção D). Nicardipina (bloqueador de canal de cálcio) e Labetalol (alfa e beta bloqueador) são drogas de primeira linha, eficazes e seguras para redução intravenosa da PA em emergências hipertensivas, sendo excelentes escolhas farmacológicas (opção C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta uma emergência hipertensiva com sinais de lesão cerebral aguda (confusão, amaurose bilateral, cefaleia intensa) e hipertensão grave (240x160 mmHg). O objetivo inicial do tratamento é a redução gradual e controlada da pressão arterial para evitar isquemia cerebral, mas de forma rápida o suficiente para reverter os sintomas neurológicos. A meta de redução da PA em emergências hipertensivas não é atingir a normalização em 2 horas (opção A), mas sim uma redução controlada (geralmente 10-25% na primeira hora). A presença de um sopro abdominal sugere um adenoma adrenocortical (feocromocitoma), mas o quadro agudo é de emergência hipertensiva secundária à descompensação, não primariamente um tumor que necessite de ressecção imediata (opção B). A TC e RM mostram lesões isquêmicas/edema occipital, não trombose da artéria basilar (opção D). Nicardipina (bloqueador de canal de cálcio) e Labetalol (alfa e beta bloqueador) são drogas de primeira linha, eficazes e seguras para redução intravenosa da PA em emergências hipertensivas, sendo excelentes escolhas farmacológicas (opção C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-df7dc4ac-418a-471d-ab36-66e18103e40c",
+  "usage": {
+    "completion_tokens": 299,
+    "prompt_tokens": 667,
+    "total_tokens": 966,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_60",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "5249744e45223d070158934391a0a5ee637ba0d0d32ae9a06c68bba41720067f",
+  "timestamp": "2026-11-27T05:04:19.728085+00:00",
+  "raw_response": {
+    "id": "chatcmpl-81cd6a57-5dcf-4b7c-b27a-895b0bc62def",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário de triagem inicial de desenvolvimento infantil, diante de queixas maternas sobre possíveis atrasos ou diferenças no comportamento da criança, qual é a conduta mais apropriada e inicial para o profissional de saúde, visando uma abordagem integral e não diagnóstica prematura?\\nA) realizar o M-CHAT (Modified Children’s Autism Test) e, se o resultado for positivo, encaminhar a criança para avaliação multidisciplinar.\\nB) levar em consideração a preocupação da mãe sobre o desenvolvimento da criança e investigar fatores de risco sociofamiliares e sinais de alerta.\\nC) aplicar o protocolo de observação para diagnóstico de Transtorno do Espectro Autista (TEA) a fim de diferenciar a suspeita de autismo e de outras deficiências.\\nD) encaminhar a criança ao neurologista para avaliação clínica e para a solicitação de exames de imagem, a fim de investigar o atraso de desenvolvimento.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755859,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 369,
+      "total_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-81cd6a57-5dcf-4b7c-b27a-895b0bc62def",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário de triagem inicial de desenvolvimento infantil, diante de queixas maternas sobre possíveis atrasos ou diferenças no comportamento da criança, qual é a conduta mais apropriada e inicial para o profissional de saúde, visando uma abordagem integral e não diagnóstica prematura?\\nA) realizar o M-CHAT (Modified Children’s Autism Test) e, se o resultado for positivo, encaminhar a criança para avaliação multidisciplinar.\\nB) levar em consideração a preocupação da mãe sobre o desenvolvimento da criança e investigar fatores de risco sociofamiliares e sinais de alerta.\\nC) aplicar o protocolo de observação para diagnóstico de Transtorno do Espectro Autista (TEA) a fim de diferenciar a suspeita de autismo e de outras deficiências.\\nD) encaminhar a criança ao neurologista para avaliação clínica e para a solicitação de exames de imagem, a fim de investigar o atraso de desenvolvimento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 369,
+    "total_tokens": 569,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

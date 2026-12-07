@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_52",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "534c13fc0deabd389287ee22b76798ac5afbc2b237122c6938e0dca76442e118",
+  "timestamp": "2026-11-27T14:08:55.757407+00:00",
+  "raw_response": {
+    "id": "chatcmpl-3d20a4d3-d0e6-4de4-b666-c34934d272c5",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com perfuração de víscera oca, como sugerido pelo quadro clínico de peritonite difusa e pneumoperitôneo, e considerando a necessidade de ressecção intestinal com manejo seguro do reto em casos de contaminação grave, ao exame físico, a paciente apresenta-se em mau estado geral, torporosa, com frequência respiratória de 24 incursões respiratórias por minuto, frequência cardíaca de 116 batimentos por minuto, pressão arterial de 90 × 50 mmHg, abdome globoso, doloroso à palpação, com sinais de irritação peritoneal difusa. O resultado de radiografia simples evidencia pneumoperitôneo volumoso. Após discussão do caso com a família, deve ser proposto pelo cirurgião geral plantonista a realização de uma laparotomia, de uma\\nA) enterectomia segmentar e de uma ileostomia.\\nB) colectomia segmentar e de uma coloanastomose.\\nC) limpeza e de uma drenagem da cavidade abdominal.\\nD) colectomia segmentar e de uma colostomia de Hartmann.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788535,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 244,
+      "prompt_tokens": 421,
+      "total_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-3d20a4d3-d0e6-4de4-b666-c34934d272c5",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com perfuração de víscera oca, como sugerido pelo quadro clínico de peritonite difusa e pneumoperitôneo, e considerando a necessidade de ressecção intestinal com manejo seguro do reto em casos de contaminação grave, ao exame físico, a paciente apresenta-se em mau estado geral, torporosa, com frequência respiratória de 24 incursões respiratórias por minuto, frequência cardíaca de 116 batimentos por minuto, pressão arterial de 90 × 50 mmHg, abdome globoso, doloroso à palpação, com sinais de irritação peritoneal difusa. O resultado de radiografia simples evidencia pneumoperitôneo volumoso. Após discussão do caso com a família, deve ser proposto pelo cirurgião geral plantonista a realização de uma laparotomia, de uma\\nA) enterectomia segmentar e de uma ileostomia.\\nB) colectomia segmentar e de uma coloanastomose.\\nC) limpeza e de uma drenagem da cavidade abdominal.\\nD) colectomia segmentar e de uma colostomia de Hartmann.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 421,
+    "total_tokens": 665,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

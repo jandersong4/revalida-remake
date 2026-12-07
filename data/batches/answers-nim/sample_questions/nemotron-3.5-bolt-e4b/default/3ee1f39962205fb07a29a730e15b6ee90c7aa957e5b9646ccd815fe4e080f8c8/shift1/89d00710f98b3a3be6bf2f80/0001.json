@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:18.842340+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1baa2bfae0a4d917281a981df576237dc664ca0e6a8215fcca1ffe65498cee93",
+  "elapsed_seconds": 3.576,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresentou um quadro agudo (dor em hipocôndrio direito, náuseas e vômitos) associado a colelitíase (cálculos na vesícula), mas sem sinais de inflamação aguda (colecistite, como ausência de sinais inflamatórios no exame físico e ultrassonografia). O episódio foi autolimitado. A colelitíase assintomática ou com episódios esporádicos sem complicações agudas (como colecistite ou pancreatite) geralmente é manejada clinicamente, com acompanhamento periódico por ultrassonografia (geralmente anual ou conforme critério clínico) para monitorar a evolução e prevenir complicações. As opções A, C e D sugerem intervenção cirúrgica imediata ou eletiva desnecessária neste momento, pois a paciente está assintomática e sem sinais de inflamação aguda. O controle clínico e a vigilância por imagem são a conduta padrão para colelitíase assintomática ou esporádica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresentou um quadro agudo (dor em hipocôndrio direito, náuseas e vômitos) associado a colelitíase (cálculos na vesícula), mas sem sinais de inflamação aguda (colecistite, como ausência de sinais inflamatórios no exame físico e ultrassonografia). O episódio foi autolimitado. A colelitíase assintomática ou com episódios esporádicos sem complicações agudas (como colecistite ou pancreatite) geralmente é manejada clinicamente, com acompanhamento periódico por ultrassonografia (geralmente anual ou conforme critério clínico) para monitorar a evolução e prevenir complicações. As opções A, C e D sugerem intervenção cirúrgica imediata ou eletiva desnecessária neste momento, pois a paciente está assintomática e sem sinais de inflamação aguda. O controle clínico e a vigilância por imagem são a conduta padrão para colelitíase assintomática ou esporádica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-17955ab1-b321-4eca-81a0-9ac72cea6b71",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 376,
+    "total_tokens": 608,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

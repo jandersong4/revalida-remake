@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:55.592152+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efc149ca77b330bb94b1fccb34768500a61e67e8f894847247e2a3a6b934ede8",
+  "elapsed_seconds": 2.429,
+  "text": "{\"answer\": \"B\", \"justification\": \"A classificação de feridas cirúrgicas (limpa, limpa-contaminada, contaminada, suja/infectada) é crucial para a indicação de antibioticoprofilaxia. Uma correção de hérnia umbilical em regime ambulatorial, sem abertura de vísceras ocas e sem sinais de infecção, é classificada como ferida limpa. A antibioticoprofilaxia é geralmente indicada para feridas limpas-contaminadas ou mais graves, e não rotineiramente para feridas limpas, especialmente em procedimentos de pequeno porte como este, e a hipertensão controlada não é um fator de risco que justifique a profilaxia antibiótica isoladamente. A anestesia local não dispensa a avaliação da classificação da ferida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A classificação de feridas cirúrgicas (limpa, limpa-contaminada, contaminada, suja/infectada) é crucial para a indicação de antibioticoprofilaxia. Uma correção de hérnia umbilical em regime ambulatorial, sem abertura de vísceras ocas e sem sinais de infecção, é classificada como ferida limpa. A antibioticoprofilaxia é geralmente indicada para feridas limpas-contaminadas ou mais graves, e não rotineiramente para feridas limpas, especialmente em procedimentos de pequeno porte como este, e a hipertensão controlada não é um fator de risco que justifique a profilaxia antibiótica isoladamente. A anestesia local não dispensa a avaliação da classificação da ferida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-01c98581-0b54-465d-a9fd-b7f1fed757cb",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 332,
+    "total_tokens": 500,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

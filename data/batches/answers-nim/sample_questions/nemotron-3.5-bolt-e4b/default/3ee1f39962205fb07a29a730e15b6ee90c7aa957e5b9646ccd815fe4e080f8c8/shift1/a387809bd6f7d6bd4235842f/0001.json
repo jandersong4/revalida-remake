@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:16.692841+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1176386283aa1ec3d7c8d51545a1ae31d16c9bdca3428bd57e55fed9a024f67c",
+  "elapsed_seconds": 2.709,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (distensão abdominal, ausência de eliminação de gases/fezes 5 dias pós-apendicectomia, ruídos hidroaéreos diminuídos) é altamente sugestivo de íleo pós-operatório. A conduta inicial mais rápida e não invasiva para confirmar a presença de íleo (e excluir obstrução mecânica, que é uma complicação mais grave) é a radiografia abdominal em ortostase e decúbito. A TC (D) é mais específica, mas não é a primeira linha em um quadro inicial estável. A substituição de antibióticos (B) ou a espera passiva (C) não abordam a causa provável do sintoma (íleo) e podem atrasar o diagnóstico de uma possível obstrução mecânica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (distensão abdominal, ausência de eliminação de gases/fezes 5 dias pós-apendicectomia, ruídos hidroaéreos diminuídos) é altamente sugestivo de íleo pós-operatório. A conduta inicial mais rápida e não invasiva para confirmar a presença de íleo (e excluir obstrução mecânica, que é uma complicação mais grave) é a radiografia abdominal em ortostase e decúbito. A TC (D) é mais específica, mas não é a primeira linha em um quadro inicial estável. A substituição de antibióticos (B) ou a espera passiva (C) não abordam a causa provável do sintoma (íleo) e podem atrasar o diagnóstico de uma possível obstrução mecânica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1eb4caa1-4818-47e0-b2ae-8cf52b6a71b0",
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 331,
+    "total_tokens": 510,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

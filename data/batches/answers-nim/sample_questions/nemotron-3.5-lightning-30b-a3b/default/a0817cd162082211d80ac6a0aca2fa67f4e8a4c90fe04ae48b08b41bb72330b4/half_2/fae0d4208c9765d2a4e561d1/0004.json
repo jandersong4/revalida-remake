@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:16:01.921175+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_57",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "269a1d4cb5168c99104b12bc6e2bd5965cc1d7d845bd18af5b8b62e18b9f5ed2",
+  "elapsed_seconds": 1.575,
+  "text": "{\"answer\":\"D\",\"justification\":\"Neste caso, o paciente apresenta neoplasia avançada de esôfago cervical com disfagia total, comprometimento do estado geral e não é candidato a cirurgia de grande porte. A traqueobroncoscopia revelou paralisia das cordas vocais e invasão da árvore traqueobrônquica, indicando obstrução alta e risco de aspiração. A gastrostomia é a opção mais adequada para garantir acesso enteral seguro e de longo prazo, permitindo a administração de nutrientes diretamente no estômago, contornando a obstrução esofágica e melhorando o conforto e o estado nutricional do paciente sem a necessidade de procedimentos cirúrgicos maiores ou complexos. As outras opções (esofagectomia trans-hiatal, tunelização cirúrgica e esofagostomia) são procedimentos cirúrgicos mais invasivos, geralmente indicados para casos diferentes ou com melhor estado clínico, e não se alinham ao objetivo de tratamento paliativo minimamente invasivo neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Neste caso, o paciente apresenta neoplasia avançada de esôfago cervical com disfagia total, comprometimento do estado geral e não é candidato a cirurgia de grande porte. A traqueobroncoscopia revelou paralisia das cordas vocais e invasão da árvore traqueobrônquica, indicando obstrução alta e risco de aspiração. A gastrostomia é a opção mais adequada para garantir acesso enteral seguro e de longo prazo, permitindo a administração de nutrientes diretamente no estômago, contornando a obstrução esofágica e melhorando o conforto e o estado nutricional do paciente sem a necessidade de procedimentos cirúrgicos maiores ou complexos. As outras opções (esofagectomia trans-hiatal, tunelização cirúrgica e esofagostomia) são procedimentos cirúrgicos mais invasivos, geralmente indicados para casos diferentes ou com melhor estado clínico, e não se alinham ao objetivo de tratamento paliativo minimamente invasivo neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1e883bd7-b68e-4c38-9db2-e574d6a150f4",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 356,
+    "total_tokens": 593,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

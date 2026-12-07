@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:00.826732+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_57",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a24162f7a9054c91085adb900952b0a8ff563f6a135fc3cdf86c3a99949382d9",
+  "elapsed_seconds": 3.954,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro crônico (perda de peso de 10% em 12 meses) associado a sintomas inflamatórios intestinais (diarreia com muco e sangue, urgência fecal) localizados predominantemente em fossa ilíaca esquerda/mesogástrio. A retocolite ulcerativa (RCU) é uma doença inflamatória intestinal (DII) que classicamente cursa com diarreia sanguinolenta e muco, e pode apresentar sintomas em fossa ilíaca esquerda. Embora o tumor de retossigmoide (A) possa causar sangramento e perda de peso, a cronicidade inflamatória e a descrição dos sintomas são mais sugestivas de DII. A diverticulite aguda (C) geralmente causa dor localizada (fossa ilíaca esquerda), mas o quadro é agudo, sem a cronicidade e a descrição de muco/sangue crônico. A colite isquêmica (D) costuma ser desencadeada por fatores de risco vascular (como tabagismo, mas não é o quadro principal) e geralmente se manifesta com dor abdominal súbita e disfunção intestinal, sem o padrão crônico de perda de peso e diarreia sanguinolenta típica de RCU.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro crônico (perda de peso de 10% em 12 meses) associado a sintomas inflamatórios intestinais (diarreia com muco e sangue, urgência fecal) localizados predominantemente em fossa ilíaca esquerda/mesogástrio. A retocolite ulcerativa (RCU) é uma doença inflamatória intestinal (DII) que classicamente cursa com diarreia sanguinolenta e muco, e pode apresentar sintomas em fossa ilíaca esquerda. Embora o tumor de retossigmoide (A) possa causar sangramento e perda de peso, a cronicidade inflamatória e a descrição dos sintomas são mais sugestivas de DII. A diverticulite aguda (C) geralmente causa dor localizada (fossa ilíaca esquerda), mas o quadro é agudo, sem a cronicidade e a descrição de muco/sangue crônico. A colite isquêmica (D) costuma ser desencadeada por fatores de risco vascular (como tabagismo, mas não é o quadro principal) e geralmente se manifesta com dor abdominal súbita e disfunção intestinal, sem o padrão crônico de perda de peso e diarreia sanguinolenta típica de RCU.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a40c3426-edb7-4696-a20c-b1e9508051cf",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 354,
+    "total_tokens": 633,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

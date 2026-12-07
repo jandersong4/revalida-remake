@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:26.467065+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e48b347b23679f376742f27708c715b7ce2906e99818102618beacfbe2bb28de",
+  "elapsed_seconds": 4.062,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (trauma urogenital, impossibilidade de micção espontânea, globo vesical palpável) é altamente sugestivo de lesão de trato urinário inferior, como ruptura vesical. A conduta inicial mais adequada em um pronto-socorro, antes de exames de imagem definitivos (como ultrassom ou TC), é a descompressão vesical. A passagem de sonda vesical de demora (sondagem vesical) permite a drenagem do conteúdo vesical, aliviando a distensão e permitindo a avaliação do débito urinário, o que é crucial para o manejo subsequente (ex: confirmação de extravasamento ou manejo conservador). A cistostomia (B) é um procedimento mais invasivo, reservado para falha da sondagem ou obstrução intratável. Diuréticos (C) e hidratação venosa (D) não resolvem a retenção mecânica/traumática e podem ser contraindicados se houver suspeita de lesão renal ou sangramento ativo. Portanto, a sondagem vesical é o primeiro passo terapêutico e diagnóstico prático.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (trauma urogenital, impossibilidade de micção espontânea, globo vesical palpável) é altamente sugestivo de lesão de trato urinário inferior, como ruptura vesical. A conduta inicial mais adequada em um pronto-socorro, antes de exames de imagem definitivos (como ultrassom ou TC), é a descompressão vesical. A passagem de sonda vesical de demora (sondagem vesical) permite a drenagem do conteúdo vesical, aliviando a distensão e permitindo a avaliação do débito urinário, o que é crucial para o manejo subsequente (ex: confirmação de extravasamento ou manejo conservador). A cistostomia (B) é um procedimento mais invasivo, reservado para falha da sondagem ou obstrução intratável. Diuréticos (C) e hidratação venosa (D) não resolvem a retenção mecânica/traumática e podem ser contraindicados se houver suspeita de lesão renal ou sangramento ativo. Portanto, a sondagem vesical é o primeiro passo terapêutico e diagnóstico prático.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-eec30cc8-68b4-4779-b6b5-ef2b998add7e",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 324,
+    "total_tokens": 575,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

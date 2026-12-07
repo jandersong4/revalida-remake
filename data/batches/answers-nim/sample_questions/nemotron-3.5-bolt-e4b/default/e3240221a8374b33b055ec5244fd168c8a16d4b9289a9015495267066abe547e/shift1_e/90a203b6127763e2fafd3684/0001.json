@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:26.057423+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3f516d83d8592c5405e642e952b842916260e732e93deeab0c97b6387ec81040",
+  "elapsed_seconds": 3.111,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta úlcera genital (sugestivo de sífilis primária) e sua parceira foi diagnosticada com sífilis. O teste rápido positivo no paciente é um achado inicial. Em casos de sífilis, especialmente com lesões primárias, o tratamento deve ser iniciado precocemente. O tratamento padrão para sífilis primária (ou em fase inicial, como sugerido pela úlcera que cicatrizou) é a penicilina benzatina. Além disso, em qualquer caso de sífilis diagnosticada, o rastreamento para HIV é mandatório, pois há alta comorbidade. A alternativa D aborda o rastreamento de HIV e propõe o tratamento adequado para sífilis primária, que é o cenário mais provável dado o quadro clínico inicial (úlcera genital). As outras alternativas estão incorretas: A e C sugerem esquemas de sífilis secundária ou latente tardia, o que não condiz com o quadro inicial; B sugere aguardar teste treponêmico, o que atrasa o tratamento necessário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta úlcera genital (sugestivo de sífilis primária) e sua parceira foi diagnosticada com sífilis. O teste rápido positivo no paciente é um achado inicial. Em casos de sífilis, especialmente com lesões primárias, o tratamento deve ser iniciado precocemente. O tratamento padrão para sífilis primária (ou em fase inicial, como sugerido pela úlcera que cicatrizou) é a penicilina benzatina. Além disso, em qualquer caso de sífilis diagnosticada, o rastreamento para HIV é mandatório, pois há alta comorbidade. A alternativa D aborda o rastreamento de HIV e propõe o tratamento adequado para sífilis primária, que é o cenário mais provável dado o quadro clínico inicial (úlcera genital). As outras alternativas estão incorretas: A e C sugerem esquemas de sífilis secundária ou latente tardia, o que não condiz com o quadro inicial; B sugere aguardar teste treponêmico, o que atrasa o tratamento necessário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-95a9d659-b316-4d2b-b5bc-0ec8d2c7e352",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 336,
+    "total_tokens": 578,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:08.042120+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1eeaff2af9e95554815bf4025be3842d6dc9bb215612cba26e4be1c253fbfeb0",
+  "elapsed_seconds": 7.948,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta crise de asma moderada a grave, evidenciada pela taquipneia (28 irpm), fala em frases curtas e saturação de O2 de 94%, apesar de três doses de salbutamol sem melhora. A conduta imediata em crise moderada a grave, após falha da broncodilatação de curta ação (SABA), é a otimização da terapia inalatória com adição de um anticolinérgico (ipratrópio) e, dependendo da gravidade e resposta, considerar corticosteroides sistêmicos (não mencionados, mas implícitos no manejo) e, em casos mais refratários ou graves, sulfato de magnésio IV. A opção A combina a otimização da broncodilatação (salbutamol + ipratrópio) com o uso de sulfato de magnésio IV, que é um tratamento adjuvante para asma grave refratária, sendo mais adequada do que apenas observação (B) ou internação simples sem otimização terapêutica imediata (C). A intubação (D) é reservada para falência respiratória iminente (exaustão, hipoxemia refratária, rebaixamento do nível de consciência), o que não é o caso aqui (saturação 94%, sem sinais de exaustão).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta crise de asma moderada a grave, evidenciada pela taquipneia (28 irpm), fala em frases curtas e saturação de O2 de 94%, apesar de três doses de salbutamol sem melhora. A conduta imediata em crise moderada a grave, após falha da broncodilatação de curta ação (SABA), é a otimização da terapia inalatória com adição de um anticolinérgico (ipratrópio) e, dependendo da gravidade e resposta, considerar corticosteroides sistêmicos (não mencionados, mas implícitos no manejo) e, em casos mais refratários ou graves, sulfato de magnésio IV. A opção A combina a otimização da broncodilatação (salbutamol + ipratrópio) com o uso de sulfato de magnésio IV, que é um tratamento adjuvante para asma grave refratária, sendo mais adequada do que apenas observação (B) ou internação simples sem otimização terapêutica imediata (C). A intubação (D) é reservada para falência respiratória iminente (exaustão, hipoxemia refratária, rebaixamento do nível de consciência), o que não é o caso aqui (saturação 94%, sem sinais de exaustão).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-79813e6b-aff0-447f-b1cc-180655bb22d3",
+  "usage": {
+    "completion_tokens": 306,
+    "prompt_tokens": 412,
+    "total_tokens": 718,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

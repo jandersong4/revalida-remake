@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:04:32.569841+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8117418ffbf4ca101316e59810d9249cf6407db2991fbdbabd48875e27ab21b4",
+  "elapsed_seconds": 2.381,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a correta porque o paciente apresenta queimadura grave, caracterizada por lesões em mais de 20% da superfície corporal total (TBSA). O cálculo da TBSA envolvida (face anterior do tronco 18% + face anterior dos membros superiores 9% + face anterior do membro inferior esquerdo 9% = 36%) confirma a gravidade. Além disso, o exame físico de dor intensa, bolhas e superfície úmida indica queimadura de segundo grau profundo ou terceiro grau, mas a extensão e a necessidade de reanimação hídrica rigorosa classificam como grave. O protocolo de reanimação hídrica para queimaduras graves segue a regra dos 4 mL/kg/%TBSA de Ringer Lactato, administrados nas primeiras 24 horas, com metade no primeiro período de 8 horas e metade no segundo período de 16 horas. A alternativa B descreve corretamente o uso de Ringer Lactato a 1.000 mL/h nas primeiras 16 horas, seguida de 500 mL/h por 8 horas, alinhando-se ao manejo padrão para esse cenário. As outras alternativas estão incorretas por subestimar a gravidade, utilizar volumes inadequados ou sugerir reanimação oral, que não é indicada em queimaduras graves com risco de desidratação e choque.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a correta porque o paciente apresenta queimadura grave, caracterizada por lesões em mais de 20% da superfície corporal total (TBSA). O cálculo da TBSA envolvida (face anterior do tronco 18% + face anterior dos membros superiores 9% + face anterior do membro inferior esquerdo 9% = 36%) confirma a gravidade. Além disso, o exame físico de dor intensa, bolhas e superfície úmida indica queimadura de segundo grau profundo ou terceiro grau, mas a extensão e a necessidade de reanimação hídrica rigorosa classificam como grave. O protocolo de reanimação hídrica para queimaduras graves segue a regra dos 4 mL/kg/%TBSA de Ringer Lactato, administrados nas primeiras 24 horas, com metade no primeiro período de 8 horas e metade no segundo período de 16 horas. A alternativa B descreve corretamente o uso de Ringer Lactato a 1.000 mL/h nas primeiras 16 horas, seguida de 500 mL/h por 8 horas, alinhando-se ao manejo padrão para esse cenário. As outras alternativas estão incorretas por subestimar a gravidade, utilizar volumes inadequados ou sugerir reanimação oral, que não é indicada em queimaduras graves com risco de desidratação e choque.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6a13f4d1-e3f5-4f4b-be18-bc47d3cb335e",
+  "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 514,
+    "total_tokens": 832,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

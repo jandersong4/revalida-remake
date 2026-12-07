@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:20.073824+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c008ea0bf88c29fd9fd0113adcbb3366162ea31d4bbc1b939bd539b3f09c4385",
+  "elapsed_seconds": 3.741,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (fadiga, ganho de peso, intolerância ao frio, constipação, pele seca, cabelos quebradiços, reflexos lentificados) e os exames laboratoriais (TSH elevado: 12 UI/mL; T4 livre baixo: 0,7 ng/dL) são altamente sugestivos de hipotireoidismo franco. Os exames autoimunes (FAN e anti-DNAds ausentes) e reumatológicos (VDRL negativo, C3 normal) não sustentam um diagnóstico primário de Lúpus Eritematoso Sistêmico (LES). No entanto, o paciente apresenta um marcador de Síndrome do Anticorpo Antifosfolipídio (SAAF): IgG anticardiolipina elevado (45 GPL, >10 GPL). É comum a coexistência de doenças endócrinas (como hipotireoidismo) com SAAF. As outras opções são improváveis: A e B são descartadas pela ausência de critérios lúpicos (FAN/anti-DNAds negativos) e ausência de evidência de nefrite lúpica (urina normal, C3 normal). D é descartada pelo VDRL negativo e ausência de sinais de glomerulonefrite aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (fadiga, ganho de peso, intolerância ao frio, constipação, pele seca, cabelos quebradiços, reflexos lentificados) e os exames laboratoriais (TSH elevado: 12 UI/mL; T4 livre baixo: 0,7 ng/dL) são altamente sugestivos de hipotireoidismo franco. Os exames autoimunes (FAN e anti-DNAds ausentes) e reumatológicos (VDRL negativo, C3 normal) não sustentam um diagnóstico primário de Lúpus Eritematoso Sistêmico (LES). No entanto, o paciente apresenta um marcador de Síndrome do Anticorpo Antifosfolipídio (SAAF): IgG anticardiolipina elevado (45 GPL, >10 GPL). É comum a coexistência de doenças endócrinas (como hipotireoidismo) com SAAF. As outras opções são improváveis: A e B são descartadas pela ausência de critérios lúpicos (FAN/anti-DNAds negativos) e ausência de evidência de nefrite lúpica (urina normal, C3 normal). D é descartada pelo VDRL negativo e ausência de sinais de glomerulonefrite aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b08c76b6-f11d-47ba-9628-5f28e81b4d2a",
+  "usage": {
+    "completion_tokens": 277,
+    "prompt_tokens": 558,
+    "total_tokens": 835,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:54.748269+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c5cb6d843f840ca5c3e33df1ed6b027eaa02a742bd478e00582e4b2ab2f18d86",
+  "elapsed_seconds": 2.943,
+  "text": "{\"answer\": \"B\", \"justification\": \"A losartana é um inibidor do receptor de angiotensina II (BRA) e é considerada segura e preferível para o controle da hipertensão em gestantes, diferentemente de outros anti-hipertensivos (como inibidores da ECA), que são contraindicados. O AAS (ácido acetilsalicílico) é recomendado em gestações de risco (como histórico familiar de pré-eclâmpsia e HAS prévia) a partir do 12º ou 16º semana, mas sua introdução precoce (10 semanas) é justificada pelo risco, e a manutenção da medicação controlada é prioritária. A avaliação de lesão de órgãos-alvo é feita com exames laboratoriais (creatinina, função hepática, etc.), e não apenas por pesquisa de lesão de órgãos-alvo isolada. Manter a losartana e iniciar AAS é a conduta padrão neste cenário de risco moderado/alto, enquanto a avaliação hepática é parte da rotina de monitoramento, mas não a conduta inicial mais crítica em comparação com a manutenção do tratamento seguro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A losartana é um inibidor do receptor de angiotensina II (BRA) e é considerada segura e preferível para o controle da hipertensão em gestantes, diferentemente de outros anti-hipertensivos (como inibidores da ECA), que são contraindicados. O AAS (ácido acetilsalicílico) é recomendado em gestações de risco (como histórico familiar de pré-eclâmpsia e HAS prévia) a partir do 12º ou 16º semana, mas sua introdução precoce (10 semanas) é justificada pelo risco, e a manutenção da medicação controlada é prioritária. A avaliação de lesão de órgãos-alvo é feita com exames laboratoriais (creatinina, função hepática, etc.), e não apenas por pesquisa de lesão de órgãos-alvo isolada. Manter a losartana e iniciar AAS é a conduta padrão neste cenário de risco moderado/alto, enquanto a avaliação hepática é parte da rotina de monitoramento, mas não a conduta inicial mais crítica em comparação com a manutenção do tratamento seguro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5e26e088-be39-4d2d-abc4-f4076f7ff60b",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 326,
+    "total_tokens": 575,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

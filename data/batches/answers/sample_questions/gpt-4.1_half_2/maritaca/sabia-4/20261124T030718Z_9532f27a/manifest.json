@@ -1,0 +1,89 @@
+{
+  "run_id": "20261124T030718Z_9532f27a",
+  "retry_of": "/home/janderson/Documentos/revalida-remake/data/batches/answers/sample_questions/gpt-4.1_half_2/maritaca/sabia-4/20261124T030106Z_e82715f2",
+  "created_at": "2026-11-24T03:07:18.716213+00:00",
+  "project_root": "/home/janderson/Documentos/revalida-remake",
+  "input_path": "/home/janderson/Documentos/revalida-remake/data/Teacher Questions/gpt-4.1/gpt-4.1_half_2.xlsx",
+  "input_sha256": "a0817cd162082211d80ac6a0aca2fa67f4e8a4c90fe04ae48b08b41bb72330b4",
+  "sheet_name": "Questions",
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "question",
+    "correct_answer",
+    "prompt",
+    "model"
+  ],
+  "row_count": 432,
+  "selected_ids": [
+    "revalida_2021_91",
+    "revalida_2021_94",
+    "revalida_2021_95",
+    "revalida_2021_96",
+    "revalida_2021_97",
+    "revalida_2021_98"
+  ],
+  "year": null,
+  "version": "half_2",
+  "replicate_id": null,
+  "provider": "maritaca",
+  "model": "sabia-4",
+  "temperature": 0,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "revalida_answer",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "justification": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "answer",
+          "justification"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "openai_sdk_version": "2.6.0",
+  "code_sha256": "74bd11876726e03349bd83a998af6a179dfe7badc04b324944b043233c278aa4",
+  "output_path": "/home/janderson/Documentos/revalida-remake/data/results/sample_questions/sabia-4/sabia-4_half_2.xlsx",
+  "status": "completed",
+  "input_file_id": "937fbf30-cd86-4ee4-9522-014c96ef5fb3",
+  "batch_id": "1e59105a-f231-4aef-9620-42ccf87768ea",
+  "effective_models": [],
+  "dataset": "sample_questions",
+  "jsonl_sha256": "fa81a0fe8b52c7302160e37b38d63b8d5c2c830c81b66772d20e20376a9369a4",
+  "jsonl_bytes": 11949,
+  "request_count": 6,
+  "raw_status": "completed",
+  "submitted_at": "2026-11-24T03:07:51.703989+00:00",
+  "output_file_id": null,
+  "error_file_id": "75d30441-0033-4403-b9ce-6b1270e353f0",
+  "checked_at": "2026-11-24T03:08:34.588365+00:00",
+  "request_counts": {
+    "completed": 0,
+    "failed": 6,
+    "total": 6
+  },
+  "downloaded_at": "2026-11-24T03:08:35.116354+00:00",
+  "errors.jsonl_sha256": "5ee98a1922b72ec2587f8d3cf5b2508b39d8772fea7973ae1c9f80c38400e24e",
+  "snapshot_sha256": "7942f50a95e16d2f956fecd8f04b515b372f596cf539276282f63c6f5cdd08ab",
+  "merged_at": "2026-11-24T03:08:35.621037+00:00",
+  "output_sha256": "aaf0d5ea94f6be183a4872c3354785bbb1a99663dd909d26877c20947f3b9e92",
+  "accepted_count": 0,
+  "failed_count": 6
+}

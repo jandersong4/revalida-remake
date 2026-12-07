@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:17.690722+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c49d8b7eeb7fdfb3f2a57a31f4638e12faa93a5ec364379b020adfc6b8991fb2",
+  "elapsed_seconds": 3.282,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em um paciente com trauma grave, instabilidade hemodinâmica (PA 70/40 mmHg, FC 138 bpm) e suspeita de lesão pélvica/retroperitoneal, a prioridade imediata é o controle da hemorragia e a ressuscitação volêmica adequada. A estabilização pélvica (com cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a perda sanguínea externa/interna. Além disso, a instabilidade persistente após cristaloides indica necessidade de reposição de componentes sanguíneos (hemocomponentes), e não apenas cristaloides. A radiografia (A) é secundária à estabilização. O tratamento operatório (C) deve ser planejado após a estabilização inicial e avaliação de recursos. A opção D é incompleta, pois foca apenas em cristaloides e ignora a necessidade de estabilização pélvica e transfusão imediata em choque grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em um paciente com trauma grave, instabilidade hemodinâmica (PA 70/40 mmHg, FC 138 bpm) e suspeita de lesão pélvica/retroperitoneal, a prioridade imediata é o controle da hemorragia e a ressuscitação volêmica adequada. A estabilização pélvica (com cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a perda sanguínea externa/interna. Além disso, a instabilidade persistente após cristaloides indica necessidade de reposição de componentes sanguíneos (hemocomponentes), e não apenas cristaloides. A radiografia (A) é secundária à estabilização. O tratamento operatório (C) deve ser planejado após a estabilização inicial e avaliação de recursos. A opção D é incompleta, pois foca apenas em cristaloides e ignora a necessidade de estabilização pélvica e transfusão imediata em choque grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6f93bbe2-6413-45a8-b2dc-7c34b3c22b75",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 421,
+    "total_tokens": 639,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

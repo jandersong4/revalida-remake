@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:26.192062+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8f0e0a76abb57db4fc4817ed60c30d28e751dcac1e685c34b1c7839c7c027f65",
+  "elapsed_seconds": 6.084,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (tosse produtiva, febre, condensação em base direita na radiografia) em uma criança de 3 anos sugere uma pneumonia adquirida na comunidade (PAC). Em crianças sem comorbidades graves e em ambiente de atenção primária/emergência municipal, a etiologia mais comum é viral ou bacteriana por patógenos sensíveis à penicilina (ex: Streptococcus pneumoniae). A Penicilina intravenosa (ou amoxicilina/ampicilina, dependendo do protocolo local, mas a penicilina é o agente de primeira linha para pneumonias típicas não complicadas) é o antibiótico de escolha inicial para PAC em pediatria, antes de se considerar agentes mais amplos como cefalosporinas de terceira geração (Ceftazidima) ou antibióticos para resistência (Gentamicina, Vancomicina). As outras opções são reservadas para infecções mais graves, hospitalares, ou suspeita de patógenos resistentes (ex: MRSA, Pseudomonas), o que não é sugerido pelo quadro inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (tosse produtiva, febre, condensação em base direita na radiografia) em uma criança de 3 anos sugere uma pneumonia adquirida na comunidade (PAC). Em crianças sem comorbidades graves e em ambiente de atenção primária/emergência municipal, a etiologia mais comum é viral ou bacteriana por patógenos sensíveis à penicilina (ex: Streptococcus pneumoniae). A Penicilina intravenosa (ou amoxicilina/ampicilina, dependendo do protocolo local, mas a penicilina é o agente de primeira linha para pneumonias típicas não complicadas) é o antibiótico de escolha inicial para PAC em pediatria, antes de se considerar agentes mais amplos como cefalosporinas de terceira geração (Ceftazidima) ou antibióticos para resistência (Gentamicina, Vancomicina). As outras opções são reservadas para infecções mais graves, hospitalares, ou suspeita de patógenos resistentes (ex: MRSA, Pseudomonas), o que não é sugerido pelo quadro inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ec32c138-c5df-4ac5-8640-1234f425b5f3",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 440,
+    "total_tokens": 674,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

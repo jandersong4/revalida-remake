@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:37.616844+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a80cb733ad39e49885a52567af65a76798593b1a4b2a05ba969ebf0259cffbdc",
+  "elapsed_seconds": 2.688,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes do Ministério da Saúde do Brasil para o pré-natal de baixo risco recomendam consultas mensais até a 28ª semana de gestação. A partir da 28ª semana até o parto, a frequência deve ser quinzenal. Portanto, até a 34ª semana, a frequência correta seria mensal até 28 semanas e quinzenal de 28 a 34 semanas. Como a questão pede a frequência *até a 34ª semana* e as opções são fixas, a opção B (mensalmente até a 28ª semana) reflete a primeira fase correta do acompanhamento de baixo risco, sendo a mais adequada entre as apresentadas para cobrir o período inicial de baixo risco antes da intensificação quinzenal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes do Ministério da Saúde do Brasil para o pré-natal de baixo risco recomendam consultas mensais até a 28ª semana de gestação. A partir da 28ª semana até o parto, a frequência deve ser quinzenal. Portanto, até a 34ª semana, a frequência correta seria mensal até 28 semanas e quinzenal de 28 a 34 semanas. Como a questão pede a frequência *até a 34ª semana* e as opções são fixas, a opção B (mensalmente até a 28ª semana) reflete a primeira fase correta do acompanhamento de baixo risco, sendo a mais adequada entre as apresentadas para cobrir o período inicial de baixo risco antes da intensificação quinzenal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bc17ce85-22d3-4998-bdea-5c62d5268ad9",
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 286,
+    "total_tokens": 463,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

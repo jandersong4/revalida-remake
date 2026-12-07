@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:36.208943+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7606ffcc401568f84506fa46fa8e768089a9573344c61ec164661ad24e8d6e90",
+  "elapsed_seconds": 3.212,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta quadro de pré-eclâmpsia grave (PA $\\\\ge$ 160/110 mmHg, cefaleia intensa, dor epigástrica e proteinúria em 3+ em 39 semanas). A hidralazina falhou em controlar a PA. Em casos de pré-eclâmpsia grave, a principal indicação terapêutica imediata, além do controle pressórico, é a profilaxia de convulsões (eclâmpsia) com sulfato de magnésio. O sulfato de magnésio é o tratamento de escolha para prevenir e tratar convulsões na pré-eclâmpsia grave. Embora possa auxiliar no controle pressórico em alguns contextos, sua função primária e mais urgente neste cenário é a neuroproteção contra convulsões. As outras opções são incompletas ou inadequadas: B confunde o papel principal do sulfato de magnésio; C não é a primeira linha para prevenção de convulsões; D é inadequada, pois a PA está grave e a prevenção de eclâmpsia é prioritária; E está incorreta pois a alternativa A é correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta quadro de pré-eclâmpsia grave (PA $\\ge$ 160/110 mmHg, cefaleia intensa, dor epigástrica e proteinúria em 3+ em 39 semanas). A hidralazina falhou em controlar a PA. Em casos de pré-eclâmpsia grave, a principal indicação terapêutica imediata, além do controle pressórico, é a profilaxia de convulsões (eclâmpsia) com sulfato de magnésio. O sulfato de magnésio é o tratamento de escolha para prevenir e tratar convulsões na pré-eclâmpsia grave. Embora possa auxiliar no controle pressórico em alguns contextos, sua função primária e mais urgente neste cenário é a neuroproteção contra convulsões. As outras opções são incompletas ou inadequadas: B confunde o papel principal do sulfato de magnésio; C não é a primeira linha para prevenção de convulsões; D é inadequada, pois a PA está grave e a prevenção de eclâmpsia é prioritária; E está incorreta pois a alternativa A é correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f93a42e9-46c8-4245-9261-44905db54950",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 372,
+    "total_tokens": 623,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

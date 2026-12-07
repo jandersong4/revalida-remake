@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:08.249011+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_90",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f5848b1f4db28de5e186be4390932a9bf7a3a6476fc7789e84cb3f57727d49fa",
+  "elapsed_seconds": 1.624,
+  "text": "{\"answer\": \"B\", \"justification\": \"A vacina contra febre amarela confere imunidade duradoura. Para a maioria das pessoas, uma dose é suficiente e a proteção é mantida por toda a vida. Como o paciente não tem fatores de risco (viagem ou moradia em área endêmica) e seu histórico vacinal é de 9 anos, não há indicação clínica imediata para um reforço, sendo a opção B a mais correta do ponto de vista da prática clínica baseada em evidências para este cenário específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A vacina contra febre amarela confere imunidade duradoura. Para a maioria das pessoas, uma dose é suficiente e a proteção é mantida por toda a vida. Como o paciente não tem fatores de risco (viagem ou moradia em área endêmica) e seu histórico vacinal é de 9 anos, não há indicação clínica imediata para um reforço, sendo a opção B a mais correta do ponto de vista da prática clínica baseada em evidências para este cenário específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6cee7d5c-41f4-499e-ac65-b5c0a61e26eb",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 348,
+    "total_tokens": 465,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

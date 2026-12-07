@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:50:37.433574+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5361bce99c9afe69313c70d117ef88e94ee762f0d147cd42fcba42fa6260d529",
+  "elapsed_seconds": 1.309,
+  "text": "{\"answer\":\"A\",\"justification\":\"De acordo com as diretrizes do protocolo de citologia cervical (como o de 2016 do Ministério da Saúde), o resultado ASC-US (atipias de significado indeterminado em células escamosas) em uma paciente jovem (26 anos), que utiliza contraceptivo oral combinado regularmente e tem história ginecológica sem alterações prévias, indica conduta de vigilância ativa. A repetição do exame de citologia em 6 a 12 meses é a conduta padrão para descartar lesões de baixo grau, visto que a grande maioria dos casos de ASC-US regressa espontaneamente ou está associada a infecção pelo HPV de baixa risco passageira. A colposcopia (alternativa D) é indicada geralmente para resultados de maior gravidade (LSIL ou HSIL) ou quando a repetição mostra persistência de alterações. A pesquisa do tipo e classe viral (alternativa C) não é o próximo passo inicial padrão para o manejo de ASC-US isolado em rotina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com as diretrizes do protocolo de citologia cervical (como o de 2016 do Ministério da Saúde), o resultado ASC-US (atipias de significado indeterminado em células escamosas) em uma paciente jovem (26 anos), que utiliza contraceptivo oral combinado regularmente e tem história ginecológica sem alterações prévias, indica conduta de vigilância ativa. A repetição do exame de citologia em 6 a 12 meses é a conduta padrão para descartar lesões de baixo grau, visto que a grande maioria dos casos de ASC-US regressa espontaneamente ou está associada a infecção pelo HPV de baixa risco passageira. A colposcopia (alternativa D) é indicada geralmente para resultados de maior gravidade (LSIL ou HSIL) ou quando a repetição mostra persistência de alterações. A pesquisa do tipo e classe viral (alternativa C) não é o próximo passo inicial padrão para o manejo de ASC-US isolado em rotina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7d9ce7ae-bb1f-4ebb-a32a-df3dc7e786f0",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 359,
+    "total_tokens": 590,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

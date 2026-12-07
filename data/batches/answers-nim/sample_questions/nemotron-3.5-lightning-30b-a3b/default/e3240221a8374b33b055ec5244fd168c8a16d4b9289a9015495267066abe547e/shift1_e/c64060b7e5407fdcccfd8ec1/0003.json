@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:08:08.447602+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_23",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3024de2707fe8fee82d0b26fd3084eac455cd5620eb52c03f0d4788e28f968b2",
+  "elapsed_seconds": 1.3,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso clínico descreve uma criança com edema periorbital e membros inferiores, urina escura (sugestão de hematuria), história de faringite recente e exame físico com edema e hipertensão. O exame de urina mostra hematúria e proteinúria. Esses dados são clássicos para glomerulonefrite aguda, sendo a faringite estreptocócica não tratada ou mal tratada a causa mais comum. O exame laboratorial indicado para elucidar o diagnóstico e confirmar a etiologia imune é o dosagem do complemento sérico (C3), que costuma estar diminuído nas glomerulonefrites agudas imunes. As outras alternativas (linfoma, tumor de Wilms, neuroblastoma) não se encaixam no quadro de hematuria, proteinúria e edema pós-faringite.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso clínico descreve uma criança com edema periorbital e membros inferiores, urina escura (sugestão de hematuria), história de faringite recente e exame físico com edema e hipertensão. O exame de urina mostra hematúria e proteinúria. Esses dados são clássicos para glomerulonefrite aguda, sendo a faringite estreptocócica não tratada ou mal tratada a causa mais comum. O exame laboratorial indicado para elucidar o diagnóstico e confirmar a etiologia imune é o dosagem do complemento sérico (C3), que costuma estar diminuído nas glomerulonefrites agudas imunes. As outras alternativas (linfoma, tumor de Wilms, neuroblastoma) não se encaixam no quadro de hematuria, proteinúria e edema pós-faringite.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c7f86d4e-c155-49df-91b4-56b8ea70366a",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 401,
+    "total_tokens": 602,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

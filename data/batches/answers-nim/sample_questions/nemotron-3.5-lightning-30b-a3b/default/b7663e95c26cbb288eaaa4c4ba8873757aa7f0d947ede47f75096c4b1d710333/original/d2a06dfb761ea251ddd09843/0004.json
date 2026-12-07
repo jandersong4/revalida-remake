@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:28:56.014771+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4f9ea154e50610a63a42a6f3909e8c963e884586f6f052cf4a4d603514d3139a",
+  "elapsed_seconds": 1.905,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta um cenário clássico de câncer colorretal esporádico. Embora tenha história familiar de câncer (pai com próstata, mãe com colo de útero, avô e primo com câncer de cólon), a idade dos familiares (60 e 80 anos) e a ausência de câncer de cólon em idade precoce (geralmente definida como antes dos 50 anos) não satisfazem os critérios para síndromes hereditárias como Lynch ou FAP. A colonoscopia revelou lesões adenomatosas múltiplas (pólipos), mas o padrão de herança e a idade dos parentes não indicam síndromes genéticas dominantes ou recessivas. A combinação de lesão estenosante adenocarcinoma com pólipos adenomatários dispersos, sem padrão familiar sugestivo de síndrome genética, caracteriza o câncer esporádico, que é o tipo mais comum de câncer colorretal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um cenário clássico de câncer colorretal esporádico. Embora tenha história familiar de câncer (pai com próstata, mãe com colo de útero, avô e primo com câncer de cólon), a idade dos familiares (60 e 80 anos) e a ausência de câncer de cólon em idade precoce (geralmente definida como antes dos 50 anos) não satisfazem os critérios para síndromes hereditárias como Lynch ou FAP. A colonoscopia revelou lesões adenomatosas múltiplas (pólipos), mas o padrão de herança e a idade dos parentes não indicam síndromes genéticas dominantes ou recessivas. A combinação de lesão estenosante adenocarcinoma com pólipos adenomatários dispersos, sem padrão familiar sugestivo de síndrome genética, caracteriza o câncer esporádico, que é o tipo mais comum de câncer colorretal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a6e87b74-64f6-4add-8282-be45db4f875a",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 431,
+    "total_tokens": 651,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

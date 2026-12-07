@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:50.665438+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_55",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1f74d66f96f9c15b01bab412176fc04b17c711280fa9b4c248468d71fa3c6cbe",
+  "elapsed_seconds": 4.128,
+  "text": "{\"answer\": \"D\", \"justification\": \"A alternativa C está incorreta porque a vacinação não garante imunidade absoluta contra todos os tipos de HPV ou contra a infecção persistente, e o rastreamento (Papanicolau ou DNA-HPV) continua sendo essencial para detecção de lesões pré-malignas. A alternativa A está incorreta porque a indicação etária da vacina varia conforme as diretrizes nacionais e internacionais, mas não se restringe a 45 anos com a quadrivalente. A alternativa B está incorreta porque a quadrivalente protege contra tipos de alto risco (6 e 11 são de baixo risco, enquanto 16 e 18 são de alto risco), e sua eficácia é superior à bivalente na prevenção de lesões oncogênicas. A alternativa D é a mais correta, pois, embora o teste de DNA-HPV seja mais sensível, a coleta e a interpretação requerem treinamento específico, o que pode ser uma barreira logística e de acesso em áreas remotas, diferentemente do Papanicolau tradicional.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A alternativa C está incorreta porque a vacinação não garante imunidade absoluta contra todos os tipos de HPV ou contra a infecção persistente, e o rastreamento (Papanicolau ou DNA-HPV) continua sendo essencial para detecção de lesões pré-malignas. A alternativa A está incorreta porque a indicação etária da vacina varia conforme as diretrizes nacionais e internacionais, mas não se restringe a 45 anos com a quadrivalente. A alternativa B está incorreta porque a quadrivalente protege contra tipos de alto risco (6 e 11 são de baixo risco, enquanto 16 e 18 são de alto risco), e sua eficácia é superior à bivalente na prevenção de lesões oncogênicas. A alternativa D é a mais correta, pois, embora o teste de DNA-HPV seja mais sensível, a coleta e a interpretação requerem treinamento específico, o que pode ser uma barreira logística e de acesso em áreas remotas, diferentemente do Papanicolau tradicional.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-88b440ce-383b-4cac-bc41-a107e3726bb2",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 366,
+    "total_tokens": 597,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

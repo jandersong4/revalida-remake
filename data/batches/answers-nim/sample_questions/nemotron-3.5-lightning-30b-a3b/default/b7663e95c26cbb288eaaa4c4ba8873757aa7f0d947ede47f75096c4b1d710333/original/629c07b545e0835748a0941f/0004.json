@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:27:51.281165+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "23b2a516919f9cffc3dae063ddc60f76eae09749a46d4718bc4800eb95849ec0",
+  "elapsed_seconds": 2.256,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta cianose progressiva e saturimetria de 50% em ar ambiente, sinais de hipoxemia severa. Na transposição simples das grandes artérias (TGA), o sangue oxigenado do pulmão vai para a aorta pulmonar e o sangue desoxigenado do corpo vai para a aorta sistêmica, resultando em circulação paralela. A comunicação interatrial ampla permite o mistura sanguínea, mas muitas vezes insuficiente para sustentar a oxigenação neonatal. A administração de prostaglandina E1 é a conduta imediata para manter a patência do ductus arterioso, permitindo o shunt direito-esquerdo e o mistura de sangue, aumentando a saturação arterial e estabilizando o paciente até a cirurgia corretiva (arterial switch). As outras opções são inadequadas: a atriosseptostomia por balão (Rashkind) é usada quando não há comunicação interatrial ou ducto patente; a ventilação com alta FiO2 não resolve o problema de circulação paralela; e a cirurgia corretiva é definitiva, mas requer estabilização prévia com prostaglandina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta cianose progressiva e saturimetria de 50% em ar ambiente, sinais de hipoxemia severa. Na transposição simples das grandes artérias (TGA), o sangue oxigenado do pulmão vai para a aorta pulmonar e o sangue desoxigenado do corpo vai para a aorta sistêmica, resultando em circulação paralela. A comunicação interatrial ampla permite o mistura sanguínea, mas muitas vezes insuficiente para sustentar a oxigenação neonatal. A administração de prostaglandina E1 é a conduta imediata para manter a patência do ductus arterioso, permitindo o shunt direito-esquerdo e o mistura de sangue, aumentando a saturação arterial e estabilizando o paciente até a cirurgia corretiva (arterial switch). As outras opções são inadequadas: a atriosseptostomia por balão (Rashkind) é usada quando não há comunicação interatrial ou ducto patente; a ventilação com alta FiO2 não resolve o problema de circulação paralela; e a cirurgia corretiva é definitiva, mas requer estabilização prévia com prostaglandina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e3724de6-0c2e-4c15-8d8b-263a0c4f4787",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 385,
+    "total_tokens": 649,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

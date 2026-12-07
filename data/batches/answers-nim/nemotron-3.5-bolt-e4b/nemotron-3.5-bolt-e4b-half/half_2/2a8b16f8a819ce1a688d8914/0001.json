@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:18.880170+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "95bc43f4fe9ffbad4c3fcdd18c22bb1f91c5208766210ab73be1b7e8a1f4b3fb",
+  "elapsed_seconds": 2.599,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em gestantes, a mamografia é contraindicada ou deve ser realizada com proteção abdominal (placa de chumbo) para evitar a exposição fetal à radiação, sendo a ultrassonografia o método de imagem de primeira linha para caracterização de nódulos mamários. Dada a presença de um nódulo palpável (2 cm), a história familiar positiva (mãe com câncer de mama aos 38 anos) e o segundo trimestre, a conduta inicial correta é realizar ultrassonografia mamária para caracterizar o nódulo e, se clinicamente indicado e possível, mamografia com proteção. O encaminhamento imediato para alto risco (B) é prematuro sem a caracterização da lesão. Aguardar o final da gestação (D) não é recomendado devido ao risco potencial e à necessidade de acompanhamento adequado no segundo trimestre. A biópsia (A) é reservada para lesões suspeitas após a caracterização por imagem, não sendo a primeira conduta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em gestantes, a mamografia é contraindicada ou deve ser realizada com proteção abdominal (placa de chumbo) para evitar a exposição fetal à radiação, sendo a ultrassonografia o método de imagem de primeira linha para caracterização de nódulos mamários. Dada a presença de um nódulo palpável (2 cm), a história familiar positiva (mãe com câncer de mama aos 38 anos) e o segundo trimestre, a conduta inicial correta é realizar ultrassonografia mamária para caracterizar o nódulo e, se clinicamente indicado e possível, mamografia com proteção. O encaminhamento imediato para alto risco (B) é prematuro sem a caracterização da lesão. Aguardar o final da gestação (D) não é recomendado devido ao risco potencial e à necessidade de acompanhamento adequado no segundo trimestre. A biópsia (A) é reservada para lesões suspeitas após a caracterização por imagem, não sendo a primeira conduta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-39978f10-e58b-40ed-8c39-b086aa245abd",
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 349,
+    "total_tokens": 568,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

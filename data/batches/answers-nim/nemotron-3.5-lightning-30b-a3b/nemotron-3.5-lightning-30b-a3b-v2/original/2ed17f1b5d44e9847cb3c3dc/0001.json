@@ -1,0 +1,36 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T01:40:26.215750+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_16",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a465478b84a69ed21cc8a532b7be9f4782dcc15589081e4b5c85c2703dd5a9d7",
+  "elapsed_seconds": 13.051,
+  "text": "{\"answer\":\"B\",\"justification\":\"The patient's presentation—chronic alcoholism, abrupt cessation 48 hours prior, agitation, mental confusion, generalized tremors, profuse sweating, tachycardia, and hypertension—is classic for delirium tremens (DT), which typically peaks 48–72 hours after alcohol withdrawal. The initial management of DT is intravenous benzodiazepines (e.g., diazepam), which address the underlying GABAergic deficit, control agitation, prevent seizures, and stabilize autonomic hyper",
+  "finish_reason": "length",
+  "refusal": null,
+  "answer": null,
+  "justification": null,
+  "accepted": false,
+  "error": {
+    "type": "ValueError",
+    "message": "conclusão não normal: length"
+  },
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4de4907e-7c12-4ab3-85ef-838fc3bab5e0",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 419,
+    "total_tokens": 1443,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 915,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

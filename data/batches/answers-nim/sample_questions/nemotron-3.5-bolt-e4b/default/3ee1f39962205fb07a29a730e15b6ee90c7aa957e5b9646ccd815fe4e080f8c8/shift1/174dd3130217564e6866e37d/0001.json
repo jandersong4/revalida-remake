@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:48.958702+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1bff6336379bec015bf7cd776e1e60756fb961159d21b78f5988570e789c724d",
+  "elapsed_seconds": 7.945,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sinais claros de instabilidade hemodinâmica (PA 90/60 mmHg, taquicardia 120 bpm) e hipoxemia (SatO2 88%), associados a um achado físico crítico: murmúrio vesicular abolido em todo o hemitórax direito, sem desvio de traqueia ou estase jugular. Este quadro é altamente sugestivo de pneumotórax hipertensivo (embora o enunciado mencione 'direito' e a opção C sugira 'esquerda', o princípio diagnóstico é o mesmo: colapso pulmonar com comprometimento hemodinâmico). Em um paciente instável com suspeita de pneumotórax hipertensivo, a prioridade absoluta é a descompressão imediata, que é realizada por drenagem fechada de tórax (ou agulha, se for o caso de emergência máxima), antes de exames de imagem (radiografia) ou procedimentos diagnósticos menos urgentes (toracocentese). A drenagem fechada é o tratamento definitivo e imediato para reverter a instabilidade causada pelo pneumotórax hipertensivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais claros de instabilidade hemodinâmica (PA 90/60 mmHg, taquicardia 120 bpm) e hipoxemia (SatO2 88%), associados a um achado físico crítico: murmúrio vesicular abolido em todo o hemitórax direito, sem desvio de traqueia ou estase jugular. Este quadro é altamente sugestivo de pneumotórax hipertensivo (embora o enunciado mencione 'direito' e a opção C sugira 'esquerda', o princípio diagnóstico é o mesmo: colapso pulmonar com comprometimento hemodinâmico). Em um paciente instável com suspeita de pneumotórax hipertensivo, a prioridade absoluta é a descompressão imediata, que é realizada por drenagem fechada de tórax (ou agulha, se for o caso de emergência máxima), antes de exames de imagem (radiografia) ou procedimentos diagnósticos menos urgentes (toracocentese). A drenagem fechada é o tratamento definitivo e imediato para reverter a instabilidade causada pelo pneumotórax hipertensivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0d5f315b-174f-4654-8dbd-751da2976756",
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 341,
+    "total_tokens": 593,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

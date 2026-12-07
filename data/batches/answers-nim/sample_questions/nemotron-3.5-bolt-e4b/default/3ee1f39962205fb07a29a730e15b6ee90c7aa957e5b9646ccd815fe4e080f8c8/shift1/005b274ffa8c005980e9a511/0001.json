@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:07.710922+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7249f6602d73834f66e45dbb9892dd2a632942af70ef3984cc02149dff42ecc0",
+  "elapsed_seconds": 4.672,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta Cetoacidose Diabética (CAD), caracterizada por hiperglicemia (420 mg/dL), acidose metabólica (pH 7,15, HCO3 9 mEq/L) e cetonúria. O tratamento inicial envolve hidratação e insulina. Uma complicação comum da insulinoterapia na CAD é a hipocalemia, pois a insulina e a deficiência de insulina promovem o deslocamento de potássio intracelular. O potássio sérico do paciente está caindo abaixo de 3,5 mEq/L. A reposição de potássio é essencial e deve ser feita antes ou concomitantemente à infusão de insulina, dependendo do nível sérico. A alternativa D (40 mEq de potássio por litro de solução, intravenoso) é a forma padrão de corrigir hipocalemia grave em pacientes com CAD, garantindo que o potássio permaneça em níveis seguros durante a insulinoterapia. As outras opções são inadequadas: A) Bicarbonato não é rotina na CAD, exceto em pH muito baixo (<6.9). B) Glicose é usada para prevenir hipoglicemia, não para tratar hipocalemia. C) Manitol é um diurético osmótico, não o tratamento primário para hipocalemia na CAD.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta Cetoacidose Diabética (CAD), caracterizada por hiperglicemia (420 mg/dL), acidose metabólica (pH 7,15, HCO3 9 mEq/L) e cetonúria. O tratamento inicial envolve hidratação e insulina. Uma complicação comum da insulinoterapia na CAD é a hipocalemia, pois a insulina e a deficiência de insulina promovem o deslocamento de potássio intracelular. O potássio sérico do paciente está caindo abaixo de 3,5 mEq/L. A reposição de potássio é essencial e deve ser feita antes ou concomitantemente à infusão de insulina, dependendo do nível sérico. A alternativa D (40 mEq de potássio por litro de solução, intravenoso) é a forma padrão de corrigir hipocalemia grave em pacientes com CAD, garantindo que o potássio permaneça em níveis seguros durante a insulinoterapia. As outras opções são inadequadas: A) Bicarbonato não é rotina na CAD, exceto em pH muito baixo (<6.9). B) Glicose é usada para prevenir hipoglicemia, não para tratar hipocalemia. C) Manitol é um diurético osmótico, não o tratamento primário para hipocalemia na CAD.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4109b906-e4d2-420e-9564-8d57b263b64e",
+  "usage": {
+    "completion_tokens": 297,
+    "prompt_tokens": 414,
+    "total_tokens": 711,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

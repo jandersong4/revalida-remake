@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:19.524932+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6992621839b0fb190ac61beefbe5873fc8e17a4dc15c3202dc314ce92d969604",
+  "elapsed_seconds": 3.029,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (febre baixa, mal-estar, mialgia e artralgia difusa por 7 dias) é inespecífico e sugere um processo inflamatório ou infeccioso viral/sistêmico inicial. A investigação inicial deve ser ampla e não invasiva. O hemograma avalia anemia, leucocitose/leucopenia e plaquetopenia, enquanto as provas de atividade inflamatória (VHS e PCR) quantificam a resposta inflamatória sistêmica. As outras opções são menos adequadas como *investigação inicial*: A) Antiestreptolisina O é específico para infecções estreptocócicas, e ecocardiograma é mais indicado em suspeita de endocardite. B) FAN e FR são marcadores de doenças autoimunes, mas o quadro inicial é inespecífico para iniciar diretamente com autoanticorpos. C) Ultrassonografia e punção articular são procedimentos mais invasivos e específicos para artrite inflamatória estabelecida, não para uma fase inicial e difusa. Portanto, Hemograma e provas inflamatórias são o primeiro passo diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (febre baixa, mal-estar, mialgia e artralgia difusa por 7 dias) é inespecífico e sugere um processo inflamatório ou infeccioso viral/sistêmico inicial. A investigação inicial deve ser ampla e não invasiva. O hemograma avalia anemia, leucocitose/leucopenia e plaquetopenia, enquanto as provas de atividade inflamatória (VHS e PCR) quantificam a resposta inflamatória sistêmica. As outras opções são menos adequadas como *investigação inicial*: A) Antiestreptolisina O é específico para infecções estreptocócicas, e ecocardiograma é mais indicado em suspeita de endocardite. B) FAN e FR são marcadores de doenças autoimunes, mas o quadro inicial é inespecífico para iniciar diretamente com autoanticorpos. C) Ultrassonografia e punção articular são procedimentos mais invasivos e específicos para artrite inflamatória estabelecida, não para uma fase inicial e difusa. Portanto, Hemograma e provas inflamatórias são o primeiro passo diagnóstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-66cb2b38-cdee-492d-a71d-ee9b3d5d257e",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 348,
+    "total_tokens": 594,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

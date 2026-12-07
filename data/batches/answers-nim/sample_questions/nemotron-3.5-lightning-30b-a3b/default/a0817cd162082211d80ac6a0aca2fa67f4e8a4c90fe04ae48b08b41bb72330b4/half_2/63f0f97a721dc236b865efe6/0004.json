@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:19:43.417495+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_98",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4eeb9c1397ca09ddd32a2a6d22c7e6181af9f0fe07ea809fa353abcd135497c4",
+  "elapsed_seconds": 2.329,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro de desidratação grave com sinais de hipoperfusão (hipotensão, taquicardia, mucosas secas, diminuição do turgor cutâneo). Os exames laboratoriais revelam hiponatremia (Na 128 mEq/L), azotemia (ureia 62 mg/dL, creatinina 1,4 mg/dL) e acidose metabólica (bicarbonato 13 mEq/L). A fração de excreção de sódio < 1% é o marcador chave que indica que o paciente está em estado de hipovolemia (desidratação prerenal), onde o rim está tentando conservar sódio para manter o volume intravascular. A conduta imediata, após garantir acesso venoso e medidas de suporte, é a reposição do volume circulante com expansão volêmica endovenosa. O soro de cloreto de sódio a 0,9% é o fluido de escolha para correção da hipovolemia e da hiponatremia em contexto agudo, pois restabelece o volume plasmático e fornece sódio. As outras opções são inadequadas: bicarbonato (B) trata a acidose mas não a causa raiz (hipovolemia); diuréticos (D) são contraindicados em hipovolemia; e substituição renal (C) não é a primeira linha em desidratação aguda corrigível com fluidos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro de desidratação grave com sinais de hipoperfusão (hipotensão, taquicardia, mucosas secas, diminuição do turgor cutâneo). Os exames laboratoriais revelam hiponatremia (Na 128 mEq/L), azotemia (ureia 62 mg/dL, creatinina 1,4 mg/dL) e acidose metabólica (bicarbonato 13 mEq/L). A fração de excreção de sódio < 1% é o marcador chave que indica que o paciente está em estado de hipovolemia (desidratação prerenal), onde o rim está tentando conservar sódio para manter o volume intravascular. A conduta imediata, após garantir acesso venoso e medidas de suporte, é a reposição do volume circulante com expansão volêmica endovenosa. O soro de cloreto de sódio a 0,9% é o fluido de escolha para correção da hipovolemia e da hiponatremia em contexto agudo, pois restabelece o volume plasmático e fornece sódio. As outras opções são inadequadas: bicarbonato (B) trata a acidose mas não a causa raiz (hipovolemia); diuréticos (D) são contraindicados em hipovolemia; e substituição renal (C) não é a primeira linha em desidratação aguda corrigível com fluidos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7e574d85-8590-4fa1-aa64-0191b1e6f2ba",
+  "usage": {
+    "completion_tokens": 339,
+    "prompt_tokens": 447,
+    "total_tokens": 786,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

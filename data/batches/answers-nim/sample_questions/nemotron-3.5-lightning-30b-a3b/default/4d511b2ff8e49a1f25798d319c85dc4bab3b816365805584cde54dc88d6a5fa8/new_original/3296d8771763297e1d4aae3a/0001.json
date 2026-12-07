@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:57:19.271613+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a0dd63746557108bf0e57d2b5e18e5052d89cc05dc6ad5f7a470773545eddf9a",
+  "elapsed_seconds": 2.468,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta quadro de infarto agudo do miocárdio com supradesnível do segmento ST (STEMI) na distribuição do vaso coronário direito (D2, D3, aVF) e septal (V1-V4). A evolução para hipotensão e choque, com melhora da ausculta pulmonar (indicando redução do edema pulmonar associado à disfunção), é clássica para insuficiência cardíaca aguda grave (choque cardiogênico) secundária a grave disfunção ventricular esquerda, frequentemente decorrente de ruptura papilar ou extensão do infarto. A administração de trombolítico em contexto de STEMI com hipotensão pode piorar o quadro se houver disfunção severa, mas a explicação mais direta para a queda da pressão arterial e piora clínica neste cenário é o choque cardiogênico. As outras alternativas são menos prováveis: o AAS não causa hipercalemia aguda; a rotura de septo interventricular geralmente apresenta sopro novo e grave, não mencionado como dominante neste caso agudo; e a alternativa C é desnecessária dado o diagnóstico consistente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro de infarto agudo do miocárdio com supradesnível do segmento ST (STEMI) na distribuição do vaso coronário direito (D2, D3, aVF) e septal (V1-V4). A evolução para hipotensão e choque, com melhora da ausculta pulmonar (indicando redução do edema pulmonar associado à disfunção), é clássica para insuficiência cardíaca aguda grave (choque cardiogênico) secundária a grave disfunção ventricular esquerda, frequentemente decorrente de ruptura papilar ou extensão do infarto. A administração de trombolítico em contexto de STEMI com hipotensão pode piorar o quadro se houver disfunção severa, mas a explicação mais direta para a queda da pressão arterial e piora clínica neste cenário é o choque cardiogênico. As outras alternativas são menos prováveis: o AAS não causa hipercalemia aguda; a rotura de septo interventricular geralmente apresenta sopro novo e grave, não mencionado como dominante neste caso agudo; e a alternativa C é desnecessária dado o diagnóstico consistente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9a9b0a02-1b57-4194-9839-c9920c1b3a9d",
+  "usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 702,
+    "total_tokens": 963,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

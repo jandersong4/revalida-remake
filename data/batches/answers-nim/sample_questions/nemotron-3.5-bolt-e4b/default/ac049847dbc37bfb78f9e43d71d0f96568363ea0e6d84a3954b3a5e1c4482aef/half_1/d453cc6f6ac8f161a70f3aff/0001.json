@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:11.979337+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "33cc2c1af49f48083bc932c320b3fc4fd337c045636c44ef547338ba8a2c112b",
+  "elapsed_seconds": 2.709,
+  "text": "{\"answer\": \"D\", \"justification\": \"O diagnóstico espirométrico de Doença Pulmonar Obstrutiva Crônica (DPOC), conforme as principais diretrizes internacionais (como GOLD), é caracterizado pela presença de limitação do fluxo aéreo persistente, que é objetivamente confirmada por um índice VEF1/CVF (ou VEF1/FVC) menor que 0,70 (ou 70%), mesmo após a administração de broncodilatador. A alternativa C (VEF1 < 80% do previsto) indica gravidade, mas não é o critério definidor da obstrução. As alternativas A e B não representam critérios diagnósticos de DPOC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico espirométrico de Doença Pulmonar Obstrutiva Crônica (DPOC), conforme as principais diretrizes internacionais (como GOLD), é caracterizado pela presença de limitação do fluxo aéreo persistente, que é objetivamente confirmada por um índice VEF1/CVF (ou VEF1/FVC) menor que 0,70 (ou 70%), mesmo após a administração de broncodilatador. A alternativa C (VEF1 < 80% do previsto) indica gravidade, mas não é o critério definidor da obstrução. As alternativas A e B não representam critérios diagnósticos de DPOC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9b3c8ff0-4851-4475-8e5b-127836990b4d",
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 399,
+    "total_tokens": 551,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

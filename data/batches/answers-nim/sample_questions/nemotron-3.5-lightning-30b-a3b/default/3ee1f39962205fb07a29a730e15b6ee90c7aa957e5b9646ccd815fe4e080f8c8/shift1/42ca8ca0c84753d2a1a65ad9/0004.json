@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:42:32.235968+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_66",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7a5e8b4b1b9a4e7aed61a91f7ba4b563fc42bdcd1f77a02711ee76af7d6194ab",
+  "elapsed_seconds": 1.706,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta acidose metabólica refratária, evidenciada pelo bicarbonato plasmático de 22 mmol/L (valor normal geralmente entre 22-29 mmol/L, mas no contexto de insuficiência renal crônica com ureia severamente elevada de 250 mg/dL, este valor indica acidose). A acidose metabólica é uma das indicações clássicas e urgentes para a terapia de substituição renal (TSR) quando refratária ao tratamento médico. As outras opções são incorretas: o potássio está dentro dos limites normais (4,8 mEq/L), não há hipercalemia; a elevação da ureia e da creatinina, embora presentes, são marcadores de função renal prejudicada, mas a indicação imediata de TSR baseia-se em complicações metabólicas ou sintomáticas refratárias, não nos valores isolados desses exames.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta acidose metabólica refratária, evidenciada pelo bicarbonato plasmático de 22 mmol/L (valor normal geralmente entre 22-29 mmol/L, mas no contexto de insuficiência renal crônica com ureia severamente elevada de 250 mg/dL, este valor indica acidose). A acidose metabólica é uma das indicações clássicas e urgentes para a terapia de substituição renal (TSR) quando refratária ao tratamento médico. As outras opções são incorretas: o potássio está dentro dos limites normais (4,8 mEq/L), não há hipercalemia; a elevação da ureia e da creatinina, embora presentes, são marcadores de função renal prejudicada, mas a indicação imediata de TSR baseia-se em complicações metabólicas ou sintomáticas refratárias, não nos valores isolados desses exames.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4149a18e-727f-4533-83f1-da9c058c82e4",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 396,
+    "total_tokens": 605,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

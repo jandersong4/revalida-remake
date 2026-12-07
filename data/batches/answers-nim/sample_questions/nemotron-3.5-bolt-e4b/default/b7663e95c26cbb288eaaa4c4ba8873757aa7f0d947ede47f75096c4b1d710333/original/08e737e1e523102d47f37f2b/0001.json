@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:00.033586+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0f203af314d814f78a16c5027e23689d86d1420038688d849327cec6263bb95f",
+  "elapsed_seconds": 3.321,
+  "text": "{\"answer\": \"C\", \"justification\": \"O caso apresentado demonstra claramente que os determinantes sociais e ambientais da saúde (saneamento básico precário: 20% água tratada, 10% esgoto sanitário, acúmulo de lixo em córrego) são os principais responsáveis pela ocorrência e recorrência da diarreia, e não apenas a virulência do agente (opção A). A educação em saúde é importante, mas não é uma estratégia *suficiente* isoladamente para resolver problemas estruturais de saneamento (opção B). Embora medidas como cloração e filtros sejam importantes para a transmissão hídrica (opção D), elas tratam apenas o vetor imediato, não a causa estrutural. A opção C reconhece que, além dos determinantes ambientais, a dificuldade de acesso e acompanhamento adequado pela equipe de saúde da família contribui para a gravidade dos casos (necessidade de internação), integrando a perspectiva ampliada do processo saúde-doença, que vai além da etiologia microbiana.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso apresentado demonstra claramente que os determinantes sociais e ambientais da saúde (saneamento básico precário: 20% água tratada, 10% esgoto sanitário, acúmulo de lixo em córrego) são os principais responsáveis pela ocorrência e recorrência da diarreia, e não apenas a virulência do agente (opção A). A educação em saúde é importante, mas não é uma estratégia *suficiente* isoladamente para resolver problemas estruturais de saneamento (opção B). Embora medidas como cloração e filtros sejam importantes para a transmissão hídrica (opção D), elas tratam apenas o vetor imediato, não a causa estrutural. A opção C reconhece que, além dos determinantes ambientais, a dificuldade de acesso e acompanhamento adequado pela equipe de saúde da família contribui para a gravidade dos casos (necessidade de internação), integrando a perspectiva ampliada do processo saúde-doença, que vai além da etiologia microbiana.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-757d62d5-a0a7-4249-b5e5-95bbb18270d6",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 625,
+    "total_tokens": 852,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

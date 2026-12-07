@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:46.060471+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "88ecd0dfb9235fc21e3f37fe0b8e40b25eb23799e733ae144ee76dcfe5f0d4c1",
+  "elapsed_seconds": 3.424,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente de 52 anos não apresenta fatores de risco significativos além do histórico familiar de primeiro grau (pai diagnosticado aos 65 anos). De acordo com as diretrizes atuais (como as do INCA/SBM), o rastreamento primário para a população geral (risco baixo) geralmente começa aos 45 ou 50 anos, utilizando a pesquisa de sangue oculto nas fezes (PSOF) anualmente ou a colonoscopia a cada 10 anos. O histórico familiar de um parente de primeiro grau diagnosticado após os 60 anos geralmente não o classifica automaticamente como risco moderado ou alto, a menos que o diagnóstico tenha ocorrido em idade precoce (ex: antes dos 50 anos). Portanto, ele se enquadra em risco baixo, e a PSOF é o método de rastreamento inicial mais recomendado para este perfil de risco, em vez da colonoscopia anual, que é mais invasiva e reservada para grupos de risco mais elevado ou quando a PSOF é positiva.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente de 52 anos não apresenta fatores de risco significativos além do histórico familiar de primeiro grau (pai diagnosticado aos 65 anos). De acordo com as diretrizes atuais (como as do INCA/SBM), o rastreamento primário para a população geral (risco baixo) geralmente começa aos 45 ou 50 anos, utilizando a pesquisa de sangue oculto nas fezes (PSOF) anualmente ou a colonoscopia a cada 10 anos. O histórico familiar de um parente de primeiro grau diagnosticado após os 60 anos geralmente não o classifica automaticamente como risco moderado ou alto, a menos que o diagnóstico tenha ocorrido em idade precoce (ex: antes dos 50 anos). Portanto, ele se enquadra em risco baixo, e a PSOF é o método de rastreamento inicial mais recomendado para este perfil de risco, em vez da colonoscopia anual, que é mais invasiva e reservada para grupos de risco mais elevado ou quando a PSOF é positiva.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e6c11d21-b151-43e7-86e9-1f3a334715a6",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 281,
+    "total_tokens": 510,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:12.040555+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_79",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3a71e029934e5b1ee193676ca221c7c32db68248796a8b1245a3ad796205b3fc",
+  "elapsed_seconds": 3.391,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre alta, artralgia migratória, dor torácica, palpitações, sopro mitral novo, eritema marginado) associado aos achados laboratoriais (VHS/PCR elevados, leucocitose, ASLO positivo) é altamente sugestivo de febre reumática aguda, que pode cursar com cardite reumática aguda. A cardite reumática aguda é a manifestação inflamatória do processo reumático, caracterizada por inflamação das válvulas cardíacas (frequentemente mitral), o que se manifesta clinicamente com sopro novo e sinais inflamatórios sistêmicos. As outras opções são menos prováveis: A) Insuficiência valvar aórtica não se encaixa no quadro inflamatório agudo com ASLO positivo. B) Estenose mitral reumática é uma complicação crônica, não a fase aguda descrita. D) Endocardite infecciosa geralmente não está associada a ASLO positivo e o quadro é mais sugestivo de processo inflamatório autoimune/reumático do que infeccioso primário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre alta, artralgia migratória, dor torácica, palpitações, sopro mitral novo, eritema marginado) associado aos achados laboratoriais (VHS/PCR elevados, leucocitose, ASLO positivo) é altamente sugestivo de febre reumática aguda, que pode cursar com cardite reumática aguda. A cardite reumática aguda é a manifestação inflamatória do processo reumático, caracterizada por inflamação das válvulas cardíacas (frequentemente mitral), o que se manifesta clinicamente com sopro novo e sinais inflamatórios sistêmicos. As outras opções são menos prováveis: A) Insuficiência valvar aórtica não se encaixa no quadro inflamatório agudo com ASLO positivo. B) Estenose mitral reumática é uma complicação crônica, não a fase aguda descrita. D) Endocardite infecciosa geralmente não está associada a ASLO positivo e o quadro é mais sugestivo de processo inflamatório autoimune/reumático do que infeccioso primário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-de71349d-ea7d-4133-8f17-37ae3ae81684",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 332,
+    "total_tokens": 579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

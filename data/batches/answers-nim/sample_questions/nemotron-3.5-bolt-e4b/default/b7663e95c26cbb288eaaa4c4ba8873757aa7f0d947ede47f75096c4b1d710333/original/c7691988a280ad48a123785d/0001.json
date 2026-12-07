@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:27.450317+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "acd40bf080a7f3c44d36502e6cc1744c6fe8b3382f2f65599f576caf3d238a3a",
+  "elapsed_seconds": 2.708,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta pH de 7,22 (acidemia). O pCO2 é 48 mmHg (elevado, indicando acidose respiratória). O bicarbonato é 12,5 mEq/L (diminuído, indicando acidose metabólica). O BE é -13 (negativo, confirmando acidose metabólica). Como há evidência de acidose metabólica (HCO3 baixo e BE negativo) E acidose respiratória (pCO2 alto), o quadro é uma acidose mista (metabólica e respiratória). Não há compensação adequada, pois a acidose metabólica esperaria uma hiperventilação (pCO2 baixo), e a acidose respiratória esperaria uma queda no HCO3, mas ambos os distúrbios estão presentes simultaneamente, caracterizando um quadro misto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta pH de 7,22 (acidemia). O pCO2 é 48 mmHg (elevado, indicando acidose respiratória). O bicarbonato é 12,5 mEq/L (diminuído, indicando acidose metabólica). O BE é -13 (negativo, confirmando acidose metabólica). Como há evidência de acidose metabólica (HCO3 baixo e BE negativo) E acidose respiratória (pCO2 alto), o quadro é uma acidose mista (metabólica e respiratória). Não há compensação adequada, pois a acidose metabólica esperaria uma hiperventilação (pCO2 baixo), e a acidose respiratória esperaria uma queda no HCO3, mas ambos os distúrbios estão presentes simultaneamente, caracterizando um quadro misto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e4ee803a-8d91-4d7b-b321-e3461b39dbc8",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 394,
+    "total_tokens": 585,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

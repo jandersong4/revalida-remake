@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_6",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "7080248ec2c20e16b6453cc6155e8e20519b86b2a120fbf2b8979bdfbdb26d06",
+  "timestamp": "2026-11-27T04:30:13.492157+00:00",
+  "raw_response": {
+    "id": "chatcmpl-1fcfdd1e-767d-429f-886c-746eda8b478e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente com 16 anos de idade, amenorreia primária, ausência de canal vaginal e ausência de útero em ultrassonografia pélvica, com cariótipo 46XX. Qual dos seguintes achados é esperado encontrar nessa paciente?\\nA) Mamas normodesenvolvidas.\\nB) Ausência de ovários.\\nC) Gônadas em fita.\\nD) Hipertrofia clitoridiana.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753813,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 101,
+      "prompt_tokens": 331,
+      "total_tokens": 432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-1fcfdd1e-767d-429f-886c-746eda8b478e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente com 16 anos de idade, amenorreia primária, ausência de canal vaginal e ausência de útero em ultrassonografia pélvica, com cariótipo 46XX. Qual dos seguintes achados é esperado encontrar nessa paciente?\\nA) Mamas normodesenvolvidas.\\nB) Ausência de ovários.\\nC) Gônadas em fita.\\nD) Hipertrofia clitoridiana.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 331,
+    "total_tokens": 432,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

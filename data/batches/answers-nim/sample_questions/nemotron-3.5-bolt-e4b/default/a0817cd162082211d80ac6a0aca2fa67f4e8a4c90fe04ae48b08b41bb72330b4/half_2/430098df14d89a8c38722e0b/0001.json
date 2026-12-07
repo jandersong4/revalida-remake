@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:07.354791+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "549af14eb02ae50fd74ac9902843057992a0ed4c03273036551adfcbf715d051",
+  "elapsed_seconds": 5.257,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta comorbidades metabólicas significativas (hipertensão, obesidade grau III - IMC 36,2 kg/m², dislipidemia e glicemia de jejum elevada - indicando pré-diabetes/diabetes). O manejo de psicofármacos em pacientes com esquizofrenia deve ser contínuo, mas a renovação da receita não deve ser feita isoladamente. A conduta mais adequada na Atenção Primária à Saúde (APS) é o seguimento multiprofissional no núcleo ampliado da Saúde da Família, integrando o cuidado psiquiátrico (manutenção da medicação sob supervisão), o controle metabólico (dieta, atividade física) e a vigilância das comorbidades. As opções A e D são incompletas ou excessivamente restritivas (A: não renovar sem avaliação psiquiátrica imediata, pois o quadro não é agudo; D: encaminhar para CAPS para renovação é inadequado, pois a APS deve coordenar o cuidado). A opção B é inadequada por prescrever sulfonilureia sem avaliação completa e sem integrar o cuidado multiprofissional da APS.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta comorbidades metabólicas significativas (hipertensão, obesidade grau III - IMC 36,2 kg/m², dislipidemia e glicemia de jejum elevada - indicando pré-diabetes/diabetes). O manejo de psicofármacos em pacientes com esquizofrenia deve ser contínuo, mas a renovação da receita não deve ser feita isoladamente. A conduta mais adequada na Atenção Primária à Saúde (APS) é o seguimento multiprofissional no núcleo ampliado da Saúde da Família, integrando o cuidado psiquiátrico (manutenção da medicação sob supervisão), o controle metabólico (dieta, atividade física) e a vigilância das comorbidades. As opções A e D são incompletas ou excessivamente restritivas (A: não renovar sem avaliação psiquiátrica imediata, pois o quadro não é agudo; D: encaminhar para CAPS para renovação é inadequado, pois a APS deve coordenar o cuidado). A opção B é inadequada por prescrever sulfonilureia sem avaliação completa e sem integrar o cuidado multiprofissional da APS.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d5bfb094-03db-4978-9c6a-a78a1417ef6b",
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 522,
+    "total_tokens": 774,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

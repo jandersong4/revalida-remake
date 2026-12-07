@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:38:17.082182+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_91",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "85d011dd06687babf83b40d6069c7d8f17a01035af0815c5df14434613992a92",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"B\",\"justification\":\"O caso descreve um abscesso perianal drenado há 4 meses com persistência de fístula enterocutânea (orifício cutâneo com secreção fétida). O tratamento definitivo para fístula perianal é cirúrgico e deve ser realizado em ambiente hospitalar especializado, não em pronto-socorro. A conduta adequada é o encaminhamento eletivo para avaliação em ambulatório especializado (coloproctologia) para definição do tratamento cirúrgico adequado, que pode variar dependendo do tipo de fístula (intratorreana, transsfincteriana, etc.). As outras alternativas são inadequadas: nova drenagem (A) não trata a fístula subjacente; antibióticos (C e D) são adjuvantes em infecção aguda, mas não resolvem a fístula crônica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O caso descreve um abscesso perianal drenado há 4 meses com persistência de fístula enterocutânea (orifício cutâneo com secreção fétida). O tratamento definitivo para fístula perianal é cirúrgico e deve ser realizado em ambiente hospitalar especializado, não em pronto-socorro. A conduta adequada é o encaminhamento eletivo para avaliação em ambulatório especializado (coloproctologia) para definição do tratamento cirúrgico adequado, que pode variar dependendo do tipo de fístula (intratorreana, transsfincteriana, etc.). As outras alternativas são inadequadas: nova drenagem (A) não trata a fístula subjacente; antibióticos (C e D) são adjuvantes em infecção aguda, mas não resolvem a fístula crônica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-33e9117d-9bcf-43e6-955d-ea4309ca1562",
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 378,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

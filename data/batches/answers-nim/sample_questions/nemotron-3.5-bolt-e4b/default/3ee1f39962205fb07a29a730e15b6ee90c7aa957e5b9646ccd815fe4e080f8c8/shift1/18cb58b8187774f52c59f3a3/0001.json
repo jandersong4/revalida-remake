@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:14.861428+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_65",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a7d48f390ccc9d1e07a284659123e8842d4e28c26273af8d7659a06d7e517f82",
+  "elapsed_seconds": 3.937,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico descrito (infecção respiratória alta seguida por fraqueza progressiva ascendente/generalizada, arreflexia e diminuição de força muscular, sem alterações sensoriais proeminentes) é altamente sugestivo de Síndrome de Guillain-Barré (SGB). A SGB é tipicamente uma polineuropatia desmielinizante aguda que frequentemente segue um evento infeccioso (como infecções respiratórias). As outras opções são menos prováveis: Poliomielite é uma doença viral que causa paralisia flácida, mas geralmente não apresenta arreflexia generalizada e a evolução é diferente; Intoxicações por mercúrio e organofosforados tipicamente causam alterações sensoriais, náuseas, vômitos e, no caso de organofosforados, bradicardia e estimulação colinérgica (excesso de saliva, lacrimejamento), o que não foi relatado; a ausência de exposição tóxica reforça a SGB.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descrito (infecção respiratória alta seguida por fraqueza progressiva ascendente/generalizada, arreflexia e diminuição de força muscular, sem alterações sensoriais proeminentes) é altamente sugestivo de Síndrome de Guillain-Barré (SGB). A SGB é tipicamente uma polineuropatia desmielinizante aguda que frequentemente segue um evento infeccioso (como infecções respiratórias). As outras opções são menos prováveis: Poliomielite é uma doença viral que causa paralisia flácida, mas geralmente não apresenta arreflexia generalizada e a evolução é diferente; Intoxicações por mercúrio e organofosforados tipicamente causam alterações sensoriais, náuseas, vômitos e, no caso de organofosforados, bradicardia e estimulação colinérgica (excesso de saliva, lacrimejamento), o que não foi relatado; a ausência de exposição tóxica reforça a SGB.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e42b3a3e-ca4c-4fdf-bb7d-6d7f76a53aa8",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 333,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

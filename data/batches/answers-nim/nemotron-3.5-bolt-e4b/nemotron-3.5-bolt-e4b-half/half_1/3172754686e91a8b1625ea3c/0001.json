@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:00.289856+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_78",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f5fb573867a2134ff270df5ba5112a72570bebc425c09ede52e3be31369fc1c2",
+  "elapsed_seconds": 4.476,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico apresentado (febre intermitente, dor abdominal intensa, púrpura palpável em membros inferiores/nádegas, edema articular, hematúria discreta e proteinúria) é altamente sugestivo de Lúpus Eritematoso Sistêmico (LES). O LES é uma doença autoimune sistêmica que pode manifestar-se com artralgia/artrite, manifestações cutâneas (púrpura), envolvimento renal (proteinúria/hematúria) e sintomas gastrointestinais (dor abdominal). A doença de Kawasaki (A) tipicamente não causa proteinúria/hematúria significativa e o LES é mais abrangente para este conjunto de sintomas. A artrite reumatoide juvenil (B) foca primariamente em artrite, sem o padrão sistêmico de envolvimento renal e púrpura palpável típica do LES. A vasculite por IgA (D) geralmente se manifesta com vasculite de pequenos vasos, frequentemente com sintomas gastrointestinais e renais, mas o quadro completo, incluindo a natureza sistêmica e a combinação de manifestações, aponta mais fortemente para o LES.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico apresentado (febre intermitente, dor abdominal intensa, púrpura palpável em membros inferiores/nádegas, edema articular, hematúria discreta e proteinúria) é altamente sugestivo de Lúpus Eritematoso Sistêmico (LES). O LES é uma doença autoimune sistêmica que pode manifestar-se com artralgia/artrite, manifestações cutâneas (púrpura), envolvimento renal (proteinúria/hematúria) e sintomas gastrointestinais (dor abdominal). A doença de Kawasaki (A) tipicamente não causa proteinúria/hematúria significativa e o LES é mais abrangente para este conjunto de sintomas. A artrite reumatoide juvenil (B) foca primariamente em artrite, sem o padrão sistêmico de envolvimento renal e púrpura palpável típica do LES. A vasculite por IgA (D) geralmente se manifesta com vasculite de pequenos vasos, frequentemente com sintomas gastrointestinais e renais, mas o quadro completo, incluindo a natureza sistêmica e a combinação de manifestações, aponta mais fortemente para o LES.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-58e5d1b9-92d1-4fbd-9fd4-48aaf351bc68",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 345,
+    "total_tokens": 596,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

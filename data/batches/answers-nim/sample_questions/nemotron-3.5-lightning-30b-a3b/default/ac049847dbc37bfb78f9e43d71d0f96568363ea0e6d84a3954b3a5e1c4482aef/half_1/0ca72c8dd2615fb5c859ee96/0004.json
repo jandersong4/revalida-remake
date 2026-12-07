@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:10:51.624563+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5d61c37391448a7961e308d8e6c47b951be5d383b533c370f8520fb28c3225ef",
+  "elapsed_seconds": 1.398,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta um AVC isquêmico agudo com início súbito há 3 horas. A TC do crânio não mostra hemorragia, o que é um requisito essencial para a administração de Alteplase (tPA) intravenosa. O tempo de evolução de 3 horas está dentro da janela terapêutica padrão (até 4,5 horas) para o uso deste trombolítico, que é o tratamento de escolha para restaurar o fluxo sanguíneo cerebral e minimizar danos neurológicos permanentes, conforme diretrizes atuais de AVC agudo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um AVC isquêmico agudo com início súbito há 3 horas. A TC do crânio não mostra hemorragia, o que é um requisito essencial para a administração de Alteplase (tPA) intravenosa. O tempo de evolução de 3 horas está dentro da janela terapêutica padrão (até 4,5 horas) para o uso deste trombolítico, que é o tratamento de escolha para restaurar o fluxo sanguíneo cerebral e minimizar danos neurológicos permanentes, conforme diretrizes atuais de AVC agudo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9e85fbf7-81f9-4ee3-b1d6-195a921e1a0b",
+  "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 459,
+    "total_tokens": 599,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

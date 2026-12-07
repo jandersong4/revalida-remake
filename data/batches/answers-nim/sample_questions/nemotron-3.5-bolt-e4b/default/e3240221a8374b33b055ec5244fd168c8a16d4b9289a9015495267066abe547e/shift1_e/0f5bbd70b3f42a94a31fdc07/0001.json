@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:04.324673+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "18a8414d5884c5afebce8c29be4806b4aa9fbe3c57b358be13ae95dc9c0dc909",
+  "elapsed_seconds": 3.798,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente de 55 anos teve um pólipo hiperplásico (benigno, mas que requer vigilância) removido por polipectomia há 3 meses. Embora não tenha histórico familiar de câncer colorretal, a presença de pólipo, mesmo que pequeno e hiperplásico, o classifica como de risco moderado, pois ele já teve uma lesão pré-maligna. As diretrizes brasileiras (e internacionais) recomendam um acompanhamento mais rigoroso após a remoção de pólipos, geralmente com colonoscopia em intervalos menores do que o rastreamento populacional (que seria a cada 2 ou 5 anos, dependendo da modalidade). Para pólipos adenomatosos ou, em alguns protocolos, após a remoção de pólipos hiperplásicos em pacientes com fatores de risco (como tabagismo prévio), a colonoscopia de seguimento é a modalidade preferencial, e o intervalo recomendado costuma ser de 1 a 3 anos, sendo a opção 'colonoscopia anual' a mais cautelosa e alinhada com a necessidade de vigilância após lesão detectada, classificando-o como risco moderado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente de 55 anos teve um pólipo hiperplásico (benigno, mas que requer vigilância) removido por polipectomia há 3 meses. Embora não tenha histórico familiar de câncer colorretal, a presença de pólipo, mesmo que pequeno e hiperplásico, o classifica como de risco moderado, pois ele já teve uma lesão pré-maligna. As diretrizes brasileiras (e internacionais) recomendam um acompanhamento mais rigoroso após a remoção de pólipos, geralmente com colonoscopia em intervalos menores do que o rastreamento populacional (que seria a cada 2 ou 5 anos, dependendo da modalidade). Para pólipos adenomatosos ou, em alguns protocolos, após a remoção de pólipos hiperplásicos em pacientes com fatores de risco (como tabagismo prévio), a colonoscopia de seguimento é a modalidade preferencial, e o intervalo recomendado costuma ser de 1 a 3 anos, sendo a opção 'colonoscopia anual' a mais cautelosa e alinhada com a necessidade de vigilância após lesão detectada, classificando-o como risco moderado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-eb2db59f-d5e8-4cd1-b224-cc1eee2509c9",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 349,
+    "total_tokens": 607,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

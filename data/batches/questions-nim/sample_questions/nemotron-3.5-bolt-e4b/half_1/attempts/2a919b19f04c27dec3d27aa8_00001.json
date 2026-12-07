@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_28",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "800ae9ae119aa27c12a72fb449e8611324ea8341f5059d6e2ab0a335832a23e4",
+  "timestamp": "2026-11-27T13:37:32.650325+00:00",
+  "raw_response": {
+    "id": "chatcmpl-2a733b42-7c3d-45d2-b658-e3941e8f01cb",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um escolar de 9 anos, portador de anemia falciforme, politransfundido, encontra-se internado há 3 dias devido a uma crise álgica. Evoluiu com melhora da dor e estava afebril e estável clinicamente. Em hemograma, obteve-se hemoglobina de 5,8 g/dL e hematócrito de 16,5%. No entanto, durante a avaliação diária, o paciente apresentou febre de 38,5°C sem evidência de hemólise ou sinais de sobrecarga volêmica, e os marcadores de função orgânica permanecem estáveis.\\nA) sobrecarga circulatória associada à transfusão.\\nB) lesão pulmonar aguda relacionada à transfusão (TRALI).\\nC) reação febril não hemolítica.\\nD) hemólise aguda.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786653,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 375,
+      "total_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-2a733b42-7c3d-45d2-b658-e3941e8f01cb",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um escolar de 9 anos, portador de anemia falciforme, politransfundido, encontra-se internado há 3 dias devido a uma crise álgica. Evoluiu com melhora da dor e estava afebril e estável clinicamente. Em hemograma, obteve-se hemoglobina de 5,8 g/dL e hematócrito de 16,5%. No entanto, durante a avaliação diária, o paciente apresentou febre de 38,5°C sem evidência de hemólise ou sinais de sobrecarga volêmica, e os marcadores de função orgânica permanecem estáveis.\\nA) sobrecarga circulatória associada à transfusão.\\nB) lesão pulmonar aguda relacionada à transfusão (TRALI).\\nC) reação febril não hemolítica.\\nD) hemólise aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 375,
+    "total_tokens": 567,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

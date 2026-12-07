@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:18:02.995106+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8b5bcd4cd2d18b2cd2957ca8991a0249ee40a4c956f9ac80fcadf40b1690ac5b",
+  "elapsed_seconds": 3.602,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta exacerbação asmática moderada a grave, evidenciada por dispneia, taquipneia (FR=28), taquicardia (FC=100), hipoxemia (SpO2=89% em ar ambiente, 93% com O2), sibilos difusos e baixo peak flow (<50%). O tratamento inicial (O2, Salbutamol, Prednisona) não foi suficiente para estabilizá-la completamente (SpO2 ainda baixa, sibilos presentes, peak flow baixo). O próximo passo adequado é otimizar o tratamento inalatório com a adição de um anticolinérgico (Ipratrópio), que potencializa o broncodilatador (Salbutamol). A internação em enfermaria é apropriada para monitorização e tratamento contínuo, visando a estabilização antes de considerar medidas mais invasivas como a intubação (D), que só seria necessária em falência respiratória iminente (ex: piora da hipoxemia apesar de O2 e broncodilatadores, ou fadiga muscular). A opção B é insuficiente, pois a resposta ao Salbutamol já foi limitada, e a opção C oferece a terapia de segunda linha padrão para exacerbações moderadas/graves não resolvidas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta exacerbação asmática moderada a grave, evidenciada por dispneia, taquipneia (FR=28), taquicardia (FC=100), hipoxemia (SpO2=89% em ar ambiente, 93% com O2), sibilos difusos e baixo peak flow (<50%). O tratamento inicial (O2, Salbutamol, Prednisona) não foi suficiente para estabilizá-la completamente (SpO2 ainda baixa, sibilos presentes, peak flow baixo). O próximo passo adequado é otimizar o tratamento inalatório com a adição de um anticolinérgico (Ipratrópio), que potencializa o broncodilatador (Salbutamol). A internação em enfermaria é apropriada para monitorização e tratamento contínuo, visando a estabilização antes de considerar medidas mais invasivas como a intubação (D), que só seria necessária em falência respiratória iminente (ex: piora da hipoxemia apesar de O2 e broncodilatadores, ou fadiga muscular). A opção B é insuficiente, pois a resposta ao Salbutamol já foi limitada, e a opção C oferece a terapia de segunda linha padrão para exacerbações moderadas/graves não resolvidas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2a3b6a9c-695c-4d85-a18b-427334cd6362",
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 608,
+    "total_tokens": 902,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

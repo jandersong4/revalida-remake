@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:22.929128+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "05e56417b699012934c99e1203b654fb5b426915f52ca551bd19d8511465bd2d",
+  "elapsed_seconds": 2.424,
+  "text": "{\"answer\": \"C\", \"justification\": \"A suspeita de fístula pancreática pós-gastroduodenopancreatectomia é clínica, mas a confirmação laboratorial inicial mais rápida e relevante é a dosagem de amilase e lipase na secreção drenada. Níveis elevados dessas enzimas na drenagem indicam extravasamento pancreático. Embora a ultrassonografia endoscópica (A) e a CPRE (D) sejam métodos de imagem/invasivos para confirmação anatômica, a dosagem enzimática (C) é o primeiro passo diagnóstico essencial e não invasivo para confirmar a natureza pancreática da secreção. A cultura e antibiograma (B) são importantes para avaliar infecção, mas não confirmam a fístula pancreática em si, apenas a presença de infecção bacteriana.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A suspeita de fístula pancreática pós-gastroduodenopancreatectomia é clínica, mas a confirmação laboratorial inicial mais rápida e relevante é a dosagem de amilase e lipase na secreção drenada. Níveis elevados dessas enzimas na drenagem indicam extravasamento pancreático. Embora a ultrassonografia endoscópica (A) e a CPRE (D) sejam métodos de imagem/invasivos para confirmação anatômica, a dosagem enzimática (C) é o primeiro passo diagnóstico essencial e não invasivo para confirmar a natureza pancreática da secreção. A cultura e antibiograma (B) são importantes para avaliar infecção, mas não confirmam a fístula pancreática em si, apenas a presença de infecção bacteriana.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9ea1a818-f449-4414-a6e2-bfdd3291b8fe",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 314,
+    "total_tokens": 490,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

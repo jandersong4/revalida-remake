@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_47",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "34854d58cfb506e79c66a3531dff9c9128f54446063500d8124ada13ca07a26d",
+  "timestamp": "2026-11-27T13:48:24.157502+00:00",
+  "raw_response": {
+    "id": "chatcmpl-cef77bd0-ed97-49ec-b051-3939e0f0d80b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente com 25 anos de idade, soldador, procurou Unidade de Pronto Atendimento relatando que, durante seu ofício, retirou o protetor facial momentaneamente e foi atingido por “flash” ocasionado pelo equipamento de solda no olho direito. O médico clínico socorrista evidenciou apenas eritema conjuntival. Considerando o manejo inicial e prioritário de lesões oculares por radiação luminosa, qual conduta é a mais adequada?\\nA) curativo oclusivo e compressivo.\\nB) oftalmoscopia e retirada de corpo estranho com pinça.\\nC) aplicação de colírio contendo antimicrobianos e corticoesteroides.\\nD) irrigação ocular com soro fisiológico a 0,9% em temperatura ambiente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787305,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 174,
+      "prompt_tokens": 387,
+      "total_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-cef77bd0-ed97-49ec-b051-3939e0f0d80b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente com 25 anos de idade, soldador, procurou Unidade de Pronto Atendimento relatando que, durante seu ofício, retirou o protetor facial momentaneamente e foi atingido por “flash” ocasionado pelo equipamento de solda no olho direito. O médico clínico socorrista evidenciou apenas eritema conjuntival. Considerando o manejo inicial e prioritário de lesões oculares por radiação luminosa, qual conduta é a mais adequada?\\nA) curativo oclusivo e compressivo.\\nB) oftalmoscopia e retirada de corpo estranho com pinça.\\nC) aplicação de colírio contendo antimicrobianos e corticoesteroides.\\nD) irrigação ocular com soro fisiológico a 0,9% em temperatura ambiente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 387,
+    "total_tokens": 561,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

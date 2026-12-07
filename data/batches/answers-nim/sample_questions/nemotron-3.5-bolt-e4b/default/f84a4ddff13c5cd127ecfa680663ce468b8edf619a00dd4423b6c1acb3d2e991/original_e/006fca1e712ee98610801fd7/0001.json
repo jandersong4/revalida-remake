@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:06:24.015686+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9c2bae111a404edc51dc2f26ef05e17701bd8c476fcfc0a480b384d181c208c5",
+  "elapsed_seconds": 5.472,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro de lombalgia associado a sinais neurológicos progressivos (fraqueza em membros inferiores, anestesia perineal) e disfunção vesical (dificuldade para urinar espontaneamente, polievacuações). A tríade de fraqueza/anestesia em membros inferiores, disfunção esfincteriana e perda de sensibilidade perineal é altamente sugestiva de Síndrome da Cauda Equina (SCE). A SCE é uma emergência neurocirúrgica que requer diagnóstico rápido e confirmação da compressão medular/caudal. A Ressonância Magnética (RM) da coluna lombar é o exame de imagem de escolha para avaliar tecidos moles, nervos e identificar a causa da compressão (ex: hérnia de disco, tumor, estenose), sendo muito mais sensível e específica que a radiografia (A). A punção lombar (B) é indicada para infecções ou inflamações do SNC, não sendo o primeiro passo para avaliar compressão mecânica. O EAS e urocultura (D) são úteis para infecções do trato urinário, mas não explicam os déficits neurológicos focais. Portanto, a RM é o exame mais indicado para investigar a causa da compressão neurológica aguda/subaguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro de lombalgia associado a sinais neurológicos progressivos (fraqueza em membros inferiores, anestesia perineal) e disfunção vesical (dificuldade para urinar espontaneamente, polievacuações). A tríade de fraqueza/anestesia em membros inferiores, disfunção esfincteriana e perda de sensibilidade perineal é altamente sugestiva de Síndrome da Cauda Equina (SCE). A SCE é uma emergência neurocirúrgica que requer diagnóstico rápido e confirmação da compressão medular/caudal. A Ressonância Magnética (RM) da coluna lombar é o exame de imagem de escolha para avaliar tecidos moles, nervos e identificar a causa da compressão (ex: hérnia de disco, tumor, estenose), sendo muito mais sensível e específica que a radiografia (A). A punção lombar (B) é indicada para infecções ou inflamações do SNC, não sendo o primeiro passo para avaliar compressão mecânica. O EAS e urocultura (D) são úteis para infecções do trato urinário, mas não explicam os déficits neurológicos focais. Portanto, a RM é o exame mais indicado para investigar a causa da compressão neurológica aguda/subaguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bb2ea3e4-0e65-4fa2-ae02-a80253b45d09",
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 365,
+    "total_tokens": 656,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

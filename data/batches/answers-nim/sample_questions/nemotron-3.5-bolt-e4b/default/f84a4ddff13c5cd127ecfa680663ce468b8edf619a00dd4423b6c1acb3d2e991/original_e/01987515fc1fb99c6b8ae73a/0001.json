@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:48.022607+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cfc74dc9f358779d51906e8b55924cc023fa6bbdd8611912343d087f1afb6c95",
+  "elapsed_seconds": 3.534,
+  "text": "{\"answer\": \"E\", \"justification\": \"O paciente apresenta um diagnóstico de adenocarcinoma de próstata com Gleason 8 (padrão 5+3), o que configura um câncer de próstata de alto risco (agressivo). Com 72 anos, hipertenso, robusto e assintomático, a conduta não deve ser de vigilância passiva (C ou D), nem de investigação adicional não indicada (A ou B). O manejo de câncer de próstata de alto risco em pacientes idosos e com boa performance (como este) deve ser individualizado, discutindo os riscos e benefícios de tratamento (cirurgia, radioterapia, terapia hormonal) versus vigilância ativa, considerando a expectativa de vida e comorbidades. A solicitação imediata de exames adicionais (A, B, C ou D) sem um plano terapêutico definido ou sem reavaliação clínica/oncológica é inadequada. Portanto, nenhuma das opções apresentadas representa a conduta médica correta e completa para este caso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente apresenta um diagnóstico de adenocarcinoma de próstata com Gleason 8 (padrão 5+3), o que configura um câncer de próstata de alto risco (agressivo). Com 72 anos, hipertenso, robusto e assintomático, a conduta não deve ser de vigilância passiva (C ou D), nem de investigação adicional não indicada (A ou B). O manejo de câncer de próstata de alto risco em pacientes idosos e com boa performance (como este) deve ser individualizado, discutindo os riscos e benefícios de tratamento (cirurgia, radioterapia, terapia hormonal) versus vigilância ativa, considerando a expectativa de vida e comorbidades. A solicitação imediata de exames adicionais (A, B, C ou D) sem um plano terapêutico definido ou sem reavaliação clínica/oncológica é inadequada. Portanto, nenhuma das opções apresentadas representa a conduta médica correta e completa para este caso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-23015123-9473-4be6-a632-70bb9ecd7e3b",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 408,
+    "total_tokens": 628,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

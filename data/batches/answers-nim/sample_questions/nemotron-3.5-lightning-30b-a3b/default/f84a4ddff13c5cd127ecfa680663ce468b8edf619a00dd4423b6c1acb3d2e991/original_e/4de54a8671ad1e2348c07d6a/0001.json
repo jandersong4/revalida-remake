@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:48:47.741839+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f656b5396c7fa1f4e737ec5d6e77c0ac763aa8d7d5d83b2d6cd670f23d98f70d",
+  "elapsed_seconds": 6.405,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico mais provável é leptospirose íctero-hemorrágica. A apresentação clínica clássica inclui a tríade icterícia, meningite (coriza, disgeusia, anosmia) e insuficiência renal. O paciente é usuário de drogas injetáveis, fator de risco para exposição à urina de roedores contaminada. Os exames laboratoriais mostram colúria (bilirrubina direta predominante), leucopenia e linfocitose, além de elevação significativa das transaminases (TGO/AST e ALT/TGP). A combinação de icterícia, sinais respiratórios iniciais, alterações hematológicas e história de exposição a ambientes de risco (uso de drogas ilícitas) aponta para leptospirose, e não para hepatites virais (B ou C) ou hepatite autoimune, que não explicariam o quadro meníngeo inicial e o padrão de leucopenia/linfocitose. O INR e o tempo de tromboplastina parcial ativada normais ajudam a diferenciar da insuficiência hepática grave aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico mais provável é leptospirose íctero-hemorrágica. A apresentação clínica clássica inclui a tríade icterícia, meningite (coriza, disgeusia, anosmia) e insuficiência renal. O paciente é usuário de drogas injetáveis, fator de risco para exposição à urina de roedores contaminada. Os exames laboratoriais mostram colúria (bilirrubina direta predominante), leucopenia e linfocitose, além de elevação significativa das transaminases (TGO/AST e ALT/TGP). A combinação de icterícia, sinais respiratórios iniciais, alterações hematológicas e história de exposição a ambientes de risco (uso de drogas ilícitas) aponta para leptospirose, e não para hepatites virais (B ou C) ou hepatite autoimune, que não explicariam o quadro meníngeo inicial e o padrão de leucopenia/linfocitose. O INR e o tempo de tromboplastina parcial ativada normais ajudam a diferenciar da insuficiência hepática grave aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8fb2d95b-6e7e-4b8f-8f77-85f5027c9bee",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 816,
+    "total_tokens": 1074,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

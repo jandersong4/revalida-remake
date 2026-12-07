@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:09.602485+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "db065049393ec193a2fee0012ef98641176fd6174be4efbd1f35cfe306d403e2",
+  "elapsed_seconds": 4.453,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta um quadro neurológico subagudo (cefaleia, confusão mental, febre há uma semana, progressão para letargia) em um contexto de imunossupressão relativa (tabagismo e etilismo excessivo). O LCR é linfocitário (200 leucócitos/mm³ com 78% de linfócitos), com pleocitose moderada, proteinorraquia elevada e hipoglicorraquia (baixa glicose). A tinta nanquim negativa afasta meningite por *N. meningitidis*. A meningite bacteriana (B) geralmente apresenta pleocitose muito mais alta (>1000 células/mm³) e predomínio neutrofílico. A meningite viral (D) costuma ter pleocitose mais baixa e glicose normal. A meningite tuberculosa (A) é possível, mas a neurocriptococose (C) é uma causa importante de meningoencefalite subaguda em pacientes com fatores de risco (como alcoolismo/imunossupressão) e se encaixa bem no perfil de LCR linfocitário, proteinorraquia elevada e hipoglicorraquia, sendo clinicamente e laboratorialmente mais provável neste cenário subagudo e crônico, necessitando de cultura fúngica para confirmação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta um quadro neurológico subagudo (cefaleia, confusão mental, febre há uma semana, progressão para letargia) em um contexto de imunossupressão relativa (tabagismo e etilismo excessivo). O LCR é linfocitário (200 leucócitos/mm³ com 78% de linfócitos), com pleocitose moderada, proteinorraquia elevada e hipoglicorraquia (baixa glicose). A tinta nanquim negativa afasta meningite por *N. meningitidis*. A meningite bacteriana (B) geralmente apresenta pleocitose muito mais alta (>1000 células/mm³) e predomínio neutrofílico. A meningite viral (D) costuma ter pleocitose mais baixa e glicose normal. A meningite tuberculosa (A) é possível, mas a neurocriptococose (C) é uma causa importante de meningoencefalite subaguda em pacientes com fatores de risco (como alcoolismo/imunossupressão) e se encaixa bem no perfil de LCR linfocitário, proteinorraquia elevada e hipoglicorraquia, sendo clinicamente e laboratorialmente mais provável neste cenário subagudo e crônico, necessitando de cultura fúngica para confirmação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-af3fb949-aa6e-4770-9f7f-3370d8877d55",
+  "usage": {
+    "completion_tokens": 299,
+    "prompt_tokens": 520,
+    "total_tokens": 819,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 416
+    }
+  }
+}

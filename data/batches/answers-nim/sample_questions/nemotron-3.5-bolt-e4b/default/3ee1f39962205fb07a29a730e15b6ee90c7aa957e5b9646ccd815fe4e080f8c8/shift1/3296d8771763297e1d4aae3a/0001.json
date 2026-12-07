@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:33.501587+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efbdfb8db545d3196f99c78e46763d91aee2b079889815aa28cc5cf306aa54b1",
+  "elapsed_seconds": 5.863,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta um quadro de síndrome coronariana aguda (dor torácica, alterações no ECG - supradesnível em V2-V6, fatores de risco como HAS e DM). Os achados clínicos (hipotensão 85/50 mmHg, taquicardia 110 bpm, dispneia, crepitações bibasais) e a terceira bulha cardíaca sugerem insuficiência cardíaca aguda e choque. O supradesnível em V2-V6 indica infarto de parede anterior/anterolateral, tipicamente envolvendo o ventrículo esquerdo (VE). A hipotensão refratária e a piora clínica após a trombólise (que pode induzir arritmias ou piorar a função miocárdica em casos graves) são características de choque cardiogênico, decorrente da grave disfunção ventricular esquerda pós-infarto. As outras opções são menos prováveis: A) AAS não causa hipercalemia. B) Rotura de septo interventricular geralmente causa insuficiência cardíaca aguda com sopro holossistólico em foco mitral, mas o quadro dominante aqui é de disfunção global do VE. C) A medicação inicial (AAS, clopidogrel, heparina) é padrão para SCA, e a indicação de trombólise não é inadequada *per se* sem mais informações sobre a anatomia coronariana, mas a piora é explicada pela falência do VE, não apenas pela indicação. Portanto, o choque cardiogênico (D) é a melhor explicação para a instabilidade hemodinâmica e pulmonar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um quadro de síndrome coronariana aguda (dor torácica, alterações no ECG - supradesnível em V2-V6, fatores de risco como HAS e DM). Os achados clínicos (hipotensão 85/50 mmHg, taquicardia 110 bpm, dispneia, crepitações bibasais) e a terceira bulha cardíaca sugerem insuficiência cardíaca aguda e choque. O supradesnível em V2-V6 indica infarto de parede anterior/anterolateral, tipicamente envolvendo o ventrículo esquerdo (VE). A hipotensão refratária e a piora clínica após a trombólise (que pode induzir arritmias ou piorar a função miocárdica em casos graves) são características de choque cardiogênico, decorrente da grave disfunção ventricular esquerda pós-infarto. As outras opções são menos prováveis: A) AAS não causa hipercalemia. B) Rotura de septo interventricular geralmente causa insuficiência cardíaca aguda com sopro holossistólico em foco mitral, mas o quadro dominante aqui é de disfunção global do VE. C) A medicação inicial (AAS, clopidogrel, heparina) é padrão para SCA, e a indicação de trombólise não é inadequada *per se* sem mais informações sobre a anatomia coronariana, mas a piora é explicada pela falência do VE, não apenas pela indicação. Portanto, o choque cardiogênico (D) é a melhor explicação para a instabilidade hemodinâmica e pulmonar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-05263526-b99c-433c-ba8a-37efc84d01f9",
+  "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 412,
+    "total_tokens": 768,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

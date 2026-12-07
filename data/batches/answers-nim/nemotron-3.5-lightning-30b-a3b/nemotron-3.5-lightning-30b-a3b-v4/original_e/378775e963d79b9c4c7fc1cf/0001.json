@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:23.327162+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5285db7572ae2292aecfb60fdfd6a784e0c60dd9e61153159f9d6bb49b486dee",
+  "elapsed_seconds": 3.432,
+  "text": "{\"answer\":\"B\",\"justification\":\"A conduta adequada é a prescrição de morfina por via parenteral. O paciente apresenta câncer gástrico avançado em quimioterapia paliativa, com piora respiratória aguda causada por extensa linfangite carcinomatosa bilateral e derrame pleural, resultando em saturação de 86%. A presença de uma diretiva antecipada de vontade (DAV) explicitando a recusa a procedimentos invasivos é um fator crucial. A intubação orotraqueal (A) e a ventilação mecânica invasiva (D) são procedimentos invasivos contrários à vontade do paciente. A toracocentese (C) pode ser considerada em casos de derrame sintomático, mas não resolve a linfangite generalizada e, diante da DAV, não seria a conduta prioritária sem considerar os desejos do paciente. A ventilação não invasiva (D) também configura tentativa de suporte ventilatório invasivo ou semi-invasivo, que vai contra a diretiva. Portanto, o foco deve ser no conforto e na sintomatologia, utilizando morfina para aliviar a dispneia e a ansiedade, respeitando a autonomia do paciente e os termos da DAV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A conduta adequada é a prescrição de morfina por via parenteral. O paciente apresenta câncer gástrico avançado em quimioterapia paliativa, com piora respiratória aguda causada por extensa linfangite carcinomatosa bilateral e derrame pleural, resultando em saturação de 86%. A presença de uma diretiva antecipada de vontade (DAV) explicitando a recusa a procedimentos invasivos é um fator crucial. A intubação orotraqueal (A) e a ventilação mecânica invasiva (D) são procedimentos invasivos contrários à vontade do paciente. A toracocentese (C) pode ser considerada em casos de derrame sintomático, mas não resolve a linfangite generalizada e, diante da DAV, não seria a conduta prioritária sem considerar os desejos do paciente. A ventilação não invasiva (D) também configura tentativa de suporte ventilatório invasivo ou semi-invasivo, que vai contra a diretiva. Portanto, o foco deve ser no conforto e na sintomatologia, utilizando morfina para aliviar a dispneia e a ansiedade, respeitando a autonomia do paciente e os termos da DAV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-77420cfb-c2d7-4bba-9280-389f995567aa",
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 404,
+    "total_tokens": 684,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

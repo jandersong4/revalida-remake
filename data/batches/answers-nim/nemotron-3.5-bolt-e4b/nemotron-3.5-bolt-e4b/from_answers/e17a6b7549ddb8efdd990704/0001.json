@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:51.293946+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f5e761e298be02fb4df7c3c4940984acc77dd3272feeea3ecf27fd4536898638",
+  "elapsed_seconds": 2.398,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente está em 8 semanas de gestação, apresenta sangramento vaginal discreto e cólicas leves, mas o exame físico (colo fechado, sem dilatação) e o ultrassom confirmam a presença de embrião com batimentos cardíacos. Este quadro é classicamente definido como Ameaça de Aborto (ou ameaça de aborto precoce), pois há sinais de risco (sangramento/cólica) em uma gestação viável. A conduta inicial mais adequada é o repouso relativo (evitar esforços e atividades que possam agravar o quadro) e acompanhamento rigoroso, sem necessidade imediata de procedimentos invasivos como laparotomia (A), curetagem (C) ou apenas acompanhamento clínico sem medidas de suporte (D), visto que o risco exige intervenção inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente está em 8 semanas de gestação, apresenta sangramento vaginal discreto e cólicas leves, mas o exame físico (colo fechado, sem dilatação) e o ultrassom confirmam a presença de embrião com batimentos cardíacos. Este quadro é classicamente definido como Ameaça de Aborto (ou ameaça de aborto precoce), pois há sinais de risco (sangramento/cólica) em uma gestação viável. A conduta inicial mais adequada é o repouso relativo (evitar esforços e atividades que possam agravar o quadro) e acompanhamento rigoroso, sem necessidade imediata de procedimentos invasivos como laparotomia (A), curetagem (C) ou apenas acompanhamento clínico sem medidas de suporte (D), visto que o risco exige intervenção inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f66888f7-d61a-4c7d-bc86-66b2fd6c114a",
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 273,
+    "total_tokens": 457,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

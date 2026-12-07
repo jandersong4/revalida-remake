@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:30.245273+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_47",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "37f4fe7af2deac5281f314b90d9e3719d770a7d7bae9677ec6c6a4461aeb0896",
+  "elapsed_seconds": 4.577,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta função motora preservada nos membros superiores (grau 3 simétrico) e no membro inferior esquerdo (grau 3). No membro inferior direito, há um déficit específico: contração apenas à palpação (grau 1) na extensão do joelho direito. O músculo primário responsável pela extensão do joelho é o Quadríceps femoral, que pertence ao compartimento anterior da coxa. A função do quadríceps é inervada principalmente por raízes nervosas L2, L3 e L4. Um déficit isolado na extensão do joelho (grau 1) sugere uma lesão medular que afeta predominantemente esses segmentos, sendo o nível de L3 um nível provável para essa disfunção específica, mantendo a função motora superior e parte da função inferior preservada (grau 3 no lado esquerdo). As outras opções estão incorretas: A (Iliopsoas) é flexor do quadril (L1-L2); B (Bíceps femoral) é extensor do joelho/flexor do quadril (S1-S2); D (Obturador externo) é abdutor do quadril (L2-L4). Portanto, a alternativa C correlaciona corretamente o músculo (Quadríceps) com o nível de lesão (L3) que explica o déficit específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta função motora preservada nos membros superiores (grau 3 simétrico) e no membro inferior esquerdo (grau 3). No membro inferior direito, há um déficit específico: contração apenas à palpação (grau 1) na extensão do joelho direito. O músculo primário responsável pela extensão do joelho é o Quadríceps femoral, que pertence ao compartimento anterior da coxa. A função do quadríceps é inervada principalmente por raízes nervosas L2, L3 e L4. Um déficit isolado na extensão do joelho (grau 1) sugere uma lesão medular que afeta predominantemente esses segmentos, sendo o nível de L3 um nível provável para essa disfunção específica, mantendo a função motora superior e parte da função inferior preservada (grau 3 no lado esquerdo). As outras opções estão incorretas: A (Iliopsoas) é flexor do quadril (L1-L2); B (Bíceps femoral) é extensor do joelho/flexor do quadril (S1-S2); D (Obturador externo) é abdutor do quadril (L2-L4). Portanto, a alternativa C correlaciona corretamente o músculo (Quadríceps) com o nível de lesão (L3) que explica o déficit específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f333a34f-8fd3-4877-9473-141e2880df43",
+  "usage": {
+    "completion_tokens": 306,
+    "prompt_tokens": 425,
+    "total_tokens": 731,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

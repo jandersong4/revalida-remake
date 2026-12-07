@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_56",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "56c303637b471d4dc23cb9e03e5b44f53a9f517e06fc8c9042ba2d7534475fa4",
+  "timestamp": "2026-11-27T14:03:11.282337+00:00",
+  "raw_response": {
+    "id": "chatcmpl-5cfd465c-96c2-47a7-8d55-dd7ecb9fafcf",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão é uma jovem de 35 anos, previamente hígida, que procurou o serviço de emergência após um episódio de cefaleia súbita e intensa, associada a náuseas e vômitos. Ao exame físico, apresenta-se agitada, confusa, com pupilas dilatadas e edema papilar, ela está sudoreica, com as extremidades apresentando discreto tremor e pulsos periféricos amplos, pressão arterial de 230 × 150 mmHg, frequência cardíaca de 115 batimentos por minuto e saturação de oxigênio de 89%. Realizada tomografia de crânio e coleta de líquor, cujos resultados não apresentaram evidências de hemorragia intracraniana ou de infecção. O resultado da pesquisa de drogas na urina foi negativo. Diante desse quadro, a conduta imediata mais adequada para essa paciente é\\nA) transferi-la para a unidade de terapia intensiva, intubá-la e realizar exame para mensurar as enzimas cardíacas.\\nB) monitorizá-la, puncionar acesso venoso calibroso, iniciar oxigenoterapia com máscara e administrar nitroprussiato de sódio por via intravenosa.\\nC) interná-la em enfermaria, prescrever diuréticos, ansiolíticos, IECA ou BRA e betabloqueadores e solicitar ressonância magnética.\\nD) acompanhá-la em enfermaria nas próximas 24 horas, aguardar melhora do quadro e encaminhá-la para atendimento ambulatorial.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788191,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 343,
+      "prompt_tokens": 524,
+      "total_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-5cfd465c-96c2-47a7-8d55-dd7ecb9fafcf",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão é uma jovem de 35 anos, previamente hígida, que procurou o serviço de emergência após um episódio de cefaleia súbita e intensa, associada a náuseas e vômitos. Ao exame físico, apresenta-se agitada, confusa, com pupilas dilatadas e edema papilar, ela está sudoreica, com as extremidades apresentando discreto tremor e pulsos periféricos amplos, pressão arterial de 230 × 150 mmHg, frequência cardíaca de 115 batimentos por minuto e saturação de oxigênio de 89%. Realizada tomografia de crânio e coleta de líquor, cujos resultados não apresentaram evidências de hemorragia intracraniana ou de infecção. O resultado da pesquisa de drogas na urina foi negativo. Diante desse quadro, a conduta imediata mais adequada para essa paciente é\\nA) transferi-la para a unidade de terapia intensiva, intubá-la e realizar exame para mensurar as enzimas cardíacas.\\nB) monitorizá-la, puncionar acesso venoso calibroso, iniciar oxigenoterapia com máscara e administrar nitroprussiato de sódio por via intravenosa.\\nC) interná-la em enfermaria, prescrever diuréticos, ansiolíticos, IECA ou BRA e betabloqueadores e solicitar ressonância magnética.\\nD) acompanhá-la em enfermaria nas próximas 24 horas, aguardar melhora do quadro e encaminhá-la para atendimento ambulatorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 343,
+    "prompt_tokens": 524,
+    "total_tokens": 867,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

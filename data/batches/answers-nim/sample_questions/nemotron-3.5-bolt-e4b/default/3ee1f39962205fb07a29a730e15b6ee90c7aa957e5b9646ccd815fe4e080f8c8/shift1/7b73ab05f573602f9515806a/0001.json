@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:31.552889+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2a53bd3061bb772c50313a0551f31577d36e227b87a96edcfa771c65e7c66bc0",
+  "elapsed_seconds": 3.373,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sinais de falha terapêutica ambulatorial (persistência de febre, piora da dispneia e dor torácica) após 3 dias de antibiótico, associada a achados radiológicos de pneumonia com derrame pleural (2 cm). A análise do líquido pleural (pH 7,3, glicose 60 mg/dL, LDH 300 U/L, proteína 4 g/dL, predomínio neutrofílico) é sugestiva de empiema ou pleurite parapneumônica complicada. A piora clínica e a presença de derrame pleural requerem avaliação e manejo em ambiente hospitalar. A drenagem torácica é a conduta padrão para manejo de empiema ou derrame pleural complicado, visando a resolução da infecção e melhora clínica, sendo mais urgente do que apenas ajustar antibióticos ou aguardar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de falha terapêutica ambulatorial (persistência de febre, piora da dispneia e dor torácica) após 3 dias de antibiótico, associada a achados radiológicos de pneumonia com derrame pleural (2 cm). A análise do líquido pleural (pH 7,3, glicose 60 mg/dL, LDH 300 U/L, proteína 4 g/dL, predomínio neutrofílico) é sugestiva de empiema ou pleurite parapneumônica complicada. A piora clínica e a presença de derrame pleural requerem avaliação e manejo em ambiente hospitalar. A drenagem torácica é a conduta padrão para manejo de empiema ou derrame pleural complicado, visando a resolução da infecção e melhora clínica, sendo mais urgente do que apenas ajustar antibióticos ou aguardar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-180e322f-2eb6-4411-be68-b6fc153aaf49",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 551,
+    "total_tokens": 752,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

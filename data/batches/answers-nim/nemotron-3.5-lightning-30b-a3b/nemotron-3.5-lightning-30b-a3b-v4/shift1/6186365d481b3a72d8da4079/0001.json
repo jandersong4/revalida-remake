@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:14.321852+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "35bda47345ad70da3ba6626f3dfeb993e6ff322e0c668f5627659ae7f34a0a60",
+  "elapsed_seconds": 2.293,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta colangite esclerosante primária (CESP), caracterizada por icterícia, prurido e dilatação das vias biliares intra-hepáticas no ultrassom. O exame complementar de escolha para avaliar a extensão da doença e possíveis complicações (como estenoses ou neoplasias) é a colangiopancreatografia retrógrada endoscópica (ERCP), que permite visualizar as vias biliares e realizar biópsias ou dilatações. Quanto à conduta terapêutica, o ácido ursodesoxicólico é o tratamento padrão para retardar a progressão da doença e melhorar os sintomas, ao contrário de analgésicos ou enzimas pancreáticas, que não são indicados para a patologia base.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta colangite esclerosante primária (CESP), caracterizada por icterícia, prurido e dilatação das vias biliares intra-hepáticas no ultrassom. O exame complementar de escolha para avaliar a extensão da doença e possíveis complicações (como estenoses ou neoplasias) é a colangiopancreatografia retrógrada endoscópica (ERCP), que permite visualizar as vias biliares e realizar biópsias ou dilatações. Quanto à conduta terapêutica, o ácido ursodesoxicólico é o tratamento padrão para retardar a progressão da doença e melhorar os sintomas, ao contrário de analgésicos ou enzimas pancreáticas, que não são indicados para a patologia base.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6c6d5e42-6006-4a14-b07c-fd12972507e5",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 363,
+    "total_tokens": 545,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

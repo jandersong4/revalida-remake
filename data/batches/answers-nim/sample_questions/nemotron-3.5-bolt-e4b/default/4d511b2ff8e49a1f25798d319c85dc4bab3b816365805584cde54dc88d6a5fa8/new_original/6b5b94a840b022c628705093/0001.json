@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:14:50.073314+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "390d8032f230c9a5440755e03e7f057a1be0c760bde112ee02f8ffe4e438df6a",
+  "elapsed_seconds": 3.776,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta melena, epigastralgia e sinais leves de anemia (Hb 13%, Ht 39%, hipocorado +1/+4), mas está hemodinamicamente estável (PA 120x80 mmHg, FC 90 bpm, TEP 2s). Os exames laboratoriais não indicam coagulopatia grave (INR 1,2, plaquetas 220.000) nem sinais de choque. A endoscopia confirmou erosões agudas gástricas, provavelmente induzidas pelo AINE. A conduta inicial prioritária em um paciente estável com sangramento digestivo baixo/moderado e erosões é a estabilização clínica, suspensão do agente agressor (AINE) e tratamento endoscópico (se necessário, como injeção de epinefrina ou coagulação), além de suporte nutricional inicial (dieta zero ou jejum). A transfusão de concentrado de hemácias (alternativa B) só é indicada em casos de instabilidade hemodinâmica, sangramento ativo grave ou anemia sintomática (Hb < 7 g/dL ou queda rápida). As alternativas A e D sugerem transfusões desnecessárias (plaquetas/PFC ou plaquetas) dado que não há sinais de coagulopatia grave ou sangramento maciço. Portanto, a conduta inicial mais adequada é dieta zero e monitorização, sem as intervenções agressivas propostas nas alternativas A, B e D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta melena, epigastralgia e sinais leves de anemia (Hb 13%, Ht 39%, hipocorado +1/+4), mas está hemodinamicamente estável (PA 120x80 mmHg, FC 90 bpm, TEP 2s). Os exames laboratoriais não indicam coagulopatia grave (INR 1,2, plaquetas 220.000) nem sinais de choque. A endoscopia confirmou erosões agudas gástricas, provavelmente induzidas pelo AINE. A conduta inicial prioritária em um paciente estável com sangramento digestivo baixo/moderado e erosões é a estabilização clínica, suspensão do agente agressor (AINE) e tratamento endoscópico (se necessário, como injeção de epinefrina ou coagulação), além de suporte nutricional inicial (dieta zero ou jejum). A transfusão de concentrado de hemácias (alternativa B) só é indicada em casos de instabilidade hemodinâmica, sangramento ativo grave ou anemia sintomática (Hb < 7 g/dL ou queda rápida). As alternativas A e D sugerem transfusões desnecessárias (plaquetas/PFC ou plaquetas) dado que não há sinais de coagulopatia grave ou sangramento maciço. Portanto, a conduta inicial mais adequada é dieta zero e monitorização, sem as intervenções agressivas propostas nas alternativas A, B e D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ff92a482-34f7-4713-b49e-2c86416e82a7",
+  "usage": {
+    "completion_tokens": 335,
+    "prompt_tokens": 591,
+    "total_tokens": 926,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:04.334601+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "84cb523b139e5d3355defb84b8782e0cd5a5b76b4fef9165b6ea7d414aac8048",
+  "elapsed_seconds": 3.939,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta quadro de colelitíase assintomática (dor e vômitos há 30 dias, mas no momento do atendimento o abdome está flácido e sem dor à palpação) e alterações laboratoriais e clínicas estáveis (glicemia controlada, função renal normal, sem sinais de infecção aguda). A colelitíase sintomática (cólica biliar) requer manejo, mas a ausência de dor aguda ou sinais de complicação (colecistite aguda, coledocolitíase, pancreatite) não justifica intervenção cirúrgica imediata (opções A e C). A colelitíase assintomática ou com sintomas leves e controlados é frequentemente manejada clinicamente, com acompanhamento periódico por ultrassonografia (geralmente anual ou conforme avaliação médica), enquanto as comorbidades (DM, HAS) são controladas. A opção D sugere tratamento operatório eletivo sem indicação clara de urgência ou necessidade imediata, e a glicemia está dentro da faixa de controle aceitável (120 mg/dL, embora deva ser otimizada, não é o fator determinante para cirurgia imediata).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro de colelitíase assintomática (dor e vômitos há 30 dias, mas no momento do atendimento o abdome está flácido e sem dor à palpação) e alterações laboratoriais e clínicas estáveis (glicemia controlada, função renal normal, sem sinais de infecção aguda). A colelitíase sintomática (cólica biliar) requer manejo, mas a ausência de dor aguda ou sinais de complicação (colecistite aguda, coledocolitíase, pancreatite) não justifica intervenção cirúrgica imediata (opções A e C). A colelitíase assintomática ou com sintomas leves e controlados é frequentemente manejada clinicamente, com acompanhamento periódico por ultrassonografia (geralmente anual ou conforme avaliação médica), enquanto as comorbidades (DM, HAS) são controladas. A opção D sugere tratamento operatório eletivo sem indicação clara de urgência ou necessidade imediata, e a glicemia está dentro da faixa de controle aceitável (120 mg/dL, embora deva ser otimizada, não é o fator determinante para cirurgia imediata).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-de7bcf57-17e8-4af3-887b-382a4aba1008",
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 489,
+    "total_tokens": 752,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

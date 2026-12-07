@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:53:02.095495+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "cf1e59989f0344e3f3107986937ec2de5bb79d05b3de1c3434aa0f01967d37dd",
+  "elapsed_seconds": 6.505,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso clínico descreve um paciente com dor abdominal epigástrica intensa irradiando para o dorso, náuseas, vômitos e história de ingestão alcoólica importante. Os exames laboratoriais mostram elevação significativa de amilase e lipase séricas. Esses são os principais critérios diagnósticos para pancreatite aguda, conforme as diretrizes da Associação Americana de Gastroenterologia. A dor irradiando para o dorso e a elevação dos enzimas pancreáticos são hallmarks da doença. A ausência de sinais de irritação peritoneal e a distensão abdominal são consistentes com o quadro inicial. As outras opções (colangite, abscesso hepático, neoplasia) não se encaixam no padrão de elevação de amilase/lipase e no perfil clínico descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso clínico descreve um paciente com dor abdominal epigástrica intensa irradiando para o dorso, náuseas, vômitos e história de ingestão alcoólica importante. Os exames laboratoriais mostram elevação significativa de amilase e lipase séricas. Esses são os principais critérios diagnósticos para pancreatite aguda, conforme as diretrizes da Associação Americana de Gastroenterologia. A dor irradiando para o dorso e a elevação dos enzimas pancreáticos são hallmarks da doença. A ausência de sinais de irritação peritoneal e a distensão abdominal são consistentes com o quadro inicial. As outras opções (colangite, abscesso hepático, neoplasia) não se encaixam no padrão de elevação de amilase/lipase e no perfil clínico descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-60a3dbf9-40a7-418d-bb30-ccfa3426edbf",
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 349,
+    "total_tokens": 542,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

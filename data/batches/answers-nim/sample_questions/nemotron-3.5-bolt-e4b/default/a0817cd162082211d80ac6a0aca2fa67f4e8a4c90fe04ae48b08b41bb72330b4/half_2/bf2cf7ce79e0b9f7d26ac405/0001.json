@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:42:33.257281+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b2d90e84d029ffbb67cf43545dd8b34a1fb9601bba49f8fd8c5ea54e820ef660",
+  "elapsed_seconds": 3.331,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular (FC 160 bpm, pulso irregular) e sintomas agudos (palpitações, dispneia, tontura). Em um contexto de instabilidade hemodinâmica relativa (PA 110/70 mmHg, sem sinais de choque ou IC aguda), a cardioversão elétrica sincronizada é o tratamento de escolha para restaurar o ritmo sinusal, especialmente em paroxismos sintomáticos. A sedação e analgesia são necessárias para o procedimento. As outras opções são menos prováveis: A) Cineangiocoronariografia é para doença coronariana, não o tratamento primário da FA. B) Estudo eletrofisiológico é diagnóstico, não o tratamento imediato da taquicardia atrial sintomática. C) Implante de marca-passo provisório é para bradicardias ou bloqueios, não para taquicardia atrial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular (FC 160 bpm, pulso irregular) e sintomas agudos (palpitações, dispneia, tontura). Em um contexto de instabilidade hemodinâmica relativa (PA 110/70 mmHg, sem sinais de choque ou IC aguda), a cardioversão elétrica sincronizada é o tratamento de escolha para restaurar o ritmo sinusal, especialmente em paroxismos sintomáticos. A sedação e analgesia são necessárias para o procedimento. As outras opções são menos prováveis: A) Cineangiocoronariografia é para doença coronariana, não o tratamento primário da FA. B) Estudo eletrofisiológico é diagnóstico, não o tratamento imediato da taquicardia atrial sintomática. C) Implante de marca-passo provisório é para bradicardias ou bloqueios, não para taquicardia atrial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-141b2de8-7f69-41c4-96a3-7a0406f4dd19",
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 431,
+    "total_tokens": 644,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

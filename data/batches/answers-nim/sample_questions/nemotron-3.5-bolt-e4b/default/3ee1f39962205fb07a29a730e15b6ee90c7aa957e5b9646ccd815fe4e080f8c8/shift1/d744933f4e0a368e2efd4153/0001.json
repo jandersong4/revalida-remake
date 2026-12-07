@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:16.270244+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "516ebc4bc5a22bb21ed1ddbd2d46a9a5aaec78ffffb9544abbe607e45a349f10",
+  "elapsed_seconds": 3.62,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico apresentado (úlceras orais dolorosas, lesões genitais ulceradas, dor ocular/visão turva, e histórico de pústulas em local de punção venosa) é altamente sugestivo de Sífilis (especialmente em fases secundária ou com manifestações mucocutâneas e oculares). O teste de Patergia (ou VDRL/RPR, que são testes não treponêmicos) é o método de rastreio inicial para sífilis. O achado esperado de pústula no local de punção venosa após 7 dias é característico de manifestações cutâneas sifilíticas (lesões secundárias ou pápulas/pústulas), confirmando a suspeita clínica. As outras opções não se encaixam: B) é para parasitoses intestinais; C) é para doenças autoimunes (como Lúpus Eritematoso Sistêmico); D) é sugestivo de doenças inflamatórias intestinais (como Doença de Crohn), mas não explica o quadro mucocutâneo e o histórico de pústulas em punção venosa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico apresentado (úlceras orais dolorosas, lesões genitais ulceradas, dor ocular/visão turva, e histórico de pústulas em local de punção venosa) é altamente sugestivo de Sífilis (especialmente em fases secundária ou com manifestações mucocutâneas e oculares). O teste de Patergia (ou VDRL/RPR, que são testes não treponêmicos) é o método de rastreio inicial para sífilis. O achado esperado de pústula no local de punção venosa após 7 dias é característico de manifestações cutâneas sifilíticas (lesões secundárias ou pápulas/pústulas), confirmando a suspeita clínica. As outras opções não se encaixam: B) é para parasitoses intestinais; C) é para doenças autoimunes (como Lúpus Eritematoso Sistêmico); D) é sugestivo de doenças inflamatórias intestinais (como Doença de Crohn), mas não explica o quadro mucocutâneo e o histórico de pústulas em punção venosa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3045a39e-ff16-4a44-be0a-bc08e5fedaab",
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 363,
+    "total_tokens": 615,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

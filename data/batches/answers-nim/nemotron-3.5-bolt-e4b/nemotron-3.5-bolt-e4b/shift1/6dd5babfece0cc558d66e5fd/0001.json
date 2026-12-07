@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:53.519290+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "47fade77a9c05fefafc1f795b2cb40a27b5b0b2931469e1eb7ecf6d1323dc951",
+  "elapsed_seconds": 4.299,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente falhou em esquemas contendo claritromicina e amoxicilina, e possui alergia a tetraciclinas (doxiciclina). O esquema mais recomendado em casos de falha terapêutica e resistência (comum em H. pylori) é o uso de um inibidor de bomba de prótons (pantoprazol ou omeprazol) combinado com um antibiótico de segunda linha, como o levofloxacino, e um segundo agente. A opção A (pantoprazol, amoxicilina e levofloxacino por 7 dias) é uma abordagem válida, mas é crucial considerar a resistência. No entanto, comparando as opções: B falha por usar claritromicina (já falhou); C falha por usar doxiciclina (alergia a tetraciclinas); D usa furazolidona, que não é um tratamento de primeira ou segunda linha padrão para H. pylori em ambiente clínico moderno. O esquema A, embora contenha amoxicilina (que já foi usada), a inclusão do levofloxacino (um quinolona) em combinação com um PPI é uma estratégia robusta contra cepas resistentes, e a duração de 7 dias é comum em alguns protocolos, embora 14 dias seja mais usual. Contudo, entre as opções dadas, a A representa a combinação mais clinicamente aceitável, evitando as contraindicações (alergia a tetraciclinas) e as falhas prévias (claritromicina/metronidazol sem sucesso). Em cenários de prova, a opção que respeita as contraindicações e utiliza esquemas de segunda linha (quinolonas) é a preferível.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente falhou em esquemas contendo claritromicina e amoxicilina, e possui alergia a tetraciclinas (doxiciclina). O esquema mais recomendado em casos de falha terapêutica e resistência (comum em H. pylori) é o uso de um inibidor de bomba de prótons (pantoprazol ou omeprazol) combinado com um antibiótico de segunda linha, como o levofloxacino, e um segundo agente. A opção A (pantoprazol, amoxicilina e levofloxacino por 7 dias) é uma abordagem válida, mas é crucial considerar a resistência. No entanto, comparando as opções: B falha por usar claritromicina (já falhou); C falha por usar doxiciclina (alergia a tetraciclinas); D usa furazolidona, que não é um tratamento de primeira ou segunda linha padrão para H. pylori em ambiente clínico moderno. O esquema A, embora contenha amoxicilina (que já foi usada), a inclusão do levofloxacino (um quinolona) em combinação com um PPI é uma estratégia robusta contra cepas resistentes, e a duração de 7 dias é comum em alguns protocolos, embora 14 dias seja mais usual. Contudo, entre as opções dadas, a A representa a combinação mais clinicamente aceitável, evitando as contraindicações (alergia a tetraciclinas) e as falhas prévias (claritromicina/metronidazol sem sucesso). Em cenários de prova, a opção que respeita as contraindicações e utiliza esquemas de segunda linha (quinolonas) é a preferível.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d0e11cfd-934c-4a08-97da-c98c80394a22",
+  "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 380,
+    "total_tokens": 754,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:59:00.423022+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_94",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f771025b4f474ba4a78c30a7ba623198ad75ddcb581330e079ed0cb05b3ee74a",
+  "elapsed_seconds": 1.573,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta lesão de alto grau (CIN 3) com área de mosaico grosseiro visível em toda a extensão, o que caracteriza lesão de alto risco para progressão para câncer. A laqueadura tubárea prévia descarta a possibilidade de gravidez futura, sendo a conização a frio com margem de segurança a conduta padrão para diagnóstico definitivo e tratamento terapêutico em mulheres que não desejam mais gravidez, permitindo a histopatologia completa e a avaliação de margens. A amputação do colo uterino (D) é excessiva e não é a primeira escolha para lesão focada. A repetição da coleta (C) é inadequada para lesão de alto grau visível. Portanto, a conização a frio é a conduta correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta lesão de alto grau (CIN 3) com área de mosaico grosseiro visível em toda a extensão, o que caracteriza lesão de alto risco para progressão para câncer. A laqueadura tubárea prévia descarta a possibilidade de gravidez futura, sendo a conização a frio com margem de segurança a conduta padrão para diagnóstico definitivo e tratamento terapêutico em mulheres que não desejam mais gravidez, permitindo a histopatologia completa e a avaliação de margens. A amputação do colo uterino (D) é excessiva e não é a primeira escolha para lesão focada. A repetição da coleta (C) é inadequada para lesão de alto grau visível. Portanto, a conização a frio é a conduta correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e693824c-1835-4d0f-95ec-4685ad176912",
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 369,
+    "total_tokens": 554,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:15.831121+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "72112d22595495f4b7b051164fb21d3c71dee19e550349f97043942b0520b487",
+  "elapsed_seconds": 2.691,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta sintomas clássicos de infecção do trato urinário (disúria e aumento da frequência urinária) sem sinais de infecção mais grave (ausência de febre, dor lombar, náuseas/vômitos, e ausência de sinais de toxemia no exame físico). A dor suprapúbica é compatível com cistite. Pielonefrite grave (A) e sepse de foco urinário (B) exigem sinais sistêmicos (febre, toxemia, dor lombar). Bacteriúria assintomática (C) não se aplica, pois a paciente está sintomática. Portanto, o quadro é característico de infecção de trato urinário não complicada (cistite).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta sintomas clássicos de infecção do trato urinário (disúria e aumento da frequência urinária) sem sinais de infecção mais grave (ausência de febre, dor lombar, náuseas/vômitos, e ausência de sinais de toxemia no exame físico). A dor suprapúbica é compatível com cistite. Pielonefrite grave (A) e sepse de foco urinário (B) exigem sinais sistêmicos (febre, toxemia, dor lombar). Bacteriúria assintomática (C) não se aplica, pois a paciente está sintomática. Portanto, o quadro é característico de infecção de trato urinário não complicada (cistite).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8aff3097-5d1c-4256-9482-f852576701ae",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 296,
+    "total_tokens": 466,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

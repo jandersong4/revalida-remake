@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:44.041993+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "04337df42591ada6c9916fa45e97955df8255a907bac168fd09b46cb087903d3",
+  "elapsed_seconds": 3.792,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta hipertireoidismo (bócio multinodular tóxico), caracterizado por sintomas (palpitações, perda de peso, sudorese, tremores) e exames laboratoriais (T4 livre elevado e TSH suprimido). O tratamento inicial para bócio multinodular tóxico, especialmente em pacientes sem contraindicações graves para iodo radioativo, envolve o bloqueio da síntese hormonal com antitiroidianos (Metimazol/Tiamazol) e o controle sintomático da taquicardia e tremores com betabloqueadores (Propranolol). O Metimazol é o agente de primeira linha para esta condição. Embora a Iodo-131 seja uma opção curativa, o tratamento medicamentoso inicial (Metimazol + Betabloqueador) é a conduta mais clássica e apropriada para iniciar o manejo sintomático e terapêutico do bócio multinodular tóxico. As opções A e C utilizam Levotiroxina (hormônio tireoidiano) como tratamento primário, o que é incorreto, pois o paciente já está hiperfuncionante. A opção D omite o bloqueio sintético (Metimazol), sendo incompleta para o tratamento do bócio multinodular tóxico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta hipertireoidismo (bócio multinodular tóxico), caracterizado por sintomas (palpitações, perda de peso, sudorese, tremores) e exames laboratoriais (T4 livre elevado e TSH suprimido). O tratamento inicial para bócio multinodular tóxico, especialmente em pacientes sem contraindicações graves para iodo radioativo, envolve o bloqueio da síntese hormonal com antitiroidianos (Metimazol/Tiamazol) e o controle sintomático da taquicardia e tremores com betabloqueadores (Propranolol). O Metimazol é o agente de primeira linha para esta condição. Embora a Iodo-131 seja uma opção curativa, o tratamento medicamentoso inicial (Metimazol + Betabloqueador) é a conduta mais clássica e apropriada para iniciar o manejo sintomático e terapêutico do bócio multinodular tóxico. As opções A e C utilizam Levotiroxina (hormônio tireoidiano) como tratamento primário, o que é incorreto, pois o paciente já está hiperfuncionante. A opção D omite o bloqueio sintético (Metimazol), sendo incompleta para o tratamento do bócio multinodular tóxico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cb836018-3e4a-4eaa-a02a-80b7b3ae0dde",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 460,
+    "total_tokens": 741,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

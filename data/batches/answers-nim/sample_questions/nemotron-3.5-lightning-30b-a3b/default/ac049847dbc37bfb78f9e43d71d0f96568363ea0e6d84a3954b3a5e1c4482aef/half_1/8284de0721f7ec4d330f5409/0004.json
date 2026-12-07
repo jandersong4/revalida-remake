@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:11:53.065810+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_90",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "786bd60dda4ef0f731b48c01fe2698323afa71c23c1621af13b27ea118431a76",
+  "elapsed_seconds": 2.227,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta anemia carencial por deficiência de ferro. A hemoglobina (13,2 g/dL) e o hematócrito (39%) estão dentro dos limites normais para o sexo masculino, mas o VCM (85 fL) está na margem inferior do intervalo de referência (80-100 fL), indicando anemia microcítica incipiente. Os principais marcadores de deficiência de ferro são a ferritina baixa (10 ng/mL, com VN 15-200) e a saturação de transfermina reduzida (14%, com VN >20%). O quadro clínico de desânimo, cansaço e inapetência, aliado ao padrão alimentar rico em carboidratos pobres em ferro (pão de forma, batata frita, balas, biscoitos) e alto consumo de leite (que inibe a absorção de ferro), confirma o diagnóstico. Portanto, a alternativa correta é a C, que propõe a correção dietética e a administração de sulfato ferroso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia carencial por deficiência de ferro. A hemoglobina (13,2 g/dL) e o hematócrito (39%) estão dentro dos limites normais para o sexo masculino, mas o VCM (85 fL) está na margem inferior do intervalo de referência (80-100 fL), indicando anemia microcítica incipiente. Os principais marcadores de deficiência de ferro são a ferritina baixa (10 ng/mL, com VN 15-200) e a saturação de transfermina reduzida (14%, com VN >20%). O quadro clínico de desânimo, cansaço e inapetência, aliado ao padrão alimentar rico em carboidratos pobres em ferro (pão de forma, batata frita, balas, biscoitos) e alto consumo de leite (que inibe a absorção de ferro), confirma o diagnóstico. Portanto, a alternativa correta é a C, que propõe a correção dietética e a administração de sulfato ferroso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-49849f9a-6c54-4a5d-bf7c-5237e37a5b51",
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 499,
+    "total_tokens": 749,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

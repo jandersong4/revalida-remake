@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:17.278282+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "13177f29478133733e0b191e6f7112865e180fdd5d01cc9911ff252df5bb7300",
+  "elapsed_seconds": 5.385,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro de síndrome coronariana aguda com alterações isquêmicas em derivações inferiores (D2, D3, aVF) e antero-septais (V1-V4), com supradesnível de ST superior e infradesnível de ST em V2-V4. A presença de 4ª bulha e sopro sistólico na ponta sugere disfunção valvar ou sobrecarga ventricular. A piora clínica súbita, caracterizada por hipotensão grave (80x46 mmHg) e palidez, logo após a administração de nitrato e AAS, em um contexto de IAM com envolvimento de parede inferior/septal, é altamente sugestiva de ruptura de septo interventricular (RSIV). A RSIV causa insuficiência cardíaca aguda e choque cardiogênico, manifestando-se por hipotensão e má perfusão. A alternativa D (choque cardiogênico por disfunção ventricular esquerda) é uma consequência possível, mas a RSIV (B) é uma complicação mecânica aguda e mais específica que explica a deterioração súbita em um IAM com essas características, especialmente quando há sinais de sobrecarga/disfunção ventricular (4ª bulha/sopro). A alternativa C é incorreta porque o tratamento inicial (nitrato/AAS) não é inadequado para IAM, e o IAM de VD é mais associado a supradesnível em V4R, não primariamente inferior/antero-septal. A alternativa A é improvável, pois o AAS não causa hipercalemia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de síndrome coronariana aguda com alterações isquêmicas em derivações inferiores (D2, D3, aVF) e antero-septais (V1-V4), com supradesnível de ST superior e infradesnível de ST em V2-V4. A presença de 4ª bulha e sopro sistólico na ponta sugere disfunção valvar ou sobrecarga ventricular. A piora clínica súbita, caracterizada por hipotensão grave (80x46 mmHg) e palidez, logo após a administração de nitrato e AAS, em um contexto de IAM com envolvimento de parede inferior/septal, é altamente sugestiva de ruptura de septo interventricular (RSIV). A RSIV causa insuficiência cardíaca aguda e choque cardiogênico, manifestando-se por hipotensão e má perfusão. A alternativa D (choque cardiogênico por disfunção ventricular esquerda) é uma consequência possível, mas a RSIV (B) é uma complicação mecânica aguda e mais específica que explica a deterioração súbita em um IAM com essas características, especialmente quando há sinais de sobrecarga/disfunção ventricular (4ª bulha/sopro). A alternativa C é incorreta porque o tratamento inicial (nitrato/AAS) não é inadequado para IAM, e o IAM de VD é mais associado a supradesnível em V4R, não primariamente inferior/antero-septal. A alternativa A é improvável, pois o AAS não causa hipercalemia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0515f7ef-3331-4f28-87b0-e59ffe1349b3",
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 687,
+    "total_tokens": 1035,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 576
+    }
+  }
+}

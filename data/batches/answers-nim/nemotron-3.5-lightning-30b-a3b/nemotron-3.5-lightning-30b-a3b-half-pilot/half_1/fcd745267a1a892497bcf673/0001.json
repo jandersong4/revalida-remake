@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:04:14.181426+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_61",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "dd37dcc15a60a3e9eefd7a04b36fd3134e822d1498e180a23bc9adee7add9698",
+  "elapsed_seconds": 2.426,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso descreve um paciente com história de retocolite ulcerativa que apresenta febre persistente, sopro cardíaco novo em foco mitral, petéquias em extremidades e lesões de Janeway, com hemoculturas positivas para Streptococcus viridans. Esse conjunto de achados é clássico para endocardite infecciosa. As lesões de Janeway e as petéquias são manifestações cutâneas típicas da endocardite infecciosa (embolia séptica). O Streptococcus viridans é o agente etiológico mais comum em endocardites nativas, frequentemente associado a condições subjacentes como doenças valvares ou, neste caso, possivelmente relacionado ao histórico de retocolite ulcerativa, embora a associação direta seja menos comum. As outras opções (leucemia, vasculite e lúpus) não explicam a presença de sopro cardíaco novo, lesões de Janeway e hemoculturas positivas para um agente bacteriano específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso descreve um paciente com história de retocolite ulcerativa que apresenta febre persistente, sopro cardíaco novo em foco mitral, petéquias em extremidades e lesões de Janeway, com hemoculturas positivas para Streptococcus viridans. Esse conjunto de achados é clássico para endocardite infecciosa. As lesões de Janeway e as petéquias são manifestações cutâneas típicas da endocardite infecciosa (embolia séptica). O Streptococcus viridans é o agente etiológico mais comum em endocardites nativas, frequentemente associado a condições subjacentes como doenças valvares ou, neste caso, possivelmente relacionado ao histórico de retocolite ulcerativa, embora a associação direta seja menos comum. As outras opções (leucemia, vasculite e lúpus) não explicam a presença de sopro cardíaco novo, lesões de Janeway e hemoculturas positivas para um agente bacteriano específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4730d4d1-5da6-4b71-a8b5-602d15e5d410",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 290,
+    "total_tokens": 515,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

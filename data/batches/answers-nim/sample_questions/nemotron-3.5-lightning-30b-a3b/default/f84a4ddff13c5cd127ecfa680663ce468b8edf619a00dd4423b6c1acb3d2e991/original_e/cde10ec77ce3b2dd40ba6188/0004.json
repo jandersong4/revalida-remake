@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:36:55.586621+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "85b8691d9e86c84a7f6647bb5b03f636c6a3e47d90842973bdcc722d570c1627",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta icterícia progressiva (4 semanas), emagrecimento e massa palpável indolor na região do quadrante superior direito correspondente à vesícula biliar. A ausência de febre e a negativa do sinal de Murphy tornam a colangite aguda e a colecistite aguda menos prováveis. A combinação de icterícia, emagrecimento e massa palpável no epigástrio/hipocôndrio direito, especialmente em um paciente de 60 anos, é altamente sugestiva de neoplasia de cabeça de pâncreas, que pode obstruir o ducto biliar comum, causando icterícia obstrutiva, e pode apresentar-se como uma massa palpável. A pancreatite aguda geralmente se manifesta com dor abdominal intensa e sinais inflamatórios, e o abscesso hepático geralmente apresenta febre e sinais de infecção. Portanto, a hipótese diagnóstica mais provável é neoplasia de cabeça de pâncreas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta icterícia progressiva (4 semanas), emagrecimento e massa palpável indolor na região do quadrante superior direito correspondente à vesícula biliar. A ausência de febre e a negativa do sinal de Murphy tornam a colangite aguda e a colecistite aguda menos prováveis. A combinação de icterícia, emagrecimento e massa palpável no epigástrio/hipocôndrio direito, especialmente em um paciente de 60 anos, é altamente sugestiva de neoplasia de cabeça de pâncreas, que pode obstruir o ducto biliar comum, causando icterícia obstrutiva, e pode apresentar-se como uma massa palpável. A pancreatite aguda geralmente se manifesta com dor abdominal intensa e sinais inflamatórios, e o abscesso hepático geralmente apresenta febre e sinais de infecção. Portanto, a hipótese diagnóstica mais provável é neoplasia de cabeça de pâncreas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f0719cec-c611-428f-8ab7-df2e3b871f30",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 353,
+    "total_tokens": 584,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:33.037536+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9be900d500ffe20d088086717866f39d1557b69bb807350db15f114c9a42f7a6",
+  "elapsed_seconds": 5.236,
+  "text": "{\"answer\":\"E\",\"justification\":\"O paciente é um jovem atleta de alta performance, sem sintomas respiratórios e sem histórico de tabagismo. A espirometria apresentou todos os parâmetros dentro dos valores de referência para sua idade, sexo e altura. Isso indica função pulmonar normal. A alternativa A (FEF25-75 > 100% previsto) pode ocorrer em atletas saudáveis, mas não é um achado padrão esperado apenas por estar dentro dos valores de referência. As alternativas B, C e D descrevem padrões obstrutivos (REB com aumento de VEF1, VEF1 < 80% previsto ou VEF1/CVF < 0,7), que são incompatíveis com resultados dentro dos valores de referência. Portanto, nenhuma das alterações listadas é compatível com o cenário de função pulmonar normal descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente é um jovem atleta de alta performance, sem sintomas respiratórios e sem histórico de tabagismo. A espirometria apresentou todos os parâmetros dentro dos valores de referência para sua idade, sexo e altura. Isso indica função pulmonar normal. A alternativa A (FEF25-75 > 100% previsto) pode ocorrer em atletas saudáveis, mas não é um achado padrão esperado apenas por estar dentro dos valores de referência. As alternativas B, C e D descrevem padrões obstrutivos (REB com aumento de VEF1, VEF1 < 80% previsto ou VEF1/CVF < 0,7), que são incompatíveis com resultados dentro dos valores de referência. Portanto, nenhuma das alterações listadas é compatível com o cenário de função pulmonar normal descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1a7320f5-120b-48fe-8ca7-f2f8277d6746",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 369,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

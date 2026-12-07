@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:47.905245+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "945b09ae6e30e40f163baeaac96e49336f9417f274a3b080cc528d1e83d887e6",
+  "elapsed_seconds": 3.948,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta sinais de choque (PA 90/60 mmHg, FC 120 bpm) e queimaduras profundas em áreas vitais (mão e joelho), além de dor torácica e dispneia, sugerindo envolvimento sistêmico grave (possível lesão miocárdica ou inalação/choque). A prioridade absoluta em qualquer paciente instável é a estabilização hemodinâmica (ABCDE). A reposição volêmica endovenosa é crucial no choque. A monitorização eletrocardiográfica é necessária devido à lesão elétrica e instabilidade. Dado que o hospital é de nível secundário e não possui unidade de queimados, a conduta mais adequada é estabilizar o paciente no PS e, em seguida, realizar a transferência imediata para um centro especializado em queimados, pois o manejo de queimaduras profundas e choque grave requer recursos avançados que o hospital não possui. As outras opções são inadequadas: A e C negligenciam a instabilidade hemodinâmica grave e a necessidade de suporte avançado; B foca em exames secundários (mioglobina, sondagem) antes da estabilização inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta sinais de choque (PA 90/60 mmHg, FC 120 bpm) e queimaduras profundas em áreas vitais (mão e joelho), além de dor torácica e dispneia, sugerindo envolvimento sistêmico grave (possível lesão miocárdica ou inalação/choque). A prioridade absoluta em qualquer paciente instável é a estabilização hemodinâmica (ABCDE). A reposição volêmica endovenosa é crucial no choque. A monitorização eletrocardiográfica é necessária devido à lesão elétrica e instabilidade. Dado que o hospital é de nível secundário e não possui unidade de queimados, a conduta mais adequada é estabilizar o paciente no PS e, em seguida, realizar a transferência imediata para um centro especializado em queimados, pois o manejo de queimaduras profundas e choque grave requer recursos avançados que o hospital não possui. As outras opções são inadequadas: A e C negligenciam a instabilidade hemodinâmica grave e a necessidade de suporte avançado; B foca em exames secundários (mioglobina, sondagem) antes da estabilização inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-35374d52-cce6-4f90-91db-e9d8ddab8086",
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 456,
+    "total_tokens": 716,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

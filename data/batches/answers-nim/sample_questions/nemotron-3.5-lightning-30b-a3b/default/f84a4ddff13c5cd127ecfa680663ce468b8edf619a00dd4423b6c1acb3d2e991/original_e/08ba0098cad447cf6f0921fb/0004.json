@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:38:10.027861+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_85",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1fc0284d098673cdbc31b3f2588682203cd58ae640eaab49f6f46ef1258da262",
+  "elapsed_seconds": 4.622,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta fatores de risco para diabetes gestacional (idade > 25 anos e IMC 30 kg/m²), mas o teste de tolerância à glicose (alternativa C) é realizado rotineiramente no segundo trimestre, não como parte do aconselhamento pré-concepcional inicial. O citopatológico (A) deve ser realizado conforme o histórico de exames anteriores, não sendo a prioridade absoluta neste cenário. As dosagens hormonais (D) não são indicadas rotineiramente no pré-conselho. A dosagem sérica de folato (B) é fundamental para a prevenção de defeitos do tubo neural, sendo recomendada a todas as mulheres em idade reprodutiva que planejam gravidez, especialmente considerando o histórico de aborto espontâneo e a interrupção recente da pílula combinada, que pode indicar necessidade de suplementação nutricional adequada antes da concepção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta fatores de risco para diabetes gestacional (idade > 25 anos e IMC 30 kg/m²), mas o teste de tolerância à glicose (alternativa C) é realizado rotineiramente no segundo trimestre, não como parte do aconselhamento pré-concepcional inicial. O citopatológico (A) deve ser realizado conforme o histórico de exames anteriores, não sendo a prioridade absoluta neste cenário. As dosagens hormonais (D) não são indicadas rotineiramente no pré-conselho. A dosagem sérica de folato (B) é fundamental para a prevenção de defeitos do tubo neural, sendo recomendada a todas as mulheres em idade reprodutiva que planejam gravidez, especialmente considerando o histórico de aborto espontâneo e a interrupção recente da pílula combinada, que pode indicar necessidade de suplementação nutricional adequada antes da concepção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-17e006cb-aaca-45e9-9e98-327439485b5d",
+  "usage": {
+    "completion_tokens": 212,
+    "prompt_tokens": 464,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

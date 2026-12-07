@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:12.818624+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "114a8ac80212a222baa43ac0ef04e33101f6dac39174b867c8f5a257cdae3d43",
+  "elapsed_seconds": 4.29,
+  "text": "{\"answer\":\"C\",\"justification\":\"De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária ao chegada do paciente ao hospital é a avaliação e manutenção das vias aéreas (A). O paciente apresenta rebaixamento do nível de consciência (GCS 7) e já foi intubado orotraquealmente no pré-hospitalar, o que garante a proteção da via aérea. No entanto, a avaliação inicial deve confirmar a permeabilidade da via aérea, a adequação da oxigenação e ventilação, seguindo a sequência ABC (Airway, Breathing, Circulation). As outras alternativas referem-se a etapas posteriores ou a condutas específicas que só são realizadas após a estabilização das vias aéreas e da respiração.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária ao chegada do paciente ao hospital é a avaliação e manutenção das vias aéreas (A). O paciente apresenta rebaixamento do nível de consciência (GCS 7) e já foi intubado orotraquealmente no pré-hospitalar, o que garante a proteção da via aérea. No entanto, a avaliação inicial deve confirmar a permeabilidade da via aérea, a adequação da oxigenação e ventilação, seguindo a sequência ABC (Airway, Breathing, Circulation). As outras alternativas referem-se a etapas posteriores ou a condutas específicas que só são realizadas após a estabilização das vias aéreas e da respiração.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-74d4c1a4-4d1c-4ed3-87e3-914e25474952",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 385,
+    "total_tokens": 560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

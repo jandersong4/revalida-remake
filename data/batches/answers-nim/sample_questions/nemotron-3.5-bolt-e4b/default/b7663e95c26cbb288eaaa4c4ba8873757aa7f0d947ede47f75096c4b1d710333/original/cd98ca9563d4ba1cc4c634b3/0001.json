@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:32.058101+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f0ea867ff3de8276df47a65cc922c8f088a50f20244f7313fd899948f1661ee1",
+  "elapsed_seconds": 4.553,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais claros de choque (hipotensão arterial 88x48 mmHg, taquicardia 120 bpm, lactato elevado 5,1 mmol/L) associados a uma infecção (febre, broncoaspiração, sinais de pneumonia/sepse). A desidratação (+2/+4) e a hipotensão sugerem um componente hipovolêmico inicial, comum em sepse e em pacientes idosos com má ingestão oral. A conduta prioritária no choque séptico, nas primeiras horas, é a ressuscitação volêmica com cristaloides intravenosos (ex: SF 0,9% ou Ringer Lactato) para restaurar a perfusão tecidual e elevar a pressão arterial, antes de outras intervenções mais complexas. A terapia renal (A) é reservada para falência renal refratária; a transfusão (C) é indicada para anemia grave com instabilidade hemodinâmica ou sintomas isquêmicos, mas a ressuscitação volêmica é a prioridade inicial no choque; e o uso de glicocorticoides (D) é reservado para choque refratário ou suspeita de insuficiência adrenal, não sendo a primeira linha de tratamento no choque séptico inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais claros de choque (hipotensão arterial 88x48 mmHg, taquicardia 120 bpm, lactato elevado 5,1 mmol/L) associados a uma infecção (febre, broncoaspiração, sinais de pneumonia/sepse). A desidratação (+2/+4) e a hipotensão sugerem um componente hipovolêmico inicial, comum em sepse e em pacientes idosos com má ingestão oral. A conduta prioritária no choque séptico, nas primeiras horas, é a ressuscitação volêmica com cristaloides intravenosos (ex: SF 0,9% ou Ringer Lactato) para restaurar a perfusão tecidual e elevar a pressão arterial, antes de outras intervenções mais complexas. A terapia renal (A) é reservada para falência renal refratária; a transfusão (C) é indicada para anemia grave com instabilidade hemodinâmica ou sintomas isquêmicos, mas a ressuscitação volêmica é a prioridade inicial no choque; e o uso de glicocorticoides (D) é reservado para choque refratário ou suspeita de insuficiência adrenal, não sendo a primeira linha de tratamento no choque séptico inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-115b4403-6898-473e-be08-c81d2c637ef5",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 682,
+    "total_tokens": 961,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

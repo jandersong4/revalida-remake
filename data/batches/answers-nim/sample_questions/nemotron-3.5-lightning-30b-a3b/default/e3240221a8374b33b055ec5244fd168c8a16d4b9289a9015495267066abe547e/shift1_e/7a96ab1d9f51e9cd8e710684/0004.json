@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:51:49.928388+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_99",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "457974962877160b45180372064d7bfac70bbdaec72363cc84f4b327e5ffa46b",
+  "elapsed_seconds": 1.066,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente com diagnóstico de NIC III (CIN III) e margens comprometidas na biópsia já tem confirmação de lesão de alto grau. A conduta padrão para esse cenário é a realização de cirurgia de conização, que serve tanto para diagnóstico definitivo quanto para tratamento terapêutico ao remover a lesão completa. Portanto, a paciente deve ser encaminhada para o atendimento secundário para realização da conização. As alternativas de repetição de exame (A e B) são inadequadas para lesões de alto grau com margens comprometidas, e a repetição da colposcopia (C) não é o procedimento definitivo indicado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente com diagnóstico de NIC III (CIN III) e margens comprometidas na biópsia já tem confirmação de lesão de alto grau. A conduta padrão para esse cenário é a realização de cirurgia de conização, que serve tanto para diagnóstico definitivo quanto para tratamento terapêutico ao remover a lesão completa. Portanto, a paciente deve ser encaminhada para o atendimento secundário para realização da conização. As alternativas de repetição de exame (A e B) são inadequadas para lesões de alto grau com margens comprometidas, e a repetição da colposcopia (C) não é o procedimento definitivo indicado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c34beef3-0370-4479-8287-c5b2cf51ee74",
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 328,
+    "total_tokens": 483,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

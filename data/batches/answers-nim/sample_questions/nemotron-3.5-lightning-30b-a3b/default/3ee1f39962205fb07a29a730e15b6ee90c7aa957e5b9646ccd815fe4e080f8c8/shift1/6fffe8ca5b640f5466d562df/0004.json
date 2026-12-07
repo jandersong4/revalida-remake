@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:50.449142+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_84",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3f30a48a7ecf2a6d02af4e27912686fe743837cf43588cad10c9ad5dac3d832a",
+  "elapsed_seconds": 2.548,
+  "text": "{\"answer\":\"C\",\"justification\":\"O quadro clínico descreve uma paciente jovem com sinais e sintomas de infecção pélvica (dor pélvica, corrimento vaginal amarelado, febre, secreção purulenta no colo uterino e dor à mobilização do colo uterino). A ausência de sinais de irritação peritoneal, febre alta ou disfunção ovariana (anexos sem aumento de volume) indica uma infecção pélvica inicial ou de gravidade moderada, sem complicações graves que exijam internação. O tratamento ambulatorial com antibióticos orais é a conduta padrão para esse cenário, permitindo o controle da infecção com retorno de reavaliação em 48 horas para garantir a eficácia do tratamento ou indicar internação caso haja piora ou falta de resposta. A alternativa A é incorreta porque o início do tratamento não deve ser atrasado para identificação do agente etiológico em ambiente ambulatorial; a coleta de material pode ser feita concomitantemente ao tratamento empírico. As alternativas B e D são indicadas para casos mais graves, com sinais de sepse, gravidez, ou quando há suspeita de abscesso ou patologia que necessite de intervenção cirúrgica, o que não se evidencia neste caso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descreve uma paciente jovem com sinais e sintomas de infecção pélvica (dor pélvica, corrimento vaginal amarelado, febre, secreção purulenta no colo uterino e dor à mobilização do colo uterino). A ausência de sinais de irritação peritoneal, febre alta ou disfunção ovariana (anexos sem aumento de volume) indica uma infecção pélvica inicial ou de gravidade moderada, sem complicações graves que exijam internação. O tratamento ambulatorial com antibióticos orais é a conduta padrão para esse cenário, permitindo o controle da infecção com retorno de reavaliação em 48 horas para garantir a eficácia do tratamento ou indicar internação caso haja piora ou falta de resposta. A alternativa A é incorreta porque o início do tratamento não deve ser atrasado para identificação do agente etiológico em ambiente ambulatorial; a coleta de material pode ser feita concomitantemente ao tratamento empírico. As alternativas B e D são indicadas para casos mais graves, com sinais de sepse, gravidez, ou quando há suspeita de abscesso ou patologia que necessite de intervenção cirúrgica, o que não se evidencia neste caso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d8cf396c-9fc9-49e1-b0f3-063bf7191d0c",
+  "usage": {
+    "completion_tokens": 292,
+    "prompt_tokens": 411,
+    "total_tokens": 703,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:19.654714+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "196fcdde52505cae4c072b326a43d345e0bebab7b9d1763b9b257f8667854746",
+  "elapsed_seconds": 3.628,
+  "text": "{\"answer\": \"A\", \"justification\": \"A profilaxia da doença hemolítica do recém-nascido por incompatibilidade Rh (mãe Rh negativo e feto Rh positivo) deve ser realizada após eventos que possam causar sensibilização, como sangramento vaginal (mesmo que discreto, como 'borra de café'), parto, aborto ou procedimentos invasivos. O protocolo padrão é primeiro dosar os anticorpos irregulares (IgG anti-D) para verificar se a mãe já está sensibilizada. Se o resultado for negativo, a imunoglobulina anti-D deve ser administrada (geralmente entre 28 e 32 semanas, mas pode ser feita após o evento de sangramento) para prevenir a sensibilização. Se já estiver positiva, a imunoglobulina não é indicada, e o acompanhamento é feito com monitoramento fetal e sorológico. As alternativas B, C e D estão incorretas porque a imunização não deve ser feita antes da avaliação sorológica (dosagem de anticorpos) e a aplicação não é semanal nem condicionada a resultados positivos prévios.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A profilaxia da doença hemolítica do recém-nascido por incompatibilidade Rh (mãe Rh negativo e feto Rh positivo) deve ser realizada após eventos que possam causar sensibilização, como sangramento vaginal (mesmo que discreto, como 'borra de café'), parto, aborto ou procedimentos invasivos. O protocolo padrão é primeiro dosar os anticorpos irregulares (IgG anti-D) para verificar se a mãe já está sensibilizada. Se o resultado for negativo, a imunoglobulina anti-D deve ser administrada (geralmente entre 28 e 32 semanas, mas pode ser feita após o evento de sangramento) para prevenir a sensibilização. Se já estiver positiva, a imunoglobulina não é indicada, e o acompanhamento é feito com monitoramento fetal e sorológico. As alternativas B, C e D estão incorretas porque a imunização não deve ser feita antes da avaliação sorológica (dosagem de anticorpos) e a aplicação não é semanal nem condicionada a resultados positivos prévios.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-55501f0a-adf9-4f87-bac0-2df5b9e05f30",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 381,
+    "total_tokens": 614,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

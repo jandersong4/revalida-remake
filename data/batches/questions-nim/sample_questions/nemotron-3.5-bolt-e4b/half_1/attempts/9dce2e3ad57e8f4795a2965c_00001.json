@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_84",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "d132df4a25809da8fd31f5cdc774459d3fd996fc88dfee28a00a8ec7cdb36bd4",
+  "timestamp": "2026-11-27T13:39:58.546565+00:00",
+  "raw_response": {
+    "id": "chatcmpl-ab7693de-8dca-42e0-a6fa-88fbd3ed5282",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher de 33 anos procura atendimento médico, referindo ter notado há 3 meses, durante autoexame das mamas, nodulação no quadrante súperolateral da mama direita. Não notou aumento de volume ou de tamanho do nódulo durante esse tempo. Relata ter mais facilidade de identificar o nódulo no período que antecede a menstruação e nega outras queixas associadas. É tabagista (10 cigarros/dia), corre – 4 vezes por semana –, engravidou uma única vez (parto normal, há dois anos), amamentou por 6 meses, faz uso de DIU de cobre, com boa adaptação. **Ao exame físico, o nódulo é móvel, indolor, de consistência cística, e a paciente relata episódios de dor mamária cíclica associados à proximidade menstrual.**\\nA) Fibroadenoma; tranquilizar a paciente e complementar a investigação com ressonância nuclear magnética da mama devido a maior densidade mamária.\\nB) Cisto de mama; orientar a cessação de tabagismo, prescrever analgésicos, se necessário, e orientar a paciente que se trata de um quadro benigno da mama.\\nC) Mamas normais; salientar a importância do autoexame das mamas como ferramenta importante no rastreamento de câncer se realizado todo mês antes da menstruação.\\nD) Adensamento mamário; recomendar cessação de tabagismo, uso de sutiã com suporte adequado e início de rastreamento para câncer de mama, além de solicitar mamografia.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786799,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 348,
+      "prompt_tokens": 536,
+      "total_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-ab7693de-8dca-42e0-a6fa-88fbd3ed5282",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher de 33 anos procura atendimento médico, referindo ter notado há 3 meses, durante autoexame das mamas, nodulação no quadrante súperolateral da mama direita. Não notou aumento de volume ou de tamanho do nódulo durante esse tempo. Relata ter mais facilidade de identificar o nódulo no período que antecede a menstruação e nega outras queixas associadas. É tabagista (10 cigarros/dia), corre – 4 vezes por semana –, engravidou uma única vez (parto normal, há dois anos), amamentou por 6 meses, faz uso de DIU de cobre, com boa adaptação. **Ao exame físico, o nódulo é móvel, indolor, de consistência cística, e a paciente relata episódios de dor mamária cíclica associados à proximidade menstrual.**\\nA) Fibroadenoma; tranquilizar a paciente e complementar a investigação com ressonância nuclear magnética da mama devido a maior densidade mamária.\\nB) Cisto de mama; orientar a cessação de tabagismo, prescrever analgésicos, se necessário, e orientar a paciente que se trata de um quadro benigno da mama.\\nC) Mamas normais; salientar a importância do autoexame das mamas como ferramenta importante no rastreamento de câncer se realizado todo mês antes da menstruação.\\nD) Adensamento mamário; recomendar cessação de tabagismo, uso de sutiã com suporte adequado e início de rastreamento para câncer de mama, além de solicitar mamografia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 536,
+    "total_tokens": 884,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

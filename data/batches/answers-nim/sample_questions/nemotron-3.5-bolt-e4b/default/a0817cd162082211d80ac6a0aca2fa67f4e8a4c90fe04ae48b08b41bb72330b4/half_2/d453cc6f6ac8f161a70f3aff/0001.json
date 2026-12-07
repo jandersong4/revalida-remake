@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:44.421384+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "45fa2d490d3a5e7027a1ffcec319615c99c6437484ec5eef04eae9c8b49d6731",
+  "elapsed_seconds": 3.88,
+  "text": "{\"answer\": \"D\", \"justification\": \"O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente definido por uma obstrução do fluxo aéreo, que é quantificada pela relação VEF1/CVF. Para confirmar a obstrução, este índice deve estar reduzido (geralmente < 0,70 ou < 0,80, dependendo do critério utilizado, mas < 0,7 é um valor clássico de obstrução). A característica essencial da DPOC é a obstrução persistente, que não é totalmente reversível. Portanto, o critério indispensável para o diagnóstico de DPOC é a relação VEF1/CVF reduzida (< 0,7) mesmo após a administração de broncodilatador, indicando uma obstrução fixa ou parcialmente reversível, e não apenas uma broncoconstrição reversível (como na asma).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente definido por uma obstrução do fluxo aéreo, que é quantificada pela relação VEF1/CVF. Para confirmar a obstrução, este índice deve estar reduzido (geralmente < 0,70 ou < 0,80, dependendo do critério utilizado, mas < 0,7 é um valor clássico de obstrução). A característica essencial da DPOC é a obstrução persistente, que não é totalmente reversível. Portanto, o critério indispensável para o diagnóstico de DPOC é a relação VEF1/CVF reduzida (< 0,7) mesmo após a administração de broncodilatador, indicando uma obstrução fixa ou parcialmente reversível, e não apenas uma broncoconstrição reversível (como na asma).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bea07a23-ebdc-44f1-a73f-ea99de8d0252",
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 435,
+    "total_tokens": 631,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

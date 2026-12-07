@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_100",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "prompt_sha256": "f75093fc7a35dc5af2e569ca56beda851e8142a7e0cf8be7818f7f5d931a2bf0",
+  "timestamp": "2026-11-27T05:05:48.161115+00:00",
+  "raw_response": {
+    "id": "chatcmpl-5adb8664-7aa9-488e-9025-f0267d2d1be0",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um estudo hipotético sobre a taxa de aprovação em um determinado programa de revalidação médica, se a taxa de sucesso observada foi de 98%, qual das seguintes opções representa esse valor?\\nA) 90%.\\nB) 90,7%.\\nC) 97,8%.\\nD) 98%.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755948,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 82,
+      "prompt_tokens": 262,
+      "total_tokens": 344,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 256
+      }
+    }
+  },
+  "response_id": "chatcmpl-5adb8664-7aa9-488e-9025-f0267d2d1be0",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um estudo hipotético sobre a taxa de aprovação em um determinado programa de revalidação médica, se a taxa de sucesso observada foi de 98%, qual das seguintes opções representa esse valor?\\nA) 90%.\\nB) 90,7%.\\nC) 97,8%.\\nD) 98%.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 262,
+    "total_tokens": 344,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

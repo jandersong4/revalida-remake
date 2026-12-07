@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:09:49.771179+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_73",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b3a202707a2e5ac7bbd84f2e12548ddc52f27dcd19e16165492c2ec20990352d",
+  "elapsed_seconds": 9.379,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a correta porque o quadro clínico descrito (febre alta seguida de exantema maculopapular em tronco e face) é altamente sugestivo de sarampo, uma doença grave e de notificação compulsória. Embora o paciente não tenha histórico de contato com casos, a idade (menor de 1 ano) e o padrão de exantema são fatores de risco. Segundo as diretrizes de vigilância epidemiológica, a confirmação laboratorial é necessária para descartar o diagnóstico diferencial e notificar as autoridades de saúde, especialmente em menores de 1 ano, grupo de maior risco de complicações. As alternativas A, C e D são incorretas: A porque a mão-pé-boca apresenta vesículas características; C porque o diagnóstico clínico de exantema súbito (como a exantema súbito) não é confirmado apenas pela anamnese e exame físico sem exames; e D porque a escarlatina apresenta exantema sandpapery e febre alta, mas o padrão descrito e a idade favorecem o sarampo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a correta porque o quadro clínico descrito (febre alta seguida de exantema maculopapular em tronco e face) é altamente sugestivo de sarampo, uma doença grave e de notificação compulsória. Embora o paciente não tenha histórico de contato com casos, a idade (menor de 1 ano) e o padrão de exantema são fatores de risco. Segundo as diretrizes de vigilância epidemiológica, a confirmação laboratorial é necessária para descartar o diagnóstico diferencial e notificar as autoridades de saúde, especialmente em menores de 1 ano, grupo de maior risco de complicações. As alternativas A, C e D são incorretas: A porque a mão-pé-boca apresenta vesículas características; C porque o diagnóstico clínico de exantema súbito (como a exantema súbito) não é confirmado apenas pela anamnese e exame físico sem exames; e D porque a escarlatina apresenta exantema sandpapery e febre alta, mas o padrão descrito e a idade favorecem o sarampo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6d03770e-668f-43b0-97fa-b846bd8d9352",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 391,
+    "total_tokens": 637,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

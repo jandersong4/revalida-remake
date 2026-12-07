@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_3",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "a30412db8bca67a1fe646c946cddcf055f1704024790106dbc3c35107ea66878",
+  "timestamp": "2026-11-27T14:13:11.858589+00:00",
+  "raw_response": {
+    "id": "chatcmpl-313168b0-f3df-4a14-aac5-671e8d9a56df",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente em questão é um adulto jovem, previamente hígido, que procurou atendimento por fadiga leve e episódios esporádicos de petéquias, sem sinais de infecção aguda. O acompanhamento inicial não revelou sinais de hipertensão ou outras comorbidades graves.\\nExame de Fundo de Olho sem sinais de sangramento. Sem evidência de outros sangramentos ou outros achados clínicos relevantes. Os exames laboratoriais iniciais evidenciaram hemoglobina de 12,3 g/dL (valor de referência [VR]: 12,6 g/dL); hematócrito de 38% (VR: 37%); contagem de 5.700 leucócitos/mm (VR: 5.000-15.000/mm³), com 37% de segmentados, 44% de linfócitos, 1% de monócitos e contagem de plaquetas de 64.000/mm3 (VR: 150.000- 450.000/mm³). 'Coagulograma com um tempo de tromboplastina de 12,5 segundos (VR: 10-14 segundos), 100% de atividade de protrombina e um tempo de tromboplastina ativada de 31 segundos (VR: 25-36 segundos).\\nA) Terapia com corticosteroide.\\nB) Internação para esplenectomia.\\nC) Observação clínica ambulatorial.\\nD) Administração de imunoglobulina.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788791,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 354,
+      "prompt_tokens": 550,
+      "total_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-313168b0-f3df-4a14-aac5-671e8d9a56df",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente em questão é um adulto jovem, previamente hígido, que procurou atendimento por fadiga leve e episódios esporádicos de petéquias, sem sinais de infecção aguda. O acompanhamento inicial não revelou sinais de hipertensão ou outras comorbidades graves.\\nExame de Fundo de Olho sem sinais de sangramento. Sem evidência de outros sangramentos ou outros achados clínicos relevantes. Os exames laboratoriais iniciais evidenciaram hemoglobina de 12,3 g/dL (valor de referência [VR]: 12,6 g/dL); hematócrito de 38% (VR: 37%); contagem de 5.700 leucócitos/mm (VR: 5.000-15.000/mm³), com 37% de segmentados, 44% de linfócitos, 1% de monócitos e contagem de plaquetas de 64.000/mm3 (VR: 150.000- 450.000/mm³). 'Coagulograma com um tempo de tromboplastina de 12,5 segundos (VR: 10-14 segundos), 100% de atividade de protrombina e um tempo de tromboplastina ativada de 31 segundos (VR: 25-36 segundos).\\nA) Terapia com corticosteroide.\\nB) Internação para esplenectomia.\\nC) Observação clínica ambulatorial.\\nD) Administração de imunoglobulina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 550,
+    "total_tokens": 904,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

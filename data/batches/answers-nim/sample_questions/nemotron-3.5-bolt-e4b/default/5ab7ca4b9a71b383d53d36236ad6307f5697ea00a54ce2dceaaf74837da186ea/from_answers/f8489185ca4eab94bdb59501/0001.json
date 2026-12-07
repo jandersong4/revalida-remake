@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:28:12.797404+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e65f4b276e1f9fff8c34b1bea388d70bd89c037b03ed1524c5642ff1bac102b3",
+  "elapsed_seconds": 3.349,
+  "text": "{\"answer\": \"B\", \"justification\": \"O escore de 10 no AUDIT (Alcohol Use Disorders Identification Test) é considerado um escore positivo, indicando risco de Transtorno por Uso de Álcool (TUA), embora o paciente não apresente sinais de abstinência. A conduta correta é reconhecer o rastreamento positivo, orientar sobre os riscos imediatos (dirigir embriagado) e oferecer opções de tratamento farmacológico baseadas em evidências, como naltrexona ou acamprosato. A alternativa B reflete essa abordagem completa. A alternativa A está incorreta pois o escore de 10 é positivo, não negativo. A alternativa C está incorreta porque benzodiazepínicos não são tratamento de primeira linha para TUA e o dissulfiram é uma opção, mas a inclusão de benzodiazepínicos torna a alternativa inadequada. A alternativa D está incorreta porque um escore de 10 no AUDIT não é classificado como 'negativo', sendo um indicativo de risco que requer intervenção mais robusta do que apenas orientação sobre direção, incluindo opções farmacológicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O escore de 10 no AUDIT (Alcohol Use Disorders Identification Test) é considerado um escore positivo, indicando risco de Transtorno por Uso de Álcool (TUA), embora o paciente não apresente sinais de abstinência. A conduta correta é reconhecer o rastreamento positivo, orientar sobre os riscos imediatos (dirigir embriagado) e oferecer opções de tratamento farmacológico baseadas em evidências, como naltrexona ou acamprosato. A alternativa B reflete essa abordagem completa. A alternativa A está incorreta pois o escore de 10 é positivo, não negativo. A alternativa C está incorreta porque benzodiazepínicos não são tratamento de primeira linha para TUA e o dissulfiram é uma opção, mas a inclusão de benzodiazepínicos torna a alternativa inadequada. A alternativa D está incorreta porque um escore de 10 no AUDIT não é classificado como 'negativo', sendo um indicativo de risco que requer intervenção mais robusta do que apenas orientação sobre direção, incluindo opções farmacológicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c1a02495-e25b-4234-ba22-03e640a5e771",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 381,
+    "total_tokens": 622,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

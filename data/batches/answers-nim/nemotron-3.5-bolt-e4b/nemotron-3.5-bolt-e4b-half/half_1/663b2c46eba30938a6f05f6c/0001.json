@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:06.615796+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2dbef864f0aa843d467cb0eb1e968e56e1bc38b18b4b64eb793f4af5ff624e87",
+  "elapsed_seconds": 2.223,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um corpo estranho metálico impactado profundamente no nariz, com obstrução, edema e sangramento ativo, e o serviço atual não possui instrumentação adequada para remoção segura. A presença de um corpo estranho impactado, especialmente um metálico, requer avaliação e remoção especializada (nasofibroscopia) em um centro de referência. A alta (A) é inadequada devido ao risco de infecção, obstrução progressiva ou lesão. A lavagem/aspiração (C) é insuficiente para um corpo estranho impactado profundamente. A rinoscopia eletiva (D) implica um agendamento desnecessário, pois a situação é aguda e requer manejo imediato em um centro capacitado para a remoção segura, o que justifica a transferência imediata (B).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um corpo estranho metálico impactado profundamente no nariz, com obstrução, edema e sangramento ativo, e o serviço atual não possui instrumentação adequada para remoção segura. A presença de um corpo estranho impactado, especialmente um metálico, requer avaliação e remoção especializada (nasofibroscopia) em um centro de referência. A alta (A) é inadequada devido ao risco de infecção, obstrução progressiva ou lesão. A lavagem/aspiração (C) é insuficiente para um corpo estranho impactado profundamente. A rinoscopia eletiva (D) implica um agendamento desnecessário, pois a situação é aguda e requer manejo imediato em um centro capacitado para a remoção segura, o que justifica a transferência imediata (B).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c931e49a-6a8b-41b5-ab07-5ced7a80b976",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 332,
+    "total_tokens": 510,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

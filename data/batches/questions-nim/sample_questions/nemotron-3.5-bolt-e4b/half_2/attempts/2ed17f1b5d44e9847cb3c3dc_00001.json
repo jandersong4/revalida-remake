@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_16",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "6405810a4355ed38f848bd28f4211a0bf31c62ed61f97175585b19cfbdaf4e77",
+  "timestamp": "2026-11-27T13:56:22.388916+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c53babc1-5360-448c-827b-326b4e3b0ec9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 55 anos, etilista crônico, é admitido no pronto-socorro após um período de abstinência de álcool de 48 horas. Ele apresenta agitação psicomotora intensa, sudorese profusa, tremores e alucinações visuais, sem sinais de hipertensão arterial grave ou disfunção renal aguda. O paciente é etilista crônico, sem antecedentes patológicos e seus familiares relatam que ele interrompeu o consumo de álcool há 48 horas. Com base nessas informações, assinale a alternativa que apresenta, respectivamente, o diagnóstico correto e a conduta inicial para esse paciente.\\nA) Delirium tremens; administração de antipsicóticos, como haloperidol.\\nB) Delirium tremens; administração intravenosa de benzodiazepínicos, como diazepam.\\nC) Encefalopatia hipertensiva; restrição de líquidos e monitoramento estrito da função renal.\\nD) Encefalopatia hipertensiva; administração de nitroprussiato de sódio para redução da PA média entre 20 e 25% nas primeiras 2 horas.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787783,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 249,
+      "prompt_tokens": 404,
+      "total_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c53babc1-5360-448c-827b-326b4e3b0ec9",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 55 anos, etilista crônico, é admitido no pronto-socorro após um período de abstinência de álcool de 48 horas. Ele apresenta agitação psicomotora intensa, sudorese profusa, tremores e alucinações visuais, sem sinais de hipertensão arterial grave ou disfunção renal aguda. O paciente é etilista crônico, sem antecedentes patológicos e seus familiares relatam que ele interrompeu o consumo de álcool há 48 horas. Com base nessas informações, assinale a alternativa que apresenta, respectivamente, o diagnóstico correto e a conduta inicial para esse paciente.\\nA) Delirium tremens; administração de antipsicóticos, como haloperidol.\\nB) Delirium tremens; administração intravenosa de benzodiazepínicos, como diazepam.\\nC) Encefalopatia hipertensiva; restrição de líquidos e monitoramento estrito da função renal.\\nD) Encefalopatia hipertensiva; administração de nitroprussiato de sódio para redução da PA média entre 20 e 25% nas primeiras 2 horas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 404,
+    "total_tokens": 653,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

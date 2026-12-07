@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_45",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "660ddd527e4936e22e404abbfa099f6ed6e84891c0baa3d34259b3befef84791",
+  "timestamp": "2026-11-27T04:16:03.454742+00:00",
+  "raw_response": {
+    "id": "chatcmpl-025c5475-6c43-4b82-8fb4-f17f580e03e3",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 45 anos, com histórico de uso crônico de álcool e tabagismo, é admitido em ambulatório por queixas de lesões cutâneas (pápulas com escoriações) em tronco e membros superiores, associadas a tosse persistente há 8 dias. O exame físico inicial não revela sinais neurológicos ou psiquiátricos agudos. Qual investigação laboratorial deve ser priorizada neste cenário clínico, considerando os fatores de risco e a apresentação dermatológica?\\nA) Tomografia computadorizada de tórax.\\nB) Dosagem de Tiamina sérica.\\nC) Teste do escarro (BAAR).\\nD) Teste rápido de sífilis.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795752963,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 157,
+      "prompt_tokens": 408,
+      "total_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-025c5475-6c43-4b82-8fb4-f17f580e03e3",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 45 anos, com histórico de uso crônico de álcool e tabagismo, é admitido em ambulatório por queixas de lesões cutâneas (pápulas com escoriações) em tronco e membros superiores, associadas a tosse persistente há 8 dias. O exame físico inicial não revela sinais neurológicos ou psiquiátricos agudos. Qual investigação laboratorial deve ser priorizada neste cenário clínico, considerando os fatores de risco e a apresentação dermatológica?\\nA) Tomografia computadorizada de tórax.\\nB) Dosagem de Tiamina sérica.\\nC) Teste do escarro (BAAR).\\nD) Teste rápido de sífilis.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 157,
+    "prompt_tokens": 408,
+    "total_tokens": 565,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

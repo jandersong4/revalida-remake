@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:35.130908+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a5ba8e9bebf848e8f06fcd045316de4dd2b25e72d22960e8ce451351146f1b7b",
+  "elapsed_seconds": 4.805,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico descrito (paciente assintomático, TSH discretamente elevado e T4 livre dentro da normalidade) configura hipotireoidismo subclínico. A conduta atual, baseada em diretrizes clínicas (como as da Sociedade Brasileira de Endocrinologia e Metabologia - SBEM), é não iniciar reposição hormonal (levotiroxina) em pacientes assintomáticos, a menos que haja fatores de risco específicos (ex: uso de contraceptivos orais, gestação, ou presença de outras comorbidades). As alternativas A e B estão incorretas porque o tratamento com levotiroxina é reservado para sintomas ou indicações específicas, e não é rotina em casos subclínicos assintomáticos. A alternativa D é excessiva, pois a cintilografia não é o exame padrão para confirmar o diagnóstico de hipotireoidismo subclínico, sendo mais útil para diferenciar etiologias (ex: tireoidite vs. nódulo).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descrito (paciente assintomático, TSH discretamente elevado e T4 livre dentro da normalidade) configura hipotireoidismo subclínico. A conduta atual, baseada em diretrizes clínicas (como as da Sociedade Brasileira de Endocrinologia e Metabologia - SBEM), é não iniciar reposição hormonal (levotiroxina) em pacientes assintomáticos, a menos que haja fatores de risco específicos (ex: uso de contraceptivos orais, gestação, ou presença de outras comorbidades). As alternativas A e B estão incorretas porque o tratamento com levotiroxina é reservado para sintomas ou indicações específicas, e não é rotina em casos subclínicos assintomáticos. A alternativa D é excessiva, pois a cintilografia não é o exame padrão para confirmar o diagnóstico de hipotireoidismo subclínico, sendo mais útil para diferenciar etiologias (ex: tireoidite vs. nódulo).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-21e1a002-7bd0-4ed9-9e5c-88c3e9a9f8bb",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 330,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

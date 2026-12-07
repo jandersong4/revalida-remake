@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:32.149089+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_62",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d9da6ea1572879ce4d25b7fdf8050d260ee25d257fc5f7891cad42f923e2abc9",
+  "elapsed_seconds": 2.99,
+  "text": "{\"answer\": \"D\", \"justification\": \"Em casos de óbito em ambiente hospitalar, a responsabilidade primária pela emissão do atestado de óbito é do médico que atestou o óbito, ou seja, o médico que estava responsável pelo paciente no momento do falecimento (plantonista ou responsável pela UTI). O IML (alternativa B) só é acionado em casos de morte violenta, suspeita ou sem causa aparente. O SVO (alternativa C) é utilizado para esclarecer causas de morte não óbvias ou em situações específicas, mas não é o procedimento padrão para um óbito esperado em contexto de UTI após tratamento de TCE. A alternativa A é incorreta porque a responsabilidade não é apenas da chefia, mas sim do médico que atestou o evento. Portanto, a conduta correta é que o médico responsável no momento do óbito emita o atestado (alternativa D).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Em casos de óbito em ambiente hospitalar, a responsabilidade primária pela emissão do atestado de óbito é do médico que atestou o óbito, ou seja, o médico que estava responsável pelo paciente no momento do falecimento (plantonista ou responsável pela UTI). O IML (alternativa B) só é acionado em casos de morte violenta, suspeita ou sem causa aparente. O SVO (alternativa C) é utilizado para esclarecer causas de morte não óbvias ou em situações específicas, mas não é o procedimento padrão para um óbito esperado em contexto de UTI após tratamento de TCE. A alternativa A é incorreta porque a responsabilidade não é apenas da chefia, mas sim do médico que atestou o evento. Portanto, a conduta correta é que o médico responsável no momento do óbito emita o atestado (alternativa D).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c1d1fa96-d790-4810-b2fe-d42f998af8e0",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 408,
+    "total_tokens": 612,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

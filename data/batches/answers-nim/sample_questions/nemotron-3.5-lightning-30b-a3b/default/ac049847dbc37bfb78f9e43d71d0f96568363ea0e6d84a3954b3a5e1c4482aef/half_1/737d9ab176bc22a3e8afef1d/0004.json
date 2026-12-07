@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:06:27.800269+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_12",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c63e5e2f0985d8255ffc6ae56cf87c053fd9792af86a9fc622c48b377fcf3969",
+  "elapsed_seconds": 2.297,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta um aumento indolor do hemiescroto sem sinais de infecção (sem dor, febre ou corrimento). Nesse cenário clínico, a principal preocupação diagnóstica é a possibilidade de patologias como tumor testicular ou hidrocele/varicocele, que exigem imagem para caracterização. A ultrassonografia de bolsa escrotal é o exame de imagem de primeira escolha para avaliar a causa de aumento escrotal indolor, permitindo diferenciar entre lesões intra e extra-testiculares e orientar o tratamento adequado. As outras opções (antibioticoterapia, compressas mornas e anti-inflamatórios) são indicadas para condições inflamatórias ou infecciosas, que não se encaixam neste quadro assintomático, exceto dor.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um aumento indolor do hemiescroto sem sinais de infecção (sem dor, febre ou corrimento). Nesse cenário clínico, a principal preocupação diagnóstica é a possibilidade de patologias como tumor testicular ou hidrocele/varicocele, que exigem imagem para caracterização. A ultrassonografia de bolsa escrotal é o exame de imagem de primeira escolha para avaliar a causa de aumento escrotal indolor, permitindo diferenciar entre lesões intra e extra-testiculares e orientar o tratamento adequado. As outras opções (antibioticoterapia, compressas mornas e anti-inflamatórios) são indicadas para condições inflamatórias ou infecciosas, que não se encaixam neste quadro assintomático, exceto dor.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-284669ef-72c9-497c-bf6a-ff160b4a98d1",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 295,
+    "total_tokens": 485,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

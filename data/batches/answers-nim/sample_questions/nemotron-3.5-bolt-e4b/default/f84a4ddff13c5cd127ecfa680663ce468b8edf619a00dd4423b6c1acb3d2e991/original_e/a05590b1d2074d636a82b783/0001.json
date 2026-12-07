@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:46.250121+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ccbd23c83bd0559a43a732db5c20cdfe3ce70207bb1dff7a6f8a8c4f6c1a0fa0",
+  "elapsed_seconds": 6.437,
+  "text": "{\"answer\": \"B\", \"justification\": \"A principal hipótese diagnóstica é pancreatite aguda. O quadro clínico (dor abdominal súbita e difusa, vômitos) em um paciente com etilismo habitual e histórico de úlcera gástrica é altamente sugestivo. Os exames laboratoriais confirmam a suspeita: amilase (238 U/L) e lipase (130 U/L) estão elevadas (embora a lipase esteja no limite superior ou ligeiramente acima do normal, a elevação da amilase e o quadro clínico são fortes indicativos). A gasometria (pH 7,32) e o lactato elevado (27 mg/dL) indicam acidose metabólica e hipoperfusão/choque, comum em pancreatite grave. O icterícia e a febre (37,8°C) sugerem inflamação/complicação. As outras opções são menos prováveis: A (perfurativo) geralmente causa irritação peritoneal precoce (sinal de irritação peritoneal ausente), C (obstrutivo) não explica a elevação enzimática, D (isquêmico) é mais provável em pacientes com doença arterial grave, mas a elevação enzimática aponta mais para pancreatite, e A e C são menos prováveis devido à ausência de sinais peritoneais claros e ao perfil laboratorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A principal hipótese diagnóstica é pancreatite aguda. O quadro clínico (dor abdominal súbita e difusa, vômitos) em um paciente com etilismo habitual e histórico de úlcera gástrica é altamente sugestivo. Os exames laboratoriais confirmam a suspeita: amilase (238 U/L) e lipase (130 U/L) estão elevadas (embora a lipase esteja no limite superior ou ligeiramente acima do normal, a elevação da amilase e o quadro clínico são fortes indicativos). A gasometria (pH 7,32) e o lactato elevado (27 mg/dL) indicam acidose metabólica e hipoperfusão/choque, comum em pancreatite grave. O icterícia e a febre (37,8°C) sugerem inflamação/complicação. As outras opções são menos prováveis: A (perfurativo) geralmente causa irritação peritoneal precoce (sinal de irritação peritoneal ausente), C (obstrutivo) não explica a elevação enzimática, D (isquêmico) é mais provável em pacientes com doença arterial grave, mas a elevação enzimática aponta mais para pancreatite, e A e C são menos prováveis devido à ausência de sinais peritoneais claros e ao perfil laboratorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-97b908d0-8385-4a75-8ae6-4e210faa5204",
+  "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 625,
+    "total_tokens": 928,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 512
+    }
+  }
+}

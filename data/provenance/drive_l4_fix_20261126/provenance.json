@@ -1,0 +1,17 @@
+{
+  "drive_file_id": "1S0gYGoP5MPyHrjhUmsfhrwsZjyjq4fwe",
+  "before": "data/provenance/drive_l4_fix_20261126/before.ipynb",
+  "before_sha256": "456c2ecf1e40357f3a35f5f9cc2b7518aff3195e292c6157058683f7d9e9a436",
+  "replacement": "data/drive/Answer Questions Local.ipynb",
+  "replacement_sha256": "402f63202ead00457757e36872f298c7ee9634f36e675bf97ed69c1c82574232",
+  "observed_error": {
+    "gpu": "L4",
+    "model": "google/gemma-2-9b-it",
+    "required_kv_gib": 2.64,
+    "available_kv_gib": 0.83,
+    "old_context": 8192,
+    "longest_prompt": 956
+  },
+  "approved_decision": "L4 context reduced; retry limits and pending items explicitly accepted",
+  "validation": "mocked runner and context planner; GPU not available locally"
+}

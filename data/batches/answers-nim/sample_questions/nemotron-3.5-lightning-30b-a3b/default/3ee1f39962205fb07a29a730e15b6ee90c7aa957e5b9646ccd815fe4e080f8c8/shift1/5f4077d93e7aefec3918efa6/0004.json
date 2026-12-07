@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:41:43.857147+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_31",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f2355a89b72b37070f1a479ff15fad5488ba3526ea2d697578030830748741b0",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"A\",\"justification\":\"A alternativa A está correta porque, embora a peritonite por CAPD seja uma complicação infecciosa, o quadro clássico pode apresentar sintomas inespecíficos, especialmente em pacientes imunocomprometidos ou idosos. A ausência de febre e sintomas constitucionais não descarta a infecção, sendo o líquido peritoneal turvo o principal sinal de alerta. As alternativas B, C e D são incorretas: B porque o diagnóstico de peritonite é definido por contagem de leucócitos (geralmente > 100/mm³ ou > 250 PMNs/mm³, mas a afirmação de 'apenas se estiverem presentes mais de 250' é rígida e não considera o contexto clínico completo; além disso, o limiar pode variar); C porque a hiperglicemia e hipoalbuminemia podem ocorrer como conseqüências metabólicas da própria terapia de diálise (dextrose na solução de troca e perdas proteicas), não sendo exclusivamente explicadas pela infecção; e D porque o tratamento depende dos resultados da cultura e sensibilidade, e a retirada do cateter não é o protocolo padrão inicial para todos os casos de germes Gram-negativos, devendo ser considerada a terapia antibiótica adequada primeiro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A alternativa A está correta porque, embora a peritonite por CAPD seja uma complicação infecciosa, o quadro clássico pode apresentar sintomas inespecíficos, especialmente em pacientes imunocomprometidos ou idosos. A ausência de febre e sintomas constitucionais não descarta a infecção, sendo o líquido peritoneal turvo o principal sinal de alerta. As alternativas B, C e D são incorretas: B porque o diagnóstico de peritonite é definido por contagem de leucócitos (geralmente > 100/mm³ ou > 250 PMNs/mm³, mas a afirmação de 'apenas se estiverem presentes mais de 250' é rígida e não considera o contexto clínico completo; além disso, o limiar pode variar); C porque a hiperglicemia e hipoalbuminemia podem ocorrer como conseqüências metabólicas da própria terapia de diálise (dextrose na solução de troca e perdas proteicas), não sendo exclusivamente explicadas pela infecção; e D porque o tratamento depende dos resultados da cultura e sensibilidade, e a retirada do cateter não é o protocolo padrão inicial para todos os casos de germes Gram-negativos, devendo ser considerada a terapia antibiótica adequada primeiro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-853c52d0-2e2a-4a9e-a3c7-4a0d66388760",
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 448,
+    "total_tokens": 742,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

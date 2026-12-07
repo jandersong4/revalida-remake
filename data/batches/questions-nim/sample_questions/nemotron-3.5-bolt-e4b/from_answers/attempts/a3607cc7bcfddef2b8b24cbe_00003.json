@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_79",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 3,
+  "attempt_in_pass": 3,
+  "max_tokens": 1200,
+  "prompt_sha256": "df384b845a0b88996e44b358e1f7a243e4741e8e8ceeb5f7aed2e6b0f722a74d",
+  "timestamp": "2026-11-27T05:19:40.736330+00:00",
+  "raw_response": {
+    "id": "chatcmpl-88cdb3de-16f9-4ae3-a30b-096a6d0ba71e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 28 anos, previamente saudável, é admitido em pronto-socorro com diagnóstico de hipertensão gestacional (IG) confirmada em gestação de 32 semanas, apresentando pressão arterial de 150/100 mmHg e sem sinais de pré-eclâmpsia grave. Qual conduta terapêutica inicial e de acompanhamento é a mais adequada para este caso?\\nA) solicitar internação e administração de hidralazina endovenosa.\\nB) orientar o uso regular do captopril e fazer curva pressórica.\\nC) orientar dieta hipossódica e iniciar metildopa via oral.\\nD) orientar dieta hipossódica e fazer curva pressórica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756781,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 157,
+      "prompt_tokens": 299,
+      "total_tokens": 456,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-88cdb3de-16f9-4ae3-a30b-096a6d0ba71e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 28 anos, previamente saudável, é admitido em pronto-socorro com diagnóstico de hipertensão gestacional (IG) confirmada em gestação de 32 semanas, apresentando pressão arterial de 150/100 mmHg e sem sinais de pré-eclâmpsia grave. Qual conduta terapêutica inicial e de acompanhamento é a mais adequada para este caso?\\nA) solicitar internação e administração de hidralazina endovenosa.\\nB) orientar o uso regular do captopril e fazer curva pressórica.\\nC) orientar dieta hipossódica e iniciar metildopa via oral.\\nD) orientar dieta hipossódica e fazer curva pressórica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 157,
+    "prompt_tokens": 299,
+    "total_tokens": 456,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

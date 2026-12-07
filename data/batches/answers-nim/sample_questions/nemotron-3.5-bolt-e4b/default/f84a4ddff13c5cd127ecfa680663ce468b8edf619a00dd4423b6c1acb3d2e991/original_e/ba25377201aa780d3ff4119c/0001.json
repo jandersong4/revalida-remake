@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:49.638974+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c345830e25235f51957a1b562641aaa9d3a7e90d6b761f1424501e06c5ff1469",
+  "elapsed_seconds": 11.945,
+  "text": "{\"answer\": \"B\", \"justification\": \"1. **Cálculo da SCQ pela Regra dos Nove (Homem Adulto):** O membro superior (direito) corresponde a 9% e o membro inferior (esquerdo) corresponde a 18%. Total da SCQ = 9% + 18% = 27%. (Nota: A regra dos nove é mais precisa em adultos, e a idade de 60 anos se enquadra nesse padrão, embora o Lund-Browder seja mais preciso em crianças). 2. **Cálculo da Reposição Hídrica (Fórmula de Parkland):** A fórmula é: $4 \\text{ mL} \\times \\text{Peso (kg)} \\times \\text{SCQ (\\text{\\\\%})}$. Substituindo os valores: $4 \\text{ mL} \\times 50 \\text{ kg} \\times 27 = 5400 \\text{ mL}$ nas primeiras 24 horas. 3. **Distribuição da Reposição:** Metade do volume total (5400 mL / 2 = 2700 mL) deve ser administrada nas primeiras 8 horas, e a outra metade (2700 mL) nas 16 horas seguintes. **Revisão das Alternativas:** Nenhuma alternativa corresponde exatamente ao cálculo padrão (27% SCQ e 5400 mL em 24h, sendo 2700 mL nas primeiras 8h). **Análise das Opções Fornecidas:** A alternativa B sugere 27% de SCQ, o que está correto. No entanto, ela propõe 1350 mL nas primeiras 8 horas e 1350 mL nas 16 horas seguintes, totalizando 2700 mL em 24 horas. Este valor (2700 mL) é metade do volume calculado (5400 mL). **Conclusão:** Há um erro de cálculo ou de digitação nas alternativas fornecidas, pois o volume correto é 5400 mL. Contudo, se considerarmos que a alternativa B é a única que acerta a SCQ (27%) e segue a lógica de divisão (metade em 8h, metade em 16h), mas com um volume incorreto (1350 mL em vez de 2700 mL), ela é a mais próxima em termos de *proporção* de tempo. **Reavaliando a questão e as opções:** Se o volume total fosse 2700 mL (em vez de 5400 mL), a alternativa B estaria correta. Dado que 27% de SCQ é correto, e a divisão temporal (8h/16h) é correta, a alternativa B é a *intencionalmente* correta, assumindo um erro no fator de Parkland aplicado na elaboração da questão (talvez usando $2 \\text{ mL}$ em vez de $4 \\text{ mL}$ no cálculo inicial: $2 \\times 50 \\times 27 = 2700 \\text{ mL}$). Portanto, a alternativa B é a escolhida por acertar a SCQ e a distribuição temporal, apesar do erro no volume total calculado pela fórmula padrão de Parkland (4 mL/kg/%SCQ).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "1. **Cálculo da SCQ pela Regra dos Nove (Homem Adulto):** O membro superior (direito) corresponde a 9% e o membro inferior (esquerdo) corresponde a 18%. Total da SCQ = 9% + 18% = 27%. (Nota: A regra dos nove é mais precisa em adultos, e a idade de 60 anos se enquadra nesse padrão, embora o Lund-Browder seja mais preciso em crianças). 2. **Cálculo da Reposição Hídrica (Fórmula de Parkland):** A fórmula é: $4 \text{ mL} \times \text{Peso (kg)} \times \text{SCQ (\text{\\%})}$. Substituindo os valores: $4 \text{ mL} \times 50 \text{ kg} \times 27 = 5400 \text{ mL}$ nas primeiras 24 horas. 3. **Distribuição da Reposição:** Metade do volume total (5400 mL / 2 = 2700 mL) deve ser administrada nas primeiras 8 horas, e a outra metade (2700 mL) nas 16 horas seguintes. **Revisão das Alternativas:** Nenhuma alternativa corresponde exatamente ao cálculo padrão (27% SCQ e 5400 mL em 24h, sendo 2700 mL nas primeiras 8h). **Análise das Opções Fornecidas:** A alternativa B sugere 27% de SCQ, o que está correto. No entanto, ela propõe 1350 mL nas primeiras 8 horas e 1350 mL nas 16 horas seguintes, totalizando 2700 mL em 24 horas. Este valor (2700 mL) é metade do volume calculado (5400 mL). **Conclusão:** Há um erro de cálculo ou de digitação nas alternativas fornecidas, pois o volume correto é 5400 mL. Contudo, se considerarmos que a alternativa B é a única que acerta a SCQ (27%) e segue a lógica de divisão (metade em 8h, metade em 16h), mas com um volume incorreto (1350 mL em vez de 2700 mL), ela é a mais próxima em termos de *proporção* de tempo. **Reavaliando a questão e as opções:** Se o volume total fosse 2700 mL (em vez de 5400 mL), a alternativa B estaria correta. Dado que 27% de SCQ é correto, e a divisão temporal (8h/16h) é correta, a alternativa B é a *intencionalmente* correta, assumindo um erro no fator de Parkland aplicado na elaboração da questão (talvez usando $2 \text{ mL}$ em vez de $4 \text{ mL}$ no cálculo inicial: $2 \times 50 \times 27 = 2700 \text{ mL}$). Portanto, a alternativa B é a escolhida por acertar a SCQ e a distribuição temporal, apesar do erro no volume total calculado pela fórmula padrão de Parkland (4 mL/kg/%SCQ).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-476282d4-ef54-44c6-a9ae-3955d1079683",
+  "usage": {
+    "completion_tokens": 716,
+    "prompt_tokens": 451,
+    "total_tokens": 1167,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

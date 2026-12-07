@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:29:10.779695+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ed80ea03a87e772a9004481d53ac107e24146ab513799d481162a827df905c59",
+  "elapsed_seconds": 1.665,
+  "text": "{\"answer\":\"C\",\"justification\":\"A tomografia computadorizada de abdome com contraste venoso é o exame de escolha para o diagnóstico inicial da diverticulite aguda, pois permite identificar e mensurar complicações como abscessos, fístulas ou perfuração, além de avaliar a parede colônica espessada e o tecido peri-colônico inflamatório. Embora o paciente tenha história de adenocarcinoma gástrico, o quadro clínico agudo de dor em flanco, febre e leucocitose, aliado ao histórico de divertículos, é mais sugestivo de diverticulite aguda. A colonoscopia (A) está contraindicada no período agudo devido ao risco de perfuração. A PET-TC (B) não é o exame inicial para dor aguda e o câncer de antro resecado há 1 ano com estágio IB tem baixo risco de recidiva precoce sintomática sem sinais de metástase. A radiografia simples (D) tem baixa sensibilidade e especificidade para o diagnóstico de diverticulite aguda comparada à TC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A tomografia computadorizada de abdome com contraste venoso é o exame de escolha para o diagnóstico inicial da diverticulite aguda, pois permite identificar e mensurar complicações como abscessos, fístulas ou perfuração, além de avaliar a parede colônica espessada e o tecido peri-colônico inflamatório. Embora o paciente tenha história de adenocarcinoma gástrico, o quadro clínico agudo de dor em flanco, febre e leucocitose, aliado ao histórico de divertículos, é mais sugestivo de diverticulite aguda. A colonoscopia (A) está contraindicada no período agudo devido ao risco de perfuração. A PET-TC (B) não é o exame inicial para dor aguda e o câncer de antro resecado há 1 ano com estágio IB tem baixo risco de recidiva precoce sintomática sem sinais de metástase. A radiografia simples (D) tem baixa sensibilidade e especificidade para o diagnóstico de diverticulite aguda comparada à TC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8215cc22-ed67-4f23-9056-81956c351f12",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 681,
+    "total_tokens": 920,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:12.575698+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "91366ed6f90cf5eeb3ce13e92717cedaf2ac92431446288007aa4e43107cdcf8",
+  "elapsed_seconds": 2.238,
+  "text": "{\"answer\": \"D\", \"justification\": \"Os protocolos multimodais de recuperação pós-operatória (ERAS e ACERTO) preconizam a mobilização precoce e a reintrodução alimentar precoce, desde que a paciente esteja hemodinamicamente estável e sem sinais de íleo ou náuseas/vômitos. Em cirurgias eletivas de baixo risco, como a colecistectomia videolaparoscópica, o início da dieta deve ser imediato, mas de forma escalonada (ex: água/líquidos claros $\\rightarrow$ dieta leve $\\rightarrow$ dieta normal), e não de uma vez só, para monitorar a tolerância gastrointestinal. As opções A e C são muito tardias, e a opção B (início imediato sem escalonamento) pode ser arriscada se houver alguma intolerância não relatada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Os protocolos multimodais de recuperação pós-operatória (ERAS e ACERTO) preconizam a mobilização precoce e a reintrodução alimentar precoce, desde que a paciente esteja hemodinamicamente estável e sem sinais de íleo ou náuseas/vômitos. Em cirurgias eletivas de baixo risco, como a colecistectomia videolaparoscópica, o início da dieta deve ser imediato, mas de forma escalonada (ex: água/líquidos claros $\rightarrow$ dieta leve $\rightarrow$ dieta normal), e não de uma vez só, para monitorar a tolerância gastrointestinal. As opções A e C são muito tardias, e a opção B (início imediato sem escalonamento) pode ser arriscada se houver alguma intolerância não relatada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f0c5e56d-2812-4d54-a6b9-1cfb4492f052",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 389,
+    "total_tokens": 578,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

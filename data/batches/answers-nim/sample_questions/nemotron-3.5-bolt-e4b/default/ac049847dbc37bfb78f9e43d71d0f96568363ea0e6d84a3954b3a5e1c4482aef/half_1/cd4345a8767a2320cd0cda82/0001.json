@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:53.442009+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e8b82ee230059c2fb55343677fbd52ac6bf259213d229eb54ca61187e40d23cf",
+  "elapsed_seconds": 2.748,
+  "text": "{\"answer\": \"A\", \"justification\": \"Embora recém-nascidos macrosômicos (peso > 4000g) tenham maior risco de hipoglicemia neonatal, a conduta inicial mais adequada não é a intervenção imediata (B, C ou D), mas sim a vigilância. O protocolo padrão é monitorar a glicemia capilar em intervalos definidos (geralmente nas primeiras 2-4 horas de vida) e iniciar a reposição (C) somente se o valor for ≤ 60 mg/dL. A opção A reflete essa abordagem de monitoramento inicial, que é menos invasiva e mais segura do que a intervenção profilática (B) ou a intervenção baseada apenas em sinais neurológicos (D), que são tardios.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Embora recém-nascidos macrosômicos (peso > 4000g) tenham maior risco de hipoglicemia neonatal, a conduta inicial mais adequada não é a intervenção imediata (B, C ou D), mas sim a vigilância. O protocolo padrão é monitorar a glicemia capilar em intervalos definidos (geralmente nas primeiras 2-4 horas de vida) e iniciar a reposição (C) somente se o valor for ≤ 60 mg/dL. A opção A reflete essa abordagem de monitoramento inicial, que é menos invasiva e mais segura do que a intervenção profilática (B) ou a intervenção baseada apenas em sinais neurológicos (D), que são tardios.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e81ed489-0a04-4917-884c-3eeec2603f77",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 315,
+    "total_tokens": 485,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

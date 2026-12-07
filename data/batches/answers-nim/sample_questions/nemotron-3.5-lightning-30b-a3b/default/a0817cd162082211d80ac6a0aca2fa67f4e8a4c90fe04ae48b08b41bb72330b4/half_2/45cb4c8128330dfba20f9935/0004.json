@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:20:57.962431+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "13a40ab769da6cd32d5bf763b90c95865d0385dba0af1a67e818f97e5b9bc3d6",
+  "elapsed_seconds": 1.63,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta choque hipovolêmico com sinais de instabilidade hemodinâmica (PA 80x40, FC 124) e suspeita de fratura pélvica com instabilidade do anel pélvico. A fratura pélvica pode causar sangramento retroperitoneal volumoso, sendo uma das principais causas de choque em traumatismos. O manejo inicial prioritário é a estabilização da fratura pélvica com cinta ou lençol para tamponar o sangramento e reduzir o movimento dos fragmentos ósseos, seguido de reposição de volume com hemocomponentes, já que as soluções cristaloides sozinhas são insuficientes para o controle de hemorragia massiva. A radiografia (A) é importante, mas a estabilização e o controle do choque vêm primeiro. A cirurgia (C) não é o primeiro passo no manejo inicial. As soluções cristaloides (D) são insuficientes para o volume perdido em hemorragia retroperitoneal grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta choque hipovolêmico com sinais de instabilidade hemodinâmica (PA 80x40, FC 124) e suspeita de fratura pélvica com instabilidade do anel pélvico. A fratura pélvica pode causar sangramento retroperitoneal volumoso, sendo uma das principais causas de choque em traumatismos. O manejo inicial prioritário é a estabilização da fratura pélvica com cinta ou lençol para tamponar o sangramento e reduzir o movimento dos fragmentos ósseos, seguido de reposição de volume com hemocomponentes, já que as soluções cristaloides sozinhas são insuficientes para o controle de hemorragia massiva. A radiografia (A) é importante, mas a estabilização e o controle do choque vêm primeiro. A cirurgia (C) não é o primeiro passo no manejo inicial. As soluções cristaloides (D) são insuficientes para o volume perdido em hemorragia retroperitoneal grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0c68dc0c-ec31-4e40-9fb8-dd521d9c7cdd",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 442,
+    "total_tokens": 688,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

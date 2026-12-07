@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:20.003745+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_84",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "81521580cf5ed8b33d646ff2eb66263b63825f6e13586d299439341aba80eb6e",
+  "elapsed_seconds": 4.7,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro de suspeita de gravidez ectópica rompendo, com sinais de instabilidade hemodinâmica (pressão arterial 80/50 mmHg e taquicardia de 120 bpm), dor pélvica intensa com sinais de irritação peritoneal e beta-hCG de 3.500 mUI/mL. A ultrassonografia transvaginal mostra massa anexial com embrião sem batimentos cardíacos e líquido livre em Douglas, indicando hemoperitônio. Diante da instabilidade hemodinâmica e da evidência de ruptura com hemorragia, a conduta mais adequada é a laparotomia imediata para controle da hemorragia e salpingectomia ou salpingostomia, pois o tratamento expectante ou com metotrexato seria inadequado e arriscado em paciente instável. A laparoscopia (opção A) pode ser considerada em casos estáveis, mas a instabilidade atual justifica a abordagem cirúrgica aberta para garantir controle rápido e eficaz do sangramento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro de suspeita de gravidez ectópica rompendo, com sinais de instabilidade hemodinâmica (pressão arterial 80/50 mmHg e taquicardia de 120 bpm), dor pélvica intensa com sinais de irritação peritoneal e beta-hCG de 3.500 mUI/mL. A ultrassonografia transvaginal mostra massa anexial com embrião sem batimentos cardíacos e líquido livre em Douglas, indicando hemoperitônio. Diante da instabilidade hemodinâmica e da evidência de ruptura com hemorragia, a conduta mais adequada é a laparotomia imediata para controle da hemorragia e salpingectomia ou salpingostomia, pois o tratamento expectante ou com metotrexato seria inadequado e arriscado em paciente instável. A laparoscopia (opção A) pode ser considerada em casos estáveis, mas a instabilidade atual justifica a abordagem cirúrgica aberta para garantir controle rápido e eficaz do sangramento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-90bce990-347c-4d6d-afe2-33e6860c8ef3",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 549,
+    "total_tokens": 795,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:25:20.512089+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "576e74a86a3e9dc0c4116ecfc715810716df5db1a931adf87a670ec36ab54ac8",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta fatores de risco moderados (idade > 50 anos e história de pólipo), mas o laudo anatomopatológico de pólipo hiperplásico é benigno e não neoplásico. Conforme as diretrizes brasileiras de rastreamento de câncer colorretal, pólipos hiperplásicos no reto, especialmente de pequeno tamanho (0,5 cm), não conferem risco aumentado de câncer colorretal. Portanto, o paciente deve ser classificado como risco baixo para neoplasia colorretal. A estratégia de acompanhamento recomendada para indivíduos de risco baixo é a pesquisa anual de sangue oculto nas fezes (SOFF), e não a colonoscopia, que é indicada para risco moderado ou alto, ou para vigilância de pólipos neoplásicos. Assim, a alternativa correta é a que associa risco baixo a pesquisa anual de SOFF.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta fatores de risco moderados (idade > 50 anos e história de pólipo), mas o laudo anatomopatológico de pólipo hiperplásico é benigno e não neoplásico. Conforme as diretrizes brasileiras de rastreamento de câncer colorretal, pólipos hiperplásicos no reto, especialmente de pequeno tamanho (0,5 cm), não conferem risco aumentado de câncer colorretal. Portanto, o paciente deve ser classificado como risco baixo para neoplasia colorretal. A estratégia de acompanhamento recomendada para indivíduos de risco baixo é a pesquisa anual de sangue oculto nas fezes (SOFF), e não a colonoscopia, que é indicada para risco moderado ou alto, ou para vigilância de pólipos neoplásicos. Assim, a alternativa correta é a que associa risco baixo a pesquisa anual de SOFF.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6f11feb2-6fcf-403f-be48-c96f6c95f06a",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 394,
+    "total_tokens": 603,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

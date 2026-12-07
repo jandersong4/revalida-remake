@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:58:42.657750+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d7a50de5191345dc86e7ff05811a6be068a7fa3694ae265083482be90660dff0",
+  "elapsed_seconds": 2.537,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta quadro de pneumonia lobar direita com derrame pleural simples (pH 7,3, glicose 60 mg/dL, LDH 300 U/L, proteína 4 g/L, predominância de neutrófilos). A melhora clínica após 3 dias de amoxicilina+clavulanato (resolução da febre e dispneia) indica resposta ao tratamento antibiótico. O derrame é exsudativo mas com características de pneumonia (glicose pleural baixa, LDH elevada, neutrófilos), não indicando drenagem urgente. A manutenção de sintomas (tosse, dor torácica, hiporexia) justifica a necessidade de investigação etiológica específica. A coleta de bacilos ácido-alcoólicos (BAAR) em escarro é o exame de escolha para suspeita de tuberculose, dada a evolução crônica (3 dias de sintomas, hiporexia persistente) e a não melhoria completa dos sintomas respiratórios. O perfil sorológico (glicose 80 mg/dL, proteínas 6,6 g/dL, LDH 400 U/L) é consistente com o quadro clínico. Portanto, a conduta adequada é manter o antibiótico, solicitar BAAR e reavaliar ao final do tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro de pneumonia lobar direita com derrame pleural simples (pH 7,3, glicose 60 mg/dL, LDH 300 U/L, proteína 4 g/L, predominância de neutrófilos). A melhora clínica após 3 dias de amoxicilina+clavulanato (resolução da febre e dispneia) indica resposta ao tratamento antibiótico. O derrame é exsudativo mas com características de pneumonia (glicose pleural baixa, LDH elevada, neutrófilos), não indicando drenagem urgente. A manutenção de sintomas (tosse, dor torácica, hiporexia) justifica a necessidade de investigação etiológica específica. A coleta de bacilos ácido-alcoólicos (BAAR) em escarro é o exame de escolha para suspeita de tuberculose, dada a evolução crônica (3 dias de sintomas, hiporexia persistente) e a não melhoria completa dos sintomas respiratórios. O perfil sorológico (glicose 80 mg/dL, proteínas 6,6 g/dL, LDH 400 U/L) é consistente com o quadro clínico. Portanto, a conduta adequada é manter o antibiótico, solicitar BAAR e reavaliar ao final do tratamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-51fe4b37-39e8-49a2-aaa6-88342f919848",
+  "usage": {
+    "completion_tokens": 305,
+    "prompt_tokens": 878,
+    "total_tokens": 1183,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

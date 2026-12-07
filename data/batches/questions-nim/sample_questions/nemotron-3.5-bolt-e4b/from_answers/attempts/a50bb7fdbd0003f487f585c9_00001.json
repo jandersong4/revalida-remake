@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_73",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "b308754357358b0e7d7958aec9be072b664e0e49ac0a1840003a9e808b867520",
+  "timestamp": "2026-11-27T05:12:52.043052+00:00",
+  "raw_response": {
+    "id": "chatcmpl-fad24393-1b0c-416d-8ff2-2f42a83b4d46",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Assinale a alternativa que apresenta um quadro clínico de emergência cirúrgica gastrointestinal e uma infecção respiratória comum em pediatria, respectivamente.\\nA) invaginação intestinal; infecção viral de vias aéreas.\\nB) volvo intestinal; constipação devido à aganglionose do cólon.\\nC) estenose hipertrófica de piloro; primogênitos do sexo masculino.\\nD) apendicite aguda; alimentação pobre em resíduos com formação de coprólitos.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756372,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 113,
+      "prompt_tokens": 309,
+      "total_tokens": 422,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-fad24393-1b0c-416d-8ff2-2f42a83b4d46",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Assinale a alternativa que apresenta um quadro clínico de emergência cirúrgica gastrointestinal e uma infecção respiratória comum em pediatria, respectivamente.\\nA) invaginação intestinal; infecção viral de vias aéreas.\\nB) volvo intestinal; constipação devido à aganglionose do cólon.\\nC) estenose hipertrófica de piloro; primogênitos do sexo masculino.\\nD) apendicite aguda; alimentação pobre em resíduos com formação de coprólitos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 309,
+    "total_tokens": 422,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

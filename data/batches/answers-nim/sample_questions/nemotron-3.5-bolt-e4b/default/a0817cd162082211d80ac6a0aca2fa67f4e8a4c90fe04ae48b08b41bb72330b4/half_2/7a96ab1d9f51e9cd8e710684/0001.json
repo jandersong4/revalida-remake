@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:28.459293+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_99",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9f68ce417aa80b72e4f654ae80aad8c9e0624370f718e64b3e010a490e8f9286",
+  "elapsed_seconds": 2.415,
+  "text": "{\"answer\": \"C\", \"justification\": \"O resultado de citologia oncótica indicando Lesão Intraepitelial de Alto Grau (HSIL) não deve ser manejado apenas pela repetição do exame (A ou B), pois representa uma lesão potencialmente mais grave que requer investigação imediata. A conduta padrão para HSIL é o encaminhamento ao atendimento secundário (especializado) para colposcopia. A colposcopia permite a visualização detalhada da área lesada e a biópsia dirigida, determinando a necessidade de tratamento definitivo (como conização), e não a cirurgia imediata (D) sem confirmação histopatológica por colposcopia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O resultado de citologia oncótica indicando Lesão Intraepitelial de Alto Grau (HSIL) não deve ser manejado apenas pela repetição do exame (A ou B), pois representa uma lesão potencialmente mais grave que requer investigação imediata. A conduta padrão para HSIL é o encaminhamento ao atendimento secundário (especializado) para colposcopia. A colposcopia permite a visualização detalhada da área lesada e a biópsia dirigida, determinando a necessidade de tratamento definitivo (como conização), e não a cirurgia imediata (D) sem confirmação histopatológica por colposcopia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-23eca634-7744-45c9-9070-ecc408230720",
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 270,
+    "total_tokens": 417,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

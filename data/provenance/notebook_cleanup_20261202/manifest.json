@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "drive_file_id": "1S0gYGoP5MPyHrjhUmsfhrwsZjyjq4fwe",
+  "before": {
+    "data/provenance/notebook_cleanup_20261202/before/drive.ipynb": "3ac209315af5fe578c093d6192ecd2ae374f3ce143b2cfb690f3129938a07dd9",
+    "data/provenance/notebook_cleanup_20261202/before/local_export.ipynb": "3ac209315af5fe578c093d6192ecd2ae374f3ce143b2cfb690f3129938a07dd9"
+  },
+  "after": {
+    "path": "data/drive/Answer Questions Local.ipynb",
+    "sha256": "644c13e9d2b6e71c3e5bf5f109811ab56f3da0e23308c56ca826bfc38e1f9dbd",
+    "md5": "db209775f7ba46edc941514d48ecc4ca"
+  },
+  "changes": [
+    "Consolidar três células de configuração em uma, preservando a última configuração efetiva: Qwen/Qwen2.5-7B-Instruct e A100.",
+    "Remover duas células redundantes de disponibilidade CUDA; validação completa mantida no carregamento.",
+    "Separar dependências básicas das de inferência; vLLM/CUTLASS verificados apenas com pendências.",
+    "Atualizar instruções e títulos para a ordem de execução; limpar saídas e contadores antigos."
+  ],
+  "checks": {
+    "tests_passed": 10,
+    "notebook_format_valid": true,
+    "cell_ids_unique": true,
+    "no_duplicate_code_cells": true,
+    "no_duplicate_functions": true,
+    "all_function_bodies_unchanged": true,
+    "effective_config_unchanged": true,
+    "no_gpu_setup_when_complete": true
+  },
+  "model_calls": 0
+}

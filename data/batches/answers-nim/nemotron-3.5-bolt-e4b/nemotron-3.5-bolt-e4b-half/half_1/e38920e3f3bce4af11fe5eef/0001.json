@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:05.811706+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_14",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "57a1fd2d9b45c4505ebb2a02777d9c7e7694e47592123f549086c41cb23486fd",
+  "elapsed_seconds": 3.169,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é pós-histerectomia total, o que torna o tratamento hormonal estro-progestativo (D) inadequado, pois não há útero para o efeito progestativo. A estrogenioterapia exclusiva (C) é a melhor opção para manejo de sintomas climatéricos (ondas de calor, insônia, irritabilidade) em mulheres histerectomizadas. Fitoterápicos (A) e antidepressivos tricíclicos (B) são opções secundárias ou para sintomas específicos, mas a terapia de reposição hormonal (estrogênio) é o tratamento de primeira linha para sintomas vasomotores e atrofia vulvovaginal (vagina seca, dispareunia) em pacientes sem contraindicações. A endometriose prévia não contraindica a estrogênio, mas a histerectomia restringe as opções hormonais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é pós-histerectomia total, o que torna o tratamento hormonal estro-progestativo (D) inadequado, pois não há útero para o efeito progestativo. A estrogenioterapia exclusiva (C) é a melhor opção para manejo de sintomas climatéricos (ondas de calor, insônia, irritabilidade) em mulheres histerectomizadas. Fitoterápicos (A) e antidepressivos tricíclicos (B) são opções secundárias ou para sintomas específicos, mas a terapia de reposição hormonal (estrogênio) é o tratamento de primeira linha para sintomas vasomotores e atrofia vulvovaginal (vagina seca, dispareunia) em pacientes sem contraindicações. A endometriose prévia não contraindica a estrogênio, mas a histerectomia restringe as opções hormonais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8282b13b-a565-4f87-b569-a79fee12d3d5",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 365,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

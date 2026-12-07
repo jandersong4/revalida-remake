@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:03:31.347700+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_36",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1c204ab9232315b450f8827ef891914554ea00a22b160d55bb8b3b7f5eab6290",
+  "elapsed_seconds": 8.05,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve uma paciente com quadro febril agudo (39°C), sintomas respiratórios (tosse, dor de garganta, dispneia leve) e achados físicos de estertores crepitantes na base pulmonar direita, com frequência respiratória levemente aumentada (22 irpm). A presença de estertores crepitantes indica comprometimento pulmonar estrutural, diferentemente de um simples resfriado ou quadro viral sem sinais de consolidação. A ocorrência de casos semelhantes em outros 5 pacientes da mesma comunidade sugere um surto de etiologia infecciosa. A conduta mais adequada para pneumonia comunitária com sinais de base pulmonar é o uso de antibiótico de amplo espectro, como ceftriaxona, associado a amoxicilina, cobrindo tanto patógenos atípicos quanto típicos. O oseltamivir (A) seria indicado para influenza, mas os estertores crepitantes apontam mais para pneumonia bacteriana. A tuberculose (B) geralmente tem evolução mais crônica. O resfriado comum (D) não justifica os estertores e a febre alta. Portanto, a alternativa C é a mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve uma paciente com quadro febril agudo (39°C), sintomas respiratórios (tosse, dor de garganta, dispneia leve) e achados físicos de estertores crepitantes na base pulmonar direita, com frequência respiratória levemente aumentada (22 irpm). A presença de estertores crepitantes indica comprometimento pulmonar estrutural, diferentemente de um simples resfriado ou quadro viral sem sinais de consolidação. A ocorrência de casos semelhantes em outros 5 pacientes da mesma comunidade sugere um surto de etiologia infecciosa. A conduta mais adequada para pneumonia comunitária com sinais de base pulmonar é o uso de antibiótico de amplo espectro, como ceftriaxona, associado a amoxicilina, cobrindo tanto patógenos atípicos quanto típicos. O oseltamivir (A) seria indicado para influenza, mas os estertores crepitantes apontam mais para pneumonia bacteriana. A tuberculose (B) geralmente tem evolução mais crônica. O resfriado comum (D) não justifica os estertores e a febre alta. Portanto, a alternativa C é a mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6910062d-5bf5-4095-82ab-181c22efa6bb",
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 449,
+    "total_tokens": 732,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

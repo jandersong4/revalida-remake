@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:13.381768+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_2",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "62ece52cc4270bf56647fec6e11c63492a4905e1ac26b46e7ec819c59300ec93",
+  "elapsed_seconds": 2.719,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (icterícia progressiva, prurido, acolia fecal e colúria) e os exames laboratoriais (hiperbilirrubinemia predominantemente direta, elevação acentuada de fosfatase alcalina) indicam colestase obstrutiva. A ultrassonografia mostra dilatação intra-hepática dos ductos biliares, mas *sem* dilatação do colédoco distal e sem lesão visível em vesícula ou pâncreas. Isso sugere uma obstrução proximal, antes da junção colédoco-ampolares. O colangiocarcinoma da confluência dos ductos hepáticos (ou intra-hepático) é a causa mais provável de colestase obstrutiva proximal, sem evidência de litíase (A), lesão vesicular (B) ou pancreática (C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (icterícia progressiva, prurido, acolia fecal e colúria) e os exames laboratoriais (hiperbilirrubinemia predominantemente direta, elevação acentuada de fosfatase alcalina) indicam colestase obstrutiva. A ultrassonografia mostra dilatação intra-hepática dos ductos biliares, mas *sem* dilatação do colédoco distal e sem lesão visível em vesícula ou pâncreas. Isso sugere uma obstrução proximal, antes da junção colédoco-ampolares. O colangiocarcinoma da confluência dos ductos hepáticos (ou intra-hepático) é a causa mais provável de colestase obstrutiva proximal, sem evidência de litíase (A), lesão vesicular (B) ou pancreática (C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-236b522a-9265-4fba-8644-cee5e17c8dea",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 388,
+    "total_tokens": 580,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

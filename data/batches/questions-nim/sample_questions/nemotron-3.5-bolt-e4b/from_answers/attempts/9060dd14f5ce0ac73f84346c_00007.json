@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_17",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 7,
+  "attempt_in_pass": 7,
+  "max_tokens": 1200,
+  "prompt_sha256": "532775bc3d3bf28e49985db05d87ecc573b5d244229d0addcd13bf6378104589",
+  "timestamp": "2026-11-27T05:29:38.358145+00:00",
+  "raw_response": {
+    "id": "chatcmpl-16fd467b-c6bf-4beb-b131-f07c8744d9d0",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente politraumatizado admitido com suspeita de lesão craniana, os exames de imagem revelam um quadro de trauma cranioencefálico leve. Contudo, o paciente evolui clinicamente com sinais claros de hipertensão intracraniana e herniação do úncus. Qual conduta terapêutica é a mais urgente e apropriada neste cenário agudo?\\nA) O paciente apresentava, à admissão, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque hipovolêmico. Devem ser repetidos os exames de tomografia para estabelecer local da hemorragia.\\nB) O paciente apresentava, pelo resultado das tomografias, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque neurogênico. Deve ser realizado FAST (ultrassonografia abdominal focada para o trauma) imediatamente para decidir sobre a necessidade de laparotomia exploradora.\\nC) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após as tomografias, evoluiu com hipertensão intracraniana e herniação do úncus. Deve ser realizada avaliação neurocirúrgica imediata para descompressão intracraniana.\\nD) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após tomografias, evoluiu com choque de origem indeterminada. Deve ser realizada nova tomografia do crânio para avaliar possível alteração do hematoma visualizado inicialmente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795757378,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 328,
+      "prompt_tokens": 473,
+      "total_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-16fd467b-c6bf-4beb-b131-f07c8744d9d0",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente politraumatizado admitido com suspeita de lesão craniana, os exames de imagem revelam um quadro de trauma cranioencefálico leve. Contudo, o paciente evolui clinicamente com sinais claros de hipertensão intracraniana e herniação do úncus. Qual conduta terapêutica é a mais urgente e apropriada neste cenário agudo?\\nA) O paciente apresentava, à admissão, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque hipovolêmico. Devem ser repetidos os exames de tomografia para estabelecer local da hemorragia.\\nB) O paciente apresentava, pelo resultado das tomografias, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque neurogênico. Deve ser realizado FAST (ultrassonografia abdominal focada para o trauma) imediatamente para decidir sobre a necessidade de laparotomia exploradora.\\nC) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após as tomografias, evoluiu com hipertensão intracraniana e herniação do úncus. Deve ser realizada avaliação neurocirúrgica imediata para descompressão intracraniana.\\nD) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após tomografias, evoluiu com choque de origem indeterminada. Deve ser realizada nova tomografia do crânio para avaliar possível alteração do hematoma visualizado inicialmente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 328,
+    "prompt_tokens": 473,
+    "total_tokens": 801,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

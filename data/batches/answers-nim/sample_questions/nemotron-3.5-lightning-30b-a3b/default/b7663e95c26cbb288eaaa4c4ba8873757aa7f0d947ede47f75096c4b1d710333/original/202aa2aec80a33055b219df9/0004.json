@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:24:46.828063+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d4bfef92b8bc2b661e118210e48b7dce077c9aa0b846559894f30af7645ba105",
+  "elapsed_seconds": 2.756,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um paciente com imunossupressão (tabagismo e alcoolismo crônico), quadro subagudo de meningite (sintomas há uma semana, perda de peso, rebaixamento gradual da consciência) e achados característicos no LCR: pleocitose linfocítica predominante (78%), proteinorraquia e hipoglicorraquia. A combinação de linfocitose no LCR com hipoglicorraquia e proteinorraquia, associada ao histórico de consumo de álcool e tabagismo (fatores de risco para infecções oportunistas), direciona fortemente para neurocriptococose, causada por Cryptococcus neoformans, que classicamente apresenta esses achados e afeta imunocomprometidos. A meningite tuberculosa (A) também pode apresentar linfocitose e hipoglicorraquia, mas a ausência de fatores de risco específicos (como HIV) e o quadro subagudo com consumo de álcool tornam a neurocriptococose mais provável. A meningite bacteriana (B) seria esperada com neutrofilia predominante e início agudo. A meningite viral (D) geralmente tem linfocitose, mas sem hipoglicorraquia significativa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um paciente com imunossupressão (tabagismo e alcoolismo crônico), quadro subagudo de meningite (sintomas há uma semana, perda de peso, rebaixamento gradual da consciência) e achados característicos no LCR: pleocitose linfocítica predominante (78%), proteinorraquia e hipoglicorraquia. A combinação de linfocitose no LCR com hipoglicorraquia e proteinorraquia, associada ao histórico de consumo de álcool e tabagismo (fatores de risco para infecções oportunistas), direciona fortemente para neurocriptococose, causada por Cryptococcus neoformans, que classicamente apresenta esses achados e afeta imunocomprometidos. A meningite tuberculosa (A) também pode apresentar linfocitose e hipoglicorraquia, mas a ausência de fatores de risco específicos (como HIV) e o quadro subagudo com consumo de álcool tornam a neurocriptococose mais provável. A meningite bacteriana (B) seria esperada com neutrofilia predominante e início agudo. A meningite viral (D) geralmente tem linfocitose, mas sem hipoglicorraquia significativa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3878df8e-8422-4ad0-90c4-2aebe7ba586c",
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 526,
+    "total_tokens": 815,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

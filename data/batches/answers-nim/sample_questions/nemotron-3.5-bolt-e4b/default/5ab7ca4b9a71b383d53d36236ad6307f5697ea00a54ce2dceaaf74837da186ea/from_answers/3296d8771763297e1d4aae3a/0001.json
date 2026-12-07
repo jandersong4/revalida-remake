@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:15.952693+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6aa9a6deb642d56b988289fba56034d0e7f26312aee6502d12303f9ef76b09e0",
+  "elapsed_seconds": 5.8,
+  "text": "{\"answer\": \"C\", \"justification\": \"O infarto agudo do miocárdio (IAM) com supradesnivelamento do segmento ST (STEMI) em derivações inferiores (DII, DIII, aVF) sugere primariamente uma oclusão da artéria coronária direita (ACD), que irriga predominantemente o ventrículo direito (VD). O nitrato é um potente vasodilatador, principalmente venoso, que reduz a pré-carga. Em um IAM do VD, a redução abrupta da pré-carga (devido ao nitrato) pode levar a uma diminuição acentuada do débito cardíaco e piora hemodinâmica (hipotensão), pois o VD é mais sensível à redução da pré-carga do que o ventrículo esquerdo (VE). As outras opções são menos prováveis: A) O AAS não causa hipercalemia. B) A rotura de septo é uma complicação grave, mas a piora imediata após nitrato aponta mais para a fisiopatologia do IAM do VD. D) O choque cardiogênico por disfunção do VE é mais comum em IAMs de artérias descendentes anteriores (IVA), e a resposta ao nitrato em IAM do VD é classicamente piora hemodinâmica, não necessariamente choque cardiogênico primário do VE.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O infarto agudo do miocárdio (IAM) com supradesnivelamento do segmento ST (STEMI) em derivações inferiores (DII, DIII, aVF) sugere primariamente uma oclusão da artéria coronária direita (ACD), que irriga predominantemente o ventrículo direito (VD). O nitrato é um potente vasodilatador, principalmente venoso, que reduz a pré-carga. Em um IAM do VD, a redução abrupta da pré-carga (devido ao nitrato) pode levar a uma diminuição acentuada do débito cardíaco e piora hemodinâmica (hipotensão), pois o VD é mais sensível à redução da pré-carga do que o ventrículo esquerdo (VE). As outras opções são menos prováveis: A) O AAS não causa hipercalemia. B) A rotura de septo é uma complicação grave, mas a piora imediata após nitrato aponta mais para a fisiopatologia do IAM do VD. D) O choque cardiogênico por disfunção do VE é mais comum em IAMs de artérias descendentes anteriores (IVA), e a resposta ao nitrato em IAM do VD é classicamente piora hemodinâmica, não necessariamente choque cardiogênico primário do VE.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f88368bc-24f7-4a03-a02a-82d07c936c11",
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 321,
+    "total_tokens": 610,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

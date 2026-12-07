@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:06.009909+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "119192969ca3f6faa10e8af6a3e91b3fa28784483abb4dbe9d6adc888cead3bb",
+  "elapsed_seconds": 4.866,
+  "text": "{\"answer\": \"A\", \"justification\": \"As diretrizes atuais de Suporte Avançado de Vida em Pediatria (e em geral, seguindo as recomendações internacionais como as do PALS/AHA, adaptadas ao contexto brasileiro) enfatizam a avaliação rápida da responsividade, seguida pela verificação simultânea de respiração e circulação (pulso carotídeo em pediatria, pois o radial é menos confiável em situações de parada). Em caso de ausência de resposta e respiração/pulso, inicia-se a RCP. A proporção correta para RCP pediátrica (quando um socorrista está presente) é 30 compressões para 2 ventilações, mas a alternativa A descreve a proporção 15:2, que é mais comum em cenários de dois socorristas ou em protocolos específicos, contudo, a sequência de avaliação (responsividade $\\rightarrow$ chamar ajuda $\\rightarrow$ pulso carotídeo/respiração simultânea) está correta. No entanto, ao analisar as opções, a alternativa A é a que mais se aproxima da sequência correta de avaliação (responsividade $\\rightarrow$ chamar ajuda $\\rightarrow$ avaliação simultânea) e utiliza o ponto de checagem correto (pulso carotídeo). A proporção 15:2 é frequentemente citada em protocolos pediátricos específicos (ex: dois socorristas). As opções B, C e D contêm erros cruciais (uso de pulso radial em pediatria ou proporções incorretas/sequências erradas). Dado que a avaliação inicial e a escolha do ponto de checagem (carotídeo) estão corretas na A, ela é a mais plausível, apesar da variação na proporção de compressões que pode depender do protocolo exato de 2020 adotado pelo Brasil.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "As diretrizes atuais de Suporte Avançado de Vida em Pediatria (e em geral, seguindo as recomendações internacionais como as do PALS/AHA, adaptadas ao contexto brasileiro) enfatizam a avaliação rápida da responsividade, seguida pela verificação simultânea de respiração e circulação (pulso carotídeo em pediatria, pois o radial é menos confiável em situações de parada). Em caso de ausência de resposta e respiração/pulso, inicia-se a RCP. A proporção correta para RCP pediátrica (quando um socorrista está presente) é 30 compressões para 2 ventilações, mas a alternativa A descreve a proporção 15:2, que é mais comum em cenários de dois socorristas ou em protocolos específicos, contudo, a sequência de avaliação (responsividade $\rightarrow$ chamar ajuda $\rightarrow$ pulso carotídeo/respiração simultânea) está correta. No entanto, ao analisar as opções, a alternativa A é a que mais se aproxima da sequência correta de avaliação (responsividade $\rightarrow$ chamar ajuda $\rightarrow$ avaliação simultânea) e utiliza o ponto de checagem correto (pulso carotídeo). A proporção 15:2 é frequentemente citada em protocolos pediátricos específicos (ex: dois socorristas). As opções B, C e D contêm erros cruciais (uso de pulso radial em pediatria ou proporções incorretas/sequências erradas). Dado que a avaliação inicial e a escolha do ponto de checagem (carotídeo) estão corretas na A, ela é a mais plausível, apesar da variação na proporção de compressões que pode depender do protocolo exato de 2020 adotado pelo Brasil.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-936f30a7-c905-4d53-9281-4fe19c47961a",
+  "usage": {
+    "completion_tokens": 395,
+    "prompt_tokens": 464,
+    "total_tokens": 859,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

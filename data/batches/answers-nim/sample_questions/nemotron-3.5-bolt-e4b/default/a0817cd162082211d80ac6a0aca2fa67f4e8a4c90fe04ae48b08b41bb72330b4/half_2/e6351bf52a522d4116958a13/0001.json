@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:46.234141+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1e6b07c33180152ca35c2c8e168434a7260ed5432bcefb4a47895f752c0c5dbb",
+  "elapsed_seconds": 4.11,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresentou re-sangramento maciço (hematêmese volumosa) 12 horas após a hemostasia endoscópica inicial, com sinais de instabilidade hemodinâmica grave (PA 80x40 mmHg, FC 110 bpm), indicando re-sangramento ativo e instabilidade persistente apesar da ressuscitação volêmica. A re-hemorragia digestiva alta grave e refratária à terapia endoscópica inicial exige manejo em ambiente de terapia intensiva. O tratamento deve ser multimodal: suporte hemodinâmico intensivo, terapia farmacológica otimizada (IBP IV em dose alta) e, crucialmente, avaliação para intervenção mais agressiva, que pode ser cirúrgica (tratamento operatório) ou endovascular (angiografia/embolização), dependendo da resposta clínica e da avaliação do centro. A opção B engloba o suporte crítico (TI), a terapia medicamentosa essencial (IBP) e a necessidade de escalonamento terapêutico (operatório), sendo a mais completa para um quadro de re-sangramento grave e instável refratário à primeira linha endoscópica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresentou re-sangramento maciço (hematêmese volumosa) 12 horas após a hemostasia endoscópica inicial, com sinais de instabilidade hemodinâmica grave (PA 80x40 mmHg, FC 110 bpm), indicando re-sangramento ativo e instabilidade persistente apesar da ressuscitação volêmica. A re-hemorragia digestiva alta grave e refratária à terapia endoscópica inicial exige manejo em ambiente de terapia intensiva. O tratamento deve ser multimodal: suporte hemodinâmico intensivo, terapia farmacológica otimizada (IBP IV em dose alta) e, crucialmente, avaliação para intervenção mais agressiva, que pode ser cirúrgica (tratamento operatório) ou endovascular (angiografia/embolização), dependendo da resposta clínica e da avaliação do centro. A opção B engloba o suporte crítico (TI), a terapia medicamentosa essencial (IBP) e a necessidade de escalonamento terapêutico (operatório), sendo a mais completa para um quadro de re-sangramento grave e instável refratário à primeira linha endoscópica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7ed9f497-1386-4fa1-b697-34faee96c197",
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 448,
+    "total_tokens": 708,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

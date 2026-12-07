@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:53.929786+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6c61ec3b2993cd4b92820d88859c85509f7c571bd20ead4c19437acf06cabba9",
+  "elapsed_seconds": 3.009,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta instabilidade hemodinâmica leve (PA 100x60 mmHg, mas FC 88 bpm, sem sinais francos de choque) após trauma, com lesões hepáticas moderadas (hematoma subcapsular de 40% e laceração de 5 cm). Em casos de lesões hepáticas moderadas a graves, a conduta inicial na emergência, após estabilização e confirmação por imagem, é a observação rigorosa em UTI, monitorização hemodinâmica e acompanhamento laboratorial (hematócrito seriado). A intervenção cirúrgica imediata (A ou B) é reservada para instabilidade hemodinâmica franca, sangramento ativo ou sinais de deterioração clínica. A reavaliação por TC a cada 48 horas (ou conforme protocolo institucional) é padrão para avaliar a evolução do sangramento e a necessidade de intervenção, evitando cirurgias desnecessárias em pacientes estáveis. A opção C é incompleta, pois não prevê a reavaliação por imagem, essencial para guiar a conduta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta instabilidade hemodinâmica leve (PA 100x60 mmHg, mas FC 88 bpm, sem sinais francos de choque) após trauma, com lesões hepáticas moderadas (hematoma subcapsular de 40% e laceração de 5 cm). Em casos de lesões hepáticas moderadas a graves, a conduta inicial na emergência, após estabilização e confirmação por imagem, é a observação rigorosa em UTI, monitorização hemodinâmica e acompanhamento laboratorial (hematócrito seriado). A intervenção cirúrgica imediata (A ou B) é reservada para instabilidade hemodinâmica franca, sangramento ativo ou sinais de deterioração clínica. A reavaliação por TC a cada 48 horas (ou conforme protocolo institucional) é padrão para avaliar a evolução do sangramento e a necessidade de intervenção, evitando cirurgias desnecessárias em pacientes estáveis. A opção C é incompleta, pois não prevê a reavaliação por imagem, essencial para guiar a conduta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a8a5522d-36b4-4681-bfe7-41ec6dd8b7f0",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 465,
+    "total_tokens": 705,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

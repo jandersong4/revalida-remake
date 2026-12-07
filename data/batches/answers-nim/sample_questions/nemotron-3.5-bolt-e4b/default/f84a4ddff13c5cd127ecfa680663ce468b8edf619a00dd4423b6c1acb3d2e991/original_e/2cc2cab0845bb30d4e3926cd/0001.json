@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:55.541740+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f1e3fbf51af84d74e1ead121b1a6fe49857d91b5462976c1613ffbb44f6d5743",
+  "elapsed_seconds": 8.263,
+  "text": "{\"answer\": \"E\", \"justification\": \"A classificação da queimadura deve ser feita com base na profundidade (1º, 2º ou 3º grau) e na extensão (percentual da Superfície Corporal Total - SCT). O enunciado descreve eritema e muitas bolhas, o que é característico de queimadura de segundo grau (superficial ou espessura parcial). Queimaduras de terceiro grau geralmente apresentam necrose, ausência de dor (devido à destruição nervosa) e aspecto coriáceo/branco/carbonizado, o que não é descrito. O cálculo da reposição volêmica pela regra dos 9 (ou fórmulas modificadas como a de Parkland) é: Volume total = 4 mL/kg de peso corporal para cada % de SCT queimada. O paciente pesa 90 kg. As lesões são: face anterior do tronco (18% - 9% anterior + 9% posterior, mas a descrição é apenas 'face anterior do tronco', assumindo 18% se for tronco inteiro, ou 9% se for apenas a face anterior), face anterior e posterior dos membros superiores (9% + 9% = 18%), e face anterior de membro inferior esquerdo (9%). Total aproximado: 9% (tronco anterior) + 18% (MMSS) + 9% (MMII esq) = 36% de SCT. Volume total = 4 mL/kg * 90 kg * 0.36 = 1296 mL. A reposição deve ser administrada na primeira metade (8 horas) 50% do volume total (cerca de 650 mL) e a outra metade (16 horas) nos 16 horas seguintes. As alternativas A e B sugerem terceiro grau, o que é incorreto. A alternativa C sugere segundo grau, mas os volumes e durações propostos (500 mL/h nas primeiras 8h e 250 mL/h nas 16h) não correspondem ao cálculo de 1296 mL (50% de 1296 = 648 mL nas primeiras 8h, ou 816 mL nas 16h). A alternativa D sugere hidratação oral, inadequada para queimaduras de 36% de SCT. Portanto, nenhuma alternativa está correta, pois a classificação é de segundo grau e o cálculo volêmico não está representado corretamente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "A classificação da queimadura deve ser feita com base na profundidade (1º, 2º ou 3º grau) e na extensão (percentual da Superfície Corporal Total - SCT). O enunciado descreve eritema e muitas bolhas, o que é característico de queimadura de segundo grau (superficial ou espessura parcial). Queimaduras de terceiro grau geralmente apresentam necrose, ausência de dor (devido à destruição nervosa) e aspecto coriáceo/branco/carbonizado, o que não é descrito. O cálculo da reposição volêmica pela regra dos 9 (ou fórmulas modificadas como a de Parkland) é: Volume total = 4 mL/kg de peso corporal para cada % de SCT queimada. O paciente pesa 90 kg. As lesões são: face anterior do tronco (18% - 9% anterior + 9% posterior, mas a descrição é apenas 'face anterior do tronco', assumindo 18% se for tronco inteiro, ou 9% se for apenas a face anterior), face anterior e posterior dos membros superiores (9% + 9% = 18%), e face anterior de membro inferior esquerdo (9%). Total aproximado: 9% (tronco anterior) + 18% (MMSS) + 9% (MMII esq) = 36% de SCT. Volume total = 4 mL/kg * 90 kg * 0.36 = 1296 mL. A reposição deve ser administrada na primeira metade (8 horas) 50% do volume total (cerca de 650 mL) e a outra metade (16 horas) nos 16 horas seguintes. As alternativas A e B sugerem terceiro grau, o que é incorreto. A alternativa C sugere segundo grau, mas os volumes e durações propostos (500 mL/h nas primeiras 8h e 250 mL/h nas 16h) não correspondem ao cálculo de 1296 mL (50% de 1296 = 648 mL nas primeiras 8h, ou 816 mL nas 16h). A alternativa D sugere hidratação oral, inadequada para queimaduras de 36% de SCT. Portanto, nenhuma alternativa está correta, pois a classificação é de segundo grau e o cálculo volêmico não está representado corretamente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ebc52f23-2987-443f-97ca-560a0980b640",
+  "usage": {
+    "completion_tokens": 531,
+    "prompt_tokens": 557,
+    "total_tokens": 1088,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 448
+    }
+  }
+}

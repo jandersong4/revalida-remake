@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:10:25.791407+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_55",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c4e9bbda3987700be6d31d1ec8fb0d262657a3da0011482fc86095e092689a7f",
+  "elapsed_seconds": 8.219,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta quadro clínico sugestivo de tuberculose pulmonar: história de HIV há 1 ano (fator de risco importante), emagrecimento progressivo, tosse de 3 semanas, sudorese noturna e febre baixa (37,8°C). A radiografia de tórax mostra infiltrado reticulonodular bilateral, padrão clássico da TB. Diante do diagnóstico suspeito e da condição de imunossupressão pelo HIV, o exame complementar mais indicado para confirmação é o teste rápido molecular para tuberculose (TRM-TB), que tem alta sensibilidade e rapidez, além de cultura de escarro e teste de sensibilidade para definir o tratamento adequado, especialmente importante em pacientes HIV-positivos onde a baciloscopia convencional pode ter baixa sensibilidade. As outras alternativas são menos prováveis: criptococose e paracocciodioidomicose não se encaixam no padrão radiológico e clínico descrito; toxoplasmose cerebral geralmente apresenta sintomas neurológicos e lesões múltiplas no cérebro, não achados pulmonares isolados como este.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro clínico sugestivo de tuberculose pulmonar: história de HIV há 1 ano (fator de risco importante), emagrecimento progressivo, tosse de 3 semanas, sudorese noturna e febre baixa (37,8°C). A radiografia de tórax mostra infiltrado reticulonodular bilateral, padrão clássico da TB. Diante do diagnóstico suspeito e da condição de imunossupressão pelo HIV, o exame complementar mais indicado para confirmação é o teste rápido molecular para tuberculose (TRM-TB), que tem alta sensibilidade e rapidez, além de cultura de escarro e teste de sensibilidade para definir o tratamento adequado, especialmente importante em pacientes HIV-positivos onde a baciloscopia convencional pode ter baixa sensibilidade. As outras alternativas são menos prováveis: criptococose e paracocciodioidomicose não se encaixam no padrão radiológico e clínico descrito; toxoplasmose cerebral geralmente apresenta sintomas neurológicos e lesões múltiplas no cérebro, não achados pulmonares isolados como este.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1fcdab6f-b64a-4656-b6ee-7e49192fac5a",
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 493,
+    "total_tokens": 746,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

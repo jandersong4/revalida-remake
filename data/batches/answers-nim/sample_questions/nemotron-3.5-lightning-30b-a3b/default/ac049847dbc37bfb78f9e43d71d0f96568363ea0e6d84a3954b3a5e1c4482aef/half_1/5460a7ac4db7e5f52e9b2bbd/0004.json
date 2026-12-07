@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:07:26.768197+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "be9d1ca46de103b2befdcce7b5526419ca1c19caea531b9fd45ed21e39b927e3",
+  "elapsed_seconds": 1.581,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com as diretrizes de Suporte Básico de Vida para Recém-Nascidos (NRP - Neonatal Resuscitation Program), quando um recém-nascido nasce em apneia e, após a manobra de posicionamento da cabeça e aspiração das vias aéreas, continua apneico com frequência cardíaca abaixo de 100 bpm, a conduta imediata é iniciar a ventilação com pressão positiva (VPP) utilizando máscara e balão. O oxigênio deve ser adicionado se a saturação de oxigênio permanecer baixa após o início da ventilação, mas o primeiro passo é a ventilação. A entubação traqueal (B) é indicada se a ventilação com máscara falhar ou for inadequada. O estímulo tátil (C) já teria sido realizado implicitamente na manobra de posicionamento e aspiração, e não resolve a apneia persistente. A oferta de oxigênio inalatório (A) isoladamente não é eficaz sem ventilação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes de Suporte Básico de Vida para Recém-Nascidos (NRP - Neonatal Resuscitation Program), quando um recém-nascido nasce em apneia e, após a manobra de posicionamento da cabeça e aspiração das vias aéreas, continua apneico com frequência cardíaca abaixo de 100 bpm, a conduta imediata é iniciar a ventilação com pressão positiva (VPP) utilizando máscara e balão. O oxigênio deve ser adicionado se a saturação de oxigênio permanecer baixa após o início da ventilação, mas o primeiro passo é a ventilação. A entubação traqueal (B) é indicada se a ventilação com máscara falhar ou for inadequada. O estímulo tátil (C) já teria sido realizado implicitamente na manobra de posicionamento e aspiração, e não resolve a apneia persistente. A oferta de oxigênio inalatório (A) isoladamente não é eficaz sem ventilação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7d1cfd13-0b26-4bfe-b7c5-67672b7c4467",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 309,
+    "total_tokens": 551,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

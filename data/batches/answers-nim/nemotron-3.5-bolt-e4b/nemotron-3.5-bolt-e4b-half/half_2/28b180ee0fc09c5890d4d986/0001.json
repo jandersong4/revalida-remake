@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:35.028413+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "32407c7052dd32cf240a6e167bff28eed193b830cf62a9458784debc81017095",
+  "elapsed_seconds": 2.717,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente está em cuidados paliativos, com doença incurável e prognóstico reservado. O foco do tratamento deve ser o conforto e a qualidade de vida, e não a cura. A administração de opióides é essencial para o controle da dor em estágios avançados de câncer. A discussão prévia com a família sobre o prognóstico permite a tomada de decisão compartilhada, incluindo a não realização de procedimentos fúteis ou fúteis (como RCP), alinhando-se aos princípios da bioética em cuidados paliativos. As alternativas B, C e D são inadequadas: B (sedação e intubação) pode ser desnecessária ou iatrogênica se o objetivo for apenas conforto, e a intubação pode ser invasiva; C (novo ciclo de quimioterapia) é fútil, pois não há chance curativa; D (nova cirurgia) é contraindicada, pois não há expectativa de benefício clínico significativo, apenas prolongamento de sofrimento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente está em cuidados paliativos, com doença incurável e prognóstico reservado. O foco do tratamento deve ser o conforto e a qualidade de vida, e não a cura. A administração de opióides é essencial para o controle da dor em estágios avançados de câncer. A discussão prévia com a família sobre o prognóstico permite a tomada de decisão compartilhada, incluindo a não realização de procedimentos fúteis ou fúteis (como RCP), alinhando-se aos princípios da bioética em cuidados paliativos. As alternativas B, C e D são inadequadas: B (sedação e intubação) pode ser desnecessária ou iatrogênica se o objetivo for apenas conforto, e a intubação pode ser invasiva; C (novo ciclo de quimioterapia) é fútil, pois não há chance curativa; D (nova cirurgia) é contraindicada, pois não há expectativa de benefício clínico significativo, apenas prolongamento de sofrimento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-015e5216-a05f-4bb5-a9da-1e343483d883",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 434,
+    "total_tokens": 654,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

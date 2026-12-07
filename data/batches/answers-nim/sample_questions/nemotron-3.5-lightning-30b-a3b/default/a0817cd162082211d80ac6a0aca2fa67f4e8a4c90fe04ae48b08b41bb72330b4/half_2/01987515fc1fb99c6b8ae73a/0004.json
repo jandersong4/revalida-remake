@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:19:39.425124+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "bb713cf88c14c0332b3e5bb4ec1765eebc240b73aa32eeac11c170751538dbc9",
+  "elapsed_seconds": 1.67,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta um adenocarcinoma de próstata com alto risco (Gleason 8, padrão 5+3) e PSA elevado (17 U/L). Nesses casos, o padrão de conduta é o estadiamento para definir o prognóstico e o tratamento adequado. A tomografia de pelve e abdome é o exame de imagem de escolha para avaliar a extensão local da doença e a possível disseminação linfonodal ou metastática, sendo essencial para o planejamento terapêutico. A repetição da biópsia (B) ou do PSA (C e D) não é indicada, pois o diagnóstico já está confirmado e o paciente necessita de estadiamento para definir o manejo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta um adenocarcinoma de próstata com alto risco (Gleason 8, padrão 5+3) e PSA elevado (17 U/L). Nesses casos, o padrão de conduta é o estadiamento para definir o prognóstico e o tratamento adequado. A tomografia de pelve e abdome é o exame de imagem de escolha para avaliar a extensão local da doença e a possível disseminação linfonodal ou metastática, sendo essencial para o planejamento terapêutico. A repetição da biópsia (B) ou do PSA (C e D) não é indicada, pois o diagnóstico já está confirmado e o paciente necessita de estadiamento para definir o manejo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-31ce8892-7aca-4827-a694-92baa8db29a3",
+  "usage": {
+    "completion_tokens": 165,
+    "prompt_tokens": 398,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

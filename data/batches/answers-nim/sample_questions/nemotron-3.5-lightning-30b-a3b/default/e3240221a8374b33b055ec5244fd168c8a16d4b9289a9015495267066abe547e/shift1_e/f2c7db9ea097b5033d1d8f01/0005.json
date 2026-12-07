@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:10:56.883337+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b5cc37568e509a1f03928c9b4a675c1cd249e0cf25e4de31cfcc7157b32e7b2b",
+  "elapsed_seconds": 1.58,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais adequada porque, diante de um paciente com HIV/AIDS em uso de antirretrovirais, mas com carga viral detectável (95.000 cópias/mL), a investigação de resistência viral é essencial para adequar o esquema terapêutico. No entanto, se houver suspeita ou necessidade de iniciar tratamento para tuberculose (condição comum em pacientes imunocomprometidos), não se deve atrasar esse tratamento essencial. A recomendação clínica é avaliar a resistência para ajustar a terapia antirretroviral, mas iniciar imediatamente o tratamento da tuberculose quando indicado, seguindo as diretrizes de manejo co-infecção HIV/TB.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais adequada porque, diante de um paciente com HIV/AIDS em uso de antirretrovirais, mas com carga viral detectável (95.000 cópias/mL), a investigação de resistência viral é essencial para adequar o esquema terapêutico. No entanto, se houver suspeita ou necessidade de iniciar tratamento para tuberculose (condição comum em pacientes imunocomprometidos), não se deve atrasar esse tratamento essencial. A recomendação clínica é avaliar a resistência para ajustar a terapia antirretroviral, mas iniciar imediatamente o tratamento da tuberculose quando indicado, seguindo as diretrizes de manejo co-infecção HIV/TB.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-cb1c1f9c-0856-4d05-ba3d-c67a6144e52a",
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 379,
+    "total_tokens": 543,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

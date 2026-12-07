@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:47:53.510054+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "88b8e6aa2325562b5c66a223c966f6e3e910735c804e49c8a4c0887ff77d8d0e",
+  "elapsed_seconds": 4.298,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sinais de sepse (hipotensão - PA 90/60 mmHg, taquipneia, confusão mental) e insuficiência respiratória aguda (SatO2 88% em ar ambiente, dispneia intensa), além de infecção pulmonar grave (febre, tosse purulenta, crepitações). Este quadro exige internação imediata. A prioridade no manejo de sepse e insuficiência respiratória é a estabilização hemodinâmica e a oxigenação (oxigenoterapia). O tratamento etiológico primário é a antibioticoterapia intravenosa de amplo espectro, dada a gravidade e a suspeita de pneumonia comunitária grave/sepse. A coleta de cultura de escarro é essencial para guiar a terapia antimicrobiana, mas não deve atrasar o início do tratamento empírico. As outras opções são inadequadas: B) Corticoterapia não é tratamento primário para pneumonia bacteriana grave sem indicação específica (ex: choque séptico refratário ou doença autoimune). D) A espera por exames (TC, gasometria) pode atrasar o início do tratamento vital em um paciente instável (hipotensão e hipoxemia grave). C) Antibioticoterapia oral e acompanhamento ambulatorial são inadequados para um paciente em choque/insuficiência respiratória grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de sepse (hipotensão - PA 90/60 mmHg, taquipneia, confusão mental) e insuficiência respiratória aguda (SatO2 88% em ar ambiente, dispneia intensa), além de infecção pulmonar grave (febre, tosse purulenta, crepitações). Este quadro exige internação imediata. A prioridade no manejo de sepse e insuficiência respiratória é a estabilização hemodinâmica e a oxigenação (oxigenoterapia). O tratamento etiológico primário é a antibioticoterapia intravenosa de amplo espectro, dada a gravidade e a suspeita de pneumonia comunitária grave/sepse. A coleta de cultura de escarro é essencial para guiar a terapia antimicrobiana, mas não deve atrasar o início do tratamento empírico. As outras opções são inadequadas: B) Corticoterapia não é tratamento primário para pneumonia bacteriana grave sem indicação específica (ex: choque séptico refratário ou doença autoimune). D) A espera por exames (TC, gasometria) pode atrasar o início do tratamento vital em um paciente instável (hipotensão e hipoxemia grave). C) Antibioticoterapia oral e acompanhamento ambulatorial são inadequados para um paciente em choque/insuficiência respiratória grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-edcddcf7-ce2e-4bd5-b7f0-f05cce94da18",
+  "usage": {
+    "completion_tokens": 302,
+    "prompt_tokens": 393,
+    "total_tokens": 695,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

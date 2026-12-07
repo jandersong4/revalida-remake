@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:14:37.640618+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2000d7bc5efc3ce882ee021f1e466bed72324ebff3547ffb5930aaba9420ad29",
+  "elapsed_seconds": 4.679,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro grave de sepse (febre, hipotensão, taquicardia, alteração do estado mental) secundário a pneumonia aspirativa, com sinais de choque séptico (PA 88x48 mmHg, lactato elevado, hipoxemia). O manejo inicial prioritário do choque séptico, conforme diretrizes (ex: Surviving Sepsis Campaign), inclui ressuscitação volêmica imediata (cristaloides), administração de antibióticos de amplo espectro (já iniciado) e vasopressores (se a hipotensão persistir após ressuscitação volêmica). A insuficiência renal aguda (creatinina 2,3 mg/dL, ureia 102 mg/dL) e a anemia (Hb 8,5 g/dL) são complicações da sepse/choque e da doença crônica, mas não são a prioridade imediata sobre a estabilização hemodinâmica e controle da infecção. A terapia renal substitutiva (A) é reservada para falência renal refratária ou hipercalemia grave, não sendo prioritária nas primeiras horas. A hemotransfusão (C) deve ser guiada por critérios específicos (ex: Hb < 7 g/dL em pacientes instáveis ou < 8 g/dL em pacientes com comorbidades/doença crônica), e 2 concentrados de hemácias são excessivos sem indicação clara de instabilidade hemodinâmica por anemia. O uso de glicocorticoides (D) é indicado em choque séptico refratário à ressuscitação volêmica e vasopressores, mas não é a conduta *prioritária* nas primeiras horas, que é a ressuscitação volêmica e antibióticos. Portanto, nenhuma das opções A, C ou D representa a conduta *prioritária* imediata em comparação com a ressuscitação volêmica e otimização da perfusão, que já deve estar em curso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro grave de sepse (febre, hipotensão, taquicardia, alteração do estado mental) secundário a pneumonia aspirativa, com sinais de choque séptico (PA 88x48 mmHg, lactato elevado, hipoxemia). O manejo inicial prioritário do choque séptico, conforme diretrizes (ex: Surviving Sepsis Campaign), inclui ressuscitação volêmica imediata (cristaloides), administração de antibióticos de amplo espectro (já iniciado) e vasopressores (se a hipotensão persistir após ressuscitação volêmica). A insuficiência renal aguda (creatinina 2,3 mg/dL, ureia 102 mg/dL) e a anemia (Hb 8,5 g/dL) são complicações da sepse/choque e da doença crônica, mas não são a prioridade imediata sobre a estabilização hemodinâmica e controle da infecção. A terapia renal substitutiva (A) é reservada para falência renal refratária ou hipercalemia grave, não sendo prioritária nas primeiras horas. A hemotransfusão (C) deve ser guiada por critérios específicos (ex: Hb < 7 g/dL em pacientes instáveis ou < 8 g/dL em pacientes com comorbidades/doença crônica), e 2 concentrados de hemácias são excessivos sem indicação clara de instabilidade hemodinâmica por anemia. O uso de glicocorticoides (D) é indicado em choque séptico refratário à ressuscitação volêmica e vasopressores, mas não é a conduta *prioritária* nas primeiras horas, que é a ressuscitação volêmica e antibióticos. Portanto, nenhuma das opções A, C ou D representa a conduta *prioritária* imediata em comparação com a ressuscitação volêmica e otimização da perfusão, que já deve estar em curso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4c313029-a04c-469c-80ec-2a4308326ac9",
+  "usage": {
+    "completion_tokens": 427,
+    "prompt_tokens": 679,
+    "total_tokens": 1106,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

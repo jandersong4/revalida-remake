@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:39.861949+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_70",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f9de008dbcede62c45bf55ba1eba46560cd42755c8e7770798a6b0d8f022c0d7",
+  "elapsed_seconds": 4.808,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (dor abdominal súbita e intensa, sangramento vaginal moderado, taquicardia materna, hipertensão gestacional/pré-eclâmpsia, diminuição dos movimentos fetais e ausência de variabilidade fetal) é altamente sugestivo de descolamento prematuro de placenta (DPP). O DPP é uma emergência obstétrica com risco iminente de sofrimento fetal e morte fetal, justificando a intervenção imediata (cesariana de urgência), sem necessidade de aguardar exames complementares que atrasariam o manejo. A alternativa B está incorreta porque a placenta prévia geralmente não causa dor abdominal intensa súbita e, se presente, a conduta é diferente (geralmente via parto, dependendo da altura e estabilidade). A alternativa C está incorreta porque, diante de sinais de sofrimento fetal agudo (FCF 120 bpm sem variabilidade) e instabilidade materna (PA 150/90 mmHg, taquicardia), a prioridade é a estabilização e resolução da emergência, não a espera por ultrassom. A alternativa D está incorreta porque a presença de hipertensão associada a sinais de sofrimento fetal agudo e sangramento grave indica indicação absoluta de cesariana, e não o contrário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (dor abdominal súbita e intensa, sangramento vaginal moderado, taquicardia materna, hipertensão gestacional/pré-eclâmpsia, diminuição dos movimentos fetais e ausência de variabilidade fetal) é altamente sugestivo de descolamento prematuro de placenta (DPP). O DPP é uma emergência obstétrica com risco iminente de sofrimento fetal e morte fetal, justificando a intervenção imediata (cesariana de urgência), sem necessidade de aguardar exames complementares que atrasariam o manejo. A alternativa B está incorreta porque a placenta prévia geralmente não causa dor abdominal intensa súbita e, se presente, a conduta é diferente (geralmente via parto, dependendo da altura e estabilidade). A alternativa C está incorreta porque, diante de sinais de sofrimento fetal agudo (FCF 120 bpm sem variabilidade) e instabilidade materna (PA 150/90 mmHg, taquicardia), a prioridade é a estabilização e resolução da emergência, não a espera por ultrassom. A alternativa D está incorreta porque a presença de hipertensão associada a sinais de sofrimento fetal agudo e sangramento grave indica indicação absoluta de cesariana, e não o contrário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c4d02634-b440-4c2d-9096-5e718938ff24",
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 511,
+    "total_tokens": 797,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

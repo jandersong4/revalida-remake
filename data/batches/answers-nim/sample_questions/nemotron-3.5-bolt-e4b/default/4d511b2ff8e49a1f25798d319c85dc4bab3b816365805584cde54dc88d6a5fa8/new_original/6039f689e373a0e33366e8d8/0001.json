@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:14:28.869310+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_41",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efceecaa2c091b95736e5c9412064c23b004a926dfde1c1300df50787f792546",
+  "elapsed_seconds": 3.757,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sinais e sintomas de meningite (febre, cefaleia intensa, rigidez de nuca, Kernig e Brudzinski positivos). A decisão de realizar a punção lombar (PL) ou não depende da presença de sinais de hipertensão intracraniana (HIC) que contraindiquem a PL, como alteração do nível de consciência, déficits neurológicos focais, ou história de trauma/neoplasia. No exame físico, a paciente está acordada, lúcida, sem déficits focais aparentes, e a fundoscopia está normal, o que não indica HIC. Portanto, não há contraindicação absoluta para a PL. A opção D está incorreta porque não há indicação de exame de imagem prévio neste cenário clínico. A opção A está incorreta porque a punção lombar é preferencialmente realizada na região lombar (L3-L4 ou L4-L5), e não suboccipital, a menos que haja contraindicação específica à lombar. A opção B está incorreta porque a coloração de Gram é um exame rápido, mas não é o único ou definitivo; o diagnóstico de meningite pneumocócica requer cultura e/ou testes bioquímicos do LCR, e a presença de bastonetes Gram negativos não confirma o diagnóstico etiológico específico sem outros dados (como pleocitose, glicorraquia baixa, etc.). Dado que as opções A, B e D contêm incorreções clínicas ou técnicas, a alternativa C é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais e sintomas de meningite (febre, cefaleia intensa, rigidez de nuca, Kernig e Brudzinski positivos). A decisão de realizar a punção lombar (PL) ou não depende da presença de sinais de hipertensão intracraniana (HIC) que contraindiquem a PL, como alteração do nível de consciência, déficits neurológicos focais, ou história de trauma/neoplasia. No exame físico, a paciente está acordada, lúcida, sem déficits focais aparentes, e a fundoscopia está normal, o que não indica HIC. Portanto, não há contraindicação absoluta para a PL. A opção D está incorreta porque não há indicação de exame de imagem prévio neste cenário clínico. A opção A está incorreta porque a punção lombar é preferencialmente realizada na região lombar (L3-L4 ou L4-L5), e não suboccipital, a menos que haja contraindicação específica à lombar. A opção B está incorreta porque a coloração de Gram é um exame rápido, mas não é o único ou definitivo; o diagnóstico de meningite pneumocócica requer cultura e/ou testes bioquímicos do LCR, e a presença de bastonetes Gram negativos não confirma o diagnóstico etiológico específico sem outros dados (como pleocitose, glicorraquia baixa, etc.). Dado que as opções A, B e D contêm incorreções clínicas ou técnicas, a alternativa C é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f9c772e4-e887-4008-9494-50cb7389ba97",
+  "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 663,
+    "total_tokens": 999,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

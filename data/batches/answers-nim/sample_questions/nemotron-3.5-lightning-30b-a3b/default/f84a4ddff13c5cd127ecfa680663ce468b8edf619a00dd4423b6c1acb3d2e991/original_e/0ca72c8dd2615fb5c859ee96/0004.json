@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:37:12.669821+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "caba325ac1c4546711c94fdb964f9540dde32fda1da277c15573cdb7f0ad067d",
+  "elapsed_seconds": 2.059,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta um AVC isquêmico agudo com início súbito há 3 horas. O exame físico mostra hemiparesia direita e dificuldade de compreensão (afasia receptiva), sugerindo lesão no território da artéria cerebral média. A pressão arterial está controlada (120x80 mmHg) e não há contraindicações absolutas relatadas (não há histórico de hemorragia, cirurgia recente ou infarto). De acordo com as diretrizes de AVC, a janela terapêutica para administração de Alteplase (tPA) endovenosa é de até 4,5 horas a partir do início dos sintomas. Como a paciente está dentro desse período (3 horas), a conduta imediata correta é a administração de Alteplase, desde que a TC de crânio exclua hemorragia, o que é o cenário proposto na questão. As outras opções são inadequadas: a) o tratamento endovascular é geralmente reservado para casos com grande oclusão de vaso maior ou fora da janela de tPA; b) a admissão em UTI é importante, mas não é a conduta aguda específica para reperfusão; d) o ácido acetil salicílico é usado para prevenção secundária, não para o tratamento agudo de AVC isquêmico dentro da janela de tPA.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um AVC isquêmico agudo com início súbito há 3 horas. O exame físico mostra hemiparesia direita e dificuldade de compreensão (afasia receptiva), sugerindo lesão no território da artéria cerebral média. A pressão arterial está controlada (120x80 mmHg) e não há contraindicações absolutas relatadas (não há histórico de hemorragia, cirurgia recente ou infarto). De acordo com as diretrizes de AVC, a janela terapêutica para administração de Alteplase (tPA) endovenosa é de até 4,5 horas a partir do início dos sintomas. Como a paciente está dentro desse período (3 horas), a conduta imediata correta é a administração de Alteplase, desde que a TC de crânio exclua hemorragia, o que é o cenário proposto na questão. As outras opções são inadequadas: a) o tratamento endovascular é geralmente reservado para casos com grande oclusão de vaso maior ou fora da janela de tPA; b) a admissão em UTI é importante, mas não é a conduta aguda específica para reperfusão; d) o ácido acetil salicílico é usado para prevenção secundária, não para o tratamento agudo de AVC isquêmico dentro da janela de tPA.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-68a55cd8-b7b9-46f7-b21b-051dac8bf32f",
+  "usage": {
+    "completion_tokens": 313,
+    "prompt_tokens": 497,
+    "total_tokens": 810,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

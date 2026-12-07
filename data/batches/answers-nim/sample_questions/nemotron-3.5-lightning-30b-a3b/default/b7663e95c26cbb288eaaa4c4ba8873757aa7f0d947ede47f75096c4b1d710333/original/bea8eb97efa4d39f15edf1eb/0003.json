@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:05:36.613017+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2de7cbd03ba88b5253a7eb5652c216f919c50937e78c67d9c0061c8185441697",
+  "elapsed_seconds": 5.376,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais de choque hipovolêmico/traumático com instabilidade hemodinâmica (queda da PA de 90 para 60 mmHg e taquicardia de 120 para 140 bpm), inconsciência e distensão de veias cervicais, sugerindo lesão torácica grave com possível pneumotórax tensão ou hemopneumotórax. A presença de murmúrio vesicular bilateral descarta pneumotórax tensão unilatar, mas a instabilidade hemodinâmica com sinais de obstrução venosa (veias cervicais distendidas) pode indicar hemopneumotórax bilateral ou lesão traqueal/brônquica. O manejo inicial prioritário é a garantia da via aérea segura (entubação orotraqueal) para proteger a via aérea e permitir ventilação controlada, seguida de avaliação diagnóstica com ultrassonografia de tórax (FAST ou US thoracic) para identificar rapidamente a lesão e guiar o tratamento (drenagem ou cirurgia). As outras alternativas propõem procedimentos invasivos ou específicos sem a estabilização inicial da via aérea e avaliação diagnóstica adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de choque hipovolêmico/traumático com instabilidade hemodinâmica (queda da PA de 90 para 60 mmHg e taquicardia de 120 para 140 bpm), inconsciência e distensão de veias cervicais, sugerindo lesão torácica grave com possível pneumotórax tensão ou hemopneumotórax. A presença de murmúrio vesicular bilateral descarta pneumotórax tensão unilatar, mas a instabilidade hemodinâmica com sinais de obstrução venosa (veias cervicais distendidas) pode indicar hemopneumotórax bilateral ou lesão traqueal/brônquica. O manejo inicial prioritário é a garantia da via aérea segura (entubação orotraqueal) para proteger a via aérea e permitir ventilação controlada, seguida de avaliação diagnóstica com ultrassonografia de tórax (FAST ou US thoracic) para identificar rapidamente a lesão e guiar o tratamento (drenagem ou cirurgia). As outras alternativas propõem procedimentos invasivos ou específicos sem a estabilização inicial da via aérea e avaliação diagnóstica adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9d639be2-4be7-4253-a36f-83534cf7a610",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 373,
+    "total_tokens": 654,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

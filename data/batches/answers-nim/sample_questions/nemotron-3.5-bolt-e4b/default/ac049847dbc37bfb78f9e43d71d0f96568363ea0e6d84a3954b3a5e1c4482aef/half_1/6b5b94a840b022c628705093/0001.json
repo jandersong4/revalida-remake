@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:24.202604+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "15ad23b0aac45d54da061cb41149e6a67928bf6221a68b61e4b6b58c8ed13247",
+  "elapsed_seconds": 2.61,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais de sangramento digestivo alto (melena, epigastralgia intensa) em uso de AINEs há 20 dias. No entanto, seu estado hemodinâmico está estável (PA 120/80 mmHg, FC 88 bpm, sem sinais de choque) e o hemograma não demonstra anemia significativa (Hb 13 g/dL) nem plaquetopenia. A conduta inicial prioritária em sangramento digestivo alto estável é a estabilização volêmica com cristaloides e o tratamento da causa (suspensão do AINE e uso de IBP para inibir a secreção ácida e promover cicatrização). Transfusões (A, B, D) são indicadas em instabilidade hemodinâmica, choque, ou anemia grave (Hb muito baixa), o que não é o caso aqui. A alternativa C aborda a estabilização e o tratamento etiológico inicial de forma conservadora e adequada ao quadro estável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de sangramento digestivo alto (melena, epigastralgia intensa) em uso de AINEs há 20 dias. No entanto, seu estado hemodinâmico está estável (PA 120/80 mmHg, FC 88 bpm, sem sinais de choque) e o hemograma não demonstra anemia significativa (Hb 13 g/dL) nem plaquetopenia. A conduta inicial prioritária em sangramento digestivo alto estável é a estabilização volêmica com cristaloides e o tratamento da causa (suspensão do AINE e uso de IBP para inibir a secreção ácida e promover cicatrização). Transfusões (A, B, D) são indicadas em instabilidade hemodinâmica, choque, ou anemia grave (Hb muito baixa), o que não é o caso aqui. A alternativa C aborda a estabilização e o tratamento etiológico inicial de forma conservadora e adequada ao quadro estável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5a52a27d-07af-40e7-b4d2-91743c652f97",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 383,
+    "total_tokens": 604,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

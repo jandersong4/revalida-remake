@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_71",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "d866979f95011888baecec1b3fbc560ef72ea9d20ae2c3825c9e989bb8bd53d3",
+  "timestamp": "2026-11-27T13:58:43.014836+00:00",
+  "raw_response": {
+    "id": "chatcmpl-112895d5-7761-47f5-b651-7bc2aae4378c",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente é um homem de 55 anos, obeso (IMC 32 kg/m²), com histórico de sedentarismo e que relata dor lombar crônica há mais de 2 anos, sem fatores de melhora com AINEs comuns. Utilizou diversos anti-inflamatórios não hormonais e analgésicos comuns, com melhora parcial e transitória. A radiografia de coluna lombar, realizada na unidade básica de saúde (UBS), revela redução de espaço L4-L5 com esclerose subcondral. O exame físico mostra uma redução na amplitude dos movimentos da coluna lombar, com um teste de Schober de 1 cm, e não há sinais de artrite ou de entesite. Considerando o diagnóstico mais provável, quais são as condutas médicas específicas para o caso?\\nA) Solicitar o HLA-B37 e prescrever anti-inflamatórios hormonais.\\nB) Solicitar provas de atividades inflamatórias e ressonância magnética de sacroilíacas.\\nC) Orientar sobre ergonomia e prescrever anti-inflamatórios não hormonais sob demanda.\\nD) Orientar redução de peso, realização de sessões de fisioterapia e prescrever analgésicos opioides.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787923,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 269,
+      "prompt_tokens": 445,
+      "total_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-112895d5-7761-47f5-b651-7bc2aae4378c",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente é um homem de 55 anos, obeso (IMC 32 kg/m²), com histórico de sedentarismo e que relata dor lombar crônica há mais de 2 anos, sem fatores de melhora com AINEs comuns. Utilizou diversos anti-inflamatórios não hormonais e analgésicos comuns, com melhora parcial e transitória. A radiografia de coluna lombar, realizada na unidade básica de saúde (UBS), revela redução de espaço L4-L5 com esclerose subcondral. O exame físico mostra uma redução na amplitude dos movimentos da coluna lombar, com um teste de Schober de 1 cm, e não há sinais de artrite ou de entesite. Considerando o diagnóstico mais provável, quais são as condutas médicas específicas para o caso?\\nA) Solicitar o HLA-B37 e prescrever anti-inflamatórios hormonais.\\nB) Solicitar provas de atividades inflamatórias e ressonância magnética de sacroilíacas.\\nC) Orientar sobre ergonomia e prescrever anti-inflamatórios não hormonais sob demanda.\\nD) Orientar redução de peso, realização de sessões de fisioterapia e prescrever analgésicos opioides.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 445,
+    "total_tokens": 714,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

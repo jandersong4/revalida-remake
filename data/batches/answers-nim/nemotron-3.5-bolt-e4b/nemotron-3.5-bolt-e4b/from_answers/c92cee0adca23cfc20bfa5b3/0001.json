@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:48:03.393918+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_57",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "031c5b46055a3d7207c0a823917e89eef95592ca9da9225f066c75f225c86f09",
+  "elapsed_seconds": 3.117,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais de instabilidade hemodinâmica (choque hipovolêmico) associados a um hemotórax volumoso (dispneia, dor intensa, murmúrio vesicular abolido). Esta é uma emergência torácica que requer descompressão imediata para prevenir a deterioração cardiovascular (tórax instável). A toracocentese com agulha grossa (descompressão com agulha) é o procedimento inicial mais rápido e seguro para aliviar a pressão intratorácica em pacientes instáveis, antes da colocação de um dreno de tórax definitivo. A toracotomia (A) é reservada para controle de sangramento ou lesões complexas, não sendo a prioridade inicial em choque. A drenagem pleural (C) é o tratamento definitivo, mas a descompressão com agulha é a medida salvadora de vida imediata. A drenagem pelo orifício do projétil (D) é impraticável e não é o protocolo padrão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de instabilidade hemodinâmica (choque hipovolêmico) associados a um hemotórax volumoso (dispneia, dor intensa, murmúrio vesicular abolido). Esta é uma emergência torácica que requer descompressão imediata para prevenir a deterioração cardiovascular (tórax instável). A toracocentese com agulha grossa (descompressão com agulha) é o procedimento inicial mais rápido e seguro para aliviar a pressão intratorácica em pacientes instáveis, antes da colocação de um dreno de tórax definitivo. A toracotomia (A) é reservada para controle de sangramento ou lesões complexas, não sendo a prioridade inicial em choque. A drenagem pleural (C) é o tratamento definitivo, mas a descompressão com agulha é a medida salvadora de vida imediata. A drenagem pelo orifício do projétil (D) é impraticável e não é o protocolo padrão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b991c742-39f3-42c3-a9a5-8bfe070656ef",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 321,
+    "total_tokens": 546,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

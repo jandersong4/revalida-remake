@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_63",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "12644f70ca234df734f18b70ab9b0e60381d91f6e9f18deccfbe217e9b0aca22",
+  "timestamp": "2026-11-27T05:08:15.705814+00:00",
+  "raw_response": {
+    "id": "chatcmpl-43dcd69d-cbe2-4850-8835-c4b1ccb62a7b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em relação ao diagnóstico e avaliação do Transtorno do Déficit de Atenção e Hiperatividade (TDAH), qual das seguintes afirmações descreve o procedimento e os critérios diagnósticos mais adequados segundo as diretrizes clínicas atuais?\\nA) transtorno opositor-desafiador, deve-se realizar uma avaliação clínica e psicossocial completa, e o diagnóstico deve se basear em sintomas de desatenção, de irritação e de impulsividade, a partir de escalas variadas.\\nB) transtorno do déficit de atenção e hiperatividade, deve-se realizar uma avaliação clínica e psicossocial completa, e o diagnóstico deve se basear em sintomas indicativos de desatenção, de hiperatividade e de impulsividade, a partir de escalas validadas.\\nC) transtorno opositor-desafiador, deve-se realizar uma avaliação psiquiátrica completa, e o diagnóstico deve se basear em sintomas indicativos de desobediência, de atitudes de desafio e de hostilidade contra figuras de autoridade, a partir de escalas validadas.\\nD) transtorno do déficit de atenção e hiperatividade, deve-se realizar uma avaliação psiquiátrica completa, e o diagnóstico deve se basear em sintomas indicativos de desatenção, de dificuldade em aceitar regras e de irritação, a partir de escalas validadas.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756095,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 289,
+      "prompt_tokens": 466,
+      "total_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-43dcd69d-cbe2-4850-8835-c4b1ccb62a7b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em relação ao diagnóstico e avaliação do Transtorno do Déficit de Atenção e Hiperatividade (TDAH), qual das seguintes afirmações descreve o procedimento e os critérios diagnósticos mais adequados segundo as diretrizes clínicas atuais?\\nA) transtorno opositor-desafiador, deve-se realizar uma avaliação clínica e psicossocial completa, e o diagnóstico deve se basear em sintomas de desatenção, de irritação e de impulsividade, a partir de escalas variadas.\\nB) transtorno do déficit de atenção e hiperatividade, deve-se realizar uma avaliação clínica e psicossocial completa, e o diagnóstico deve se basear em sintomas indicativos de desatenção, de hiperatividade e de impulsividade, a partir de escalas validadas.\\nC) transtorno opositor-desafiador, deve-se realizar uma avaliação psiquiátrica completa, e o diagnóstico deve se basear em sintomas indicativos de desobediência, de atitudes de desafio e de hostilidade contra figuras de autoridade, a partir de escalas validadas.\\nD) transtorno do déficit de atenção e hiperatividade, deve-se realizar uma avaliação psiquiátrica completa, e o diagnóstico deve se basear em sintomas indicativos de desatenção, de dificuldade em aceitar regras e de irritação, a partir de escalas validadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 466,
+    "total_tokens": 755,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

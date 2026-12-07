@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:09.908129+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_16",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "eb64986412a3c52e2f53cac99df86eea993f18263a90d4688f3674c194fb44d3",
+  "elapsed_seconds": 4.934,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (agitação intensa, confusão mental, tremores generalizados, sudorese profusa, taquicardia e hipertensão) em um paciente com abstinência abrupta de álcool há 48 horas é altamente sugestivo de Delirium Tremens (DT). O DT é uma síndrome de abstinência grave do álcool. A conduta inicial padrão-ouro para o DT é o uso de benzodiazepínicos (como diazepam ou lorazepam) em dose titulável, administrados intravenosamente, para controlar a excitação autonômica, prevenir convulsões e reduzir a morbidade e mortalidade. As opções A (antipsicóticos) não são o tratamento primário, pois podem exacerbar a agitação ou causar efeitos adversos. As opções C e D descrevem Encefalopatia Hipertensiva, que é uma emergência hipertensiva secundária a hipertensão grave com sinais neurológicos focais ou difusos, mas o contexto de abstinência alcoólica torna o DT o diagnóstico mais provável. O tratamento do DT visa a abstinência segura, não primariamente o controle da PA como na encefalopatia hipertensiva.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (agitação intensa, confusão mental, tremores generalizados, sudorese profusa, taquicardia e hipertensão) em um paciente com abstinência abrupta de álcool há 48 horas é altamente sugestivo de Delirium Tremens (DT). O DT é uma síndrome de abstinência grave do álcool. A conduta inicial padrão-ouro para o DT é o uso de benzodiazepínicos (como diazepam ou lorazepam) em dose titulável, administrados intravenosamente, para controlar a excitação autonômica, prevenir convulsões e reduzir a morbidade e mortalidade. As opções A (antipsicóticos) não são o tratamento primário, pois podem exacerbar a agitação ou causar efeitos adversos. As opções C e D descrevem Encefalopatia Hipertensiva, que é uma emergência hipertensiva secundária a hipertensão grave com sinais neurológicos focais ou difusos, mas o contexto de abstinência alcoólica torna o DT o diagnóstico mais provável. O tratamento do DT visa a abstinência segura, não primariamente o controle da PA como na encefalopatia hipertensiva.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c8bc5c64-333a-4802-a6b4-bb7da5713bae",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 377,
+    "total_tokens": 641,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:37:51.977778+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "34f581dfe0fa2e348dd33f82136c80c9c78eb21b14eff7a3ea8594ff245d0bc2",
+  "elapsed_seconds": 1.602,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico de DPOC (Doença Pulmonar Obstrutiva Crônica) é confirmado pela espirometria que demonstra obstrução airflow persistente. Segundo as diretrizes atuais (GOLD), o critério fundamental é a relação VEF1/CVF inferior a 0,7 (ou 70%), independentemente da idade, e esse valor deve permanecer abaixo desse limiar mesmo após o uso de broncodilatador. A opção D descreve corretamente esse requisito diagnóstico. As outras alternativas são incorretas: A descreve padrão obstrutivo reversível (como asma); B refere-se à reversibilidade bronquial, que não é o critério diagnóstico principal de DPOC; C descreve limiar de gravidade, mas não o critério diagnóstico definitivo de obstrução persistente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico de DPOC (Doença Pulmonar Obstrutiva Crônica) é confirmado pela espirometria que demonstra obstrução airflow persistente. Segundo as diretrizes atuais (GOLD), o critério fundamental é a relação VEF1/CVF inferior a 0,7 (ou 70%), independentemente da idade, e esse valor deve permanecer abaixo desse limiar mesmo após o uso de broncodilatador. A opção D descreve corretamente esse requisito diagnóstico. As outras alternativas são incorretas: A descreve padrão obstrutivo reversível (como asma); B refere-se à reversibilidade bronquial, que não é o critério diagnóstico principal de DPOC; C descreve limiar de gravidade, mas não o critério diagnóstico definitivo de obstrução persistente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d351f642-857b-483a-a700-e3be745ca991",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 521,
+    "total_tokens": 711,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

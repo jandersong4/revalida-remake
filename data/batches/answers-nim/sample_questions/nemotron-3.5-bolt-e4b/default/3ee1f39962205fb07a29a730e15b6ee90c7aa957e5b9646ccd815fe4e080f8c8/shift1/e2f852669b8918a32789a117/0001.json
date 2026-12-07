@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:30.624127+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "64eb2ac75d9b1c2f49854f2e10c4d1799e163eaf145e383a1a9ae43ba063442a",
+  "elapsed_seconds": 2.371,
+  "text": "{\"answer\": \"B\", \"justification\": \"O resultado citopatológico inconclusivo (Bethesda I) não exclui malignidade, mas também não a confirma. A conduta padrão para Bethesda I é a repetição da Punção Aspirativa por Agulha Fina (PAAF) em um período determinado, visando obter um resultado mais conclusivo. As outras opções são inadequadas: A) Cirurgia é precoce sem evidência de malignidade; C) Cintilografia é útil para nódulos funcionantes, mas não é o próximo passo imediato após Bethesda I; D) Acompanhamento apenas por ultrassom pode ser insuficiente sem um diagnóstico citopatológico mais claro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O resultado citopatológico inconclusivo (Bethesda I) não exclui malignidade, mas também não a confirma. A conduta padrão para Bethesda I é a repetição da Punção Aspirativa por Agulha Fina (PAAF) em um período determinado, visando obter um resultado mais conclusivo. As outras opções são inadequadas: A) Cirurgia é precoce sem evidência de malignidade; C) Cintilografia é útil para nódulos funcionantes, mas não é o próximo passo imediato após Bethesda I; D) Acompanhamento apenas por ultrassom pode ser insuficiente sem um diagnóstico citopatológico mais claro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-314fda5a-b00b-4b4c-a02e-849e1b54b64c",
+  "usage": {
+    "completion_tokens": 148,
+    "prompt_tokens": 305,
+    "total_tokens": 453,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

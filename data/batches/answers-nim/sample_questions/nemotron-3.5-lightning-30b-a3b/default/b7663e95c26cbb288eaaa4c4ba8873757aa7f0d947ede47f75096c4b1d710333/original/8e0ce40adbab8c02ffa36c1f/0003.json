@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:05:20.384779+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_16",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e19806094a0a6f244bd156723603fe00cfc82f8cc5c0b42e76b6a605497243f4",
+  "elapsed_seconds": 2.263,
+  "text": "{\"answer\":\"A\",\"justification\":\"A paciente apresenta histórico de dois episódios de TVP (um aos 36 anos e outro há 30 dias), história familiar positiva (mãe com TVP) e uso crônico de anticoncepcional oral, fatores de risco para deficiências congênitas da coagulação. O padrão de recorrência precoce, o histórico familiar e o uso de anticoncepcional sugerem fortemente uma deficiência de proteína C, proteína S ou antitrombina. A proteína C e proteína S livre (alternativa C) são os exames iniciais de primeira linha para investigação desse perfil de coagulopatia hereditária. Embora os anticorpos antifosfolipídios (alternativas A e B) também devam ser descartados, o cenário clínico de TVP recorrente com histórico familiar pontua mais para deficiência de fatores de inibição da coagulação do que para síndrome antifosfolipídica, sendo a proteína C e S o passo inicial mais adequado para esse perfil de risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta histórico de dois episódios de TVP (um aos 36 anos e outro há 30 dias), história familiar positiva (mãe com TVP) e uso crônico de anticoncepcional oral, fatores de risco para deficiências congênitas da coagulação. O padrão de recorrência precoce, o histórico familiar e o uso de anticoncepcional sugerem fortemente uma deficiência de proteína C, proteína S ou antitrombina. A proteína C e proteína S livre (alternativa C) são os exames iniciais de primeira linha para investigação desse perfil de coagulopatia hereditária. Embora os anticorpos antifosfolipídios (alternativas A e B) também devam ser descartados, o cenário clínico de TVP recorrente com histórico familiar pontua mais para deficiência de fatores de inibição da coagulação do que para síndrome antifosfolipídica, sendo a proteína C e S o passo inicial mais adequado para esse perfil de risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ae04bc51-1885-4c17-b385-93687e87c3f8",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 402,
+    "total_tokens": 633,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

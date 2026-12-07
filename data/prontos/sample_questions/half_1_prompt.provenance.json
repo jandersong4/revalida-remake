@@ -1,0 +1,3556 @@
+{
+  "dataset": "sample_questions",
+  "version": "half_1",
+  "model": "gpt-4.1",
+  "sources_sha256": {
+    "data/sample_questions.csv": "5fac7ffbfcf19b0fdd01c3df3d04efe2a30264182d7e7efa88f9b29dee0297c3",
+    "data/Teacher Questions/original question.xlsx": "b7663e95c26cbb288eaaa4c4ba8873757aa7f0d947ede47f75096c4b1d710333",
+    "data/Teacher Questions/gpt-4.1/gpt-4.1_half_1.xlsx": "f15153dd1808c436cf7b5170d0b5dbf6b3a40df8a01ee376b5f78a3dac1bac6b",
+    "data/prontos/half_1_prompt.xlsx": "70915710daf1fdb177cbb356890c69940a2763c408744aa64481a521220d2000",
+    "data/provenance/sample_questions/half_manual_cuts.json": "85081eb044ac99c54e83467462456cf2c3104fe4583e119b0006c8ace4080367"
+  },
+  "initial_sha256": "923f929eb23c58afb09e8229bc67a3753e3bca567ba78e3517335e98d39be7e6",
+  "reused_ids": [
+    "revalida_2025_3",
+    "revalida_2025_4",
+    "revalida_2025_5",
+    "revalida_2025_6",
+    "revalida_2025_8",
+    "revalida_2025_9",
+    "revalida_2025_10",
+    "revalida_2025_11",
+    "revalida_2025_12",
+    "revalida_2025_13",
+    "revalida_2025_14",
+    "revalida_2025_15",
+    "revalida_2025_16",
+    "revalida_2025_17",
+    "revalida_2025_18",
+    "revalida_2025_19",
+    "revalida_2025_20",
+    "revalida_2025_22",
+    "revalida_2025_25",
+    "revalida_2025_26",
+    "revalida_2025_27",
+    "revalida_2025_28",
+    "revalida_2025_30",
+    "revalida_2025_31",
+    "revalida_2025_32",
+    "revalida_2025_33",
+    "revalida_2025_35",
+    "revalida_2025_36",
+    "revalida_2025_37",
+    "revalida_2025_38",
+    "revalida_2025_39",
+    "revalida_2025_40",
+    "revalida_2025_41",
+    "revalida_2025_42",
+    "revalida_2025_43",
+    "revalida_2025_44",
+    "revalida_2025_45",
+    "revalida_2025_46",
+    "revalida_2025_48",
+    "revalida_2025_49",
+    "revalida_2025_50",
+    "revalida_2025_52",
+    "revalida_2025_55",
+    "revalida_2025_56",
+    "revalida_2025_57",
+    "revalida_2025_58",
+    "revalida_2025_59",
+    "revalida_2025_60",
+    "revalida_2025_61",
+    "revalida_2025_62",
+    "revalida_2025_63",
+    "revalida_2025_64",
+    "revalida_2025_65",
+    "revalida_2025_66",
+    "revalida_2025_67",
+    "revalida_2025_68",
+    "revalida_2025_69",
+    "revalida_2025_71",
+    "revalida_2025_72",
+    "revalida_2025_73",
+    "revalida_2025_74",
+    "revalida_2025_75",
+    "revalida_2025_77",
+    "revalida_2025_78",
+    "revalida_2025_79",
+    "revalida_2025_80",
+    "revalida_2025_81",
+    "revalida_2025_82",
+    "revalida_2025_84",
+    "revalida_2025_85",
+    "revalida_2025_86",
+    "revalida_2025_87",
+    "revalida_2025_88",
+    "revalida_2025_89",
+    "revalida_2025_90",
+    "revalida_2025_91",
+    "revalida_2025_92",
+    "revalida_2025_93",
+    "revalida_2025_94",
+    "revalida_2025_95",
+    "revalida_2025_96",
+    "revalida_2025_97",
+    "revalida_2025_98",
+    "revalida_2025_99",
+    "revalida_2025_100"
+  ],
+  "template": "Specs/Spec 9.md",
+  "fragments_by_id": {
+    "revalida_2025_3": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "f4c47151a68fbb473b85e0b5d4a1e54879a3a40fe80e80de5e6e43966acf2971",
+      "prompt_fragment_sha256": "f4c47151a68fbb473b85e0b5d4a1e54879a3a40fe80e80de5e6e43966acf2971"
+    },
+    "revalida_2025_4": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "323f56d668be7c6d41804bea4b7a7cf53fd001758675e4b16acfd7f76c6cf6ac",
+      "prompt_fragment_sha256": "323f56d668be7c6d41804bea4b7a7cf53fd001758675e4b16acfd7f76c6cf6ac"
+    },
+    "revalida_2025_5": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9e35d38a8510ce0c2d0d612aac7d2ad94dea8966e6eb07dbf673f209cc247865",
+      "prompt_fragment_sha256": "9e35d38a8510ce0c2d0d612aac7d2ad94dea8966e6eb07dbf673f209cc247865"
+    },
+    "revalida_2025_6": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c2161ce1119f87c0ddce9c6df3fbb2c063371b32c47d136924d7aa99c30a9442",
+      "prompt_fragment_sha256": "4305001d0efac718f032a1545d8f6f1787901900e8d9f39b917f609e0e083d84"
+    },
+    "revalida_2025_8": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "fce32d0e7dd7955864923602733be8e467c01a9e089bd30abde5289a2d28f1ad",
+      "prompt_fragment_sha256": "fce32d0e7dd7955864923602733be8e467c01a9e089bd30abde5289a2d28f1ad"
+    },
+    "revalida_2025_9": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "36ca1e04dcd13332922fc61b7ad5eaf08bd051424d761ddd2ad69eb835eb22f5",
+      "prompt_fragment_sha256": "36ca1e04dcd13332922fc61b7ad5eaf08bd051424d761ddd2ad69eb835eb22f5"
+    },
+    "revalida_2025_10": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "cae53255b981237e11c8ac9a556174cbcfc5183b5b17a65fd64dc883cf9d0315",
+      "prompt_fragment_sha256": "cae53255b981237e11c8ac9a556174cbcfc5183b5b17a65fd64dc883cf9d0315"
+    },
+    "revalida_2025_11": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "386ab6ea9a1a320dfd178c464b52db6eb98d3c8428371177034448bee451ac75",
+      "prompt_fragment_sha256": "386ab6ea9a1a320dfd178c464b52db6eb98d3c8428371177034448bee451ac75"
+    },
+    "revalida_2025_12": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "a75de63a45b233eb84db581226f0b1ad7c175f8d43e85be41df90456c149d757",
+      "prompt_fragment_sha256": "a75de63a45b233eb84db581226f0b1ad7c175f8d43e85be41df90456c149d757"
+    },
+    "revalida_2025_13": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "2954483af6594b82de9cbcb74ba1d5ae4918cebe2be5bbf166e95a97280af460",
+      "prompt_fragment_sha256": "2954483af6594b82de9cbcb74ba1d5ae4918cebe2be5bbf166e95a97280af460"
+    },
+    "revalida_2025_14": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "aceaaf6d788300ff65dcc58012d6d120365fc989a8a96c00f287d1b680c7ca8f",
+      "prompt_fragment_sha256": "aceaaf6d788300ff65dcc58012d6d120365fc989a8a96c00f287d1b680c7ca8f"
+    },
+    "revalida_2025_15": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "acd2fe6ff42cc2f1859eca688b893ea2bbcec3b6edc8bb90bf994e05771cf9aa",
+      "prompt_fragment_sha256": "acd2fe6ff42cc2f1859eca688b893ea2bbcec3b6edc8bb90bf994e05771cf9aa"
+    },
+    "revalida_2025_16": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d972be5f188c8a7ee2ee76b3ef45249bd1fbb26c446ac39f9c4ba3c96a4bcc7a",
+      "prompt_fragment_sha256": "d972be5f188c8a7ee2ee76b3ef45249bd1fbb26c446ac39f9c4ba3c96a4bcc7a"
+    },
+    "revalida_2025_17": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "af1f0c1a1e2c533271d37506eea9fc6d1c17fabb7b748b0ffebf94867cb7f717",
+      "prompt_fragment_sha256": "af1f0c1a1e2c533271d37506eea9fc6d1c17fabb7b748b0ffebf94867cb7f717"
+    },
+    "revalida_2025_18": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "658a1f5e3761190a66c3461dade515393f39b8fa4e89c8ba71ab2bf7547ff88b",
+      "prompt_fragment_sha256": "658a1f5e3761190a66c3461dade515393f39b8fa4e89c8ba71ab2bf7547ff88b"
+    },
+    "revalida_2025_19": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "18515574670d6f6dfcfdd79f527a68ca17b5a9f2d762c4a03f706e7e8feca438",
+      "prompt_fragment_sha256": "18515574670d6f6dfcfdd79f527a68ca17b5a9f2d762c4a03f706e7e8feca438"
+    },
+    "revalida_2025_20": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "40c6ce65a9b51506adb530ce0bc08bb5e4a7e720c45740ddd898b702c7d51f03",
+      "prompt_fragment_sha256": "40c6ce65a9b51506adb530ce0bc08bb5e4a7e720c45740ddd898b702c7d51f03"
+    },
+    "revalida_2025_22": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "855acd9767c02cf14accffc2409d98ac56967e2570cb56d7d0f9c85c2968f76d",
+      "prompt_fragment_sha256": "855acd9767c02cf14accffc2409d98ac56967e2570cb56d7d0f9c85c2968f76d"
+    },
+    "revalida_2025_25": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "0d0c52e027af72b0ed4a8451123b9aca9c3d6ea8a876b55dca74850e70de15f9",
+      "prompt_fragment_sha256": "0d0c52e027af72b0ed4a8451123b9aca9c3d6ea8a876b55dca74850e70de15f9"
+    },
+    "revalida_2025_26": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "cbaa67f0fb70415e22c838cd3d3a99be6f491018da2147ecc816d8575789d35a",
+      "prompt_fragment_sha256": "cbaa67f0fb70415e22c838cd3d3a99be6f491018da2147ecc816d8575789d35a"
+    },
+    "revalida_2025_27": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "ac6878d65b4dfad8c0e605b8ae60e86288baf0f1f9f809366a63a220337ca261",
+      "prompt_fragment_sha256": "ac6878d65b4dfad8c0e605b8ae60e86288baf0f1f9f809366a63a220337ca261"
+    },
+    "revalida_2025_28": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "ded27c2aa0d0eac077e790c05a9038038aec293290d311ef40806ae22f198f18",
+      "prompt_fragment_sha256": "ded27c2aa0d0eac077e790c05a9038038aec293290d311ef40806ae22f198f18"
+    },
+    "revalida_2025_30": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "c0fe1af9582726ab51b08e0b27ed6c91d9949a69bc6df42c1b832160838cc77f",
+      "prompt_fragment_sha256": "c0fe1af9582726ab51b08e0b27ed6c91d9949a69bc6df42c1b832160838cc77f"
+    },
+    "revalida_2025_31": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "66ab0065282cee99fc71d66140a30b7d0b0e637403e1ad602277d252b8cf8d9e",
+      "prompt_fragment_sha256": "66ab0065282cee99fc71d66140a30b7d0b0e637403e1ad602277d252b8cf8d9e"
+    },
+    "revalida_2025_32": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "22701392b83fa25c80f2100b44959f262d4c6f80739d4d0c34c7caf8033590b3",
+      "prompt_fragment_sha256": "22701392b83fa25c80f2100b44959f262d4c6f80739d4d0c34c7caf8033590b3"
+    },
+    "revalida_2025_33": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "05dfdc881576d7919d6ca1e1c477d913ffa7e37d584582e861f71b6e132bc282",
+      "prompt_fragment_sha256": "05dfdc881576d7919d6ca1e1c477d913ffa7e37d584582e861f71b6e132bc282"
+    },
+    "revalida_2025_35": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "2d9a0c5c1000fb763e7def1139b35c4c276019b62faf297b9d64549f47d00c39",
+      "prompt_fragment_sha256": "2d9a0c5c1000fb763e7def1139b35c4c276019b62faf297b9d64549f47d00c39"
+    },
+    "revalida_2025_36": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "2d79d43370c958590e488b95d10a1ac56c868dbf9da61def180fbe32a9198a9c",
+      "prompt_fragment_sha256": "2d79d43370c958590e488b95d10a1ac56c868dbf9da61def180fbe32a9198a9c"
+    },
+    "revalida_2025_37": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "92c9788914dff16ca7ca73d478daa4a267d3b8dc1ed6b9d54c9d69613ecfdbd6",
+      "prompt_fragment_sha256": "92c9788914dff16ca7ca73d478daa4a267d3b8dc1ed6b9d54c9d69613ecfdbd6"
+    },
+    "revalida_2025_38": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "5fcf3940b5d1d1dc65fdd73d127afec925640ecdd2edd0a04c0d2ed031e5a141",
+      "prompt_fragment_sha256": "5fcf3940b5d1d1dc65fdd73d127afec925640ecdd2edd0a04c0d2ed031e5a141"
+    },
+    "revalida_2025_39": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "4e808222c9822b79e43bf817da2a2a9741d071b0cb7c2c6105bf8435554c1770",
+      "prompt_fragment_sha256": "4e808222c9822b79e43bf817da2a2a9741d071b0cb7c2c6105bf8435554c1770"
+    },
+    "revalida_2025_40": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "7a5664378256cfd12eac7f212bf093a2516f41a4c4b85a9de5fc0caeb5874c68",
+      "prompt_fragment_sha256": "7a5664378256cfd12eac7f212bf093a2516f41a4c4b85a9de5fc0caeb5874c68"
+    },
+    "revalida_2025_41": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "e8d1989d97ca6bdbb8059683e0205415e96fb629992be7ffcebbbf45089a03aa",
+      "prompt_fragment_sha256": "e8d1989d97ca6bdbb8059683e0205415e96fb629992be7ffcebbbf45089a03aa"
+    },
+    "revalida_2025_42": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "2db73f91836ad6b9266a7c8247e6d42b58f26a87574c91986bab38a58b1c2774",
+      "prompt_fragment_sha256": "2db73f91836ad6b9266a7c8247e6d42b58f26a87574c91986bab38a58b1c2774"
+    },
+    "revalida_2025_43": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "9a014a24f368bd5e4449a801649b9d059ed24d3865947b66af23970c8b9a6711",
+      "prompt_fragment_sha256": "9a014a24f368bd5e4449a801649b9d059ed24d3865947b66af23970c8b9a6711"
+    },
+    "revalida_2025_44": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "6eb66d39057fb9a7e15e5da577ea1624360e1d656c8dd793b372778dd63feaea",
+      "prompt_fragment_sha256": "6eb66d39057fb9a7e15e5da577ea1624360e1d656c8dd793b372778dd63feaea"
+    },
+    "revalida_2025_45": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "5147f1e872a0738a8423d22ee5599839e75e2b42a268b1326b3f919594f54231",
+      "prompt_fragment_sha256": "5147f1e872a0738a8423d22ee5599839e75e2b42a268b1326b3f919594f54231"
+    },
+    "revalida_2025_46": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "91e33bb6fd369d4e2d6cd275608d89bbcabe0ac2926705ef5022d5c94dcf1cad",
+      "prompt_fragment_sha256": "91e33bb6fd369d4e2d6cd275608d89bbcabe0ac2926705ef5022d5c94dcf1cad"
+    },
+    "revalida_2025_48": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "dbba8a3bbf526fb69d9af622fc1d217ce130b1851b10b203048469393e9bd898",
+      "prompt_fragment_sha256": "dbba8a3bbf526fb69d9af622fc1d217ce130b1851b10b203048469393e9bd898"
+    },
+    "revalida_2025_49": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d61ad922d05ad362065520dc1145e2dd3d405acb601b3d9e586b1572694e282a",
+      "prompt_fragment_sha256": "d61ad922d05ad362065520dc1145e2dd3d405acb601b3d9e586b1572694e282a"
+    },
+    "revalida_2025_50": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "c0910f2f7945e387b9ad0850a2c163c9a2b46fc056549578a13f379988930f5f",
+      "prompt_fragment_sha256": "c0910f2f7945e387b9ad0850a2c163c9a2b46fc056549578a13f379988930f5f"
+    },
+    "revalida_2025_52": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "9959b30f4da6da412b1ef1ff3bf7cbb27a501dc70dda242bf3b7f81bbdd745ff",
+      "prompt_fragment_sha256": "9959b30f4da6da412b1ef1ff3bf7cbb27a501dc70dda242bf3b7f81bbdd745ff"
+    },
+    "revalida_2025_55": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "12a35812beacd6f0ac7df704c56255283d6ab6ab24ebf158f98d740b5d1041a8",
+      "prompt_fragment_sha256": "12a35812beacd6f0ac7df704c56255283d6ab6ab24ebf158f98d740b5d1041a8"
+    },
+    "revalida_2025_56": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "ecee9fa64cdc4c39c1b72ceed9ff80adcc4cff79bdfdb10c324c4a57318d0f23",
+      "prompt_fragment_sha256": "ecee9fa64cdc4c39c1b72ceed9ff80adcc4cff79bdfdb10c324c4a57318d0f23"
+    },
+    "revalida_2025_57": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "87e6dae340a590d44b2c6fc3dbe0d283f3221608ff6b3cb90701fb49ccdce302",
+      "prompt_fragment_sha256": "87e6dae340a590d44b2c6fc3dbe0d283f3221608ff6b3cb90701fb49ccdce302"
+    },
+    "revalida_2025_58": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "57ecddc98479559cffb2094795f17270649d699320ccd6e9a35b32b5aeeb57c4",
+      "prompt_fragment_sha256": "57ecddc98479559cffb2094795f17270649d699320ccd6e9a35b32b5aeeb57c4"
+    },
+    "revalida_2025_59": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "a8b759bd6551ce8586cc5cd447d80bdcee80be7553b69082b9e61cc6d1bce3a3",
+      "prompt_fragment_sha256": "a8b759bd6551ce8586cc5cd447d80bdcee80be7553b69082b9e61cc6d1bce3a3"
+    },
+    "revalida_2025_60": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "621884eacbdb44f44b291845cebd456d45f386bc89dc592ed3dd142d9bc3c640",
+      "prompt_fragment_sha256": "621884eacbdb44f44b291845cebd456d45f386bc89dc592ed3dd142d9bc3c640"
+    },
+    "revalida_2025_61": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "1b341b12ea74d7a4576bc37a95efe6e8edf0477dd4ec5c6a4a48eaf53b3ecf1f",
+      "prompt_fragment_sha256": "1b341b12ea74d7a4576bc37a95efe6e8edf0477dd4ec5c6a4a48eaf53b3ecf1f"
+    },
+    "revalida_2025_62": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9a8dff637a6d59c916f07620631a59282bec438f80306ce9322372c617fc2c3d",
+      "prompt_fragment_sha256": "9a8dff637a6d59c916f07620631a59282bec438f80306ce9322372c617fc2c3d"
+    },
+    "revalida_2025_63": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "dff53cea8ce0c0b1ca090be9f56d3e92a829e16202a04e09c2e43377f63eb4a7",
+      "prompt_fragment_sha256": "dff53cea8ce0c0b1ca090be9f56d3e92a829e16202a04e09c2e43377f63eb4a7"
+    },
+    "revalida_2025_64": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "24893c412f94b941aac52c406f064e08681c66546576bbf78ed11dbbba712021",
+      "prompt_fragment_sha256": "24893c412f94b941aac52c406f064e08681c66546576bbf78ed11dbbba712021"
+    },
+    "revalida_2025_65": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "51a89e27f7c6ad0c7cd55880f4e69d44fbc031eb6c97b0858c2028c4114413fc",
+      "prompt_fragment_sha256": "51a89e27f7c6ad0c7cd55880f4e69d44fbc031eb6c97b0858c2028c4114413fc"
+    },
+    "revalida_2025_66": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "8b8b456a75989f95bb8eda78d585e6dc5022f60828592f1bf042e3f0ff05de41",
+      "prompt_fragment_sha256": "9acf0d045642205105a1063fb05027be63fe343155e7f2f999639a066cd37030"
+    },
+    "revalida_2025_67": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "787b58dff3d14427d2feab020edbc3f0c3828d5ccf407dbd864e139b660a07d4",
+      "prompt_fragment_sha256": "787b58dff3d14427d2feab020edbc3f0c3828d5ccf407dbd864e139b660a07d4"
+    },
+    "revalida_2025_68": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "06fc66d3e1005706c791baec6db21d4679ad8df912bb0c4e62c2a363ae2a297c",
+      "prompt_fragment_sha256": "06fc66d3e1005706c791baec6db21d4679ad8df912bb0c4e62c2a363ae2a297c"
+    },
+    "revalida_2025_69": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "63e7bf3ae5f6cfaab793770c3f39bdd7576ad01512d0ceeb7be36cc20e3fd954",
+      "prompt_fragment_sha256": "63e7bf3ae5f6cfaab793770c3f39bdd7576ad01512d0ceeb7be36cc20e3fd954"
+    },
+    "revalida_2025_71": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "58915e30a3a39f84287071423532c8ee1112b7f710a9fb75f27e07a5fffd7e69",
+      "prompt_fragment_sha256": "58915e30a3a39f84287071423532c8ee1112b7f710a9fb75f27e07a5fffd7e69"
+    },
+    "revalida_2025_72": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "08efcc61879b4198aec78066fd678b138c20ac0b6b8e87a0afb2a7ed4e993b7e",
+      "prompt_fragment_sha256": "08efcc61879b4198aec78066fd678b138c20ac0b6b8e87a0afb2a7ed4e993b7e"
+    },
+    "revalida_2025_73": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "1b033398b5d89bd7545dbb0ce0adc009e495e0b9453c223e7fdc6b4010f89199",
+      "prompt_fragment_sha256": "1b033398b5d89bd7545dbb0ce0adc009e495e0b9453c223e7fdc6b4010f89199"
+    },
+    "revalida_2025_74": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "6494e227c97362addabe06b7c08bce35758a377287665966ffc142d00f354860",
+      "prompt_fragment_sha256": "6494e227c97362addabe06b7c08bce35758a377287665966ffc142d00f354860"
+    },
+    "revalida_2025_75": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "2aef84c20bf14e12f83d6ad7c81c18aecebe50f32243f2942db32d1552251f0d",
+      "prompt_fragment_sha256": "2aef84c20bf14e12f83d6ad7c81c18aecebe50f32243f2942db32d1552251f0d"
+    },
+    "revalida_2025_77": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "587c5dd2e4ee387cf9296154e85b2fd7aed91ae1d8a9e2fb3d04a910dd77e59f",
+      "prompt_fragment_sha256": "587c5dd2e4ee387cf9296154e85b2fd7aed91ae1d8a9e2fb3d04a910dd77e59f"
+    },
+    "revalida_2025_78": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b54a205f18143fe836da447b11fa1a578ea6d506cae042e3cd7cc9c15f495927",
+      "prompt_fragment_sha256": "b54a205f18143fe836da447b11fa1a578ea6d506cae042e3cd7cc9c15f495927"
+    },
+    "revalida_2025_79": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "8e8aab8f9b8957dba129279fc8d01f67b0dfca5687ccc81d2e6a8a0166960803",
+      "prompt_fragment_sha256": "8e8aab8f9b8957dba129279fc8d01f67b0dfca5687ccc81d2e6a8a0166960803"
+    },
+    "revalida_2025_80": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "29e4460abc483a008dec24e0183fe81c1f53eb9eec06b4dda35ed385a2520a1f",
+      "prompt_fragment_sha256": "29e4460abc483a008dec24e0183fe81c1f53eb9eec06b4dda35ed385a2520a1f"
+    },
+    "revalida_2025_81": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "8876d652ff56499cbc74b8370d664372f4a81e5f723ed2ffeb89bfabbf2ab119",
+      "prompt_fragment_sha256": "8876d652ff56499cbc74b8370d664372f4a81e5f723ed2ffeb89bfabbf2ab119"
+    },
+    "revalida_2025_82": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "f2ec8321460ff97f09d56a785a427d1ef0ceb1209c759ac000c2282d9124a471",
+      "prompt_fragment_sha256": "f2ec8321460ff97f09d56a785a427d1ef0ceb1209c759ac000c2282d9124a471"
+    },
+    "revalida_2025_84": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "55e0bed1988a71a9df194abf9932639f9a2e9b9bbbf6589299b590cfbdf35747",
+      "prompt_fragment_sha256": "55e0bed1988a71a9df194abf9932639f9a2e9b9bbbf6589299b590cfbdf35747"
+    },
+    "revalida_2025_85": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "a247e8bf897e17ae18de4ffde15dc9cbe27cc8e0f92cc73a406d365ff8db66cd",
+      "prompt_fragment_sha256": "a247e8bf897e17ae18de4ffde15dc9cbe27cc8e0f92cc73a406d365ff8db66cd"
+    },
+    "revalida_2025_86": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "6eeb6be4e054d76675d6f502ac853a5ddffe8824634680d28763effd8a25e2b2",
+      "prompt_fragment_sha256": "6eeb6be4e054d76675d6f502ac853a5ddffe8824634680d28763effd8a25e2b2"
+    },
+    "revalida_2025_87": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "b50ffaaa0fe5b0747de79ceb64f1317e5ef7ce0b18d9dc2dbf5bf7def2fe2f50",
+      "prompt_fragment_sha256": "b50ffaaa0fe5b0747de79ceb64f1317e5ef7ce0b18d9dc2dbf5bf7def2fe2f50"
+    },
+    "revalida_2025_88": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "3bee47124ad7279773cb188e25e15625327d823a4806605df2a3897cfaa4bcc2",
+      "prompt_fragment_sha256": "3bee47124ad7279773cb188e25e15625327d823a4806605df2a3897cfaa4bcc2"
+    },
+    "revalida_2025_89": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "59d192dc2ea58c992d3adf86fcecdd45797ca8401b42cfa283470ee26c4199fa",
+      "prompt_fragment_sha256": "59d192dc2ea58c992d3adf86fcecdd45797ca8401b42cfa283470ee26c4199fa"
+    },
+    "revalida_2025_90": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "66f261bc7188515a73b4e6a2a618d59e3664984ca869ef98b9381f13bddab67e",
+      "prompt_fragment_sha256": "66f261bc7188515a73b4e6a2a618d59e3664984ca869ef98b9381f13bddab67e"
+    },
+    "revalida_2025_91": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0163ce5b08d934f825d0ffb2d76e22076047b28a6aca4586953285cae62a1249",
+      "prompt_fragment_sha256": "0163ce5b08d934f825d0ffb2d76e22076047b28a6aca4586953285cae62a1249"
+    },
+    "revalida_2025_92": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0a0dc44344d6a8c9b9dae46243d254ba18304fbc915540616474fed29542b9ab",
+      "prompt_fragment_sha256": "0a0dc44344d6a8c9b9dae46243d254ba18304fbc915540616474fed29542b9ab"
+    },
+    "revalida_2025_93": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "32ce208177364d02a6d95665bf92d09d38b8b9c91cfb6e08b5a08e5bf14e1bbb",
+      "prompt_fragment_sha256": "32ce208177364d02a6d95665bf92d09d38b8b9c91cfb6e08b5a08e5bf14e1bbb"
+    },
+    "revalida_2025_94": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "fcb2a0c8c61ca477c6ec4668ced1a5e90a88f3847fdc85181771fffdf8b6279a",
+      "prompt_fragment_sha256": "fcb2a0c8c61ca477c6ec4668ced1a5e90a88f3847fdc85181771fffdf8b6279a"
+    },
+    "revalida_2025_95": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9147caa6abeb885beac70a584c295477ec9d2c3851076b0b616caea3924a8451",
+      "prompt_fragment_sha256": "9147caa6abeb885beac70a584c295477ec9d2c3851076b0b616caea3924a8451"
+    },
+    "revalida_2025_96": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "6bac188ad2427efe7a37e3a5d709f076aba17127c97a0842d124826440ca96e1",
+      "prompt_fragment_sha256": "6bac188ad2427efe7a37e3a5d709f076aba17127c97a0842d124826440ca96e1"
+    },
+    "revalida_2025_97": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "8779db5de4dea43d76861611fe382157b8621802ce3d7b031bf17d4fded7c051",
+      "prompt_fragment_sha256": "8779db5de4dea43d76861611fe382157b8621802ce3d7b031bf17d4fded7c051"
+    },
+    "revalida_2025_98": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "da17c5503d86905e0644015d8fec1d460a036733da81ae1edc27794c8172f2b8",
+      "prompt_fragment_sha256": "da17c5503d86905e0644015d8fec1d460a036733da81ae1edc27794c8172f2b8"
+    },
+    "revalida_2025_99": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "66bfabda5955271ce725d171f38624d1ff0d9257d2103eb8f52b540543d7e515",
+      "prompt_fragment_sha256": "66bfabda5955271ce725d171f38624d1ff0d9257d2103eb8f52b540543d7e515"
+    },
+    "revalida_2025_100": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "32c37523041d4643eacf0724ab1245228fdb4d75ef1e857d6c1c064fdff855ac",
+      "prompt_fragment_sha256": "32c37523041d4643eacf0724ab1245228fdb4d75ef1e857d6c1c064fdff855ac"
+    },
+    "revalida_2024_1": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "6f64abe31f64fcc9eaa96cb5668979b4d687e6ca9694e55deba052d320f0eb98",
+      "prompt_fragment_sha256": "6f64abe31f64fcc9eaa96cb5668979b4d687e6ca9694e55deba052d320f0eb98"
+    },
+    "revalida_2024_2": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "297ca0940f4d0b338889334f620a1a7c6a5e5c0c20fb34926dcb5f657942a6d9",
+      "prompt_fragment_sha256": "297ca0940f4d0b338889334f620a1a7c6a5e5c0c20fb34926dcb5f657942a6d9"
+    },
+    "revalida_2024_4": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "04b579cdffbc83e9155a14a6c2e4f0d3752387954296aa08f40ac5bf2e1cf361",
+      "prompt_fragment_sha256": "04b579cdffbc83e9155a14a6c2e4f0d3752387954296aa08f40ac5bf2e1cf361"
+    },
+    "revalida_2024_5": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "f9377d3910aa5f26141312fa3aec819f090bacade9d66c1db63c243dbe5cf827",
+      "prompt_fragment_sha256": "f9377d3910aa5f26141312fa3aec819f090bacade9d66c1db63c243dbe5cf827"
+    },
+    "revalida_2024_6": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "98ab3194502c7fe9702f85b6a2e54e5b631dfed57b09a5bc71b24c5ae4b170cd",
+      "prompt_fragment_sha256": "98ab3194502c7fe9702f85b6a2e54e5b631dfed57b09a5bc71b24c5ae4b170cd"
+    },
+    "revalida_2024_7": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "29aed2844ee4ff520c4486a86c6f1189a631f4885e8afe2c4df48c9375bd42a5",
+      "prompt_fragment_sha256": "66b6c675ec58c8b941842a151f2e17e3de3ebdceefd1f58d57c4dad20c475bd9"
+    },
+    "revalida_2024_8": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "aca285b91c0f9468c9095516df0ba00d42202f071fc0c09e23f3146f4f3fb329",
+      "prompt_fragment_sha256": "aca285b91c0f9468c9095516df0ba00d42202f071fc0c09e23f3146f4f3fb329"
+    },
+    "revalida_2024_9": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "5954f4b9006ee79fa564cdab7645cad7dbad804979ddb1017dc173e155e5c435",
+      "prompt_fragment_sha256": "5954f4b9006ee79fa564cdab7645cad7dbad804979ddb1017dc173e155e5c435"
+    },
+    "revalida_2024_12": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "789da9aa19397e59f1fc61681528784bb0171b7f8415ba2c58f4d03a845f3da2",
+      "prompt_fragment_sha256": "789da9aa19397e59f1fc61681528784bb0171b7f8415ba2c58f4d03a845f3da2"
+    },
+    "revalida_2024_13": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "4823abde43671cad5370807fa93155597878417f54d3040f8dafaf29411d2146",
+      "prompt_fragment_sha256": "4823abde43671cad5370807fa93155597878417f54d3040f8dafaf29411d2146"
+    },
+    "revalida_2024_14": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "c98deee8066c1e7f0800e5082f3d4d1559750ec93f3d8de9ab037cb3bab60a26",
+      "prompt_fragment_sha256": "c98deee8066c1e7f0800e5082f3d4d1559750ec93f3d8de9ab037cb3bab60a26"
+    },
+    "revalida_2024_15": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "1dd50bad5c249f81e7563c0d8954486208282ede3f71c9102b87fbfcfc9132bb",
+      "prompt_fragment_sha256": "1dd50bad5c249f81e7563c0d8954486208282ede3f71c9102b87fbfcfc9132bb"
+    },
+    "revalida_2024_16": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "5eb2e60fa18b73e04c720dc913fcf852eb86fd8b156249e71f184bd91e220412",
+      "prompt_fragment_sha256": "5eb2e60fa18b73e04c720dc913fcf852eb86fd8b156249e71f184bd91e220412"
+    },
+    "revalida_2024_17": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0384e2f775407fdb8c521d89ebcde4bd2b527eae067346f5e8f91c6080f06cab",
+      "prompt_fragment_sha256": "0384e2f775407fdb8c521d89ebcde4bd2b527eae067346f5e8f91c6080f06cab"
+    },
+    "revalida_2024_18": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "f1e3f418bafb61c09402d922a4d0bbfc5a923791ec654ed6eb76a3f04a8be71f",
+      "prompt_fragment_sha256": "f1e3f418bafb61c09402d922a4d0bbfc5a923791ec654ed6eb76a3f04a8be71f"
+    },
+    "revalida_2024_19": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "dcade074daabb0ebb342ccb1f14c3252674bd77cd4dd4cf00e71f19c7510dda9",
+      "prompt_fragment_sha256": "dcade074daabb0ebb342ccb1f14c3252674bd77cd4dd4cf00e71f19c7510dda9"
+    },
+    "revalida_2024_20": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "3e680690a53796147afee22195a5ef1278b0db04f0dfe47ad02bdcb53d8c2ff9",
+      "prompt_fragment_sha256": "3e680690a53796147afee22195a5ef1278b0db04f0dfe47ad02bdcb53d8c2ff9"
+    },
+    "revalida_2024_21": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "098c22f2249fde48e1fbf7f898871c3cc3a24d2cffce849a8e05339abe2aab20",
+      "prompt_fragment_sha256": "098c22f2249fde48e1fbf7f898871c3cc3a24d2cffce849a8e05339abe2aab20"
+    },
+    "revalida_2024_24": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "9990f4a052298d803d0e0b7d86ff0cc2e0d8179ba77ce63e66fce1d958460cd4",
+      "prompt_fragment_sha256": "807be2c0c633bd34676a8540bad15901c86e2e0359cfac47a3bf2d7d006cf177"
+    },
+    "revalida_2024_25": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "8f062a0e63a386ed00308fc95155c9d4071eb8244995e93e5a3ca8cd489978f5",
+      "prompt_fragment_sha256": "8f062a0e63a386ed00308fc95155c9d4071eb8244995e93e5a3ca8cd489978f5"
+    },
+    "revalida_2024_26": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "ff90e0d0358d439f1ad1b468197f2dce4df4cc1cdd1e670ceac94d522e66ddc7",
+      "prompt_fragment_sha256": "ebe16f4c8cbfa04c3209543eaa7266dd8efd3de892081301a3a5478b0885a8af"
+    },
+    "revalida_2024_27": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "3af9d75dfd1e91d2353088ac80323c803432d5ed937a3065fc2c864c590adddf",
+      "prompt_fragment_sha256": "3af9d75dfd1e91d2353088ac80323c803432d5ed937a3065fc2c864c590adddf"
+    },
+    "revalida_2024_28": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "aa15245eb1f0e7425a15da2a8a32fc739a857ffa663ab2ae00dc558e52c54afd",
+      "prompt_fragment_sha256": "aa15245eb1f0e7425a15da2a8a32fc739a857ffa663ab2ae00dc558e52c54afd"
+    },
+    "revalida_2024_29": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "2f21c30e99321ae05d0e860ec74afef0522f58cedb4360604466edc821fbcf40",
+      "prompt_fragment_sha256": "2f21c30e99321ae05d0e860ec74afef0522f58cedb4360604466edc821fbcf40"
+    },
+    "revalida_2024_31": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "35fccbca190d932d5aa230518fdfcb2971f84c58812a9d46d71eb01daded4018",
+      "prompt_fragment_sha256": "35fccbca190d932d5aa230518fdfcb2971f84c58812a9d46d71eb01daded4018"
+    },
+    "revalida_2024_32": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "0f77c52632356aea8eed67d9ae8472770271d5c036b33ff0f00b278c7cc27f35",
+      "prompt_fragment_sha256": "0f77c52632356aea8eed67d9ae8472770271d5c036b33ff0f00b278c7cc27f35"
+    },
+    "revalida_2024_33": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "a52e83245f3cc2897b336a5c5dfaee2eed36d49e84009377b3887063ee996b90",
+      "prompt_fragment_sha256": "a52e83245f3cc2897b336a5c5dfaee2eed36d49e84009377b3887063ee996b90"
+    },
+    "revalida_2024_34": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "ec2af195d155eec7e04a31c522221176dc0bc7b448902d39ffb4409d8c48873e",
+      "prompt_fragment_sha256": "ec2af195d155eec7e04a31c522221176dc0bc7b448902d39ffb4409d8c48873e"
+    },
+    "revalida_2024_35": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "94b5b643d4ffdf8d44b555e52f6c7fb5ae78a870d2831b3ddac2969dcc92e508",
+      "prompt_fragment_sha256": "94b5b643d4ffdf8d44b555e52f6c7fb5ae78a870d2831b3ddac2969dcc92e508"
+    },
+    "revalida_2024_36": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "fabbee71e74a7ec4dc8a22411877152d44482d77992a70dc8dbfb72259908f61",
+      "prompt_fragment_sha256": "fabbee71e74a7ec4dc8a22411877152d44482d77992a70dc8dbfb72259908f61"
+    },
+    "revalida_2024_38": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "805b605a4fce41b11bb78415afe24414248ac80e8ca4dbd43f1b510829db5393",
+      "prompt_fragment_sha256": "805b605a4fce41b11bb78415afe24414248ac80e8ca4dbd43f1b510829db5393"
+    },
+    "revalida_2024_39": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "8d4bcd71dce9b93928504fa9f48994025f953b4999c705bef82df585e2791435",
+      "prompt_fragment_sha256": "8d4bcd71dce9b93928504fa9f48994025f953b4999c705bef82df585e2791435"
+    },
+    "revalida_2024_40": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "e50f4d6c19122c1c439716bf2607c1b64d748fd12764bed4028993ea87901722",
+      "prompt_fragment_sha256": "e50f4d6c19122c1c439716bf2607c1b64d748fd12764bed4028993ea87901722"
+    },
+    "revalida_2024_41": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "06cbc232d7cb48a6e8502df07b9692263f25c2a8fa0f2d18bff95b90856d2961",
+      "prompt_fragment_sha256": "06cbc232d7cb48a6e8502df07b9692263f25c2a8fa0f2d18bff95b90856d2961"
+    },
+    "revalida_2024_42": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d66d5118b336a1dca39979d37b40d8b917f810d8f383009868ac605460412585",
+      "prompt_fragment_sha256": "d66d5118b336a1dca39979d37b40d8b917f810d8f383009868ac605460412585"
+    },
+    "revalida_2024_43": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "6830438e8a1c5aa562d9df4ca951aefec7b706dccd3b524096fdafc1c6c90dcc",
+      "prompt_fragment_sha256": "6830438e8a1c5aa562d9df4ca951aefec7b706dccd3b524096fdafc1c6c90dcc"
+    },
+    "revalida_2024_44": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "600e498b437e387ad60d7c7f7d87b805bebf166744446a8b8239655e4ed895ff",
+      "prompt_fragment_sha256": "600e498b437e387ad60d7c7f7d87b805bebf166744446a8b8239655e4ed895ff"
+    },
+    "revalida_2024_45": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f020a1ed3e704ec911f1ae7a418e630772a00f865f596813d09e61479203e2e6",
+      "prompt_fragment_sha256": "f020a1ed3e704ec911f1ae7a418e630772a00f865f596813d09e61479203e2e6"
+    },
+    "revalida_2024_47": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "4ed181f42bde936426d2084acb26f951b501aa6d29e1630b9f0ed5a1ae7b8a3c",
+      "prompt_fragment_sha256": "a833161e8b9ccb0fce45ccf388824284a7191ae2ca67c8e4a0e94bf827399d68"
+    },
+    "revalida_2024_48": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "46762b061ea937df6b03026daaee664c03c3d844c88e0ed1352556b695e09b83",
+      "prompt_fragment_sha256": "46762b061ea937df6b03026daaee664c03c3d844c88e0ed1352556b695e09b83"
+    },
+    "revalida_2024_49": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "5e079061491ec36df935543f3679ba107f12189f91cb5ab77e5e826cc4de037d",
+      "prompt_fragment_sha256": "5e079061491ec36df935543f3679ba107f12189f91cb5ab77e5e826cc4de037d"
+    },
+    "revalida_2024_50": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "efcdf14a0de23bbe649ca674141079ad231ba2f19612988107516bfb561c1e81",
+      "prompt_fragment_sha256": "efcdf14a0de23bbe649ca674141079ad231ba2f19612988107516bfb561c1e81"
+    },
+    "revalida_2024_51": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "543d56b5a6e1b2af800bec640aa9a90c3ee899c5328b4114d0085dea30a2701e",
+      "prompt_fragment_sha256": "543d56b5a6e1b2af800bec640aa9a90c3ee899c5328b4114d0085dea30a2701e"
+    },
+    "revalida_2024_52": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "1dde7536cd2c1e21e18cfe785968f70fb9b74ce9baf0a922d208f7401b30bee3",
+      "prompt_fragment_sha256": "1dde7536cd2c1e21e18cfe785968f70fb9b74ce9baf0a922d208f7401b30bee3"
+    },
+    "revalida_2024_53": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "98c742770aff9d13a74000199ff64f088680efbfcc1e4580be0c06e58837093f",
+      "prompt_fragment_sha256": "98c742770aff9d13a74000199ff64f088680efbfcc1e4580be0c06e58837093f"
+    },
+    "revalida_2024_54": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "3ae85a8d8f61d218759a2184451fa6c05f2514c94637a13bd633efed7e94a494",
+      "prompt_fragment_sha256": "3ae85a8d8f61d218759a2184451fa6c05f2514c94637a13bd633efed7e94a494"
+    },
+    "revalida_2024_55": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "38fe03601f23fe9d39e967597143d1e116a6b10ba57985dc5d4928ec9a876c65",
+      "prompt_fragment_sha256": "38fe03601f23fe9d39e967597143d1e116a6b10ba57985dc5d4928ec9a876c65"
+    },
+    "revalida_2024_56": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "880eaeee02cf5c233b7ab542e3734b0a9fe6a61cc757aec39697c7a70538243a",
+      "prompt_fragment_sha256": "880eaeee02cf5c233b7ab542e3734b0a9fe6a61cc757aec39697c7a70538243a"
+    },
+    "revalida_2024_57": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "07f9357f002abbac306616bfa2e5cc0a112ba0171922fa1ab591fcc809da9f34",
+      "prompt_fragment_sha256": "07f9357f002abbac306616bfa2e5cc0a112ba0171922fa1ab591fcc809da9f34"
+    },
+    "revalida_2024_58": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b91f022b42942f6b86e66ca14f38ec24bdc18b32c5eb660ff2d3bd984ada565f",
+      "prompt_fragment_sha256": "b91f022b42942f6b86e66ca14f38ec24bdc18b32c5eb660ff2d3bd984ada565f"
+    },
+    "revalida_2024_59": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "b272459a7b1b7484409b3b0118d1c5bc3a1d1949677af253de6bd277e70fafa8",
+      "prompt_fragment_sha256": "b272459a7b1b7484409b3b0118d1c5bc3a1d1949677af253de6bd277e70fafa8"
+    },
+    "revalida_2024_61": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "abb5fc7b80258d74633d36f21b199d6f2f9e222096c684e448f1cef498def1e5",
+      "prompt_fragment_sha256": "abb5fc7b80258d74633d36f21b199d6f2f9e222096c684e448f1cef498def1e5"
+    },
+    "revalida_2024_62": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "c67cbb4ba2ab645c4a6fc80b5466347d40560cd99bd4170bd6652e27ce89d47b",
+      "prompt_fragment_sha256": "c67cbb4ba2ab645c4a6fc80b5466347d40560cd99bd4170bd6652e27ce89d47b"
+    },
+    "revalida_2024_63": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "5182278e137f782f14052bba4d0e934c83141da8f2b2ea149ed97ed4cf1f4b30",
+      "prompt_fragment_sha256": "5182278e137f782f14052bba4d0e934c83141da8f2b2ea149ed97ed4cf1f4b30"
+    },
+    "revalida_2024_64": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "f6b35349259304ca38c73772d4232836f6a19739bcc6cf59aaade15eee4a1a21",
+      "prompt_fragment_sha256": "f6b35349259304ca38c73772d4232836f6a19739bcc6cf59aaade15eee4a1a21"
+    },
+    "revalida_2024_65": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "aed3b70a34679b2f1553b4b52506cfbf1ed29f1c98992b82badfb2cfbe5af084",
+      "prompt_fragment_sha256": "aed3b70a34679b2f1553b4b52506cfbf1ed29f1c98992b82badfb2cfbe5af084"
+    },
+    "revalida_2024_67": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d6a6ef7d8a7c76230bc4434e0a22073b95d7fe5984b030545b4d47a38d77a00c",
+      "prompt_fragment_sha256": "d6a6ef7d8a7c76230bc4434e0a22073b95d7fe5984b030545b4d47a38d77a00c"
+    },
+    "revalida_2024_68": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "38349457f3d9ca617628eeba88c4c30dfe286294c3040ed91049d77917be7bf8",
+      "prompt_fragment_sha256": "38349457f3d9ca617628eeba88c4c30dfe286294c3040ed91049d77917be7bf8"
+    },
+    "revalida_2024_69": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "da0908f5b0f89f730e0e6262ceebdfda5bab23066af598adc5d3b28a4f8a393a",
+      "prompt_fragment_sha256": "da0908f5b0f89f730e0e6262ceebdfda5bab23066af598adc5d3b28a4f8a393a"
+    },
+    "revalida_2024_70": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "f79375bad703e970f01031f3b88b3dbef97ec8cc91612590df78f0c6deda8483",
+      "prompt_fragment_sha256": "f79375bad703e970f01031f3b88b3dbef97ec8cc91612590df78f0c6deda8483"
+    },
+    "revalida_2024_71": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "03798222e6e4379721ad8fadcd333717795c4e6012267533e1d8755c89ac1e34",
+      "prompt_fragment_sha256": "03798222e6e4379721ad8fadcd333717795c4e6012267533e1d8755c89ac1e34"
+    },
+    "revalida_2024_72": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "2065e33632dc006d87ad56c037084d74ef0b955322747ca554e6c4eb3f0a5d3c",
+      "prompt_fragment_sha256": "2065e33632dc006d87ad56c037084d74ef0b955322747ca554e6c4eb3f0a5d3c"
+    },
+    "revalida_2024_74": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "96362463a7012941d3b18e2692732dbbfed2d32f90c07f8284a5a01a407c19aa",
+      "prompt_fragment_sha256": "96362463a7012941d3b18e2692732dbbfed2d32f90c07f8284a5a01a407c19aa"
+    },
+    "revalida_2024_75": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0602085a4ed14a6d727058155170216565ff858035bf8c3f5e58848bb22d5c91",
+      "prompt_fragment_sha256": "0602085a4ed14a6d727058155170216565ff858035bf8c3f5e58848bb22d5c91"
+    },
+    "revalida_2024_77": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "198241a2e4492149d8257d9c6f6c0522d8a0a89df4042c462f1567944323dc0d",
+      "prompt_fragment_sha256": "198241a2e4492149d8257d9c6f6c0522d8a0a89df4042c462f1567944323dc0d"
+    },
+    "revalida_2024_78": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "1c11a2e8649b5dd8b0ed88479535414b8cd2e3af969943018c6debb9b3ef5c00",
+      "prompt_fragment_sha256": "1c11a2e8649b5dd8b0ed88479535414b8cd2e3af969943018c6debb9b3ef5c00"
+    },
+    "revalida_2024_79": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "363ec62a78aae568bcfca84477cd415d4ae2a7e930969100a6bdf44c40869ee0",
+      "prompt_fragment_sha256": "363ec62a78aae568bcfca84477cd415d4ae2a7e930969100a6bdf44c40869ee0"
+    },
+    "revalida_2024_80": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "f0f8cf30215ce4c9d8e34d2a010cd59170cb9b33d4764847203b7ded6190d463",
+      "prompt_fragment_sha256": "f0f8cf30215ce4c9d8e34d2a010cd59170cb9b33d4764847203b7ded6190d463"
+    },
+    "revalida_2024_81": {
+      "sentence_count": 17,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 8,
+      "half_2_sentence_count": 9,
+      "fragment_sha256": "54fafd4c3893bf12b811456129477b765acd566b4a6a6ddea8cc44cbb5208ff7",
+      "prompt_fragment_sha256": "54fafd4c3893bf12b811456129477b765acd566b4a6a6ddea8cc44cbb5208ff7"
+    },
+    "revalida_2024_82": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b408609cc825ba17df2f7af534b607f3be60c93b0bd8caaa73113cb73aced701",
+      "prompt_fragment_sha256": "b408609cc825ba17df2f7af534b607f3be60c93b0bd8caaa73113cb73aced701"
+    },
+    "revalida_2024_83": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "3715480d1ae3dd81fbaf46d5a48afeca6b9328334af195f101eee0c4b04e95d3",
+      "prompt_fragment_sha256": "3715480d1ae3dd81fbaf46d5a48afeca6b9328334af195f101eee0c4b04e95d3"
+    },
+    "revalida_2024_84": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "127ec352707c88291eb1e17be51d074c24c56f77d7e41028cb84df46c0ff89dd",
+      "prompt_fragment_sha256": "127ec352707c88291eb1e17be51d074c24c56f77d7e41028cb84df46c0ff89dd"
+    },
+    "revalida_2024_85": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "7c1a4c4d81b0909915f004886a56d3b959789d68ce6c2648675f3874f1f36c1d",
+      "prompt_fragment_sha256": "7c1a4c4d81b0909915f004886a56d3b959789d68ce6c2648675f3874f1f36c1d"
+    },
+    "revalida_2024_86": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "81010a557bfe2f1b521c2b77eb34282f5b7f8ad558f4d83ae10ecd841604123f",
+      "prompt_fragment_sha256": "81010a557bfe2f1b521c2b77eb34282f5b7f8ad558f4d83ae10ecd841604123f"
+    },
+    "revalida_2024_87": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b6624d0d91a7858e12c2c65f1b08cc0ac67c316fc8b2fb40d5ae1d4e9a8e9ad0",
+      "prompt_fragment_sha256": "b6624d0d91a7858e12c2c65f1b08cc0ac67c316fc8b2fb40d5ae1d4e9a8e9ad0"
+    },
+    "revalida_2024_88": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "2f4f09a6eed2e50fd5559e01b20148573ee4dfe816755c9b05bd2060bbdf128c",
+      "prompt_fragment_sha256": "2f4f09a6eed2e50fd5559e01b20148573ee4dfe816755c9b05bd2060bbdf128c"
+    },
+    "revalida_2024_89": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d81f9930d7af576768a5479bf7ac9898f3ae90d3503985e00485f57894af84a3",
+      "prompt_fragment_sha256": "d81f9930d7af576768a5479bf7ac9898f3ae90d3503985e00485f57894af84a3"
+    },
+    "revalida_2024_90": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "73b849bb38e7cccc3ace4ec7e514e460880bdcd5409a27fda0e9edeea25be5e6",
+      "prompt_fragment_sha256": "73b849bb38e7cccc3ace4ec7e514e460880bdcd5409a27fda0e9edeea25be5e6"
+    },
+    "revalida_2024_91": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "472037c777348c041ce2b6bb849b20c81a15d7ce0f0aaba6d81ca7b4a6ff8615",
+      "prompt_fragment_sha256": "472037c777348c041ce2b6bb849b20c81a15d7ce0f0aaba6d81ca7b4a6ff8615"
+    },
+    "revalida_2024_92": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "03b8d89dab92c1e04ca6eccecf2175cb368caa7d31ec9e787b5ed33f25b0bff1",
+      "prompt_fragment_sha256": "03b8d89dab92c1e04ca6eccecf2175cb368caa7d31ec9e787b5ed33f25b0bff1"
+    },
+    "revalida_2024_93": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "ba9adb803768db515d931895cb5dd1f4e41ce0e531bd7b76e96ed06ec82cca59",
+      "prompt_fragment_sha256": "ba9adb803768db515d931895cb5dd1f4e41ce0e531bd7b76e96ed06ec82cca59"
+    },
+    "revalida_2024_94": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "d358ad282bc43a15bf2cbcbeefe03efa7ba6bf5ce1a3eff40e04663410f2aa28",
+      "prompt_fragment_sha256": "d358ad282bc43a15bf2cbcbeefe03efa7ba6bf5ce1a3eff40e04663410f2aa28"
+    },
+    "revalida_2024_95": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "519b6be4b7342fef0560b95afcaecfd8986c367165f57caca37cc71b1bbdf94e",
+      "prompt_fragment_sha256": "519b6be4b7342fef0560b95afcaecfd8986c367165f57caca37cc71b1bbdf94e"
+    },
+    "revalida_2024_96": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "5cca7f89817bc86a36b81610399e82f772eaf34c6b31fa44e8eaa5ab739afabf",
+      "prompt_fragment_sha256": "5cca7f89817bc86a36b81610399e82f772eaf34c6b31fa44e8eaa5ab739afabf"
+    },
+    "revalida_2024_97": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "090d73d0bce4b0da1763817c70448dfaa894123cc7a4e68e2b28795ea980e101",
+      "prompt_fragment_sha256": "090d73d0bce4b0da1763817c70448dfaa894123cc7a4e68e2b28795ea980e101"
+    },
+    "revalida_2024_98": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "1d11203c728765d0f406660367fae8a2788b1c19cc81a695711999b5d1c563f5",
+      "prompt_fragment_sha256": "1d11203c728765d0f406660367fae8a2788b1c19cc81a695711999b5d1c563f5"
+    },
+    "revalida_2024_99": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "a3dac5fe12dac591d54ca30c93e89a8146d3407d9fa652dd663877be8816089d",
+      "prompt_fragment_sha256": "a3dac5fe12dac591d54ca30c93e89a8146d3407d9fa652dd663877be8816089d"
+    },
+    "revalida_2024_100": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "3093d0fac87e46d9a31753504b61b1d28170b2e88a2364eeb4b6a415d09c2535",
+      "prompt_fragment_sha256": "3093d0fac87e46d9a31753504b61b1d28170b2e88a2364eeb4b6a415d09c2535"
+    },
+    "revalida_2023_1": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "9210db83004c5c87a0a6a9d9ba5a65e5c0e87d01fa8dd0d71407c2ca88efa5d7",
+      "prompt_fragment_sha256": "9210db83004c5c87a0a6a9d9ba5a65e5c0e87d01fa8dd0d71407c2ca88efa5d7"
+    },
+    "revalida_2023_2": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "dcf5de99a458304eef2c38e778a9155c5104a837058f9ef61eef9a9e67881e7c",
+      "prompt_fragment_sha256": "dcf5de99a458304eef2c38e778a9155c5104a837058f9ef61eef9a9e67881e7c"
+    },
+    "revalida_2023_3": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "d4634794b7971ecfacf5863dbf81f9c74d1eed399f96355f6dd45be5fa0b0679",
+      "prompt_fragment_sha256": "3a990d9278267b78022752eb679959f8344aaccebdaaeb7b8760de2367ae95a2"
+    },
+    "revalida_2023_4": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f3154b5ecb9c0ce3770717a4d2d3ad93abb8f2d19caffc013c2d22bbb7eb33f9",
+      "prompt_fragment_sha256": "f3154b5ecb9c0ce3770717a4d2d3ad93abb8f2d19caffc013c2d22bbb7eb33f9"
+    },
+    "revalida_2023_5": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "426275c83b993bf282da98ba6ce629ea01932845e8b26eae4d18e74372435328",
+      "prompt_fragment_sha256": "6a97ea512c69c40eb22309672a432e357db081cbe837d893292ef93e70a864e6"
+    },
+    "revalida_2023_6": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "27ba438c0187d6d665a9ec52bec22676b47650ae8f9badc2b588cc227a69819a",
+      "prompt_fragment_sha256": "27ba438c0187d6d665a9ec52bec22676b47650ae8f9badc2b588cc227a69819a"
+    },
+    "revalida_2023_8": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "939c3c805bb255a081179f25e40e172033b070dd2d33fc1e63408f44bbb3feae",
+      "prompt_fragment_sha256": "939c3c805bb255a081179f25e40e172033b070dd2d33fc1e63408f44bbb3feae"
+    },
+    "revalida_2023_9": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "06ad6426d873d7a7d141d1a5bb8b4a762b0d87d1a84faf7675ffb2de95ee2e65",
+      "prompt_fragment_sha256": "06ad6426d873d7a7d141d1a5bb8b4a762b0d87d1a84faf7675ffb2de95ee2e65"
+    },
+    "revalida_2023_10": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "e60e4085650066245d141cc65f8c89f2eac18429f587c1345f81e848a7650ef0",
+      "prompt_fragment_sha256": "e60e4085650066245d141cc65f8c89f2eac18429f587c1345f81e848a7650ef0"
+    },
+    "revalida_2023_12": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "70bfdcf8e8c49f3b7d05d3f352a35f3407f47e0c1d73bd171eab48b74b842d34",
+      "prompt_fragment_sha256": "70bfdcf8e8c49f3b7d05d3f352a35f3407f47e0c1d73bd171eab48b74b842d34"
+    },
+    "revalida_2023_14": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "7b108cbdb2071b278bc3b6d4ec36257350b43b0895a32f92d21f5e912b692361",
+      "prompt_fragment_sha256": "7b108cbdb2071b278bc3b6d4ec36257350b43b0895a32f92d21f5e912b692361"
+    },
+    "revalida_2023_15": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "0a5aa06273a5f59fadbaffa9f8faeaa364edc9337efdadbfa9eb4bf7a1f3bdd6",
+      "prompt_fragment_sha256": "0a5aa06273a5f59fadbaffa9f8faeaa364edc9337efdadbfa9eb4bf7a1f3bdd6"
+    },
+    "revalida_2023_16": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "e5adb933fed84b64654ce56839136591179d85ad9144ee60714dc3f3633d588f",
+      "prompt_fragment_sha256": "e5adb933fed84b64654ce56839136591179d85ad9144ee60714dc3f3633d588f"
+    },
+    "revalida_2023_17": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c6340d42b34bedb6a8bf37ef1559b34632df60781c836ec5bee2ad72b9d3c0fe",
+      "prompt_fragment_sha256": "4606ad3194fe570fce79ea3033a9ea258ec5eceb0348d31a3bb84dbb432fb693"
+    },
+    "revalida_2023_18": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9bdf83af3e8f3da61b1938bd2f958ec091d98e563a586cf738bc6463e79c6b2f",
+      "prompt_fragment_sha256": "9bdf83af3e8f3da61b1938bd2f958ec091d98e563a586cf738bc6463e79c6b2f"
+    },
+    "revalida_2023_19": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "dfb8dea1ee4e24d2b33a0a375666c7b4962240910522459e92c0132f49a7e82a",
+      "prompt_fragment_sha256": "dfb8dea1ee4e24d2b33a0a375666c7b4962240910522459e92c0132f49a7e82a"
+    },
+    "revalida_2023_20": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "14f1654bd23370107d5c181fcf69cf6839744dcd19a8547c681611f3b0a18400",
+      "prompt_fragment_sha256": "14f1654bd23370107d5c181fcf69cf6839744dcd19a8547c681611f3b0a18400"
+    },
+    "revalida_2023_21": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "4171e4f27fc3e0dde96e7cb8ec73f9c43a545e31723cf9d47d0c2e52275fa44f",
+      "prompt_fragment_sha256": "4171e4f27fc3e0dde96e7cb8ec73f9c43a545e31723cf9d47d0c2e52275fa44f"
+    },
+    "revalida_2023_22": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "54d89ff3f202f002b2dc244ae0957566c3bfd23120ef1841c74b5b57482382c6",
+      "prompt_fragment_sha256": "54d89ff3f202f002b2dc244ae0957566c3bfd23120ef1841c74b5b57482382c6"
+    },
+    "revalida_2023_23": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "380c75d45579861c36a8604cf656491f47238a9cf2cd802f819d50ba007e9772",
+      "prompt_fragment_sha256": "7468e4c7f55d25c1b5d9e94f702864461f2333cccedf13a4de573e68baffdbe3"
+    },
+    "revalida_2023_24": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "6b68fcbe2bb4b8b3699036f7604c6696c852edc2eaf349ac3247bdb2348456b0",
+      "prompt_fragment_sha256": "6b68fcbe2bb4b8b3699036f7604c6696c852edc2eaf349ac3247bdb2348456b0"
+    },
+    "revalida_2023_25": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "0f0f6175332e8c5e16791c1461e1f70fdc76077f50c760ad2e73d3bbf9f8e638",
+      "prompt_fragment_sha256": "0f0f6175332e8c5e16791c1461e1f70fdc76077f50c760ad2e73d3bbf9f8e638"
+    },
+    "revalida_2023_26": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0c9fb088667e7c39cd37d28e3fd6311cb93d0e58f85c70066f5737d7b819f04c",
+      "prompt_fragment_sha256": "0c9fb088667e7c39cd37d28e3fd6311cb93d0e58f85c70066f5737d7b819f04c"
+    },
+    "revalida_2023_27": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "bfcb48806f4362ff404479930a97263ad1ec8b3f4cd3f49f43bce0cb5b4fdac3",
+      "prompt_fragment_sha256": "bfcb48806f4362ff404479930a97263ad1ec8b3f4cd3f49f43bce0cb5b4fdac3"
+    },
+    "revalida_2023_28": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9701610341b9ae50e6bd6f40a6cb95619a3d6f0a31c91e2ca7cbb00d2b734ac2",
+      "prompt_fragment_sha256": "9701610341b9ae50e6bd6f40a6cb95619a3d6f0a31c91e2ca7cbb00d2b734ac2"
+    },
+    "revalida_2023_29": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "60bfc9309968a0c0b195bad6351795867ca454a24d643ee188b8961183a7d86f",
+      "prompt_fragment_sha256": "60bfc9309968a0c0b195bad6351795867ca454a24d643ee188b8961183a7d86f"
+    },
+    "revalida_2023_30": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "61172afee9a45c8b09d978add75ce482b2ed2462b83aabaee2c88d6ce816346e",
+      "prompt_fragment_sha256": "61172afee9a45c8b09d978add75ce482b2ed2462b83aabaee2c88d6ce816346e"
+    },
+    "revalida_2023_31": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "25ac173d521b8dc3f5ceddb8886122f1a29b950a194535da7606d2194b0e6499",
+      "prompt_fragment_sha256": "0502976d068d1ca7a1dcf47c7752e22b7ce280534314bd3c1bec5dba24f6a37e"
+    },
+    "revalida_2023_32": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "270c5f89d901808c88fb1d1ed87bb9c5111e8bd7e0ced23623e7c7466ea838a4",
+      "prompt_fragment_sha256": "270c5f89d901808c88fb1d1ed87bb9c5111e8bd7e0ced23623e7c7466ea838a4"
+    },
+    "revalida_2023_33": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "481693230962006ae16d7d6153bba4599d0cfdccaa7b40c531fdd20009066de4",
+      "prompt_fragment_sha256": "481693230962006ae16d7d6153bba4599d0cfdccaa7b40c531fdd20009066de4"
+    },
+    "revalida_2023_34": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "645793118d01b8e67843e2328a8d59ddb4b57b6d486824c63c62627b362c040d",
+      "prompt_fragment_sha256": "645793118d01b8e67843e2328a8d59ddb4b57b6d486824c63c62627b362c040d"
+    },
+    "revalida_2023_36": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "43ab3715c03627585346c022f742e089e73e8a4bd06892cb9d445120c90bd6d9",
+      "prompt_fragment_sha256": "43ab3715c03627585346c022f742e089e73e8a4bd06892cb9d445120c90bd6d9"
+    },
+    "revalida_2023_37": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "074e5cf0184f9b84c0175f208b51f5afca938444574c01103ce0e108d2e04ec9",
+      "prompt_fragment_sha256": "074e5cf0184f9b84c0175f208b51f5afca938444574c01103ce0e108d2e04ec9"
+    },
+    "revalida_2023_39": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9a23e5b3a1ee35f9523eb22fb708dd649bc9eb5e193ae495226c0722b30af47c",
+      "prompt_fragment_sha256": "9a23e5b3a1ee35f9523eb22fb708dd649bc9eb5e193ae495226c0722b30af47c"
+    },
+    "revalida_2023_40": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "37518cc2d4ff7d744b9f34e102e224433473f32ffcc8aa756842ddf6f785924e",
+      "prompt_fragment_sha256": "37518cc2d4ff7d744b9f34e102e224433473f32ffcc8aa756842ddf6f785924e"
+    },
+    "revalida_2023_41": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "5227aac4ed6f0158f4528966b52cd0413ee1135ee0dcb6a7fcf2331d8b876d21",
+      "prompt_fragment_sha256": "5227aac4ed6f0158f4528966b52cd0413ee1135ee0dcb6a7fcf2331d8b876d21"
+    },
+    "revalida_2023_43": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "3e0c06712c8475cf775e047d8f04f71d605a86124456fbffeaa3abb714db6c19",
+      "prompt_fragment_sha256": "3e0c06712c8475cf775e047d8f04f71d605a86124456fbffeaa3abb714db6c19"
+    },
+    "revalida_2023_44": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "a88bdeeefc42be8eb43d009e436f0d194d8d595663871bfa0bd74c5623560dc1",
+      "prompt_fragment_sha256": "a88bdeeefc42be8eb43d009e436f0d194d8d595663871bfa0bd74c5623560dc1"
+    },
+    "revalida_2023_45": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "02b25933b3416c3b3412a851ba9e0eb639d3e99d53079629c5791e084c5bf828",
+      "prompt_fragment_sha256": "a71a020aa11c316713f144929b3b2acefa731fd72afe350447688b6a547b8207"
+    },
+    "revalida_2023_46": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "0b69e4c5228cd13663e2331b625f2f8e3c438d86cf982325b4637a7daf9957b7",
+      "prompt_fragment_sha256": "0b69e4c5228cd13663e2331b625f2f8e3c438d86cf982325b4637a7daf9957b7"
+    },
+    "revalida_2023_47": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "0a08031e92f5ad5aef5d2c992080cfc55276bb1d66cba3f84c3902cc1b0d0587",
+      "prompt_fragment_sha256": "0a08031e92f5ad5aef5d2c992080cfc55276bb1d66cba3f84c3902cc1b0d0587"
+    },
+    "revalida_2023_50": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "1175834432fb280454d9fcd412c609ca03d972113156cff27d1d729dc509c9f1",
+      "prompt_fragment_sha256": "1175834432fb280454d9fcd412c609ca03d972113156cff27d1d729dc509c9f1"
+    },
+    "revalida_2023_51": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "3022b9973363dd5ddf626ceed839dc74a7cef1fa33a50d13d30fdb6ed891426b",
+      "prompt_fragment_sha256": "3022b9973363dd5ddf626ceed839dc74a7cef1fa33a50d13d30fdb6ed891426b"
+    },
+    "revalida_2023_52": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "5d4259836360f7e6987cb720e8d32d9c79cbc6dba85cef34c11b638135756d0a",
+      "prompt_fragment_sha256": "5d4259836360f7e6987cb720e8d32d9c79cbc6dba85cef34c11b638135756d0a"
+    },
+    "revalida_2023_53": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "fc349646313d1b5553c771c791d4ecabb0ef0aad0796622a24aad5148fd053b9",
+      "prompt_fragment_sha256": "fc349646313d1b5553c771c791d4ecabb0ef0aad0796622a24aad5148fd053b9"
+    },
+    "revalida_2023_54": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "600f0d5d530116df8829a99ad39dc1c79f97f5b837d5492ef010bf8a3b21667d",
+      "prompt_fragment_sha256": "600f0d5d530116df8829a99ad39dc1c79f97f5b837d5492ef010bf8a3b21667d"
+    },
+    "revalida_2023_55": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "fb293bbc5a89b76c44288a46ff02849da4a649da395d33930e3f94b30b4940db",
+      "prompt_fragment_sha256": "fb293bbc5a89b76c44288a46ff02849da4a649da395d33930e3f94b30b4940db"
+    },
+    "revalida_2023_56": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "4893b3bf64cad3bc955bf28ee91bc29ad3141c9fc12f53b17763bd094fbbef78",
+      "prompt_fragment_sha256": "4893b3bf64cad3bc955bf28ee91bc29ad3141c9fc12f53b17763bd094fbbef78"
+    },
+    "revalida_2023_57": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "e0a0a70ead58a111f3d2f03f5a8d4e6dee6cff6a8ca71ad804c4d8fa95f70ced",
+      "prompt_fragment_sha256": "e0a0a70ead58a111f3d2f03f5a8d4e6dee6cff6a8ca71ad804c4d8fa95f70ced"
+    },
+    "revalida_2023_58": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "4ea86b9d6bdcdcfab6bbd369cdf5bb5fea6bf8a3f5c24b72016d5b113a568a0c",
+      "prompt_fragment_sha256": "4ea86b9d6bdcdcfab6bbd369cdf5bb5fea6bf8a3f5c24b72016d5b113a568a0c"
+    },
+    "revalida_2023_59": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b9d7d3dfd6d255f5c69f1dc5f41f3e60639313479392d3e2a074af02824a697d",
+      "prompt_fragment_sha256": "b9d7d3dfd6d255f5c69f1dc5f41f3e60639313479392d3e2a074af02824a697d"
+    },
+    "revalida_2023_60": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "942f882b325e96dcc45a0ba573ad4c941db6c0fc3d2cf7722c1a6d42a5b668e6",
+      "prompt_fragment_sha256": "942f882b325e96dcc45a0ba573ad4c941db6c0fc3d2cf7722c1a6d42a5b668e6"
+    },
+    "revalida_2023_61": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "da2e4a011d487d67c0680de2a8a87756d1b409b4478ba6fa1114acaadac551ee",
+      "prompt_fragment_sha256": "da2e4a011d487d67c0680de2a8a87756d1b409b4478ba6fa1114acaadac551ee"
+    },
+    "revalida_2023_62": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "881b009b25c90ee0c96e6ffee1c21e3cd01807499e45ce4c62b928e586a612bf",
+      "prompt_fragment_sha256": "881b009b25c90ee0c96e6ffee1c21e3cd01807499e45ce4c62b928e586a612bf"
+    },
+    "revalida_2023_63": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c530aa1f1420fa1abc454f5890f09507e1b2ba72a8bfd8def2c7a510266317b0",
+      "prompt_fragment_sha256": "c530aa1f1420fa1abc454f5890f09507e1b2ba72a8bfd8def2c7a510266317b0"
+    },
+    "revalida_2023_65": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "d7c040b9f494bf745f22163bc0551c982d3d67f7ff11afd108b9b39a41857756",
+      "prompt_fragment_sha256": "d7c040b9f494bf745f22163bc0551c982d3d67f7ff11afd108b9b39a41857756"
+    },
+    "revalida_2023_66": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "32cd256121200cc0522ccba727f54bbb0a14ce5b0c053aa82316791c529321d6",
+      "prompt_fragment_sha256": "e28b427d0e4bc00d5f9a9b616bf542b30bc2afadc513440fa348f116a289bfd8"
+    },
+    "revalida_2023_67": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "2cf34120a71ed5e85680100b8ec6da848681dac98070817829fdda17431a2083",
+      "prompt_fragment_sha256": "2cf34120a71ed5e85680100b8ec6da848681dac98070817829fdda17431a2083"
+    },
+    "revalida_2023_68": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "357e50aab710f4f9c2bda65f49d44c20f3d3715360a28b451b3400ab817d7301",
+      "prompt_fragment_sha256": "357e50aab710f4f9c2bda65f49d44c20f3d3715360a28b451b3400ab817d7301"
+    },
+    "revalida_2023_69": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "81a3afaebe4d4e226f16ed08f09945506223a4578872104e05310ca2a25f6e68",
+      "prompt_fragment_sha256": "81a3afaebe4d4e226f16ed08f09945506223a4578872104e05310ca2a25f6e68"
+    },
+    "revalida_2023_70": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "62c74b3d2cfd755ae142acd0a77874381071041105c099634111da9acb9e8b74",
+      "prompt_fragment_sha256": "62c74b3d2cfd755ae142acd0a77874381071041105c099634111da9acb9e8b74"
+    },
+    "revalida_2023_71": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "27e2b92bb5c939a3db7a7518139c1352b8ebfb7f4fc3db68ee9d5bc83f623dfe",
+      "prompt_fragment_sha256": "27e2b92bb5c939a3db7a7518139c1352b8ebfb7f4fc3db68ee9d5bc83f623dfe"
+    },
+    "revalida_2023_72": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "7925c302a74338a66cf3a0d7f10264a2d5011f5e75fe2cb05ec04add70ccd7ec",
+      "prompt_fragment_sha256": "7925c302a74338a66cf3a0d7f10264a2d5011f5e75fe2cb05ec04add70ccd7ec"
+    },
+    "revalida_2023_73": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "161b6041443ae052da99dfc02687fa67c6f6747fd5717cde6dce4935698cf573",
+      "prompt_fragment_sha256": "161b6041443ae052da99dfc02687fa67c6f6747fd5717cde6dce4935698cf573"
+    },
+    "revalida_2023_74": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "b21f3e8f8f97216bf64d503078295b19ebc98f0e72e0d3167b2e5add54de8e59",
+      "prompt_fragment_sha256": "b21f3e8f8f97216bf64d503078295b19ebc98f0e72e0d3167b2e5add54de8e59"
+    },
+    "revalida_2023_75": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "894c5c517f1c3bd82c8b66f387fc970152fe898a4d8490a890941995b72f70ff",
+      "prompt_fragment_sha256": "894c5c517f1c3bd82c8b66f387fc970152fe898a4d8490a890941995b72f70ff"
+    },
+    "revalida_2023_76": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "2264f7bdf491c6a51e8aeb2502a53cfd85de964ab5e9061bfae7ad7b7d04c4fa",
+      "prompt_fragment_sha256": "2264f7bdf491c6a51e8aeb2502a53cfd85de964ab5e9061bfae7ad7b7d04c4fa"
+    },
+    "revalida_2023_78": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "4b4f9e92700c07088ae5d0482d6606077b9c6fd27e31b934a9cb1849e615ee9b",
+      "prompt_fragment_sha256": "4b4f9e92700c07088ae5d0482d6606077b9c6fd27e31b934a9cb1849e615ee9b"
+    },
+    "revalida_2023_79": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "cd569ea1adcb0f306e33514019f8bea4d4e5acfd38c3e1a2c1513c8000be394b",
+      "prompt_fragment_sha256": "cd569ea1adcb0f306e33514019f8bea4d4e5acfd38c3e1a2c1513c8000be394b"
+    },
+    "revalida_2023_80": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "7744f0cfec6d189faac7cd850b469b6cdf0de6815025ac9119eb6998a8f22812",
+      "prompt_fragment_sha256": "7744f0cfec6d189faac7cd850b469b6cdf0de6815025ac9119eb6998a8f22812"
+    },
+    "revalida_2023_81": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "96ebecb7c2b97a8db3e8a28fcf24fde9a3aa0274d4e90acd3e48badfc4a43c46",
+      "prompt_fragment_sha256": "dfe5e952f17dd4cf40bbe25713fd47877638a37e46183b5ba4d37aa01dae2d17"
+    },
+    "revalida_2023_82": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "d07abbba8cc525cd5ff860dae58930fee586ac839c581043d86857e0c25b7b74",
+      "prompt_fragment_sha256": "d07abbba8cc525cd5ff860dae58930fee586ac839c581043d86857e0c25b7b74"
+    },
+    "revalida_2023_83": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "b3e361c7d906f99bcb5bbb2fb57c71e65358aa4b516fbac9256e06e0e75005c0",
+      "prompt_fragment_sha256": "b3e361c7d906f99bcb5bbb2fb57c71e65358aa4b516fbac9256e06e0e75005c0"
+    },
+    "revalida_2023_84": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "6a5018ebd8dfb3ff897e249814eccc22f94232c1d4b538ad57bf3ae3d1553705",
+      "prompt_fragment_sha256": "6a5018ebd8dfb3ff897e249814eccc22f94232c1d4b538ad57bf3ae3d1553705"
+    },
+    "revalida_2023_85": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d1fd9c63fe0846473f69241f2f7e34f4cda002ebc7f6cbdb122f314240be3bc0",
+      "prompt_fragment_sha256": "d1fd9c63fe0846473f69241f2f7e34f4cda002ebc7f6cbdb122f314240be3bc0"
+    },
+    "revalida_2023_86": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9db1e7580dcaacb98a45b9221080448f0ece2021af0cb48cc84fff4152a4c1ed",
+      "prompt_fragment_sha256": "9db1e7580dcaacb98a45b9221080448f0ece2021af0cb48cc84fff4152a4c1ed"
+    },
+    "revalida_2023_87": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "e40ca4b806068d61af8e39d861a3c19e84fccd5e7c54ebb048bf9c8aad560022",
+      "prompt_fragment_sha256": "e40ca4b806068d61af8e39d861a3c19e84fccd5e7c54ebb048bf9c8aad560022"
+    },
+    "revalida_2023_88": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "8803cff2067f92b91c73e6bb52698b3b80660f1fad337cb9023fd73d3f9441e7",
+      "prompt_fragment_sha256": "8803cff2067f92b91c73e6bb52698b3b80660f1fad337cb9023fd73d3f9441e7"
+    },
+    "revalida_2023_89": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "ceef007a4551e78bc157b826c3b240a67e1705583607083adcb63af0a255e598",
+      "prompt_fragment_sha256": "ceef007a4551e78bc157b826c3b240a67e1705583607083adcb63af0a255e598"
+    },
+    "revalida_2023_90": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "7e6514df94af5d8f5448c73cf8f37ed6d955de3b8a48a0cdf1391c34baa0d60e",
+      "prompt_fragment_sha256": "7e6514df94af5d8f5448c73cf8f37ed6d955de3b8a48a0cdf1391c34baa0d60e"
+    },
+    "revalida_2023_91": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d980da89c1ba51956b04b38ac62480be4f89898418714ae77137e4bcf3c7322d",
+      "prompt_fragment_sha256": "d980da89c1ba51956b04b38ac62480be4f89898418714ae77137e4bcf3c7322d"
+    },
+    "revalida_2023_92": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "b5c0e3749fabec88dda5dae54ebe1f9402e60ec317db4a7bdd707c36bfb8f16a",
+      "prompt_fragment_sha256": "b5c0e3749fabec88dda5dae54ebe1f9402e60ec317db4a7bdd707c36bfb8f16a"
+    },
+    "revalida_2023_93": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "7281c33406d1a505ee34867ba07a6fe1ff32f51ea3db49be9f69ba1ab1234d0c",
+      "prompt_fragment_sha256": "7281c33406d1a505ee34867ba07a6fe1ff32f51ea3db49be9f69ba1ab1234d0c"
+    },
+    "revalida_2023_94": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0228c820ca6aa4f74039e7e2bbd9348730d4ffe706711e526f50c6616dc5767b",
+      "prompt_fragment_sha256": "0228c820ca6aa4f74039e7e2bbd9348730d4ffe706711e526f50c6616dc5767b"
+    },
+    "revalida_2023_95": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "5a97a1a41fbcc36b6e4c6b905fe8d1f0c3e6105ea6d989edcc1f70120ed466d8",
+      "prompt_fragment_sha256": "5a97a1a41fbcc36b6e4c6b905fe8d1f0c3e6105ea6d989edcc1f70120ed466d8"
+    },
+    "revalida_2023_96": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "6b77d174bb937c553a22dd621a160a8447e6d92e1821c054a4e7cfc5ab3cf529",
+      "prompt_fragment_sha256": "6b77d174bb937c553a22dd621a160a8447e6d92e1821c054a4e7cfc5ab3cf529"
+    },
+    "revalida_2023_97": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "85e720749b22eb84edf02c6170eb2a570f62c5dcabb23fe96076bd67f3372d4a",
+      "prompt_fragment_sha256": "85e720749b22eb84edf02c6170eb2a570f62c5dcabb23fe96076bd67f3372d4a"
+    },
+    "revalida_2023_98": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "d02c2f117e1162279262f46236f0c2c23218b66a359049e5797e688e718578e1",
+      "prompt_fragment_sha256": "d02c2f117e1162279262f46236f0c2c23218b66a359049e5797e688e718578e1"
+    },
+    "revalida_2023_99": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "eff75ea3cf7e942869e1301e70fbc3b11abf6ba449361580685af9caca6fa084",
+      "prompt_fragment_sha256": "eff75ea3cf7e942869e1301e70fbc3b11abf6ba449361580685af9caca6fa084"
+    },
+    "revalida_2022_2": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "3149c0a7d39f5cae16130139dcefc14cecdb8371f78dc431f0973ac7c63a3320",
+      "prompt_fragment_sha256": "3149c0a7d39f5cae16130139dcefc14cecdb8371f78dc431f0973ac7c63a3320"
+    },
+    "revalida_2022_3": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "a40e3ac4a542fa15abe9d34683a33e662963f51f6a7a85fb6ed9e3c2947e89dc",
+      "prompt_fragment_sha256": "a40e3ac4a542fa15abe9d34683a33e662963f51f6a7a85fb6ed9e3c2947e89dc"
+    },
+    "revalida_2022_4": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "d88f5d1aa3e825d450cdff1ff9fdf0dd4abfb9e76ebc3aa3ae11e4e157485c6c",
+      "prompt_fragment_sha256": "d88f5d1aa3e825d450cdff1ff9fdf0dd4abfb9e76ebc3aa3ae11e4e157485c6c"
+    },
+    "revalida_2022_5": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "46fde6e4ecb62c386c35f19f2b59abffeb2b636cd22c54bd27cfa57f88446c7f",
+      "prompt_fragment_sha256": "46fde6e4ecb62c386c35f19f2b59abffeb2b636cd22c54bd27cfa57f88446c7f"
+    },
+    "revalida_2022_7": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "7e087ce7a91089660100ca89a07ecc6881a4075ef8024f074aca83940313dec3",
+      "prompt_fragment_sha256": "7e087ce7a91089660100ca89a07ecc6881a4075ef8024f074aca83940313dec3"
+    },
+    "revalida_2022_8": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "e0361b7f35c85dc40fa55576e09805092afd7fd71af4c702c3e42d00b01be861",
+      "prompt_fragment_sha256": "e0361b7f35c85dc40fa55576e09805092afd7fd71af4c702c3e42d00b01be861"
+    },
+    "revalida_2022_9": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "12d9d2394f8e5af6e0327820848e12d31f9ce5bf96c518bd679c59608c781d47",
+      "prompt_fragment_sha256": "12d9d2394f8e5af6e0327820848e12d31f9ce5bf96c518bd679c59608c781d47"
+    },
+    "revalida_2022_10": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "4f040416bd83663b822b24afdb40e48bda9e786aa37ae0499508958831481242",
+      "prompt_fragment_sha256": "4f040416bd83663b822b24afdb40e48bda9e786aa37ae0499508958831481242"
+    },
+    "revalida_2022_12": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "fdde02989b29e3cf60a9022f88c9f77dae8a4a2bb637aa42e5654ce0064224cb",
+      "prompt_fragment_sha256": "fdde02989b29e3cf60a9022f88c9f77dae8a4a2bb637aa42e5654ce0064224cb"
+    },
+    "revalida_2022_13": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "ecce991fcf147b6e266b5cb60c5407ee669a034824b3da48250d5b35fd3a39cd",
+      "prompt_fragment_sha256": "ecce991fcf147b6e266b5cb60c5407ee669a034824b3da48250d5b35fd3a39cd"
+    },
+    "revalida_2022_15": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "6aa27e95def7bb65b98067849437f7610221b63a7a80ac8f4a21676a8f39140f",
+      "prompt_fragment_sha256": "6aa27e95def7bb65b98067849437f7610221b63a7a80ac8f4a21676a8f39140f"
+    },
+    "revalida_2022_16": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "692827b1cf81934ac221d4f966a1f33a79fb65defc6dbfe15cba0a95f5c83107",
+      "prompt_fragment_sha256": "692827b1cf81934ac221d4f966a1f33a79fb65defc6dbfe15cba0a95f5c83107"
+    },
+    "revalida_2022_17": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "47692e3e87ba278962c940a43319d8be43fa96985529be16f5e6e97729343106",
+      "prompt_fragment_sha256": "47692e3e87ba278962c940a43319d8be43fa96985529be16f5e6e97729343106"
+    },
+    "revalida_2022_18": {
+      "sentence_count": 14,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 7,
+      "half_2_sentence_count": 7,
+      "fragment_sha256": "35cbec6f63e7876a650fa0f5be40b571802a40b45dd74bfff5d879d50f3531c3",
+      "prompt_fragment_sha256": "35cbec6f63e7876a650fa0f5be40b571802a40b45dd74bfff5d879d50f3531c3"
+    },
+    "revalida_2022_19": {
+      "sentence_count": 17,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 8,
+      "half_2_sentence_count": 9,
+      "fragment_sha256": "83ba33a86158910bba4a55608c84c41bacb622621426c4c575ff0566db376f2c",
+      "prompt_fragment_sha256": "83ba33a86158910bba4a55608c84c41bacb622621426c4c575ff0566db376f2c"
+    },
+    "revalida_2022_20": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "69fe06076b83cdfc0acda3a504443569ad4de57de2189c3fab1e74534adf2788",
+      "prompt_fragment_sha256": "69fe06076b83cdfc0acda3a504443569ad4de57de2189c3fab1e74534adf2788"
+    },
+    "revalida_2022_21": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f3a1ce2b2744acb42f23ffcdd0bc4e4aec7329c7ac477452afe552826a8e3523",
+      "prompt_fragment_sha256": "f3a1ce2b2744acb42f23ffcdd0bc4e4aec7329c7ac477452afe552826a8e3523"
+    },
+    "revalida_2022_23": {
+      "sentence_count": 12,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 6,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "87c277de1c70a47627392233665089801e35a12c562dfc6e564dd316e0d742a0",
+      "prompt_fragment_sha256": "87c277de1c70a47627392233665089801e35a12c562dfc6e564dd316e0d742a0"
+    },
+    "revalida_2022_24": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "3da46de27f84d8b257d9fb60150270a7816c02b6dd952ccf81bb1d0c543d1d2e",
+      "prompt_fragment_sha256": "3da46de27f84d8b257d9fb60150270a7816c02b6dd952ccf81bb1d0c543d1d2e"
+    },
+    "revalida_2022_25": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "37fd47f5e3fcc5ee9e5179cc5069b9e7e54c9f9082b04ef8ba3827b85cbfa16c",
+      "prompt_fragment_sha256": "37fd47f5e3fcc5ee9e5179cc5069b9e7e54c9f9082b04ef8ba3827b85cbfa16c"
+    },
+    "revalida_2022_26": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "11e993141d7a9637ca2d48d7bc8956400052436cc40d4860a608717cc5203144",
+      "prompt_fragment_sha256": "0126a29e34524ef9173a41395ebb8d5ec902e413a533409575b8ec081c94a9d9"
+    },
+    "revalida_2022_28": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "3c89186d486fc4a613ce773e29ce859653b1bf50672051e6ca3ae3b9e4910993",
+      "prompt_fragment_sha256": "3c89186d486fc4a613ce773e29ce859653b1bf50672051e6ca3ae3b9e4910993"
+    },
+    "revalida_2022_29": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "de7668db3b296252f9b3bd5611c7892113ab1d21c78a0f0ee8a5abb465af32d4",
+      "prompt_fragment_sha256": "de7668db3b296252f9b3bd5611c7892113ab1d21c78a0f0ee8a5abb465af32d4"
+    },
+    "revalida_2022_30": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "f35c018fd5eb0339a67f94090fa1faa95cc7dfdb23980849adb551a6bf21a29e",
+      "prompt_fragment_sha256": "f35c018fd5eb0339a67f94090fa1faa95cc7dfdb23980849adb551a6bf21a29e"
+    },
+    "revalida_2022_31": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "63e2ae0a3e2c1ef3fa4830c4499901d4f3fc2e49d7151a8b6c33d7ce4694305a",
+      "prompt_fragment_sha256": "b598ea407efe47d7c15b67d9ba0cc2a691570bf952494051632240a9c175ae57"
+    },
+    "revalida_2022_32": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "0a582c2d485a8aaa10f554ca4cfb742ddcef74d914b47a38ccab572ae7e6503e",
+      "prompt_fragment_sha256": "0a582c2d485a8aaa10f554ca4cfb742ddcef74d914b47a38ccab572ae7e6503e"
+    },
+    "revalida_2022_33": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "333f1a8604ce5714f38bed0829758a03896349b82b54d6d91c880a78d43893da",
+      "prompt_fragment_sha256": "333f1a8604ce5714f38bed0829758a03896349b82b54d6d91c880a78d43893da"
+    },
+    "revalida_2022_34": {
+      "sentence_count": 11,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "77c765b0f6699544edbe52dda4deed068ddd116398e94bd87ef9d0cfb0632317",
+      "prompt_fragment_sha256": "77c765b0f6699544edbe52dda4deed068ddd116398e94bd87ef9d0cfb0632317"
+    },
+    "revalida_2022_35": {
+      "sentence_count": 1,
+      "method": "manual",
+      "cut_index": 162,
+      "fragment_sha256": "b19733ae336dc8d04d26c8d792ac2244aa677311be26af1023ccb12170febc42",
+      "prompt_fragment_sha256": "b19733ae336dc8d04d26c8d792ac2244aa677311be26af1023ccb12170febc42"
+    },
+    "revalida_2022_36": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "3c8b281bd680bc0583d4a8fb30e581b3d88e1c9c420364ed6e17cd5f8cdc9cdf",
+      "prompt_fragment_sha256": "3c8b281bd680bc0583d4a8fb30e581b3d88e1c9c420364ed6e17cd5f8cdc9cdf"
+    },
+    "revalida_2022_37": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "8878d1fe46664df25572e8c7ee218ecce63aa9bc8d6d46a450e3d99f3afa03f4",
+      "prompt_fragment_sha256": "8878d1fe46664df25572e8c7ee218ecce63aa9bc8d6d46a450e3d99f3afa03f4"
+    },
+    "revalida_2022_38": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "28c6b4f4d99b5d9f3acfd0afd35df6941f952c75d6296750c95e3ffb9103007b",
+      "prompt_fragment_sha256": "28c6b4f4d99b5d9f3acfd0afd35df6941f952c75d6296750c95e3ffb9103007b"
+    },
+    "revalida_2022_39": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "bc58153377cda808c55cc756ab6d681793ecd5e0bc8279ecc8f2dd70c5c81e43",
+      "prompt_fragment_sha256": "bc58153377cda808c55cc756ab6d681793ecd5e0bc8279ecc8f2dd70c5c81e43"
+    },
+    "revalida_2022_40": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c0cefb98cdb3cda9682b3f137cb3de4a928a10e5548d637e814ac4f4c1c864a7",
+      "prompt_fragment_sha256": "c0cefb98cdb3cda9682b3f137cb3de4a928a10e5548d637e814ac4f4c1c864a7"
+    },
+    "revalida_2022_41": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "c65af239d93ba80a6dde5d62ef25eb0f8df6ea069f2252369f6f74bc8d45d5c8",
+      "prompt_fragment_sha256": "c65af239d93ba80a6dde5d62ef25eb0f8df6ea069f2252369f6f74bc8d45d5c8"
+    },
+    "revalida_2022_42": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "afbfeeb08b6e98d3f5bb318dbefb1d3776c44212b57e6f71e829f398258ec959",
+      "prompt_fragment_sha256": "afbfeeb08b6e98d3f5bb318dbefb1d3776c44212b57e6f71e829f398258ec959"
+    },
+    "revalida_2022_44": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "6c2b918cb6cc3e87093f085c239894bee2abfb49cdf7c0b3a91aeac26d1d1177",
+      "prompt_fragment_sha256": "6c2b918cb6cc3e87093f085c239894bee2abfb49cdf7c0b3a91aeac26d1d1177"
+    },
+    "revalida_2022_45": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c60ee720e75a0146caa9907a7526f67adcf1eee1778f9d6c938f45254c0941be",
+      "prompt_fragment_sha256": "c60ee720e75a0146caa9907a7526f67adcf1eee1778f9d6c938f45254c0941be"
+    },
+    "revalida_2022_46": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "6873dd359601972d3033c44169562363c6fe10df2dfe8029475bb9b674b02b8c",
+      "prompt_fragment_sha256": "6873dd359601972d3033c44169562363c6fe10df2dfe8029475bb9b674b02b8c"
+    },
+    "revalida_2022_47": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9ec5a4aab02ee2be649d07b540a3ac4fb0110818ab615a2f6143d53e1c98d68d",
+      "prompt_fragment_sha256": "9ec5a4aab02ee2be649d07b540a3ac4fb0110818ab615a2f6143d53e1c98d68d"
+    },
+    "revalida_2022_49": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "1ff094a210acfcdb9a66e4e1deef4a8dca74b261e8d7091be0d042a395ea332e",
+      "prompt_fragment_sha256": "1ff094a210acfcdb9a66e4e1deef4a8dca74b261e8d7091be0d042a395ea332e"
+    },
+    "revalida_2022_50": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "4c18c6d03d17f0160dd20ff1c0d380ff77edc7d99816a178483c2aefca7e9e21",
+      "prompt_fragment_sha256": "4c18c6d03d17f0160dd20ff1c0d380ff77edc7d99816a178483c2aefca7e9e21"
+    },
+    "revalida_2022_51": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b111e2b9ecff8b4ff7cb77d06045feda82d2cdd59870c7bb51fa9c529061621b",
+      "prompt_fragment_sha256": "b111e2b9ecff8b4ff7cb77d06045feda82d2cdd59870c7bb51fa9c529061621b"
+    },
+    "revalida_2022_52": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f24d988013cfa42560944ed33ec117c2f724fe927b8e85dab17ae98d179e92b9",
+      "prompt_fragment_sha256": "f24d988013cfa42560944ed33ec117c2f724fe927b8e85dab17ae98d179e92b9"
+    },
+    "revalida_2022_53": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "7d78d905948b417edad6c563b34924b6b3278c40a9aab0a803cd6f14b37dad3a",
+      "prompt_fragment_sha256": "7d78d905948b417edad6c563b34924b6b3278c40a9aab0a803cd6f14b37dad3a"
+    },
+    "revalida_2022_54": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "e62ce92f309cc357c2863047d738218f6a091aa3a01db7aac1a4c2754db3ce9e",
+      "prompt_fragment_sha256": "e62ce92f309cc357c2863047d738218f6a091aa3a01db7aac1a4c2754db3ce9e"
+    },
+    "revalida_2022_55": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "4920e96212ed5cb44c4197478d0394cfead2de72f3b464ae9def41ce1e586ebf",
+      "prompt_fragment_sha256": "4920e96212ed5cb44c4197478d0394cfead2de72f3b464ae9def41ce1e586ebf"
+    },
+    "revalida_2022_56": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "83e85cbc0985bf4377e7b245004eb0cbdb36f31e6d6faa652595ac142a91064a",
+      "prompt_fragment_sha256": "83e85cbc0985bf4377e7b245004eb0cbdb36f31e6d6faa652595ac142a91064a"
+    },
+    "revalida_2022_58": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "75973a6f11f04fd70a8492f6be784aa23d9e53042acf90b425cbf87a4fdce9a4",
+      "prompt_fragment_sha256": "75973a6f11f04fd70a8492f6be784aa23d9e53042acf90b425cbf87a4fdce9a4"
+    },
+    "revalida_2022_59": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "62740846d6dab8aa47c0d6add43455384fd2ed4f41ef62b57828900871c2671b",
+      "prompt_fragment_sha256": "62740846d6dab8aa47c0d6add43455384fd2ed4f41ef62b57828900871c2671b"
+    },
+    "revalida_2022_60": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "18e2d261e0c3e60776994d7c0a74e03c02a95a8abd0dbbe12b9b68e00e829930",
+      "prompt_fragment_sha256": "18e2d261e0c3e60776994d7c0a74e03c02a95a8abd0dbbe12b9b68e00e829930"
+    },
+    "revalida_2022_62": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c93eb88876cca848b5e104afa596980ae2b03b8b64bc7acc2664480b8e95acde",
+      "prompt_fragment_sha256": "c93eb88876cca848b5e104afa596980ae2b03b8b64bc7acc2664480b8e95acde"
+    },
+    "revalida_2022_63": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "634d21970736c976ab44f4a0401fcd389b4ce77abca7591198231e422fe1771e",
+      "prompt_fragment_sha256": "634d21970736c976ab44f4a0401fcd389b4ce77abca7591198231e422fe1771e"
+    },
+    "revalida_2022_64": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "56432b3a0bc475394626703333b4360b79d804b33bb1018b4ee45eb36e68a547",
+      "prompt_fragment_sha256": "56432b3a0bc475394626703333b4360b79d804b33bb1018b4ee45eb36e68a547"
+    },
+    "revalida_2022_65": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "74dc7d0f9c73bd3271bdb9e63b977076b8377ba4ee21e0a70c669a163fc5c66c",
+      "prompt_fragment_sha256": "52363defa29a719e4484bd586b4fd67b40d0cd794ee9ba40a1ec974aeb2741ec"
+    },
+    "revalida_2022_66": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f1e3e67deb06311c28b072d89b36f3915224db6296e7ebe07809b482ea3d4249",
+      "prompt_fragment_sha256": "f1e3e67deb06311c28b072d89b36f3915224db6296e7ebe07809b482ea3d4249"
+    },
+    "revalida_2022_67": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "91b8c00f5c9c8a25ad6e80ec203781d05bb261471a29ead0f38db961eb8868bc",
+      "prompt_fragment_sha256": "91b8c00f5c9c8a25ad6e80ec203781d05bb261471a29ead0f38db961eb8868bc"
+    },
+    "revalida_2022_68": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f8f12bda092b8e8f724bfb35680f77ad4eaf89890c33e6a22be4e3a037e74b99",
+      "prompt_fragment_sha256": "f8f12bda092b8e8f724bfb35680f77ad4eaf89890c33e6a22be4e3a037e74b99"
+    },
+    "revalida_2022_69": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "765250d3d905f617dce410f927482f0049c4c63a7bfe81e6115c498dd137ddd1",
+      "prompt_fragment_sha256": "765250d3d905f617dce410f927482f0049c4c63a7bfe81e6115c498dd137ddd1"
+    },
+    "revalida_2022_70": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "2b608133957c1486414f8daf554b945812b0366fc1bc2eb41267cfaab91a2dcf",
+      "prompt_fragment_sha256": "2b608133957c1486414f8daf554b945812b0366fc1bc2eb41267cfaab91a2dcf"
+    },
+    "revalida_2022_72": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "fa1bd156f8e7da87d5b977dd75cd4d3716da9e11ac2ffa79d8f9b1d62043bace",
+      "prompt_fragment_sha256": "fa1bd156f8e7da87d5b977dd75cd4d3716da9e11ac2ffa79d8f9b1d62043bace"
+    },
+    "revalida_2022_73": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "0db6bf6b963e80ee70b06413ee97a9e2c0668d37373a92b79cd98a55d7693fef",
+      "prompt_fragment_sha256": "0db6bf6b963e80ee70b06413ee97a9e2c0668d37373a92b79cd98a55d7693fef"
+    },
+    "revalida_2022_74": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "bda9db20a38f657737b958d31eb1cba810cc4f8966a4e72be0004acb2d1e48d1",
+      "prompt_fragment_sha256": "bda9db20a38f657737b958d31eb1cba810cc4f8966a4e72be0004acb2d1e48d1"
+    },
+    "revalida_2022_75": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "cb6cb37c55e8cd448a539ce3b734418d9e08580e0d39371ecff2923b1cdb5440",
+      "prompt_fragment_sha256": "cb6cb37c55e8cd448a539ce3b734418d9e08580e0d39371ecff2923b1cdb5440"
+    },
+    "revalida_2022_76": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d6f22368feab774134dc0a396be98a9b56446ba15fb3bfd5f01cb2a876503dce",
+      "prompt_fragment_sha256": "d6f22368feab774134dc0a396be98a9b56446ba15fb3bfd5f01cb2a876503dce"
+    },
+    "revalida_2022_77": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "488ce5d5ed5135ee54fe3c9e6372740828ec7960bd011b81cd7fb70f847dbdbf",
+      "prompt_fragment_sha256": "488ce5d5ed5135ee54fe3c9e6372740828ec7960bd011b81cd7fb70f847dbdbf"
+    },
+    "revalida_2022_78": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "4459b519e5ae2e78c61d10a2608eb13649b06ceb1a746dbf36b677643de5a59e",
+      "prompt_fragment_sha256": "4459b519e5ae2e78c61d10a2608eb13649b06ceb1a746dbf36b677643de5a59e"
+    },
+    "revalida_2022_79": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f90fcdccfbb304edc7997694c317043a8a2dc955df2026e854ca485d976e53bd",
+      "prompt_fragment_sha256": "f90fcdccfbb304edc7997694c317043a8a2dc955df2026e854ca485d976e53bd"
+    },
+    "revalida_2022_80": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "3b9980d1e04a320692fb92efa2c05c4663a8e2412a1595d7af77d02194af0302",
+      "prompt_fragment_sha256": "45a02d52ddc346c2cdbc1353c825005ac22642707ef55b4a2e26cd86ebbfb071"
+    },
+    "revalida_2022_81": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "f22411b0b8ff5a9b124a55f11fdfa946338d712c99987cdd5f7490e18aecc53e",
+      "prompt_fragment_sha256": "f22411b0b8ff5a9b124a55f11fdfa946338d712c99987cdd5f7490e18aecc53e"
+    },
+    "revalida_2022_82": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "c02b35a2d17802536120d6ddd4d3910f5943f78cb6989057f3aa5b7651048801",
+      "prompt_fragment_sha256": "c02b35a2d17802536120d6ddd4d3910f5943f78cb6989057f3aa5b7651048801"
+    },
+    "revalida_2022_84": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c9f7e851d5409ef48b7fa9503270a60b8abf1a736995d7b1fb637119b1ef9209",
+      "prompt_fragment_sha256": "c9f7e851d5409ef48b7fa9503270a60b8abf1a736995d7b1fb637119b1ef9209"
+    },
+    "revalida_2022_85": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "d307c269bde763a77552de9512ec9a40f9ecdf515f451380961d38587a790e47",
+      "prompt_fragment_sha256": "d307c269bde763a77552de9512ec9a40f9ecdf515f451380961d38587a790e47"
+    },
+    "revalida_2022_86": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "5bd0db5692a9bd5997a6990acf7000633c2d9b097ce7de24965b78697db46800",
+      "prompt_fragment_sha256": "5bd0db5692a9bd5997a6990acf7000633c2d9b097ce7de24965b78697db46800"
+    },
+    "revalida_2022_87": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "23919b7abb75f23d3aa47311384dbfe64bf36911ca5e44bdebc5196c837ccaa4",
+      "prompt_fragment_sha256": "23919b7abb75f23d3aa47311384dbfe64bf36911ca5e44bdebc5196c837ccaa4"
+    },
+    "revalida_2022_88": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "9e342db2020fca3f6dd73eaca7f558ae7a876325b683e3a124b2ddcdace9c129",
+      "prompt_fragment_sha256": "9e342db2020fca3f6dd73eaca7f558ae7a876325b683e3a124b2ddcdace9c129"
+    },
+    "revalida_2022_89": {
+      "sentence_count": 16,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 8,
+      "half_2_sentence_count": 8,
+      "fragment_sha256": "d03919f4d76c01ad81e8cdbe9d3e195260b882840e8a8e0b742efc000081c492",
+      "prompt_fragment_sha256": "d03919f4d76c01ad81e8cdbe9d3e195260b882840e8a8e0b742efc000081c492"
+    },
+    "revalida_2022_90": {
+      "sentence_count": 13,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 6,
+      "half_2_sentence_count": 7,
+      "fragment_sha256": "8eaf04b830435fbf07ecfdea534c9ba4499ca88987c5db570d5d5c2c2f252d97",
+      "prompt_fragment_sha256": "8eaf04b830435fbf07ecfdea534c9ba4499ca88987c5db570d5d5c2c2f252d97"
+    },
+    "revalida_2022_92": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "627171d490d66132b75bb5bf0840d3fe7bc30d42215cb42d3267389520fd2525",
+      "prompt_fragment_sha256": "627171d490d66132b75bb5bf0840d3fe7bc30d42215cb42d3267389520fd2525"
+    },
+    "revalida_2022_93": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "7dcb0dd29a8595afb5f5a2018abde787afd38091ef8c6d72b268b85d46a2abab",
+      "prompt_fragment_sha256": "7dcb0dd29a8595afb5f5a2018abde787afd38091ef8c6d72b268b85d46a2abab"
+    },
+    "revalida_2022_94": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "7b5c5da252c401a1238bd33b6dfeb45a6b7e684d159244b02c380fb6d11d8b7c",
+      "prompt_fragment_sha256": "7b5c5da252c401a1238bd33b6dfeb45a6b7e684d159244b02c380fb6d11d8b7c"
+    },
+    "revalida_2022_95": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "07aabb87e2c501ebd8719034fee431f41ca4d4fa454a413ba43b923126fa1c45",
+      "prompt_fragment_sha256": "07aabb87e2c501ebd8719034fee431f41ca4d4fa454a413ba43b923126fa1c45"
+    },
+    "revalida_2022_96": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "19a98ca43943af60333a97ffdab2df1c32c098e5f90a56233053da83a1fd2d53",
+      "prompt_fragment_sha256": "19a98ca43943af60333a97ffdab2df1c32c098e5f90a56233053da83a1fd2d53"
+    },
+    "revalida_2022_97": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "942e76a56cc9c68f195e3a90e7a34618df4991a0ea7f8d62a22cca74183b9bae",
+      "prompt_fragment_sha256": "942e76a56cc9c68f195e3a90e7a34618df4991a0ea7f8d62a22cca74183b9bae"
+    },
+    "revalida_2022_98": {
+      "sentence_count": 16,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 8,
+      "half_2_sentence_count": 8,
+      "fragment_sha256": "b394fd15f42c4d7c76af8080b13214ba8dfaad61620dee12cdafb1a775ad09f1",
+      "prompt_fragment_sha256": "b394fd15f42c4d7c76af8080b13214ba8dfaad61620dee12cdafb1a775ad09f1"
+    },
+    "revalida_2022_100": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b2966607a80c3139c217fcbc9937bb8fd1d2bbd72b1456e4b31ba03ddbc0ef30",
+      "prompt_fragment_sha256": "b2966607a80c3139c217fcbc9937bb8fd1d2bbd72b1456e4b31ba03ddbc0ef30"
+    },
+    "revalida_2021_1": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "8f16e00d024618652273582c768026cbbe3a2eff017e8496a157ed6de0406862",
+      "prompt_fragment_sha256": "8f16e00d024618652273582c768026cbbe3a2eff017e8496a157ed6de0406862"
+    },
+    "revalida_2021_2": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0d6d0091dd830df8a7d382d4079b99866343c039cc7ee5f8fe01b13fb2b32e0f",
+      "prompt_fragment_sha256": "0d6d0091dd830df8a7d382d4079b99866343c039cc7ee5f8fe01b13fb2b32e0f"
+    },
+    "revalida_2021_3": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "ed322f626060fecfa6410c5dfa72af91e62964f72abc7bdff9a3d69ddc136313",
+      "prompt_fragment_sha256": "ed322f626060fecfa6410c5dfa72af91e62964f72abc7bdff9a3d69ddc136313"
+    },
+    "revalida_2021_4": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "bbff402224f59ae06501920e61e1c9dd315f4dcda73d4c853fcd75160ec0cc7f",
+      "prompt_fragment_sha256": "bbff402224f59ae06501920e61e1c9dd315f4dcda73d4c853fcd75160ec0cc7f"
+    },
+    "revalida_2021_5": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "126488384722b5b081e9ec394ea5decf436b5f34558a7636e05c07a0a3266052",
+      "prompt_fragment_sha256": "126488384722b5b081e9ec394ea5decf436b5f34558a7636e05c07a0a3266052"
+    },
+    "revalida_2021_6": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "c17b245c6e7db81a2af4985f6bea3e74871ba59b3b722595e75268e01c146449",
+      "prompt_fragment_sha256": "c17b245c6e7db81a2af4985f6bea3e74871ba59b3b722595e75268e01c146449"
+    },
+    "revalida_2021_7": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "ac003dc6507c3196bd5b943cb646bd667a8b62601f863f40dff561e818eca4e3",
+      "prompt_fragment_sha256": "ac003dc6507c3196bd5b943cb646bd667a8b62601f863f40dff561e818eca4e3"
+    },
+    "revalida_2021_8": {
+      "sentence_count": 11,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "0a89e2141dac264c98df0c17bd63191c5d23b0a76d8ad505f3be589566565cd0",
+      "prompt_fragment_sha256": "0a89e2141dac264c98df0c17bd63191c5d23b0a76d8ad505f3be589566565cd0"
+    },
+    "revalida_2021_9": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "0987cc7cfb7014f8f55dd9d959eb6e8fddad207cde58a9eb65fa2c4a2861710e",
+      "prompt_fragment_sha256": "0987cc7cfb7014f8f55dd9d959eb6e8fddad207cde58a9eb65fa2c4a2861710e"
+    },
+    "revalida_2021_12": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "bf5f35860fe3061f42a93bf932e769947b75e10fbf6a8e7b1b9c268fdd79e777",
+      "prompt_fragment_sha256": "bf5f35860fe3061f42a93bf932e769947b75e10fbf6a8e7b1b9c268fdd79e777"
+    },
+    "revalida_2021_13": {
+      "sentence_count": 12,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 6,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "0c295b29e58996e0fb415877bcb3b4de1a752eee2477559d7d3f889f2cd7bb9d",
+      "prompt_fragment_sha256": "0c295b29e58996e0fb415877bcb3b4de1a752eee2477559d7d3f889f2cd7bb9d"
+    },
+    "revalida_2021_14": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "2c24c70e560eeb74d506200e0e33e28ff2156577d49bbb13c89dcd3d69592279",
+      "prompt_fragment_sha256": "2c24c70e560eeb74d506200e0e33e28ff2156577d49bbb13c89dcd3d69592279"
+    },
+    "revalida_2021_15": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "32c3030b6da19eabf892e02ec3be7ec0214d9eeb07cbfc21c097423b960e8daf",
+      "prompt_fragment_sha256": "32c3030b6da19eabf892e02ec3be7ec0214d9eeb07cbfc21c097423b960e8daf"
+    },
+    "revalida_2021_16": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "31bca588afd82e93fa23b00948e07cad94414faba52791946360403a006f1efe",
+      "prompt_fragment_sha256": "31bca588afd82e93fa23b00948e07cad94414faba52791946360403a006f1efe"
+    },
+    "revalida_2021_17": {
+      "sentence_count": 17,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 8,
+      "half_2_sentence_count": 9,
+      "fragment_sha256": "4b49bbb42a1b465c99c84532a25c5c170a86e89d6c97d5ca66cfc53d4769e7f6",
+      "prompt_fragment_sha256": "4b49bbb42a1b465c99c84532a25c5c170a86e89d6c97d5ca66cfc53d4769e7f6"
+    },
+    "revalida_2021_18": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "3d9966e76993c266843d6f21753cff59be3b7ead8f95b33fd0e1e4a554d8d8ad",
+      "prompt_fragment_sha256": "3d9966e76993c266843d6f21753cff59be3b7ead8f95b33fd0e1e4a554d8d8ad"
+    },
+    "revalida_2021_19": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "58add2dab4d5f4d0fe15b812f467ed11e28ccdcd1bbea3f2831f26d47616616e",
+      "prompt_fragment_sha256": "58add2dab4d5f4d0fe15b812f467ed11e28ccdcd1bbea3f2831f26d47616616e"
+    },
+    "revalida_2021_20": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "b3a3e5f46c2377d6aa19e83ec2cdbe28f7f3149ab601c214faf11300d08be6e6",
+      "prompt_fragment_sha256": "b3a3e5f46c2377d6aa19e83ec2cdbe28f7f3149ab601c214faf11300d08be6e6"
+    },
+    "revalida_2021_21": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "aa7eaa3f948276a5518cd15d7c9480bd08673daa1fd5ff9dab929be0015822fd",
+      "prompt_fragment_sha256": "aa7eaa3f948276a5518cd15d7c9480bd08673daa1fd5ff9dab929be0015822fd"
+    },
+    "revalida_2021_22": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "8800bfa5cdc8a1a597892cd6946aeb95fb7981d41bc25f660b120a7b70d724f5",
+      "prompt_fragment_sha256": "8800bfa5cdc8a1a597892cd6946aeb95fb7981d41bc25f660b120a7b70d724f5"
+    },
+    "revalida_2021_23": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "4f12e87e912981b65863dca6939206753ba74674e7f3b74c032f060007a62c1b",
+      "prompt_fragment_sha256": "4f12e87e912981b65863dca6939206753ba74674e7f3b74c032f060007a62c1b"
+    },
+    "revalida_2021_24": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "524959af033ae3f9115992fdd395a1e2c92eedbdb1b3bb0f9b28bad46053d960",
+      "prompt_fragment_sha256": "524959af033ae3f9115992fdd395a1e2c92eedbdb1b3bb0f9b28bad46053d960"
+    },
+    "revalida_2021_25": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "57f0e7a4b2261f523d381244570ea0c7124d401ef5be26a7522f2881bb1b5269",
+      "prompt_fragment_sha256": "57f0e7a4b2261f523d381244570ea0c7124d401ef5be26a7522f2881bb1b5269"
+    },
+    "revalida_2021_27": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "401a018599e677e0eafac823823a224284037f3ba326daf7b87ca3c9aafddc26",
+      "prompt_fragment_sha256": "401a018599e677e0eafac823823a224284037f3ba326daf7b87ca3c9aafddc26"
+    },
+    "revalida_2021_28": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "29e043e8f4e8fb4a5d4d84ba5f0308d917809e1ca854b2f16d622f9b7aeaf199",
+      "prompt_fragment_sha256": "29e043e8f4e8fb4a5d4d84ba5f0308d917809e1ca854b2f16d622f9b7aeaf199"
+    },
+    "revalida_2021_29": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9d7515a02490a69e9a7b30e9fd0f96ccd76c7f340bade9c6f95828ab6a7ec679",
+      "prompt_fragment_sha256": "9d7515a02490a69e9a7b30e9fd0f96ccd76c7f340bade9c6f95828ab6a7ec679"
+    },
+    "revalida_2021_30": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "907e8fe6fa60dcb751b1e774719af763e4d747c45f56ae434d3c4c3a35ec7fc5",
+      "prompt_fragment_sha256": "907e8fe6fa60dcb751b1e774719af763e4d747c45f56ae434d3c4c3a35ec7fc5"
+    },
+    "revalida_2021_33": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "0cf11ab30a120f073ef2a1e486504151d20bfe48895fc6e22990f3981eed7519",
+      "prompt_fragment_sha256": "0cf11ab30a120f073ef2a1e486504151d20bfe48895fc6e22990f3981eed7519"
+    },
+    "revalida_2021_34": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "ecc24db82ec60c8bd20fbcf47ba43179c9bbcd51677dfa33f66c58fb57e98f00",
+      "prompt_fragment_sha256": "ecc24db82ec60c8bd20fbcf47ba43179c9bbcd51677dfa33f66c58fb57e98f00"
+    },
+    "revalida_2021_35": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "69fec9c561f42e2284ce6e6c5c193672a88965030de03a1ddb7eea443a665852",
+      "prompt_fragment_sha256": "69fec9c561f42e2284ce6e6c5c193672a88965030de03a1ddb7eea443a665852"
+    },
+    "revalida_2021_36": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "3f07705eedabba1584edcf44b0a1f94a8a9bfbc43c488cd8debd869718da46eb",
+      "prompt_fragment_sha256": "3f07705eedabba1584edcf44b0a1f94a8a9bfbc43c488cd8debd869718da46eb"
+    },
+    "revalida_2021_37": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "cad008501166a2e0ed7e53023535e88ec831d0ce4b3f46347f806a0fd9cfb9b6",
+      "prompt_fragment_sha256": "cad008501166a2e0ed7e53023535e88ec831d0ce4b3f46347f806a0fd9cfb9b6"
+    },
+    "revalida_2021_38": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "5db4b5859beb991289f090509f9ab0e5a632eaa5fe8096be7548f31e027cba3e",
+      "prompt_fragment_sha256": "5db4b5859beb991289f090509f9ab0e5a632eaa5fe8096be7548f31e027cba3e"
+    },
+    "revalida_2021_39": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "e88a4afc2ab278bd0f0870accb3e970923b5f23753b6051a3a651a9ef63232bf",
+      "prompt_fragment_sha256": "e88a4afc2ab278bd0f0870accb3e970923b5f23753b6051a3a651a9ef63232bf"
+    },
+    "revalida_2021_40": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "ead6eb11d90c3994e1e5e13bac13eb53390b6451edd514b959af6870f1cb3ef5",
+      "prompt_fragment_sha256": "ead6eb11d90c3994e1e5e13bac13eb53390b6451edd514b959af6870f1cb3ef5"
+    },
+    "revalida_2021_42": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "21c43f7df213815a7debce0f5562d00fa0a22e73766b16026c0222e1d83ee313",
+      "prompt_fragment_sha256": "21c43f7df213815a7debce0f5562d00fa0a22e73766b16026c0222e1d83ee313"
+    },
+    "revalida_2021_43": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "22a9b31a2dcce63019d2e66e65bec82528dcaea43b6e130748f807f67962ebe2",
+      "prompt_fragment_sha256": "22a9b31a2dcce63019d2e66e65bec82528dcaea43b6e130748f807f67962ebe2"
+    },
+    "revalida_2021_45": {
+      "sentence_count": 12,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 6,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "eb2d2b6c170a16987c5f5ef0c3aee1b98c753074f7126ae1c76a299b035bfba6",
+      "prompt_fragment_sha256": "eb2d2b6c170a16987c5f5ef0c3aee1b98c753074f7126ae1c76a299b035bfba6"
+    },
+    "revalida_2021_46": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "28e28c38e90d4f1ef23d0ea4d4e2a7d2d91cb89f86a1ba2d2b954fe940963b94",
+      "prompt_fragment_sha256": "28e28c38e90d4f1ef23d0ea4d4e2a7d2d91cb89f86a1ba2d2b954fe940963b94"
+    },
+    "revalida_2021_47": {
+      "sentence_count": 1,
+      "method": "manual",
+      "cut_index": 231,
+      "fragment_sha256": "8e52b4ddee6d94b42b4de6fa556c11088847dcda713b25791e0c1a6decbc63fc",
+      "prompt_fragment_sha256": "8e52b4ddee6d94b42b4de6fa556c11088847dcda713b25791e0c1a6decbc63fc"
+    },
+    "revalida_2021_48": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "0ab2bb93c3e0f767ae7822eb51fd365e629c0179abe9c2b844284f0dfe932651",
+      "prompt_fragment_sha256": "0ab2bb93c3e0f767ae7822eb51fd365e629c0179abe9c2b844284f0dfe932651"
+    },
+    "revalida_2021_49": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "cd90b4699f1dafccb4278ff3eb3c40e9c6bfafbc3d5d2f35ae86fbc257d19c57",
+      "prompt_fragment_sha256": "cd90b4699f1dafccb4278ff3eb3c40e9c6bfafbc3d5d2f35ae86fbc257d19c57"
+    },
+    "revalida_2021_50": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "cc24450ea47d8214cbafcc694e11c3662f1ba3c6df9bd7df71470a9f85c6fe12",
+      "prompt_fragment_sha256": "cc24450ea47d8214cbafcc694e11c3662f1ba3c6df9bd7df71470a9f85c6fe12"
+    },
+    "revalida_2021_51": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "3a13cfb8b31755b118898a84b3db7ff403a8c8116e2dc1d96df7a109df88e562",
+      "prompt_fragment_sha256": "3a13cfb8b31755b118898a84b3db7ff403a8c8116e2dc1d96df7a109df88e562"
+    },
+    "revalida_2021_52": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "ded60f0863dfd06321b67cc27006253edb354bde8316124246fe0ab23ccc9f1e",
+      "prompt_fragment_sha256": "ded60f0863dfd06321b67cc27006253edb354bde8316124246fe0ab23ccc9f1e"
+    },
+    "revalida_2021_53": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "4f480d61d4c7004eeb9fc8a2c4e1efbd5da805b292f6ab5fa28b9ced90bd28f6",
+      "prompt_fragment_sha256": "4f480d61d4c7004eeb9fc8a2c4e1efbd5da805b292f6ab5fa28b9ced90bd28f6"
+    },
+    "revalida_2021_54": {
+      "sentence_count": 9,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "2524d9034955f6c7517c503cbba0244a5362c4462147026d3bb8d236ff305f03",
+      "prompt_fragment_sha256": "2524d9034955f6c7517c503cbba0244a5362c4462147026d3bb8d236ff305f03"
+    },
+    "revalida_2021_55": {
+      "sentence_count": 1,
+      "method": "manual",
+      "cut_index": 61,
+      "fragment_sha256": "57c2008fe5da2fcf046462c09546d28e160c4f6b578a500232862d9e8c9dc493",
+      "prompt_fragment_sha256": "57c2008fe5da2fcf046462c09546d28e160c4f6b578a500232862d9e8c9dc493"
+    },
+    "revalida_2021_56": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "ec64ecc1c8050a8f225c5297acf9d6a188cc32774c64824169ecee85c65bd5a5",
+      "prompt_fragment_sha256": "ec64ecc1c8050a8f225c5297acf9d6a188cc32774c64824169ecee85c65bd5a5"
+    },
+    "revalida_2021_58": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "95b1946da80ed457c285b6f8979bea1979e85387306d3adcb99fb0858b212f49",
+      "prompt_fragment_sha256": "95b1946da80ed457c285b6f8979bea1979e85387306d3adcb99fb0858b212f49"
+    },
+    "revalida_2021_60": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "4821cce63cd6cf34923979ba068a2efe1345b5932712c1331141e1c9c120c256",
+      "prompt_fragment_sha256": "4821cce63cd6cf34923979ba068a2efe1345b5932712c1331141e1c9c120c256"
+    },
+    "revalida_2021_61": {
+      "sentence_count": 11,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "4509d760628cca4fb3d8c9aaaea41e7ad0ef97afb619851f1a4cf513e96b1539",
+      "prompt_fragment_sha256": "4509d760628cca4fb3d8c9aaaea41e7ad0ef97afb619851f1a4cf513e96b1539"
+    },
+    "revalida_2021_62": {
+      "sentence_count": 11,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "7044b7cf2c6270cb79a5d07c4ce2b85bdf5b2c1bdab8fff9cf123c09a3f8e26a",
+      "prompt_fragment_sha256": "7044b7cf2c6270cb79a5d07c4ce2b85bdf5b2c1bdab8fff9cf123c09a3f8e26a"
+    },
+    "revalida_2021_64": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "86dc67948e1cae781f848d8bd358fe6e27efa4eb9ca45f79bfae21c33349ace5",
+      "prompt_fragment_sha256": "86dc67948e1cae781f848d8bd358fe6e27efa4eb9ca45f79bfae21c33349ace5"
+    },
+    "revalida_2021_65": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "540076eaa924eba6e535b07ce0b6f9614a2c9b1c15c46614d33d72c2a295a39a",
+      "prompt_fragment_sha256": "540076eaa924eba6e535b07ce0b6f9614a2c9b1c15c46614d33d72c2a295a39a"
+    },
+    "revalida_2021_66": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "1cf2c5920e1d1b8cbaea42682e5a22879a3e21898cbf107a11ce2e9232a52ab6",
+      "prompt_fragment_sha256": "1cf2c5920e1d1b8cbaea42682e5a22879a3e21898cbf107a11ce2e9232a52ab6"
+    },
+    "revalida_2021_68": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "872f8e2ea2e0ff43e72aef267cad0dd3542ce9d7d9d33d1b8dfffd5f56849e7c",
+      "prompt_fragment_sha256": "872f8e2ea2e0ff43e72aef267cad0dd3542ce9d7d9d33d1b8dfffd5f56849e7c"
+    },
+    "revalida_2021_69": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "da8c786dcfc199a1cfed82d312c90e210b657849c2bf4fe45c286997c497b959",
+      "prompt_fragment_sha256": "da8c786dcfc199a1cfed82d312c90e210b657849c2bf4fe45c286997c497b959"
+    },
+    "revalida_2021_70": {
+      "sentence_count": 13,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 6,
+      "half_2_sentence_count": 7,
+      "fragment_sha256": "0469fc9b44cd6b67dc1f9dab74f4a393f3ddc9c0851c44ff55c1994f6c48f7f5",
+      "prompt_fragment_sha256": "0469fc9b44cd6b67dc1f9dab74f4a393f3ddc9c0851c44ff55c1994f6c48f7f5"
+    },
+    "revalida_2021_71": {
+      "sentence_count": 6,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "edd2bf72ac112e91dee036d8b64319dbe88a6fcbe01dbafc6d81b716822e04fc",
+      "prompt_fragment_sha256": "edd2bf72ac112e91dee036d8b64319dbe88a6fcbe01dbafc6d81b716822e04fc"
+    },
+    "revalida_2021_72": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "55ea1f0384b1f5e4fc1586d4214753113c092eb6d4395b8200db74e2ecf7f4b3",
+      "prompt_fragment_sha256": "55ea1f0384b1f5e4fc1586d4214753113c092eb6d4395b8200db74e2ecf7f4b3"
+    },
+    "revalida_2021_73": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "b7db559ab496f579ce6137122e66480230d16affe53457e7a4c8ab130935cecc",
+      "prompt_fragment_sha256": "b7db559ab496f579ce6137122e66480230d16affe53457e7a4c8ab130935cecc"
+    },
+    "revalida_2021_74": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "83e87978651f048355385f16c855480bd46b3ecc5f2f97578b190213068b544e",
+      "prompt_fragment_sha256": "83e87978651f048355385f16c855480bd46b3ecc5f2f97578b190213068b544e"
+    },
+    "revalida_2021_75": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "884e80af9d0c5dd3f8178c2b405add30fe67ecf51615158f8831ee8827af9bc5",
+      "prompt_fragment_sha256": "884e80af9d0c5dd3f8178c2b405add30fe67ecf51615158f8831ee8827af9bc5"
+    },
+    "revalida_2021_76": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "7d4ef3f78a29b9634308d6a20a77a20105f8d29d6cf757040163e22dc2ef3894",
+      "prompt_fragment_sha256": "7d4ef3f78a29b9634308d6a20a77a20105f8d29d6cf757040163e22dc2ef3894"
+    },
+    "revalida_2021_77": {
+      "sentence_count": 11,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 6,
+      "fragment_sha256": "8da189989fac4ecacb2f6337e9e661ad10fbd939d08e18cb4f37df37e8d9c390",
+      "prompt_fragment_sha256": "8da189989fac4ecacb2f6337e9e661ad10fbd939d08e18cb4f37df37e8d9c390"
+    },
+    "revalida_2021_78": {
+      "sentence_count": 7,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 3,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "4932af211b49c1e38b10d5248a279fa03477953d49c4cef3155be7f4088f5160",
+      "prompt_fragment_sha256": "4932af211b49c1e38b10d5248a279fa03477953d49c4cef3155be7f4088f5160"
+    },
+    "revalida_2021_79": {
+      "sentence_count": 17,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 8,
+      "half_2_sentence_count": 9,
+      "fragment_sha256": "771a5d86ada2f19773862bf7a70765aa77728896ed5def82c6b22b61412a18f4",
+      "prompt_fragment_sha256": "771a5d86ada2f19773862bf7a70765aa77728896ed5def82c6b22b61412a18f4"
+    },
+    "revalida_2021_81": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "36fe0db558110a27c35c64a9628e75b3302726c52b0ad3e11b56ab8cda496727",
+      "prompt_fragment_sha256": "36fe0db558110a27c35c64a9628e75b3302726c52b0ad3e11b56ab8cda496727"
+    },
+    "revalida_2021_82": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "125577b6b7607322f240c59cc86d542c476407ab8abe84a1182d1699df046f71",
+      "prompt_fragment_sha256": "9891b85a85319f3e8f9c41f22b85b2883d2a7f88a87e76e6221d5e5358862472"
+    },
+    "revalida_2021_83": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "d24923aba992e482b85380720f18756e4096d8daf8afc30d2cc55633a85630c4",
+      "prompt_fragment_sha256": "d24923aba992e482b85380720f18756e4096d8daf8afc30d2cc55633a85630c4"
+    },
+    "revalida_2021_84": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "f8cc99f4006d6c32460055e81b7cea24698e6f0cfb44182acb3ae4d88eb85815",
+      "prompt_fragment_sha256": "f8cc99f4006d6c32460055e81b7cea24698e6f0cfb44182acb3ae4d88eb85815"
+    },
+    "revalida_2021_85": {
+      "sentence_count": 10,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 5,
+      "half_2_sentence_count": 5,
+      "fragment_sha256": "16dc507463e92863cdaa5f1dd8cce450f13aedaea4d7d3a5230a91b9e0ce4628",
+      "prompt_fragment_sha256": "16dc507463e92863cdaa5f1dd8cce450f13aedaea4d7d3a5230a91b9e0ce4628"
+    },
+    "revalida_2021_86": {
+      "sentence_count": 8,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 4,
+      "half_2_sentence_count": 4,
+      "fragment_sha256": "026c78e892978735917b4995d1d23fde477f2d7b44c664472f8b77305d9e7f1a",
+      "prompt_fragment_sha256": "026c78e892978735917b4995d1d23fde477f2d7b44c664472f8b77305d9e7f1a"
+    },
+    "revalida_2021_87": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "9e8a8e636d0b32130e0babce36c6fd66d7afd586fba41751bfdbf26109cd9047",
+      "prompt_fragment_sha256": "9e8a8e636d0b32130e0babce36c6fd66d7afd586fba41751bfdbf26109cd9047"
+    },
+    "revalida_2021_88": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "ac15346d1389ca3ff0714b8c973544700539b365320fffe3a4e0d83c66b0708c",
+      "prompt_fragment_sha256": "ac15346d1389ca3ff0714b8c973544700539b365320fffe3a4e0d83c66b0708c"
+    },
+    "revalida_2021_89": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "13f8941fc7aeaeed0c4a7451c3b3195d6a404315fdcb6ba315a6f6a58a3ebb8a",
+      "prompt_fragment_sha256": "13f8941fc7aeaeed0c4a7451c3b3195d6a404315fdcb6ba315a6f6a58a3ebb8a"
+    },
+    "revalida_2021_90": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "ff03af821ebfb7c7200d03c58a7c4a11c253916afe0d6bfd9d0fc5c7da2f8150",
+      "prompt_fragment_sha256": "ff03af821ebfb7c7200d03c58a7c4a11c253916afe0d6bfd9d0fc5c7da2f8150"
+    },
+    "revalida_2021_91": {
+      "sentence_count": 3,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "f9d371cb1ac2fbc9dcea2cca669be9f45642571f55cdaaed5139e9161158661d",
+      "prompt_fragment_sha256": "f9d371cb1ac2fbc9dcea2cca669be9f45642571f55cdaaed5139e9161158661d"
+    },
+    "revalida_2021_94": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "3ed6f66982a0ed785703d9a223e8953839468857fd0daf2482f3ab84ce5d8af8",
+      "prompt_fragment_sha256": "3ed6f66982a0ed785703d9a223e8953839468857fd0daf2482f3ab84ce5d8af8"
+    },
+    "revalida_2021_95": {
+      "sentence_count": 5,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 3,
+      "fragment_sha256": "e4b564859349c0eef504261c6e645da1e915a33df826d3bf18e79e5f0e43b54d",
+      "prompt_fragment_sha256": "e4b564859349c0eef504261c6e645da1e915a33df826d3bf18e79e5f0e43b54d"
+    },
+    "revalida_2021_96": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "a81e82da74f9a2634645192f754efd81965009ff39d475bff2e3c975dddd3681",
+      "prompt_fragment_sha256": "a81e82da74f9a2634645192f754efd81965009ff39d475bff2e3c975dddd3681"
+    },
+    "revalida_2021_97": {
+      "sentence_count": 4,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 2,
+      "half_2_sentence_count": 2,
+      "fragment_sha256": "58647d5c128024fb611e2132b58cbffdf8d768a4d9302fff81f30124ad274869",
+      "prompt_fragment_sha256": "58647d5c128024fb611e2132b58cbffdf8d768a4d9302fff81f30124ad274869"
+    },
+    "revalida_2021_98": {
+      "sentence_count": 2,
+      "method": "sentence_boundary",
+      "half_1_sentence_count": 1,
+      "half_2_sentence_count": 1,
+      "fragment_sha256": "6234d45f44fe8ff010533165ada070e1f598da458ccc2d82113899429dfd8643",
+      "prompt_fragment_sha256": "6234d45f44fe8ff010533165ada070e1f598da458ccc2d82113899429dfd8643"
+    }
+  }
+}

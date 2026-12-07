@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:54.502268+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "56eb8422634a20ddc00f844c7a044a8d781c573ad36765a3e2549b62464ffec2",
+  "elapsed_seconds": 2.748,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sintomas sugestivos de tuberculose (tosse, febre, dispneia progressiva) e possui um fator de risco epidemiológico significativo (contato com familiar com TB que abandonou tratamento). A conduta inicial deve ser a investigação diagnóstica completa para TB (3 amostras de escarro para baciloscopia, TMR-TB e cultura), além de exames complementares (Raio-X) e rastreio de outras infecções relevantes (HIV). A orientação de uso de máscara deve ser a cirúrgica (padrão para pacientes com suspeita de TB, visando proteção da comunidade), e não a de tecido (menos eficaz) ou N-95 (reservada para profissionais de saúde ou em situações de alta transmissão/risco). É crucial investigar os contatos e, dada a suspeita clínica e epidemiológica, o encaminhamento para o serviço de referência em TB é mandatório para seguimento e tratamento adequado, conforme protocolos do Ministério da Saúde.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sintomas sugestivos de tuberculose (tosse, febre, dispneia progressiva) e possui um fator de risco epidemiológico significativo (contato com familiar com TB que abandonou tratamento). A conduta inicial deve ser a investigação diagnóstica completa para TB (3 amostras de escarro para baciloscopia, TMR-TB e cultura), além de exames complementares (Raio-X) e rastreio de outras infecções relevantes (HIV). A orientação de uso de máscara deve ser a cirúrgica (padrão para pacientes com suspeita de TB, visando proteção da comunidade), e não a de tecido (menos eficaz) ou N-95 (reservada para profissionais de saúde ou em situações de alta transmissão/risco). É crucial investigar os contatos e, dada a suspeita clínica e epidemiológica, o encaminhamento para o serviço de referência em TB é mandatório para seguimento e tratamento adequado, conforme protocolos do Ministério da Saúde.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-db6b547b-72c0-4d81-9a4f-0e35334e65d6",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 607,
+    "total_tokens": 828,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

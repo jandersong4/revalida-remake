@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_65",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "96d8faa7079a44036da40875e1f707699d2c4d7b75ce0af93b5abb5f40f0cee1",
+  "timestamp": "2026-11-27T05:15:59.427321+00:00",
+  "raw_response": {
+    "id": "chatcmpl-ce8e9785-0b51-46ca-b8e1-1c1559e1d89a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um aconselhamento em saúde focado na modificação de hábitos de vida por uma paciente, qual abordagem terapêutica é mais eficaz para promover a adesão sustentável, considerando a complexidade psicológica do comportamento humano?\\nA) nos benefícios de uma mudança, buscando pressionar a paciente a iniciar um novo estilo de vida.\\nB) na resistência à mudança, confrontando e debatendo com a paciente sobre a importância de novos hábitos.\\nC) nas consequências dos fatores de risco atuais, explicando com detalhes os malefícios da não mudança de hábitos.\\nD) na ambivalência de emoções, abordando discrepâncias entre o comportamento atual e objetivos mais amplos da paciente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756559,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 143,
+      "prompt_tokens": 325,
+      "total_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-ce8e9785-0b51-46ca-b8e1-1c1559e1d89a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um aconselhamento em saúde focado na modificação de hábitos de vida por uma paciente, qual abordagem terapêutica é mais eficaz para promover a adesão sustentável, considerando a complexidade psicológica do comportamento humano?\\nA) nos benefícios de uma mudança, buscando pressionar a paciente a iniciar um novo estilo de vida.\\nB) na resistência à mudança, confrontando e debatendo com a paciente sobre a importância de novos hábitos.\\nC) nas consequências dos fatores de risco atuais, explicando com detalhes os malefícios da não mudança de hábitos.\\nD) na ambivalência de emoções, abordando discrepâncias entre o comportamento atual e objetivos mais amplos da paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 143,
+    "prompt_tokens": 325,
+    "total_tokens": 468,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

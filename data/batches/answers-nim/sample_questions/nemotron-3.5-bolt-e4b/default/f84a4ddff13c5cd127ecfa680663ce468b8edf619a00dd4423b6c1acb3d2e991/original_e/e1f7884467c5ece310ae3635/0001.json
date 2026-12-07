@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:11.208846+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "319eb30a2e9d37f9f467a48f75cdddb284fede7cadeb4d733c6410c841dd1590",
+  "elapsed_seconds": 3.034,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em um paciente grave, submetido a cirurgia abdominal complexa (laparotomia para transplante hepático) e em ventilação mecânica, a febre no primeiro dia de pós-operatório é altamente sugestiva de infecção. A fonte mais comum de infecção em pacientes críticos e cirúrgicos é a sepse de origem desconhecida ou infecção de corrente sanguínea (bacteremia/sepse). A hemocultura é o exame padrão-ouro e prioritário para identificar o agente etiológico da infecção sistêmica (sepsis), sendo mais relevante do que exames de imagem isolados (USG, RX) ou culturas localizadas (urocultura) como primeira investigação etiológica da febre em estado crítico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em um paciente grave, submetido a cirurgia abdominal complexa (laparotomia para transplante hepático) e em ventilação mecânica, a febre no primeiro dia de pós-operatório é altamente sugestiva de infecção. A fonte mais comum de infecção em pacientes críticos e cirúrgicos é a sepse de origem desconhecida ou infecção de corrente sanguínea (bacteremia/sepse). A hemocultura é o exame padrão-ouro e prioritário para identificar o agente etiológico da infecção sistêmica (sepsis), sendo mais relevante do que exames de imagem isolados (USG, RX) ou culturas localizadas (urocultura) como primeira investigação etiológica da febre em estado crítico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-77a09d1d-6d83-494e-b500-e70e89919ffc",
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 287,
+    "total_tokens": 458,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

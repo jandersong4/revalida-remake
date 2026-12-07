@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:43.826824+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "52350552c5ef9e0f25f26fa1764f15c014c0a1926cdaefb50ece7fb8445e2c19",
+  "elapsed_seconds": 3.055,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um mecanismo de trauma (queda com impacto na cabeça) e uma pontuação de Glasgow de 15, o que classicamente a enquadraria em um traumatismo craniano leve (TCL). Em TCL, a conduta inicial é a observação clínica seriada, pois a maioria das lesões graves não se manifesta imediatamente. A solicitação de TC de crânio de rotina em TCL sem sinais de alarme (vômitos, amnésia, alteração de consciência, etc.) não é indicada inicialmente, pois aumenta a exposição à radiação desnecessariamente. A TC deve ser reservada para reavaliação se houver piora neurológica (ex: Glasgow < 15 após 2 horas) ou surgimento de sinais de alarme, conforme protocolos de manejo de TCE leve.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um mecanismo de trauma (queda com impacto na cabeça) e uma pontuação de Glasgow de 15, o que classicamente a enquadraria em um traumatismo craniano leve (TCL). Em TCL, a conduta inicial é a observação clínica seriada, pois a maioria das lesões graves não se manifesta imediatamente. A solicitação de TC de crânio de rotina em TCL sem sinais de alarme (vômitos, amnésia, alteração de consciência, etc.) não é indicada inicialmente, pois aumenta a exposição à radiação desnecessariamente. A TC deve ser reservada para reavaliação se houver piora neurológica (ex: Glasgow < 15 após 2 horas) ou surgimento de sinais de alarme, conforme protocolos de manejo de TCE leve.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d4bde8a4-1ce9-495d-bb9c-dc2f6fdab12c",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 412,
+    "total_tokens": 599,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

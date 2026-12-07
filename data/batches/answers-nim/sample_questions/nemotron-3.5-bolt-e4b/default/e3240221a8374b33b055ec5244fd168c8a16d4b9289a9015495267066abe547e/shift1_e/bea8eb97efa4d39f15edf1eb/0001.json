@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:03.851089+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e4073e2cbeb238fb73df12bd350ec0063326e3e495fa50a2b82312b5c83f9dda",
+  "elapsed_seconds": 3.533,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico (PA 85/60 mmHg, FC 135 bpm) após trauma de alta energia (queda de altura). A prioridade inicial no trauma é o ABCDE (Airway, Breathing, Circulation, Disability, Exposure). A via aérea está pérvia, mas a respiração é rápida e superficial, e o paciente está cianótico, indicando má oxigenação e instabilidade hemodinâmica. A conduta inicial deve focar na estabilização circulatória e respiratória. A entubação orotraqueal garante a proteção da via aérea e suporte ventilatório adequado, enquanto a ultrassonografia de tórax (FAST/eFAST) é rápida e essencial para identificar rapidamente hemotórax, pneumotórax hipertensivo ou tamponamento cardíaco, que são causas comuns de instabilidade em trauma torácico. As opções A, B e D são procedimentos invasivos que não são a primeira linha de manejo sem confirmação diagnóstica imediata ou estabilização inicial. A opção C combina a garantia da ventilação/via aérea com a investigação diagnóstica rápida necessária para guiar o tratamento do choque traumático.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico (PA 85/60 mmHg, FC 135 bpm) após trauma de alta energia (queda de altura). A prioridade inicial no trauma é o ABCDE (Airway, Breathing, Circulation, Disability, Exposure). A via aérea está pérvia, mas a respiração é rápida e superficial, e o paciente está cianótico, indicando má oxigenação e instabilidade hemodinâmica. A conduta inicial deve focar na estabilização circulatória e respiratória. A entubação orotraqueal garante a proteção da via aérea e suporte ventilatório adequado, enquanto a ultrassonografia de tórax (FAST/eFAST) é rápida e essencial para identificar rapidamente hemotórax, pneumotórax hipertensivo ou tamponamento cardíaco, que são causas comuns de instabilidade em trauma torácico. As opções A, B e D são procedimentos invasivos que não são a primeira linha de manejo sem confirmação diagnóstica imediata ou estabilização inicial. A opção C combina a garantia da ventilação/via aérea com a investigação diagnóstica rápida necessária para guiar o tratamento do choque traumático.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-79ff83ee-219a-4466-bf62-f1de58df031b",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 353,
+    "total_tokens": 617,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

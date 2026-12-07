@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:40.476848+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bdfc49fef1f0489fef2efa639509cf597072f48be8fb7b7ff8d6ed1ade536641",
+  "elapsed_seconds": 3.938,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais de dengue (febre, cefaleia, mialgia, dor retro-orbitária, petéquias e NS1 reagente). A classificação de dengue (Grupo A ou B) é determinada pela presença de sinais de alarme. Os sinais de alarme incluem dor abdominal intensa e contínua, vômitos persistentes, letargia, sangramentos de mucosas, hepatomegalia, e queda abrupta de plaquetas. Neste caso, o paciente relata dor abdominal leve e episódios de vômitos, mas não apresenta sinais de alarme graves (como dor abdominal intensa ou choque). No entanto, a presença de petéquias e a necessidade de monitoramento laboratorial (hemograma) para avaliar plaquetopenia e hemoconcentração, mesmo sem sinais de alarme evidentes, o coloca no Grupo B (dengue com sinais de alerta ou que necessita de observação mais rigorosa do que o Grupo A). O Grupo A é para casos leves sem sinais de alarme. O Grupo B exige solicitação de hemograma e observação clínica, mas não necessariamente internação imediata por 48 horas, a menos que os exames indiquem progressão para choque ou sangramento grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de dengue (febre, cefaleia, mialgia, dor retro-orbitária, petéquias e NS1 reagente). A classificação de dengue (Grupo A ou B) é determinada pela presença de sinais de alarme. Os sinais de alarme incluem dor abdominal intensa e contínua, vômitos persistentes, letargia, sangramentos de mucosas, hepatomegalia, e queda abrupta de plaquetas. Neste caso, o paciente relata dor abdominal leve e episódios de vômitos, mas não apresenta sinais de alarme graves (como dor abdominal intensa ou choque). No entanto, a presença de petéquias e a necessidade de monitoramento laboratorial (hemograma) para avaliar plaquetopenia e hemoconcentração, mesmo sem sinais de alarme evidentes, o coloca no Grupo B (dengue com sinais de alerta ou que necessita de observação mais rigorosa do que o Grupo A). O Grupo A é para casos leves sem sinais de alarme. O Grupo B exige solicitação de hemograma e observação clínica, mas não necessariamente internação imediata por 48 horas, a menos que os exames indiquem progressão para choque ou sangramento grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bfab8336-58fe-45e9-b72d-c5e3f214c7f5",
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 378,
+    "total_tokens": 649,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

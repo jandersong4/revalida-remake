@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:06:04.371416+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_96",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f258df2396b9a473e422e2fc2bb20071c6f513d50cc25507d55a2efc150e1c4f",
+  "elapsed_seconds": 2.253,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta hiponatremia aguda grave (sódio sérico 118 mEq/L) com sinais neurológicos graves (rebaixamento da consciência, convulsões). A tomografia computadorizada de crânio é sem alterações estruturais, o que descarta lesões massivas ou hemorragia. O perfil laboratorial (osmolaridade plasmática baixa 250 mOsm/kg e osmolaridade urinária alta 600 mOsm/kg) indica hiponatremia euvolêmica com síndrome de secreção inapropriada de hormônio antidiurético (SIADH), frequentemente associada a neoplasias como câncer de pulmão de pequenas células. O rebaixamento da consciência e as convulsões são decorrentes da baixa osmolaridade cerebral. A conduta inicial mais adequada é a correção lenta da natremia usando soro hipertônico (3%) para reverter os sintomas agudos e prevenir complicações como edema cerebral, sendo a infusão controlada a 0,05 mL/kg/min a conduta padrão para correção segura em ambiente hospitalar. As outras opções são inadequadas: a dexametasona (B) não é o tratamento primário para hiponatremia; a desmopressina (C) agrava a retenção de água; e a restrição hídrica (D) é medida adjuvante, mas insuficiente sozinha para correção aguda de sintomas graves.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta hiponatremia aguda grave (sódio sérico 118 mEq/L) com sinais neurológicos graves (rebaixamento da consciência, convulsões). A tomografia computadorizada de crânio é sem alterações estruturais, o que descarta lesões massivas ou hemorragia. O perfil laboratorial (osmolaridade plasmática baixa 250 mOsm/kg e osmolaridade urinária alta 600 mOsm/kg) indica hiponatremia euvolêmica com síndrome de secreção inapropriada de hormônio antidiurético (SIADH), frequentemente associada a neoplasias como câncer de pulmão de pequenas células. O rebaixamento da consciência e as convulsões são decorrentes da baixa osmolaridade cerebral. A conduta inicial mais adequada é a correção lenta da natremia usando soro hipertônico (3%) para reverter os sintomas agudos e prevenir complicações como edema cerebral, sendo a infusão controlada a 0,05 mL/kg/min a conduta padrão para correção segura em ambiente hospitalar. As outras opções são inadequadas: a dexametasona (B) não é o tratamento primário para hiponatremia; a desmopressina (C) agrava a retenção de água; e a restrição hídrica (D) é medida adjuvante, mas insuficiente sozinha para correção aguda de sintomas graves.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0f2e326c-7029-49ef-a0bf-a57e1396430c",
+  "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 585,
+    "total_tokens": 932,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

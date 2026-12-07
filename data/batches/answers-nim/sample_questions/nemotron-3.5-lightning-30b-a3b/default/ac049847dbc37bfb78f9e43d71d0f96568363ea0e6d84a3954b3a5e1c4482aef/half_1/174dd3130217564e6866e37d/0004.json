@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:08:21.420623+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_87",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c2c6513b3d7916608d7feb944468f3164985dd4fc7fec8d97390654982a34113",
+  "elapsed_seconds": 1.964,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de obstrução ou deslocamento do tubo endotraqueal. A ausência de murmúrio vesicular bilateral e a presença de ruídos gástricos no hemitórax esquerdo, aliadas à saturação de O₂ de 89% e à necessidade de ventilação manual, sugerem que o tubo pode estar mal posicionado (por exemplo, no esôfago ou migrado para um brônquio principal) ou que há um pneumotórax tensionante. No entanto, o achado mais direto de 'ruídos gástricos' ao auscultar o hemitórax indica provável intubação esofágica ou deslocamento. A primeira ação imediata em um paciente intubado com alteração dos parâmetros ventilatórios é verificar a posição e a patência da via aérea, confirmando a entubação traqueal antes de proceder a intervenções como toracocentese ou radiografia. Portanto, a alternativa correta é checar a entubação traqueal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de obstrução ou deslocamento do tubo endotraqueal. A ausência de murmúrio vesicular bilateral e a presença de ruídos gástricos no hemitórax esquerdo, aliadas à saturação de O₂ de 89% e à necessidade de ventilação manual, sugerem que o tubo pode estar mal posicionado (por exemplo, no esôfago ou migrado para um brônquio principal) ou que há um pneumotórax tensionante. No entanto, o achado mais direto de 'ruídos gástricos' ao auscultar o hemitórax indica provável intubação esofágica ou deslocamento. A primeira ação imediata em um paciente intubado com alteração dos parâmetros ventilatórios é verificar a posição e a patência da via aérea, confirmando a entubação traqueal antes de proceder a intervenções como toracocentese ou radiografia. Portanto, a alternativa correta é checar a entubação traqueal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0da0ea7b-1cd6-454a-b7b5-a91f0d7016f4",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 380,
+    "total_tokens": 619,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

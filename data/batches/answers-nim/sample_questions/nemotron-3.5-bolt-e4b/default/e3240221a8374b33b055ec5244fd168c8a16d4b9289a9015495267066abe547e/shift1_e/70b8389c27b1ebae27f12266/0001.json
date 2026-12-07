@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:55.153892+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d5a623fc49640bd95a5cbf5c4d594cb33395bc576722c7bfce7bcd248a7b8bda",
+  "elapsed_seconds": 2.383,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente deseja um método contraceptivo de longa duração, reversível e não hormonal. O DIU de cobre atende a todos esses critérios. A laqueadura tubária (A) é permanente. O anticoncepcional hormonal (B) é hormonal, o que ela prefere evitar. A vasectomia (D) é um método masculino e permanente. O histórico de HIV com carga viral indetectável e CD4 > 500 não contraindica métodos hormonais, mas a preferência da paciente é evitar hormônios. Portanto, o DIU de cobre é a opção mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente deseja um método contraceptivo de longa duração, reversível e não hormonal. O DIU de cobre atende a todos esses critérios. A laqueadura tubária (A) é permanente. O anticoncepcional hormonal (B) é hormonal, o que ela prefere evitar. A vasectomia (D) é um método masculino e permanente. O histórico de HIV com carga viral indetectável e CD4 > 500 não contraindica métodos hormonais, mas a preferência da paciente é evitar hormônios. Portanto, o DIU de cobre é a opção mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0d806048-4b67-4f85-b78d-d712da20120c",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 369,
+    "total_tokens": 508,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

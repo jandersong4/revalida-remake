@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:47.613520+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9ade73dcdff679c1af365cdb9352562ab81fba49e12a74a37561c45e1e42bfdd",
+  "elapsed_seconds": 2.139,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em gestantes, a mamografia é contraindicada ou deve ser realizada com proteção abdominal devido à radiação. A ultrassonografia é o método de imagem de primeira linha para caracterizar nódulos mamários em gestantes, sendo segura. O nódulo descrito (móvel, bem definido, indolor) requer investigação diagnóstica. A conduta correta é solicitar ultrassonografia de mamas e, se clinicamente indicado ou para complementar a avaliação, considerar a mamografia com proteção, embora a USG seja prioritária e suficiente inicialmente. As opções A (biópsia imediata) e D (esperar o final da gestação) são prematuras ou inadequadas. A opção B é incompleta, pois não aborda a necessidade de investigação do nódulo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em gestantes, a mamografia é contraindicada ou deve ser realizada com proteção abdominal devido à radiação. A ultrassonografia é o método de imagem de primeira linha para caracterizar nódulos mamários em gestantes, sendo segura. O nódulo descrito (móvel, bem definido, indolor) requer investigação diagnóstica. A conduta correta é solicitar ultrassonografia de mamas e, se clinicamente indicado ou para complementar a avaliação, considerar a mamografia com proteção, embora a USG seja prioritária e suficiente inicialmente. As opções A (biópsia imediata) e D (esperar o final da gestação) são prematuras ou inadequadas. A opção B é incompleta, pois não aborda a necessidade de investigação do nódulo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cb8acc94-3b25-47f7-9aa3-6cefc483d6c9",
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 332,
+    "total_tokens": 509,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:14.515354+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3b57febba325dce8f1e1244f84a7bb3515978fe121fa25116040c6fef454cc74",
+  "elapsed_seconds": 2.729,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (edema em membros inferiores, ganho de peso, urina espumosa, edema periorbitário) associado aos achados laboratoriais (proteinúria > 3,5 g/24h, hipoalbuminemia - albumina 2,8 g/dL, creatinina normal) define a Síndrome Nefrótica. A Síndrome Nefrítica é caracterizada por hematúria, hipertensão e lesão glomerular aguda, o que não é o caso aqui (ausência de hematúria e creatinina normal). Entre as causas de síndrome nefrótica, a nefropatia membranosa é uma das mais comuns em adultos, especialmente em idosos, e é compatível com o quadro apresentado. A amiloidose (A) pode causar nefrite ou nefrótica, mas a membranosa (C) é um diagnóstico clássico para este perfil. A doença de lesões mínimas (D) geralmente ocorre em crianças e tem curso mais benigno. Portanto, a alternativa C é a mais compatível.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (edema em membros inferiores, ganho de peso, urina espumosa, edema periorbitário) associado aos achados laboratoriais (proteinúria > 3,5 g/24h, hipoalbuminemia - albumina 2,8 g/dL, creatinina normal) define a Síndrome Nefrótica. A Síndrome Nefrítica é caracterizada por hematúria, hipertensão e lesão glomerular aguda, o que não é o caso aqui (ausência de hematúria e creatinina normal). Entre as causas de síndrome nefrótica, a nefropatia membranosa é uma das mais comuns em adultos, especialmente em idosos, e é compatível com o quadro apresentado. A amiloidose (A) pode causar nefrite ou nefrótica, mas a membranosa (C) é um diagnóstico clássico para este perfil. A doença de lesões mínimas (D) geralmente ocorre em crianças e tem curso mais benigno. Portanto, a alternativa C é a mais compatível.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2d7d2e9e-5508-462a-b282-98fe99cf037b",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 365,
+    "total_tokens": 600,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:49.338319+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efe26d6e06b9e341c54234a0562a68646cacac1d328ed24036c71ee5339e7974",
+  "elapsed_seconds": 3.58,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta diabetes mellitus há 15 anos, um fator de risco clássico para neuropatia diabética. Os sintomas (formigamento, queimação, fraqueza progressiva, piora noturna, dificuldade em perceber traumas) são típicos de neuropatia periférica. O exame físico revela alteração de sensibilidade tátil e dolorosa em pé direito, diminuição de força em perna direita e Lasegue positivo. A descrição 'formigamento e queimação' aponta para componente sensitivo, enquanto a 'fraqueza progressiva' e 'diminuição de força' indicam componente motor. A distribuição é distal (nos pés e pernas), caracterizando uma neuropatia periférica sensitivo-motora distal. As opções B e C são incompletas (B foca apenas em motor proximal; C ignora o componente motor). A opção D (autonômica) não explica primariamente os sintomas sensitivo-motores descritos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta diabetes mellitus há 15 anos, um fator de risco clássico para neuropatia diabética. Os sintomas (formigamento, queimação, fraqueza progressiva, piora noturna, dificuldade em perceber traumas) são típicos de neuropatia periférica. O exame físico revela alteração de sensibilidade tátil e dolorosa em pé direito, diminuição de força em perna direita e Lasegue positivo. A descrição 'formigamento e queimação' aponta para componente sensitivo, enquanto a 'fraqueza progressiva' e 'diminuição de força' indicam componente motor. A distribuição é distal (nos pés e pernas), caracterizando uma neuropatia periférica sensitivo-motora distal. As opções B e C são incompletas (B foca apenas em motor proximal; C ignora o componente motor). A opção D (autonômica) não explica primariamente os sintomas sensitivo-motores descritos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-027ab43f-1233-4fa4-84c1-d1e09007397e",
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 357,
+    "total_tokens": 574,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

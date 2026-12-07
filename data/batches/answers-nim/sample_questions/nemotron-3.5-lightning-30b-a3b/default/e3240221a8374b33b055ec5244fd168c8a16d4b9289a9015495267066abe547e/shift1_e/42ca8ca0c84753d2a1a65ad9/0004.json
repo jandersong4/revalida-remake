@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:50:56.260034+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_66",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "11e985455fddacfa0a8d228ad038673af33cfc10a726b42abb2821c30230e1c1",
+  "elapsed_seconds": 1.79,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta acidose metabólica refratária, que é uma das indicações clássicas para a terapia de substituição renal (TSR) em insuficiência renal crônica. Embora os valores de potássio (4,8 mEq/L) e creatinina (3,5 mg/dL) não estejam em níveis de emergência imediata, o bicarbonato de 22 mmol/L indica uma acidose metabólica leve a moderada. A persistência dos sintomas (náuseas, vômitos, prurido) e a elevação da ureia após hidratação sugerem que a acidose não está corrigida adequadamente. A acidose metabólica refratária é uma indicação bem estabelecida para iniciar a TSR, pois pode causar sintomas significativos e complicações se não tratada prontamente. As outras alternativas (hipercalemia refratária, elevação refratária da ureia/creatinina) não se aplicam, pois os valores apresentados não atingem os limiares de urgência para TSR (potássio > 6,0-6,5 mEq/L ou creatinina geralmente > 5-6 mg/dL em contexto agudo, embora crônico possa variar).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta acidose metabólica refratária, que é uma das indicações clássicas para a terapia de substituição renal (TSR) em insuficiência renal crônica. Embora os valores de potássio (4,8 mEq/L) e creatinina (3,5 mg/dL) não estejam em níveis de emergência imediata, o bicarbonato de 22 mmol/L indica uma acidose metabólica leve a moderada. A persistência dos sintomas (náuseas, vômitos, prurido) e a elevação da ureia após hidratação sugerem que a acidose não está corrigida adequadamente. A acidose metabólica refratária é uma indicação bem estabelecida para iniciar a TSR, pois pode causar sintomas significativos e complicações se não tratada prontamente. As outras alternativas (hipercalemia refratária, elevação refratária da ureia/creatinina) não se aplicam, pois os valores apresentados não atingem os limiares de urgência para TSR (potássio > 6,0-6,5 mEq/L ou creatinina geralmente > 5-6 mg/dL em contexto agudo, embora crônico possa variar).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-11af4459-eb78-40a7-9220-691271fad5eb",
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 412,
+    "total_tokens": 697,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

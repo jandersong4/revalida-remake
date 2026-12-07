@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:53.662597+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_41",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3bf189f54b8f5b921202fe002217785eafdc34ae3f471cf2339bf6d5b6557211",
+  "elapsed_seconds": 7.438,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, cefaleia intensa, vômitos, rigidez de nuca, Kernig e Brudzinski positivos, rebaixamento do nível de consciência) é altamente sugestivo de meningite. A presença de papiledema e déficit motor sugere uma complicação neurológica grave, possivelmente com envolvimento intracraniano mais extenso. A punção lombar (coleta de líquor) é essencial para diferenciar etiologias (bacteriana, viral, fúngica, etc.) e guiar o tratamento. A opção C está correta porque a análise bioquímica do líquor (contagem celular, glicose, proteínas) é fundamental para diferenciar infecções bacterianas (geralmente pleocitose com predomínio de neutrófilos, hipoglicorraquia) de virais (pleocitose com predomínio de linfócitos, glicorraquia normal). A opção A está incorreta, pois a punção lombar é o método padrão, e não há contraindicação absoluta sem sinais de hipertensão intracraniana (HIC) evidente. A opção B está incorreta, pois a coloração de Gram é um exame rápido, mas não confirma o diagnóstico de meningite pneumocócica isoladamente; a cultura e o perfil sorológico são necessários. A opção D está incorreta, pois a realização de um exame de imagem (TC) *antes* da punção lombar é indicada *somente* se houver sinais de HIC (como papiledema, alteração de nível de consciência grave, ou história de trauma/neoplasia) para descartar herniação cerebral, o que é o caso aqui (papiledema e rebaixamento de consciência). No entanto, a conduta imediata, após estabilização hemodinâmica, é a coleta do líquor, e a análise bioquímica é o passo diagnóstico primário para diferenciar etiologias, como sugerido na opção C. Em casos de suspeita alta, a TC deve ser feita antes, mas a opção C descreve o passo diagnóstico essencial para a conduta terapêutica (diferenciação etiológica), que é o objetivo principal da análise do líquor.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, cefaleia intensa, vômitos, rigidez de nuca, Kernig e Brudzinski positivos, rebaixamento do nível de consciência) é altamente sugestivo de meningite. A presença de papiledema e déficit motor sugere uma complicação neurológica grave, possivelmente com envolvimento intracraniano mais extenso. A punção lombar (coleta de líquor) é essencial para diferenciar etiologias (bacteriana, viral, fúngica, etc.) e guiar o tratamento. A opção C está correta porque a análise bioquímica do líquor (contagem celular, glicose, proteínas) é fundamental para diferenciar infecções bacterianas (geralmente pleocitose com predomínio de neutrófilos, hipoglicorraquia) de virais (pleocitose com predomínio de linfócitos, glicorraquia normal). A opção A está incorreta, pois a punção lombar é o método padrão, e não há contraindicação absoluta sem sinais de hipertensão intracraniana (HIC) evidente. A opção B está incorreta, pois a coloração de Gram é um exame rápido, mas não confirma o diagnóstico de meningite pneumocócica isoladamente; a cultura e o perfil sorológico são necessários. A opção D está incorreta, pois a realização de um exame de imagem (TC) *antes* da punção lombar é indicada *somente* se houver sinais de HIC (como papiledema, alteração de nível de consciência grave, ou história de trauma/neoplasia) para descartar herniação cerebral, o que é o caso aqui (papiledema e rebaixamento de consciência). No entanto, a conduta imediata, após estabilização hemodinâmica, é a coleta do líquor, e a análise bioquímica é o passo diagnóstico primário para diferenciar etiologias, como sugerido na opção C. Em casos de suspeita alta, a TC deve ser feita antes, mas a opção C descreve o passo diagnóstico essencial para a conduta terapêutica (diferenciação etiológica), que é o objetivo principal da análise do líquor.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-47bcf044-8607-44e2-8fb7-b80903c3c23e",
+  "usage": {
+    "completion_tokens": 470,
+    "prompt_tokens": 458,
+    "total_tokens": 928,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

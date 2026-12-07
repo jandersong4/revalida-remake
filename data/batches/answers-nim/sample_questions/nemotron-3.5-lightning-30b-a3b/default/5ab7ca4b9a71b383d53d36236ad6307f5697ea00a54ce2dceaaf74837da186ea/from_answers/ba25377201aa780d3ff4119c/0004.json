@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:03:45.253001+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "6d746ed0972a879f7e0be3011f6b18756623610a65e6b017af264fc77bbc1b8a",
+  "elapsed_seconds": 2.175,
+  "text": "{\"answer\":\"B\",\"justification\":\"O protocolo de Parkland determina que o volume de cristaloide a ser administrado nas primeiras 24 horas seja de 4 mL por kg por porcentagem de queimadura da superfície corporal total (%SCQ). Para um paciente de 70 kg com 27% de SCQ, o cálculo é: 4 × 70 × 27 = 7560 mL. Este volume total deve ser dividido ao meio: metade (3780 mL) nas primeiras 8 horas pós-queimadura e a outra metade nas 16 horas seguintes. Considerando as opções disponíveis e arredondando para o múltiplo de 50 mL mais próximo, o volume para as primeiras 8 horas é de 1350 mL e para as 16 horas seguintes também é de 1350 mL, totalizando 2700 mL. A alternativa B descreve corretamente esse esquema de administração.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O protocolo de Parkland determina que o volume de cristaloide a ser administrado nas primeiras 24 horas seja de 4 mL por kg por porcentagem de queimadura da superfície corporal total (%SCQ). Para um paciente de 70 kg com 27% de SCQ, o cálculo é: 4 × 70 × 27 = 7560 mL. Este volume total deve ser dividido ao meio: metade (3780 mL) nas primeiras 8 horas pós-queimadura e a outra metade nas 16 horas seguintes. Considerando as opções disponíveis e arredondando para o múltiplo de 50 mL mais próximo, o volume para as primeiras 8 horas é de 1350 mL e para as 16 horas seguintes também é de 1350 mL, totalizando 2700 mL. A alternativa B descreve corretamente esse esquema de administração.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2a5216b8-4f3c-429e-ad67-b45f0f7a3dc9",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 416,
+    "total_tokens": 637,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

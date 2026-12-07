@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:10.024574+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_80",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9c8b34a2d8b69631e94a739759af55dd7d38eb0f328ab7d423eb4f1a9c84d210",
+  "elapsed_seconds": 8.56,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico da criança (dispneia importante, sibilância difusa, tiragem intercostal, FR 32 irpm, SatO2 89% em ar ambiente, e falha em resposta ao salbutamol) configura uma crise asmática moderada a grave, necessitando de intervenção imediata e escalonada. \\n\\n**Controle da Crise:**\\n1. **Oxigenioterapia:** Manter saturação entre 94-98% é o alvo terapêutico padrão para a maioria das condições respiratórias agudas em crianças, visando evitar hipoxemia sem causar hipercapnia (diferente de metas mais restritivas como 93-95%).\\n2. **Broncodilatadores:** Em caso de falha inicial, a dose deve ser escalonada (6 puffs, repetidos a cada 20 minutos) e associado o brometo de ipratrópio (anticolinérgico). \\n3. **Corticoides Sistêmicos:** Prednisona (1-2 mg/kg) é essencial para reduzir a inflamação, administrada enquanto aguarda a decisão de internação.\\n\\n**Tratamento de Manutenção:**\\n1. **Corticosteroide Inalatório:** Aumentar a dose de Beclometasona para 200 mcg 12/12h é apropriado para controle mais eficaz.\\n2. **Terapia Adicional:** A associação com um agonista beta-2 de longa duração (LABA) é recomendada em asma persistente moderada a grave, especialmente quando há necessidade de ajuste terapêutico, conforme diretrizes atuais (GINA/pediátricas).\\n3. **Corticosteroide Oral:** O ciclo de corticoide oral deve ser curto (3 a 5 dias) para controle da exacerbação, e não prolongado (5-7 dias) como sugerido em A e D.\\n\\nA alternativa C combina a otimização da oxigenioterapia (94-98%), a escalada correta dos broncodilatadores (6 puffs + ipratrópio), o uso de corticoide sistêmico (Prednisona 1-2 mg/kg), o ajuste do corticoide de manutenção (200 mcg 12/12h) e a adição de LABA, com um curso curto de corticoide oral (3-5 dias), alinhando-se melhor às diretrizes de manejo de exacerbações asmáticas graves em pediatria.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico da criança (dispneia importante, sibilância difusa, tiragem intercostal, FR 32 irpm, SatO2 89% em ar ambiente, e falha em resposta ao salbutamol) configura uma crise asmática moderada a grave, necessitando de intervenção imediata e escalonada. \n\n**Controle da Crise:**\n1. **Oxigenioterapia:** Manter saturação entre 94-98% é o alvo terapêutico padrão para a maioria das condições respiratórias agudas em crianças, visando evitar hipoxemia sem causar hipercapnia (diferente de metas mais restritivas como 93-95%).\n2. **Broncodilatadores:** Em caso de falha inicial, a dose deve ser escalonada (6 puffs, repetidos a cada 20 minutos) e associado o brometo de ipratrópio (anticolinérgico). \n3. **Corticoides Sistêmicos:** Prednisona (1-2 mg/kg) é essencial para reduzir a inflamação, administrada enquanto aguarda a decisão de internação.\n\n**Tratamento de Manutenção:**\n1. **Corticosteroide Inalatório:** Aumentar a dose de Beclometasona para 200 mcg 12/12h é apropriado para controle mais eficaz.\n2. **Terapia Adicional:** A associação com um agonista beta-2 de longa duração (LABA) é recomendada em asma persistente moderada a grave, especialmente quando há necessidade de ajuste terapêutico, conforme diretrizes atuais (GINA/pediátricas).\n3. **Corticosteroide Oral:** O ciclo de corticoide oral deve ser curto (3 a 5 dias) para controle da exacerbação, e não prolongado (5-7 dias) como sugerido em A e D.\n\nA alternativa C combina a otimização da oxigenioterapia (94-98%), a escalada correta dos broncodilatadores (6 puffs + ipratrópio), o uso de corticoide sistêmico (Prednisona 1-2 mg/kg), o ajuste do corticoide de manutenção (200 mcg 12/12h) e a adição de LABA, com um curso curto de corticoide oral (3-5 dias), alinhando-se melhor às diretrizes de manejo de exacerbações asmáticas graves em pediatria.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d8f39b62-b9a8-4629-8c03-d9c76c5d631c",
+  "usage": {
+    "completion_tokens": 569,
+    "prompt_tokens": 969,
+    "total_tokens": 1538,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

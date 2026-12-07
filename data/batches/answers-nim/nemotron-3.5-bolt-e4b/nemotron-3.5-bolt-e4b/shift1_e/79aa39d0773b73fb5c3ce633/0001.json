@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:19.492433+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ff95002647c451628a9a8a97ced6d463c4c7c72e7a0a184440f6d1b881f6bfe0",
+  "elapsed_seconds": 7.105,
+  "text": "{\"answer\": \"C\", \"justification\": \"A Diretriz Brasileira de Hipertensão (e diretrizes internacionais) recomenda o tratamento anti-hipertensivo inicial em pacientes com hipertensão estágio 2 (PA $\\\\ge$ 160/100 mmHg ou $\\\\ge$ 140/90 mmHg, dependendo da diretriz específica e comorbidades) ou em pacientes com risco cardiovascular elevado. Este paciente tem PA de 158/96 mmHg, o que o coloca em um estágio que requer intensificação ou ajuste terapêutico, visto que a hidroclorotiazida 25 mg/dia não controlou a PA adequadamente. Para pacientes negros, a primeira linha de tratamento geralmente inclui IECA, BRA ou BCC, sendo os IECA (Inibidores da Enzima de Conversão) uma escolha robusta e bem estabelecida, especialmente na ausência de contraindicações (como DRC ou IC). Embora o paciente já use um diurético (hidroclorotiazida), a falha no controle sugere a adição ou substituição por uma classe mais potente ou com melhor evidência para o controle inicial em negros. IECA é uma das opções de primeira linha recomendadas para este perfil.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A Diretriz Brasileira de Hipertensão (e diretrizes internacionais) recomenda o tratamento anti-hipertensivo inicial em pacientes com hipertensão estágio 2 (PA $\\ge$ 160/100 mmHg ou $\\ge$ 140/90 mmHg, dependendo da diretriz específica e comorbidades) ou em pacientes com risco cardiovascular elevado. Este paciente tem PA de 158/96 mmHg, o que o coloca em um estágio que requer intensificação ou ajuste terapêutico, visto que a hidroclorotiazida 25 mg/dia não controlou a PA adequadamente. Para pacientes negros, a primeira linha de tratamento geralmente inclui IECA, BRA ou BCC, sendo os IECA (Inibidores da Enzima de Conversão) uma escolha robusta e bem estabelecida, especialmente na ausência de contraindicações (como DRC ou IC). Embora o paciente já use um diurético (hidroclorotiazida), a falha no controle sugere a adição ou substituição por uma classe mais potente ou com melhor evidência para o controle inicial em negros. IECA é uma das opções de primeira linha recomendadas para este perfil.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ce8a262b-de5d-4f5b-9d58-e0831c351906",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 345,
+    "total_tokens": 612,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

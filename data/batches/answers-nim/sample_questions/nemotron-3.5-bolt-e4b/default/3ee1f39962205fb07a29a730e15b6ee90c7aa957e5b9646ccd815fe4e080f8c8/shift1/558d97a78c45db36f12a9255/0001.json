@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:08.592490+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e78f41cff760117636648d0e073b4059467318bc2d7ee4feb1d1c2dcbad4f856",
+  "elapsed_seconds": 3.315,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um aumento de volume indolor e de consistência duvidosa na região glútea, 10 dias após um trauma (queda). A principal necessidade neste momento é caracterizar a natureza da lesão (líquida, sólida, hemorrágica, etc.) e não iniciar um tratamento invasivo ou empírico. A ultrassonografia de partes moles é o método de imagem de primeira linha, não invasivo, que permite diferenciar coleções líquidas (hematoma, seroma) de massas sólidas, orientando assim a conduta terapêutica subsequente (seja observação, drenagem ou biópsia). As outras opções são prematuras: A) Drenagem sem confirmação da natureza da lesão é inadequada; C) Punção com agulha fina é mais indicada para caracterização histológica de massas sólidas, não sendo o primeiro passo; D) Antibioticoterapia é desnecessária na ausência de sinais flogísticos ou infecção comprovada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um aumento de volume indolor e de consistência duvidosa na região glútea, 10 dias após um trauma (queda). A principal necessidade neste momento é caracterizar a natureza da lesão (líquida, sólida, hemorrágica, etc.) e não iniciar um tratamento invasivo ou empírico. A ultrassonografia de partes moles é o método de imagem de primeira linha, não invasivo, que permite diferenciar coleções líquidas (hematoma, seroma) de massas sólidas, orientando assim a conduta terapêutica subsequente (seja observação, drenagem ou biópsia). As outras opções são prematuras: A) Drenagem sem confirmação da natureza da lesão é inadequada; C) Punção com agulha fina é mais indicada para caracterização histológica de massas sólidas, não sendo o primeiro passo; D) Antibioticoterapia é desnecessária na ausência de sinais flogísticos ou infecção comprovada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-62166dc7-2494-43ef-8516-4bede87f8d3b",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 283,
+    "total_tokens": 507,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

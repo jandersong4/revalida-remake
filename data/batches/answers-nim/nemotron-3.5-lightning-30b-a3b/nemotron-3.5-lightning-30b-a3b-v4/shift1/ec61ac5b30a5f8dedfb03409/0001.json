@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:39.451242+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_50",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d65b8a9827959285e7dd8be04964275ff388707cdfa55063b468d6d708f93eed",
+  "elapsed_seconds": 3.581,
+  "text": "{\"answer\":\"C\",\"justification\":\"A conduta correta é a C. O paciente apresenta quadro clínico sugestivo de esquistossomose (dor abdominal crônica, diarreia, emagrecimento, prurido, hepatosplenomegalia e eosinofilia). O prurido nos membros inferiores, especialmente ao entrar em contato com água doce, é um sintoma clássico da esquistossomose aguda (síndrome de Katayama). O método Kato-Katz é utilizado para diagnóstico da esquistossomose intestinal (S. mansoni e S. japonicum), mas tem baixa sensibilidade para a forma aguda ou quando a carga parasitária é baixa. Apesar do resultado negativo no Kato-Katz, a alta suspeita clínica justifica o tratamento. A notificação é obrigatória para doenças de notificação compulsória, e o tratamento específico para esquistossomose é o praziquantel. As outras alternativas estão incorretas: A e B sugerem metronidazol (inadequado para esquistossomose) e ELISA de anticorpos IgG (útil para sorologia, mas a conduta imediata diante do quadro é o tratamento; além disso, o Kato-Katz detecta ovos, não anticorpos). A alternativa D sugere repetir o exame de fezes, o que atrasaria o tratamento adequado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A conduta correta é a C. O paciente apresenta quadro clínico sugestivo de esquistossomose (dor abdominal crônica, diarreia, emagrecimento, prurido, hepatosplenomegalia e eosinofilia). O prurido nos membros inferiores, especialmente ao entrar em contato com água doce, é um sintoma clássico da esquistossomose aguda (síndrome de Katayama). O método Kato-Katz é utilizado para diagnóstico da esquistossomose intestinal (S. mansoni e S. japonicum), mas tem baixa sensibilidade para a forma aguda ou quando a carga parasitária é baixa. Apesar do resultado negativo no Kato-Katz, a alta suspeita clínica justifica o tratamento. A notificação é obrigatória para doenças de notificação compulsória, e o tratamento específico para esquistossomose é o praziquantel. As outras alternativas estão incorretas: A e B sugerem metronidazol (inadequado para esquistossomose) e ELISA de anticorpos IgG (útil para sorologia, mas a conduta imediata diante do quadro é o tratamento; além disso, o Kato-Katz detecta ovos, não anticorpos). A alternativa D sugere repetir o exame de fezes, o que atrasaria o tratamento adequado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d2d3fbae-f3f8-4018-aa85-4169f60d78f0",
+  "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 411,
+    "total_tokens": 715,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:46.368207+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b6fe6a209951c9c88036693bea94ea3777effe35730396ba28930ad1477d8856",
+  "elapsed_seconds": 4.545,
+  "text": "{\"answer\": \"D\", \"justification\": \"A hipoglicemia neonatal em recém-nascidos a termo, mesmo com fatores de risco (diabetes gestacional), deve ser tratada de forma sintomática inicialmente. A glicemia capilar de 45 mg/dL é baixa, mas o paciente está assintomático e em aleitamento materno exclusivo, o que sugere que a intervenção imediata não é necessária apenas pelo valor laboratorial. A conduta padrão é monitorar de perto e iniciar a reposição de glicose venosa (geralmente 10% ou 25%) *somente* se houver sinais clínicos de hipoglicemia grave (letargia, hipotonia, convulsões, má perfusão), e não apenas com base no valor isolado de 45 mg/dL, especialmente se estiver em aleitamento materno. A alternativa C está incorreta porque a reposição não é indicada *apenas* porque a glicemia é $\\\\le 60 \\\\text{ mg/dL}$ em um neonato estável e alimentado; o tratamento é guiado pelo estado clínico. A alternativa A é inadequada, pois o valor de 45 mg/dL já é baixo e requer vigilância ativa, não apenas monitoramento passivo. A alternativa B não é a conduta inicial padrão, pois o aleitamento materno é a principal fonte de nutrição e a suplementação calórica deve ser guiada pela necessidade clínica, não apenas pela prevenção teórica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A hipoglicemia neonatal em recém-nascidos a termo, mesmo com fatores de risco (diabetes gestacional), deve ser tratada de forma sintomática inicialmente. A glicemia capilar de 45 mg/dL é baixa, mas o paciente está assintomático e em aleitamento materno exclusivo, o que sugere que a intervenção imediata não é necessária apenas pelo valor laboratorial. A conduta padrão é monitorar de perto e iniciar a reposição de glicose venosa (geralmente 10% ou 25%) *somente* se houver sinais clínicos de hipoglicemia grave (letargia, hipotonia, convulsões, má perfusão), e não apenas com base no valor isolado de 45 mg/dL, especialmente se estiver em aleitamento materno. A alternativa C está incorreta porque a reposição não é indicada *apenas* porque a glicemia é $\\le 60 \\text{ mg/dL}$ em um neonato estável e alimentado; o tratamento é guiado pelo estado clínico. A alternativa A é inadequada, pois o valor de 45 mg/dL já é baixo e requer vigilância ativa, não apenas monitoramento passivo. A alternativa B não é a conduta inicial padrão, pois o aleitamento materno é a principal fonte de nutrição e a suplementação calórica deve ser guiada pela necessidade clínica, não apenas pela prevenção teórica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-33f0177b-0f1f-4350-aec5-7ec5de3adacf",
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 344,
+    "total_tokens": 665,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:14:28.834987+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_94",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3e1d892eb01f3f26ce60c01a5d87b57d63cb57edaa9501565f596a28884205f7",
+  "elapsed_seconds": 2.38,
+  "text": "{\"answer\":\"B\",\"justification\":\"O diagnóstico correto é aborto inevitável. Os principais critérios para esse diagnóstico são: sangramento vaginal moderado, útero de volume aumentado e consistência amolecida ao toque bimanual, e dilatação do colo uterino (de 1 a 2 cm). A presença de batimentos cardíacos no embrião de 15 mm descarta o aborto espontâneo completo ou retido, mas a dilatação cervical indica que o processo de aborto já está em curso e não pode ser interrompido, caracterizando o aborto inevitável. A ecografia mostra um saco gestacional tópico com embrião vivo, o que diferencia esse caso de outras situações como aborto retido (sem batimentos cardíacos) ou ameaça de aborto (collo fechado).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O diagnóstico correto é aborto inevitável. Os principais critérios para esse diagnóstico são: sangramento vaginal moderado, útero de volume aumentado e consistência amolecida ao toque bimanual, e dilatação do colo uterino (de 1 a 2 cm). A presença de batimentos cardíacos no embrião de 15 mm descarta o aborto espontâneo completo ou retido, mas a dilatação cervical indica que o processo de aborto já está em curso e não pode ser interrompido, caracterizando o aborto inevitável. A ecografia mostra um saco gestacional tópico com embrião vivo, o que diferencia esse caso de outras situações como aborto retido (sem batimentos cardíacos) ou ameaça de aborto (collo fechado).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-14c9b3f7-a11f-487f-a2d5-11c2d7d58f80",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 360,
+    "total_tokens": 547,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

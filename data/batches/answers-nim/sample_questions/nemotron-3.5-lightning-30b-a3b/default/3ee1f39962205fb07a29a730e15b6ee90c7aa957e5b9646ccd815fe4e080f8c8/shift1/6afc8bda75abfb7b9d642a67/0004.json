@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:43:21.258728+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_96",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "eb29c07206834a2c13b1a6495eb86379fcdecef404a05c4fb023b88d8aab62e0",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"B\",\"justification\":\"De acordo com as Diretrizes Brasileiras de Ventilação Mecânica da AMIB, a traqueostomia precoce (realizada até 7 dias de entubação orotraqueal) é a conduta recomendada para pacientes com necessidade de via aérea definitiva de longa permanência, especialmente em casos de trauma cervical grave com lesão laríngea extensa. Essa conduta reduz complicações associadas à intubação orotraqueal prolongada, como lesões traqueais, estenoses e infecções, além de facilitar a reabilitação respiratória e a desmame da ventilação mecânica. As outras alternativas estão incorretas: a traqueostomia após 14 dias (A) é considerada tardia e aumenta riscos; a cricotireoidostomia de demora (C) não é a conduta padrão para via aérea definitiva de longa duração; e a ventilação não invasiva (D) é contraindicada em caso de lesão laríngea extensa com impossibilidade de ventilação orotraqueal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "De acordo com as Diretrizes Brasileiras de Ventilação Mecânica da AMIB, a traqueostomia precoce (realizada até 7 dias de entubação orotraqueal) é a conduta recomendada para pacientes com necessidade de via aérea definitiva de longa permanência, especialmente em casos de trauma cervical grave com lesão laríngea extensa. Essa conduta reduz complicações associadas à intubação orotraqueal prolongada, como lesões traqueais, estenoses e infecções, além de facilitar a reabilitação respiratória e a desmame da ventilação mecânica. As outras alternativas estão incorretas: a traqueostomia após 14 dias (A) é considerada tardia e aumenta riscos; a cricotireoidostomia de demora (C) não é a conduta padrão para via aérea definitiva de longa duração; e a ventilação não invasiva (D) é contraindicada em caso de lesão laríngea extensa com impossibilidade de ventilação orotraqueal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-22faae54-6401-443d-9036-1c74a214d896",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 362,
+    "total_tokens": 606,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

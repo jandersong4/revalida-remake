@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:34.009946+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3f30a48a7ecf2a6d02af4e27912686fe743837cf43588cad10c9ad5dac3d832a",
+  "elapsed_seconds": 3.329,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor pélvica leve a moderada, corrimento purulento, febre baixa, dor à mobilização cervical sem sinais de irritação peritoneal ou anexos aumentados) é sugestivo de cervicite/endometrite leve ou infecção pélvica leve, não configurando emergência. A conduta inicial deve ser o tratamento clínico ambulatorial imediato com antibióticos adequados para infecções ginecológicas (ex: Ceftriaxona + Doxiciclina ou tratamento conforme protocolo local), monitorando a resposta. A identificação etiológica (A) não deve atrasar o tratamento empírico, pois o manejo inicial é clínico. O encaminhamento hospitalar (B) ou cirúrgico (D) é desnecessário na ausência de sinais de sepse, dor intensa, instabilidade hemodinâmica ou sinais de gravidade (ex: dor à descompressão brusca, massa anexial). O retorno em 48 horas (C) permite monitorar a resolução da infecção e ajustar o tratamento se necessário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor pélvica leve a moderada, corrimento purulento, febre baixa, dor à mobilização cervical sem sinais de irritação peritoneal ou anexos aumentados) é sugestivo de cervicite/endometrite leve ou infecção pélvica leve, não configurando emergência. A conduta inicial deve ser o tratamento clínico ambulatorial imediato com antibióticos adequados para infecções ginecológicas (ex: Ceftriaxona + Doxiciclina ou tratamento conforme protocolo local), monitorando a resposta. A identificação etiológica (A) não deve atrasar o tratamento empírico, pois o manejo inicial é clínico. O encaminhamento hospitalar (B) ou cirúrgico (D) é desnecessário na ausência de sinais de sepse, dor intensa, instabilidade hemodinâmica ou sinais de gravidade (ex: dor à descompressão brusca, massa anexial). O retorno em 48 horas (C) permite monitorar a resolução da infecção e ajustar o tratamento se necessário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cbac292a-9654-4b33-84d8-6d117e52461e",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 387,
+    "total_tokens": 627,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:07:30.371031+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_39",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "572c9e888fa640e237b9d63550e915a031c06809d778dc4f9889cd1973b2ff12",
+  "elapsed_seconds": 4.265,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta fatores de risco para pré-eclâmpsia (história prévia de pré-eclâmpsia leve e descolamento prematuro de placenta). Embora a pressão arterial atual (135x83 mmHg) não atinja os critérios diagnósticos de hipertensão gestacional ou pré-eclâmpsia (geralmente $\\\\geq 140/90$ mmHg), a prevenção secundária é indicada em gestações de alto risco com histórico prévio. O ácido acetilsalicílico (AAS) em dose baixa (75-150 mg/dia) é o tratamento preventivo padrão ouro para gestações de alto risco, visando reduzir a incidência de pré-eclâmpsia e suas complicações, especialmente quando há histórico prévio. As opções A e B (hidralazina e metildopa) são anti-hipertensivos usados no controle da hipertensão estabelecida, não na prevenção primária/secundária em gestações de risco sem hipertensão franca. A opção D (enoxaparina) é usada para prevenção de trombose, mas não é a conduta primária para prevenção de pré-eclâmpsia. Portanto, a prescrição de AAS é a conduta mais apropriada para melhorar o prognóstico materno e perinatal neste cenário de risco aumentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta fatores de risco para pré-eclâmpsia (história prévia de pré-eclâmpsia leve e descolamento prematuro de placenta). Embora a pressão arterial atual (135x83 mmHg) não atinja os critérios diagnósticos de hipertensão gestacional ou pré-eclâmpsia (geralmente $\\geq 140/90$ mmHg), a prevenção secundária é indicada em gestações de alto risco com histórico prévio. O ácido acetilsalicílico (AAS) em dose baixa (75-150 mg/dia) é o tratamento preventivo padrão ouro para gestações de alto risco, visando reduzir a incidência de pré-eclâmpsia e suas complicações, especialmente quando há histórico prévio. As opções A e B (hidralazina e metildopa) são anti-hipertensivos usados no controle da hipertensão estabelecida, não na prevenção primária/secundária em gestações de risco sem hipertensão franca. A opção D (enoxaparina) é usada para prevenção de trombose, mas não é a conduta primária para prevenção de pré-eclâmpsia. Portanto, a prescrição de AAS é a conduta mais apropriada para melhorar o prognóstico materno e perinatal neste cenário de risco aumentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-292bea30-c903-478a-a1b3-1d7220ffdd44",
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 398,
+    "total_tokens": 691,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

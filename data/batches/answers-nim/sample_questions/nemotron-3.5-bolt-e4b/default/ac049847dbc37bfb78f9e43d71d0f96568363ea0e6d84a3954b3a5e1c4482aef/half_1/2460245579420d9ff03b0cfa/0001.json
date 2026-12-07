@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:54.973921+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "74f751ac52f6c9197173e946fcaab4de2eca15c40ad53938eca7f0e0339a5c8b",
+  "elapsed_seconds": 2.825,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta sintomas clássicos de cistite/infecção do trato urinário inferior (disúria, tenesmo vesical, polaciúria e ardência miccional) de início agudo, sem sinais de infecção sistêmica (afebril, sem dor lombar, sem sinais de toxemia) e sem comorbidades. Isso caracteriza uma infecção de trato urinário não complicada. As opções A (pielonefrite grave) e B (sepse de foco urinário) exigem sinais de infecção mais graves (febre, dor lombar, toxemia), ausentes no exame físico. A opção C (bacteriúria assintomática) não se aplica, pois a paciente apresenta sintomas urinários claros.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta sintomas clássicos de cistite/infecção do trato urinário inferior (disúria, tenesmo vesical, polaciúria e ardência miccional) de início agudo, sem sinais de infecção sistêmica (afebril, sem dor lombar, sem sinais de toxemia) e sem comorbidades. Isso caracteriza uma infecção de trato urinário não complicada. As opções A (pielonefrite grave) e B (sepse de foco urinário) exigem sinais de infecção mais graves (febre, dor lombar, toxemia), ausentes no exame físico. A opção C (bacteriúria assintomática) não se aplica, pois a paciente apresenta sintomas urinários claros.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c6b3a5b1-fc13-4613-8900-3aefb87f4755",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 304,
+    "total_tokens": 474,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

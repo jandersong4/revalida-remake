@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:06.090772+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "95f3765705908883bb310ee462e7144cbd5e29269b40d45a76d6370614ead446",
+  "elapsed_seconds": 3.481,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sangramento menstrual intenso (menorragia) desde a menarca, associado a episódios de epistaxe prolongada e hematomas frequentes desde a infância. Este quadro de sangramento mucocutâneo e menstrual, sem sinais de coagulopatias graves (como hemofilia) ou trombocitopenia isolada, é altamente sugestivo de uma doença do sistema de coagulação primária, sendo a Doença de von Willebrand (DvW) a mais comum. A DvW afeta a função do fator de von Willebrand e/ou plaquetas, levando a sangramentos prolongados e episódicos. As outras opções são menos prováveis: Anovulação e Hipogonadismo hipogonadotrófico explicam distúrbios menstruais, mas não os sangramentos mucocutâneos (epistaxe e hematomas). Púrpura Trombocitopênica Idiopática (PTI) causa sangramento devido à trombocitopenia, mas o quadro clínico descrito é mais característico de um defeito na função plaquetária/vaso-plaquetária, como na DvW. Portanto, a Doença de von Willebrand é o diagnóstico mais coerente com a tríade de sangramentos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sangramento menstrual intenso (menorragia) desde a menarca, associado a episódios de epistaxe prolongada e hematomas frequentes desde a infância. Este quadro de sangramento mucocutâneo e menstrual, sem sinais de coagulopatias graves (como hemofilia) ou trombocitopenia isolada, é altamente sugestivo de uma doença do sistema de coagulação primária, sendo a Doença de von Willebrand (DvW) a mais comum. A DvW afeta a função do fator de von Willebrand e/ou plaquetas, levando a sangramentos prolongados e episódicos. As outras opções são menos prováveis: Anovulação e Hipogonadismo hipogonadotrófico explicam distúrbios menstruais, mas não os sangramentos mucocutâneos (epistaxe e hematomas). Púrpura Trombocitopênica Idiopática (PTI) causa sangramento devido à trombocitopenia, mas o quadro clínico descrito é mais característico de um defeito na função plaquetária/vaso-plaquetária, como na DvW. Portanto, a Doença de von Willebrand é o diagnóstico mais coerente com a tríade de sangramentos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f356aa87-a60a-4ed6-b7fa-f4b4f7a17b8d",
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 313,
+    "total_tokens": 593,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

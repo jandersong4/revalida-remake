@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:10:58.513751+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4048768c287c7d61dc6d359e97215cca1d3042c6f9713444adc0d4e15877a665",
+  "elapsed_seconds": 1.537,
+  "text": "{\"answer\":\"B\",\"justification\":\"O caso descreve uma puerpera com sinais de infecção puerperal (febre, loquios com odor alterado, útero doloroso), porém sem sinais de gravidade (estável hemodinamicamente, útero pouco aumentado, sem sinais de abscesso ou conteúdo anormal no ultrassom). O diagnóstico mais provável é endometrite puerperal. O tratamento padrão para endometrite puerperal ambulatorial ou leve inclui antibioticoterapia oral (clindamicina ou amoxicilina/ácido clavulânico) e a continuação da amamentação, pois não há contraindicação para os antibióticos utilizados e o leite materno não é prejudicado. A suspensão da amamentação não é indicada e a internação para curetagem não é necessária, pois não há evidência de retenção de conteúdo uterino (ultrassom normal) nem de sepse. Portanto, a conduta correta é manter a amamentação e iniciar antibioticoterapia oral ambulatorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O caso descreve uma puerpera com sinais de infecção puerperal (febre, loquios com odor alterado, útero doloroso), porém sem sinais de gravidade (estável hemodinamicamente, útero pouco aumentado, sem sinais de abscesso ou conteúdo anormal no ultrassom). O diagnóstico mais provável é endometrite puerperal. O tratamento padrão para endometrite puerperal ambulatorial ou leve inclui antibioticoterapia oral (clindamicina ou amoxicilina/ácido clavulânico) e a continuação da amamentação, pois não há contraindicação para os antibióticos utilizados e o leite materno não é prejudicado. A suspensão da amamentação não é indicada e a internação para curetagem não é necessária, pois não há evidência de retenção de conteúdo uterino (ultrassom normal) nem de sepse. Portanto, a conduta correta é manter a amamentação e iniciar antibioticoterapia oral ambulatorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-fb6acfa3-639b-43c2-b2d6-de82e81b4350",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 511,
+    "total_tokens": 753,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

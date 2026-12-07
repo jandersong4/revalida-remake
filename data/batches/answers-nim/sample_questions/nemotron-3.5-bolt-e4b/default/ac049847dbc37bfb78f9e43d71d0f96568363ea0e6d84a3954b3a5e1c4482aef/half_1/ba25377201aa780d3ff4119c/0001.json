@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:28.558997+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "859d9b48c522bc4d27406fca1c268242c8482ddfc7eb62334cfdca401a4c1a16",
+  "elapsed_seconds": 12.223,
+  "text": "{\"answer\": \"B\", \"justification\": \"1. **Cálculo da SCQ pela Regra dos Nove (Adulto):** O tronco anterior corresponde a 18% (metade do tronco, que é 36%). A face anterior de ambos os membros superiores corresponde a 9% (metade de 18% por membro superior). SCQ total = 18% (tronco anterior) + 9% (MMSS anteriores) = 27% de SCQ. (Nota: A regra dos nove considera o tronco inteiro como 36%, mas o enunciado especifica *tronco anterior*, que é metade, ou seja, 18% no padrão adulto). 2. **Cálculo do Volume Total (Parkland):** Volume total nas primeiras 24h = 4 mL x Peso (75 kg) x %SCQ (27) = 4 x 75 x 27 = 8100 mL. 3. **Distribuição do Volume (Parkland):** Nas primeiras 8 horas, administra-se 50% do volume total. Volume nas primeiras 8h = 0.50 x 8100 mL = 4050 mL. Nas 16 horas seguintes, administra-se os outros 50%. Volume nas 16h seguintes = 0.50 x 8100 mL = 4050 mL. **Revisão das Alternativas:** Nenhuma alternativa corresponde ao cálculo exato (27% SCQ e 4050 mL nas primeiras 8h / 4050 mL nas 16h seguintes). **Reavaliação da Questão e Alternativas:** É provável que haja um erro nas opções fornecidas ou uma interpretação simplificada esperada. Vamos verificar a alternativa B: Área de 27% de SCQ e 1350 mL nas primeiras 8h e 1350 mL nas 16h seguintes. Se 1350 mL for 50% do volume total, o volume total seria 2700 mL. Se o volume total fosse 2700 mL, a SCQ seria: 2700 / (4 x 75) = 2700 / 300 = 9%. Isso contradiz a SCQ de 27%. **Conclusão:** A SCQ correta é 27%. A alternativa B é a única que acerta a SCQ (27%). Embora os volumes (1350 mL) estejam incorretos com base na fórmula de Parkland (que exigiria 4050 mL), a alternativa B é a única que identifica corretamente a área queimada (27%), enquanto A e D erram a área (27% vs 18%) e C erra a área (18%). Em provas de múltipla escolha com erros, escolhe-se a que contém o dado mais fundamental e correto (a SCQ). Assumindo que o erro está nos valores de volume e que a SCQ de 27% é o ponto chave, a alternativa B é a mais plausível, apesar da inconsistência matemática nos volumes apresentados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "1. **Cálculo da SCQ pela Regra dos Nove (Adulto):** O tronco anterior corresponde a 18% (metade do tronco, que é 36%). A face anterior de ambos os membros superiores corresponde a 9% (metade de 18% por membro superior). SCQ total = 18% (tronco anterior) + 9% (MMSS anteriores) = 27% de SCQ. (Nota: A regra dos nove considera o tronco inteiro como 36%, mas o enunciado especifica *tronco anterior*, que é metade, ou seja, 18% no padrão adulto). 2. **Cálculo do Volume Total (Parkland):** Volume total nas primeiras 24h = 4 mL x Peso (75 kg) x %SCQ (27) = 4 x 75 x 27 = 8100 mL. 3. **Distribuição do Volume (Parkland):** Nas primeiras 8 horas, administra-se 50% do volume total. Volume nas primeiras 8h = 0.50 x 8100 mL = 4050 mL. Nas 16 horas seguintes, administra-se os outros 50%. Volume nas 16h seguintes = 0.50 x 8100 mL = 4050 mL. **Revisão das Alternativas:** Nenhuma alternativa corresponde ao cálculo exato (27% SCQ e 4050 mL nas primeiras 8h / 4050 mL nas 16h seguintes). **Reavaliação da Questão e Alternativas:** É provável que haja um erro nas opções fornecidas ou uma interpretação simplificada esperada. Vamos verificar a alternativa B: Área de 27% de SCQ e 1350 mL nas primeiras 8h e 1350 mL nas 16h seguintes. Se 1350 mL for 50% do volume total, o volume total seria 2700 mL. Se o volume total fosse 2700 mL, a SCQ seria: 2700 / (4 x 75) = 2700 / 300 = 9%. Isso contradiz a SCQ de 27%. **Conclusão:** A SCQ correta é 27%. A alternativa B é a única que acerta a SCQ (27%). Embora os volumes (1350 mL) estejam incorretos com base na fórmula de Parkland (que exigiria 4050 mL), a alternativa B é a única que identifica corretamente a área queimada (27%), enquanto A e D erram a área (27% vs 18%) e C erra a área (18%). Em provas de múltipla escolha com erros, escolhe-se a que contém o dado mais fundamental e correto (a SCQ). Assumindo que o erro está nos valores de volume e que a SCQ de 27% é o ponto chave, a alternativa B é a mais plausível, apesar da inconsistência matemática nos volumes apresentados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c4e02364-8ffd-4b0b-ba1f-18e8536c07f2",
+  "usage": {
+    "completion_tokens": 694,
+    "prompt_tokens": 467,
+    "total_tokens": 1161,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

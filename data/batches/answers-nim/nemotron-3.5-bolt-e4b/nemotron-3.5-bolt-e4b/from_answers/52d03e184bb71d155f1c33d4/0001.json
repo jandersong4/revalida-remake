@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:47:57.503076+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8f8352748e5f36623fba25c3757b96769d4e08e93f4734f28c26f23e278b2d52",
+  "elapsed_seconds": 3.065,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta osteopenia/osteoporose (T-score de -2,7 na coluna lombar, indicando osteoporose, pois T-score $\\\\le -2,5$) em pós-menopausa. O histórico materno de fratura de fêmur após os 70 anos aumenta o risco. O tratamento de primeira linha para osteoporose estabelecida, especialmente em pacientes com risco de fratura (como sugerido pelo histórico familiar), envolve terapia farmacológica (bisfosfonatos são uma opção padrão) combinada com modificações no estilo de vida (suplementação de cálcio e vitamina D, e exercícios de sustentação de peso/baixo impacto). A opção A (reposição hormonal) é contraindicada ou não é a primeira escolha devido a riscos cardiovasculares e tromboembólicos em mulheres mais velhas. A opção B (calcitonina) é menos utilizada como primeira linha e não aborda a necessidade de suplementação e exercício de forma completa. A opção C (vitamina D isolada e proteínas) é insuficiente para tratar osteoporose estabelecida (T-score $\\\\le -2,5$) e não inclui terapia farmacológica adequada para prevenção de fraturas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta osteopenia/osteoporose (T-score de -2,7 na coluna lombar, indicando osteoporose, pois T-score $\\le -2,5$) em pós-menopausa. O histórico materno de fratura de fêmur após os 70 anos aumenta o risco. O tratamento de primeira linha para osteoporose estabelecida, especialmente em pacientes com risco de fratura (como sugerido pelo histórico familiar), envolve terapia farmacológica (bisfosfonatos são uma opção padrão) combinada com modificações no estilo de vida (suplementação de cálcio e vitamina D, e exercícios de sustentação de peso/baixo impacto). A opção A (reposição hormonal) é contraindicada ou não é a primeira escolha devido a riscos cardiovasculares e tromboembólicos em mulheres mais velhas. A opção B (calcitonina) é menos utilizada como primeira linha e não aborda a necessidade de suplementação e exercício de forma completa. A opção C (vitamina D isolada e proteínas) é insuficiente para tratar osteoporose estabelecida (T-score $\\le -2,5$) e não inclui terapia farmacológica adequada para prevenção de fraturas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cb7201d9-f284-4da6-b200-b903f23c6bdb",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 408,
+    "total_tokens": 675,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

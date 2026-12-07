@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "drive_file_id": "1S0gYGoP5MPyHrjhUmsfhrwsZjyjq4fwe",
+  "before": {
+    "data/provenance/fast_resume_20261202/before/drive.ipynb": "2c0910791f348773f22b727438f5dfe12d23a338760c1d64844e01e22870f32e",
+    "data/provenance/fast_resume_20261202/before/local_export.ipynb": "fc3f6de448cf7100c2b19a2764034f37c06d74ea8d6a8b07bfba8921f63daa03"
+  },
+  "after": {
+    "path": "data/drive/Answer Questions Local.ipynb",
+    "sha256": "3ac209315af5fe578c093d6192ecd2ae374f3ce143b2cfb690f3129938a07dd9",
+    "md5": "1e5905247d3f99152b2be3d916f7cfbc"
+  },
+  "changes": [
+    "Versão completa com entrada e saída verificadas por hashes não lê históricos nem reinterpreta XLSX.",
+    "XLSX consolidado usado como índice; JSONs lidos somente para respostas não consolidadas.",
+    "Reconciliação de IDs e prompts preservada em ampliações, com snapshots existentes.",
+    "Modelo e tokenização dispensados quando não há pendências; tokenização de dimensionamento restrita aos prompts pendentes.",
+    "Tempos de conferência exibidos por versão."
+  ],
+  "validation": {
+    "tests_passed": 7,
+    "syntax_all_cells": true,
+    "new_question_only_inferred": true,
+    "complete_version_history_reads": 0,
+    "inference_policy_unchanged": true
+  },
+  "model_calls": 0,
+  "performance_note": "Sem medição no runtime do usuário; os testes verificam operações evitadas, não estimam tempo no Colab."
+}

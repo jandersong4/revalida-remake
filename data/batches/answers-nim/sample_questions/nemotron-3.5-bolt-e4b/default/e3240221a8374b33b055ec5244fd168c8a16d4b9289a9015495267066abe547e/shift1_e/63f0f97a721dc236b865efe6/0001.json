@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:51.671943+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_98",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f87559c396f83cf1d0d8ab67fd6410e7aabe8ba5bcad520f43c19b8745b50c02",
+  "elapsed_seconds": 4.865,
+  "text": "{\"answer\": \"E\", \"justification\": \"O paciente apresenta cetoacidose diabética (CAD) grave, evidenciada por hiperglicemia (520 mg/dL), acidose metabólica grave (pH 6,95, bicarbonato 6 mEq/L) e hálito cetônico. A conduta imediata no manejo da CAD é a administração de fluidos intravenosos (geralmente NaCl 0,9% ou Ringer Lactato) para corrigir a desidratação e melhorar a perfusão, seguida pela infusão de insulina e reposição eletrolítica (principalmente potássio, se K < 5,3 mEq/L, embora neste caso K=4,5 mEq/L, o que requer monitoramento cuidadoso). A alternativa A (expansão volêmica) é parte do tratamento, mas não é a *conduta imediata mais completa* isoladamente. A alternativa B (bicarbonato) é reservada para acidose muito grave (pH < 6,9 ou 7,0), mas não é a primeira linha de tratamento na CAD, que é a correção da causa (insulina e fluidos). A alternativa C (diálise) é reservada para falência renal aguda ou acidose refratária, não sendo a primeira medida. A alternativa D (furosemida) é um diurético e não é indicado no manejo inicial da CAD, que requer expansão volêmica. Portanto, nenhuma das alternativas A, B, C ou D representa a conduta *mais adequada e completa* como única solicitação imediata; o manejo inicial é multifatorial (fluidos + insulina + monitorização).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente apresenta cetoacidose diabética (CAD) grave, evidenciada por hiperglicemia (520 mg/dL), acidose metabólica grave (pH 6,95, bicarbonato 6 mEq/L) e hálito cetônico. A conduta imediata no manejo da CAD é a administração de fluidos intravenosos (geralmente NaCl 0,9% ou Ringer Lactato) para corrigir a desidratação e melhorar a perfusão, seguida pela infusão de insulina e reposição eletrolítica (principalmente potássio, se K < 5,3 mEq/L, embora neste caso K=4,5 mEq/L, o que requer monitoramento cuidadoso). A alternativa A (expansão volêmica) é parte do tratamento, mas não é a *conduta imediata mais completa* isoladamente. A alternativa B (bicarbonato) é reservada para acidose muito grave (pH < 6,9 ou 7,0), mas não é a primeira linha de tratamento na CAD, que é a correção da causa (insulina e fluidos). A alternativa C (diálise) é reservada para falência renal aguda ou acidose refratária, não sendo a primeira medida. A alternativa D (furosemida) é um diurético e não é indicado no manejo inicial da CAD, que requer expansão volêmica. Portanto, nenhuma das alternativas A, B, C ou D representa a conduta *mais adequada e completa* como única solicitação imediata; o manejo inicial é multifatorial (fluidos + insulina + monitorização).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-168ea699-9d1f-4ae1-a805-7bb9dbb4ba8a",
+  "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 427,
+    "total_tokens": 785,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

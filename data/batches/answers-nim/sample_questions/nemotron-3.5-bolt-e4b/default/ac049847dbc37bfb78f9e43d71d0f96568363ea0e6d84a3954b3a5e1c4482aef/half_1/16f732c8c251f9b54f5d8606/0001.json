@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:50.585728+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "59431da6acbf311044c8c420ba5682299fafc8b9afcbeefb87b20e8c82bf5283",
+  "elapsed_seconds": 3.616,
+  "text": "{\"answer\": \"A\", \"justification\": \"Em ferimentos cortocontusos limpos, com boa hemostasia, o fechamento por planos é indicado. A escolha dos materiais deve seguir a lógica de absorção e calibre adequado para cada camada: 1. Musculatura: fios absorvíveis (ex: Vicryl/PDS) de calibre médio (3-0) são adequados para garantir a coaptação sem causar reação inflamatória prolongada. 2. Tecido Celular Subcutâneo: fios absorvíveis (ex: Vicryl) de calibre similar (3-0) são usados para aproximar as bordas e reduzir a tensão na pele. 3. Pele: fios não absorvíveis (ex: Nylon/Prolene) de calibre 3-0 são preferíveis para garantir a manutenção da sutura pelo tempo necessário à cicatrização da pele, minimizando a necessidade de remoção precoce, embora 4-0 também possa ser usado dependendo da tensão. A alternativa A segue o princípio de usar absorvíveis nos planos profundos e não absorvível na pele, com calibres adequados para um ferimento de 7 cm na coxa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Em ferimentos cortocontusos limpos, com boa hemostasia, o fechamento por planos é indicado. A escolha dos materiais deve seguir a lógica de absorção e calibre adequado para cada camada: 1. Musculatura: fios absorvíveis (ex: Vicryl/PDS) de calibre médio (3-0) são adequados para garantir a coaptação sem causar reação inflamatória prolongada. 2. Tecido Celular Subcutâneo: fios absorvíveis (ex: Vicryl) de calibre similar (3-0) são usados para aproximar as bordas e reduzir a tensão na pele. 3. Pele: fios não absorvíveis (ex: Nylon/Prolene) de calibre 3-0 são preferíveis para garantir a manutenção da sutura pelo tempo necessário à cicatrização da pele, minimizando a necessidade de remoção precoce, embora 4-0 também possa ser usado dependendo da tensão. A alternativa A segue o princípio de usar absorvíveis nos planos profundos e não absorvível na pele, com calibres adequados para um ferimento de 7 cm na coxa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-56cd1874-7692-410e-a1e8-4e4a564f6c7e",
+  "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 458,
+    "total_tokens": 715,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

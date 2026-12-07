@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:58.058181+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7de7190fb8ee8646ab266948c14dd30be729ea254180800d7e974d2ce913dce0",
+  "elapsed_seconds": 1.114,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta história familiar sugestiva de câncer colorretal em primeiro grau (pai) e câncer de endométrio em irmã, além de diagnóstico de adenocarcinoma colorretal aos 45 anos. Esses critérios atendem ao diagnóstico da Síndrome de Lynch (câncer colorretal hereditário não polipoide), caracterizada por tumores de início precoce e associação com câncer de endométrio. A ausência de múltiplos pólipos na colonoscopia descarta as poliposes adenomatosa familiar e recessiva. O câncer esporádico não explica a forte história familiar apresentada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta história familiar sugestiva de câncer colorretal em primeiro grau (pai) e câncer de endométrio em irmã, além de diagnóstico de adenocarcinoma colorretal aos 45 anos. Esses critérios atendem ao diagnóstico da Síndrome de Lynch (câncer colorretal hereditário não polipoide), caracterizada por tumores de início precoce e associação com câncer de endométrio. A ausência de múltiplos pólipos na colonoscopia descarta as poliposes adenomatosa familiar e recessiva. O câncer esporádico não explica a forte história familiar apresentada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6736e2b7-608e-4dc6-a3d9-8cb681f755b0",
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 347,
+    "total_tokens": 496,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

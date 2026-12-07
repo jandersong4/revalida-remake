@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_74",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "44a5cfb424f852c2c7e5af3ca0c7a307716c54899d03fb976ce0eddb8262825e",
+  "timestamp": "2026-11-27T13:54:38.798538+00:00",
+  "raw_response": {
+    "id": "chatcmpl-924e65dc-ed4a-4c96-a5d1-689d1e754c1f",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente, em tratamento para infecção por HIV há 5 anos, com boa aderência ao tratamento e carga viral indetectável em exame realizado há 1 mês, procurou a Unidade Básica de Saúde para consulta médica. O médico no atendimento verificou que o paciente trouxe resultado de exame de escarro que mostrou a presença de bacilo álcool ácido resistente (valor de referência: negativo) feito há 10 dias. Considerando o protocolo clínico atual para manejo de pacientes vivendo com HIV e suspeita de tuberculose, qual conduta é a mais adequada?\\nA) suspender o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose.\\nB) manter o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose antes do resultado da cultura.\\nC) suspender o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose apenas após o resultado da cultura.\\nD) suspender o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose de imediato.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787680,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 220,
+      "prompt_tokens": 425,
+      "total_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-924e65dc-ed4a-4c96-a5d1-689d1e754c1f",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente, em tratamento para infecção por HIV há 5 anos, com boa aderência ao tratamento e carga viral indetectável em exame realizado há 1 mês, procurou a Unidade Básica de Saúde para consulta médica. O médico no atendimento verificou que o paciente trouxe resultado de exame de escarro que mostrou a presença de bacilo álcool ácido resistente (valor de referência: negativo) feito há 10 dias. Considerando o protocolo clínico atual para manejo de pacientes vivendo com HIV e suspeita de tuberculose, qual conduta é a mais adequada?\\nA) suspender o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose.\\nB) manter o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose antes do resultado da cultura.\\nC) suspender o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose apenas após o resultado da cultura.\\nD) suspender o tratamento contra a infecção pelo HIV e iniciar o tratamento de tuberculose de imediato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 425,
+    "total_tokens": 645,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

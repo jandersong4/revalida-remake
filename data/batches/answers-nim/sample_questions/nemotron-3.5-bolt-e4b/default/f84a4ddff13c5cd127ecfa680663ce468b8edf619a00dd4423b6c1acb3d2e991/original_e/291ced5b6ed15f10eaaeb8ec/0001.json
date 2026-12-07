@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:43.654764+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "428424af887084690b77812e69ae8ac31b59560793629f0b2e41fb9cf4ec2bc7",
+  "elapsed_seconds": 4.035,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente é histerectomizada, o que elimina o risco de câncer de endométrio associado à terapia hormonal combinada (estrogênio + progesterona via oral), tornando a opção C incorreta. O raloxifeno (A) não é a primeira linha para sintomas climatéricos intensos e não há evidência robusta de benefício cognitivo primário que justifique sua escolha isolada. A opção D é incorreta, pois a histerectomia é uma contraindicação relativa para TH combinada oral, mas não contra a TH estrogênica isolada, e o uso de anti-inflamatórios não contraindica a TH. A melhor abordagem para sintomas climatéricos em paciente histerectomizada é a terapia estrogênica isolada (ex: estradiol), preferencialmente por via transdérmica (adesivo ou gel), pois esta via tem menor metabolização hepática e menor risco cardiovascular em comparação com a via oral, sendo eficaz na redução de sintomas e prevenção de osteoporose. As preocupações genéticas (Alzheimer) não contraindicam a TH, mas exigem monitoramento. Portanto, a indicação de estradiol transdérmico (B) é a mais segura e indicada neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é histerectomizada, o que elimina o risco de câncer de endométrio associado à terapia hormonal combinada (estrogênio + progesterona via oral), tornando a opção C incorreta. O raloxifeno (A) não é a primeira linha para sintomas climatéricos intensos e não há evidência robusta de benefício cognitivo primário que justifique sua escolha isolada. A opção D é incorreta, pois a histerectomia é uma contraindicação relativa para TH combinada oral, mas não contra a TH estrogênica isolada, e o uso de anti-inflamatórios não contraindica a TH. A melhor abordagem para sintomas climatéricos em paciente histerectomizada é a terapia estrogênica isolada (ex: estradiol), preferencialmente por via transdérmica (adesivo ou gel), pois esta via tem menor metabolização hepática e menor risco cardiovascular em comparação com a via oral, sendo eficaz na redução de sintomas e prevenção de osteoporose. As preocupações genéticas (Alzheimer) não contraindicam a TH, mas exigem monitoramento. Portanto, a indicação de estradiol transdérmico (B) é a mais segura e indicada neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4da09a92-19f1-4f2f-bd2c-f0acfdf3b571",
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 405,
+    "total_tokens": 678,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

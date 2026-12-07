@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:08:23.538874+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "af5986b7995e816fc8094ec4b7594bbc5174d17db71f614df714aac50dd7e8b1",
+  "elapsed_seconds": 3.367,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso descreve um paciente com fatores de risco para câncer de próstata: idade avançada (68 anos), sintomas urinários sugestivos de obstrução, próstata aumentada ao toque retal e consistência endurecida com nódulo palpável. O PSA total de 7,2 ng/mL está levemente elevado (limite geralmente considerado normal é ≤4,0 ng/mL, embora existam discussões sobre faixas etárias). A combinação de próstata endurecida com nódulo palpável e PSA elevado aumenta significativamente a suspeita de neoplasia. Nesse cenário, a biópsia prostática é o padrão-ouro para diagnóstico definitivo, conforme diretrizes de urologia para investigação de lesão suspeita na próstata. As outras opções são inadequadas: antibióticos (B) seriam indicados para infecção, mas não há sinais de infecção (febre, dor); repetir ultrassonografia (C) adia o diagnóstico; e ressecção transuretral (D) é tratamento para sintomas benignos ou após diagnóstico confirmado, não para investigação inicial de nódulo suspeito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso descreve um paciente com fatores de risco para câncer de próstata: idade avançada (68 anos), sintomas urinários sugestivos de obstrução, próstata aumentada ao toque retal e consistência endurecida com nódulo palpável. O PSA total de 7,2 ng/mL está levemente elevado (limite geralmente considerado normal é ≤4,0 ng/mL, embora existam discussões sobre faixas etárias). A combinação de próstata endurecida com nódulo palpável e PSA elevado aumenta significativamente a suspeita de neoplasia. Nesse cenário, a biópsia prostática é o padrão-ouro para diagnóstico definitivo, conforme diretrizes de urologia para investigação de lesão suspeita na próstata. As outras opções são inadequadas: antibióticos (B) seriam indicados para infecção, mas não há sinais de infecção (febre, dor); repetir ultrassonografia (C) adia o diagnóstico; e ressecção transuretral (D) é tratamento para sintomas benignos ou após diagnóstico confirmado, não para investigação inicial de nódulo suspeito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5935b903-83d0-4a09-b70a-9f97294cd9f2",
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 378,
+    "total_tokens": 648,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

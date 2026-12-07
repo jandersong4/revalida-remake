@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_44",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "0c6c41540a441b4fd55afecd60217220abb70b9d32810fb6d48f44b33694db0a",
+  "timestamp": "2026-11-27T13:33:48.211561+00:00",
+  "raw_response": {
+    "id": "chatcmpl-67af055f-c580-4cca-8d8e-c8d20022fbc3",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente, G3P1A, gestação de 13 semanas, datada pela ecografia de 8 semanas, procura atendimento com queixa de sangramento vaginal há 3 dias, em pequena quantidade. A tipagem sanguínea anotada em seu cartão de pré-natal é A negativo. Ela desconhece a tipagem sanguínea de seu companheiro. **Considerando o quadro clínico e os dados laboratoriais iniciais, qual conduta é a mais adequada para o manejo obstétrico inicial?**\\nA) alertar a paciente sobre a inviabilidade da gestação.\\nB) realizar imunoglobulina anti-RH, por via endovenosa, imediatamente.\\nC) repetir o exame de coombs indireto e solicitar tipagem sanguínea do parceiro.\\nD) encaminhar ao pré-natal de alto risco e indicar monitoramento por aloimunização.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786429,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 189,
+      "prompt_tokens": 392,
+      "total_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-67af055f-c580-4cca-8d8e-c8d20022fbc3",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente, G3P1A, gestação de 13 semanas, datada pela ecografia de 8 semanas, procura atendimento com queixa de sangramento vaginal há 3 dias, em pequena quantidade. A tipagem sanguínea anotada em seu cartão de pré-natal é A negativo. Ela desconhece a tipagem sanguínea de seu companheiro. **Considerando o quadro clínico e os dados laboratoriais iniciais, qual conduta é a mais adequada para o manejo obstétrico inicial?**\\nA) alertar a paciente sobre a inviabilidade da gestação.\\nB) realizar imunoglobulina anti-RH, por via endovenosa, imediatamente.\\nC) repetir o exame de coombs indireto e solicitar tipagem sanguínea do parceiro.\\nD) encaminhar ao pré-natal de alto risco e indicar monitoramento por aloimunização.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 392,
+    "total_tokens": 581,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

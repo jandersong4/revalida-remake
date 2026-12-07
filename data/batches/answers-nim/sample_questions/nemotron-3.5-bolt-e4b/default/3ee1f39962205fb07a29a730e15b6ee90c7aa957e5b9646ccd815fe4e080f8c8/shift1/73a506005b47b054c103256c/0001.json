@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:28.550701+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7885a07b92888ab736ebe416138491926ef2920a4a6e62ac71c9fa6d7a8de756",
+  "elapsed_seconds": 6.726,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico descrito (ferimento cortante com sangramento pulsátil ativo e extremidade distal fria e pálida) é altamente sugestivo de lesão vascular arterial (comprometimento do suprimento sanguíneo distal). O sangramento pulsátil indica envolvimento arterial, e a palidez/frieza distal sugere isquemia. Nesses casos, a prioridade absoluta não é a reparação tecidual (sutura), mas sim o controle do sangramento e a avaliação/restauração do fluxo vascular. Portanto, a conduta inicial adequada é um curativo simples para controle provisório e, imediatamente, a transferência para um serviço capaz de realizar avaliação e intervenção vascular (cirurgia vascular), descartando a sutura imediata sem controle vascular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico descrito (ferimento cortante com sangramento pulsátil ativo e extremidade distal fria e pálida) é altamente sugestivo de lesão vascular arterial (comprometimento do suprimento sanguíneo distal). O sangramento pulsátil indica envolvimento arterial, e a palidez/frieza distal sugere isquemia. Nesses casos, a prioridade absoluta não é a reparação tecidual (sutura), mas sim o controle do sangramento e a avaliação/restauração do fluxo vascular. Portanto, a conduta inicial adequada é um curativo simples para controle provisório e, imediatamente, a transferência para um serviço capaz de realizar avaliação e intervenção vascular (cirurgia vascular), descartando a sutura imediata sem controle vascular.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5d13f64f-4d34-4966-989c-7e6adf32bc8e",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 281,
+    "total_tokens": 454,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

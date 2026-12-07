@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:11:42.414699+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2024_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fe1c727879c5dddff9a81b10e786677dcb609079f2b3ab97a04fcf0d95f85014",
+  "elapsed_seconds": 2.408,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em um paciente submetido a cirurgia abdominal complexa (laparotomia para transplante hepático) e em ventilação mecânica, a infecção hospitalar é uma preocupação primária. A causa mais prevalente de febre neste cenário é a sepse de origem infecciosa, frequentemente associada a infecções sistêmicas ou pulmonares (pneumonia associada à ventilação mecânica - PAVM). A hemocultura é o exame padrão-ouro e o primeiro passo essencial para identificar a fonte bacteriana sistêmica (bacteremia/sepse), sendo mais direcionada para a etiologia sistêmica prevalente do que a ultrassonografia (que avalia coleções/abscessos, mas não confirma infecção sistêmica) ou a urocultura (que seria solicitada se houvesse sinais urinários, mas não é a primeira linha para febre pós-cirúrgica grave em VM).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em um paciente submetido a cirurgia abdominal complexa (laparotomia para transplante hepático) e em ventilação mecânica, a infecção hospitalar é uma preocupação primária. A causa mais prevalente de febre neste cenário é a sepse de origem infecciosa, frequentemente associada a infecções sistêmicas ou pulmonares (pneumonia associada à ventilação mecânica - PAVM). A hemocultura é o exame padrão-ouro e o primeiro passo essencial para identificar a fonte bacteriana sistêmica (bacteremia/sepse), sendo mais direcionada para a etiologia sistêmica prevalente do que a ultrassonografia (que avalia coleções/abscessos, mas não confirma infecção sistêmica) ou a urocultura (que seria solicitada se houvesse sinais urinários, mas não é a primeira linha para febre pós-cirúrgica grave em VM).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-082b06f3-a3fc-41c0-a387-00cc22c568cc",
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 274,
+    "total_tokens": 482,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

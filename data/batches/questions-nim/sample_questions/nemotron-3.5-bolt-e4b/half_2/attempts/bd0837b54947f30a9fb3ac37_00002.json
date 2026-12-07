@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_63",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "2de8e11110727fa4dff71a54e5b06dca14ff7e725fd7dd54811e73d4fef43b84",
+  "timestamp": "2026-11-27T14:19:43.872479+00:00",
+  "raw_response": {
+    "id": "chatcmpl-0a2c6f25-7f58-409f-819d-5559968af8ec",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um estudo de monitoramento fetal, a avaliação da saturação de oxigênio foi realizada em um momento em que o protocolo estabelecia que o teste deveria ser conduzido após a confirmação da idade gestacional de 32 semanas, e o procedimento foi executado exatamente conforme o protocolo técnico validado para aquele momento.\\nNesse caso, o resultado obtido no referido teste é considerado\\nA) alterado, uma vez que foi realizado de acordo com a técnica preconizada.\\nB) normal, visto que a saturação pós-ductal é superior à pré-ductal.\\nC) inválido, já que foi feito antes da idade gestacional indicada.\\nD) inválido, pois foi realizado antes do período preconizado.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789184,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 158,
+      "prompt_tokens": 322,
+      "total_tokens": 480,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-0a2c6f25-7f58-409f-819d-5559968af8ec",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um estudo de monitoramento fetal, a avaliação da saturação de oxigênio foi realizada em um momento em que o protocolo estabelecia que o teste deveria ser conduzido após a confirmação da idade gestacional de 32 semanas, e o procedimento foi executado exatamente conforme o protocolo técnico validado para aquele momento.\\nNesse caso, o resultado obtido no referido teste é considerado\\nA) alterado, uma vez que foi realizado de acordo com a técnica preconizada.\\nB) normal, visto que a saturação pós-ductal é superior à pré-ductal.\\nC) inválido, já que foi feito antes da idade gestacional indicada.\\nD) inválido, pois foi realizado antes do período preconizado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 158,
+    "prompt_tokens": 322,
+    "total_tokens": 480,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

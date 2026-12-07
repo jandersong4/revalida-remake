@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:17.933813+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_28",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c25fa6be80e8fd1ed60d14e31fc06bf9c0a403d591c9091494b0a37385e31ef5",
+  "elapsed_seconds": 0.929,
+  "text": "{\"answer\":\"D\",\"justification\":\"O menino apresenta peso de 7 kg, abaixo do percentil 3 para a idade segundo as curvas da OMS. A criança tem 11 meses e não recebe leite materno, mas sim leite de vaca em mamadeira de forma estrita, o que configura desnutrição proteico-energética. No contexto da classificação do estado nutricional infantil pelo peso/idade, valores abaixo do percentil 3 são classificados como 'peso muito baixo para a idade' (severe underweight), diferentemente de 'peso baixo' (below -2 SD) ou 'peso adequado'.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O menino apresenta peso de 7 kg, abaixo do percentil 3 para a idade segundo as curvas da OMS. A criança tem 11 meses e não recebe leite materno, mas sim leite de vaca em mamadeira de forma estrita, o que configura desnutrição proteico-energética. No contexto da classificação do estado nutricional infantil pelo peso/idade, valores abaixo do percentil 3 são classificados como 'peso muito baixo para a idade' (severe underweight), diferentemente de 'peso baixo' (below -2 SD) ou 'peso adequado'.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c0c722cc-d669-457c-934d-e700eda6bfef",
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 353,
+    "total_tokens": 499,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

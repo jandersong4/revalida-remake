@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:33.846503+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_67",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "db142fa5c70143630023d20f747f0fb55bd82779dfb5627a439249e30b0474f6",
+  "elapsed_seconds": 2.729,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta um quadro clínico altamente sugestivo de colecistite aguda complicada (dor em hipocôndrio direito pós-prandial, náuseas/vômitos, febre (38,5°C), taquicardia (110 bpm), hipotensão (100x60 mmHg), icterícia, sinal de Murphy positivo e dor à palpação profunda). Estes sinais e sintomas configuram uma emergência médica/cirúrgica. A presença de febre, taquicardia e hipotensão sugere instabilidade hemodinâmica ou sepse incipiente. Portanto, a conduta inicial obrigatória é o encaminhamento imediato ao pronto-socorro para avaliação diagnóstica urgente (ex: ultrassonografia imediata, exames laboratoriais) e manejo terapêutico (hidratação, analgesia, antibióticos, dependendo da gravidade), descartando complicações graves como perfuração ou colangite aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta um quadro clínico altamente sugestivo de colecistite aguda complicada (dor em hipocôndrio direito pós-prandial, náuseas/vômitos, febre (38,5°C), taquicardia (110 bpm), hipotensão (100x60 mmHg), icterícia, sinal de Murphy positivo e dor à palpação profunda). Estes sinais e sintomas configuram uma emergência médica/cirúrgica. A presença de febre, taquicardia e hipotensão sugere instabilidade hemodinâmica ou sepse incipiente. Portanto, a conduta inicial obrigatória é o encaminhamento imediato ao pronto-socorro para avaliação diagnóstica urgente (ex: ultrassonografia imediata, exames laboratoriais) e manejo terapêutico (hidratação, analgesia, antibióticos, dependendo da gravidade), descartando complicações graves como perfuração ou colangite aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-942eea53-2c1d-400b-b356-caa286cce58f",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 418,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_46",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "b4bd517bfe3a28952b2daa0206894888cc37d6e79adaf305da1dc148f04eb3a4",
+  "timestamp": "2026-11-27T04:11:46.247295+00:00",
+  "raw_response": {
+    "id": "chatcmpl-e239d66b-a0b3-4ef3-acb4-b3e1faa37944",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 35 anos, sexo feminino, apresenta quadro de artrite poliarticular simétrica, acometendo principalmente punhos, mãos e joelhos, com rigidez matinal prolongada (> 1 hora), mal-estar e febre. O exame físico revela sinovite em articulações metacarpofalangeanas e interfalangeanas proximais. Laboratorialmente, apresenta VHS elevado (40 mm/h) e PCR elevada (15 mg/dL), mas o Fator Reumatoide é negativo. Adicionalmente, a paciente relata fotossensibilidade, lesões cutâneas em asa de borboleta e presença de nefrite leve em exames complementares. Qual a conduta diagnóstica e terapêutica mais apropriada para este quadro?\\nA) Osteoartrite; uso de paracetamol.\\nB) Artrite reumatoide; uso de metotrexato.\\nC) Esclerose sistêmica; uso de prednisona.\\nD) Lúpus eritematoso sistêmico; uso de cloroquina.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795752706,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 235,
+      "prompt_tokens": 516,
+      "total_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-e239d66b-a0b3-4ef3-acb4-b3e1faa37944",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 35 anos, sexo feminino, apresenta quadro de artrite poliarticular simétrica, acometendo principalmente punhos, mãos e joelhos, com rigidez matinal prolongada (> 1 hora), mal-estar e febre. O exame físico revela sinovite em articulações metacarpofalangeanas e interfalangeanas proximais. Laboratorialmente, apresenta VHS elevado (40 mm/h) e PCR elevada (15 mg/dL), mas o Fator Reumatoide é negativo. Adicionalmente, a paciente relata fotossensibilidade, lesões cutâneas em asa de borboleta e presença de nefrite leve em exames complementares. Qual a conduta diagnóstica e terapêutica mais apropriada para este quadro?\\nA) Osteoartrite; uso de paracetamol.\\nB) Artrite reumatoide; uso de metotrexato.\\nC) Esclerose sistêmica; uso de prednisona.\\nD) Lúpus eritematoso sistêmico; uso de cloroquina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 516,
+    "total_tokens": 751,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

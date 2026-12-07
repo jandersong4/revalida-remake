@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:08.400764+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_38",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d732642d4228b928e0c2504a1ce5237493a999d919a27b7c14e6920cfb480ff8",
+  "elapsed_seconds": 3.943,
+  "text": "{\"answer\": \"D\", \"justification\": \"O protocolo de tratamento de mal epiléptico, após falha com benzodiazepínicos (diazepam) e anticonvulsivantes de primeira linha (fenitoína), geralmente avança para agentes de segunda linha. O fenobarbital sódico é uma opção clássica nesse cenário. O principal risco associado ao uso de fenobarbital, especialmente em doses terapêuticas para controle convulsivo, é a depressão do sistema nervoso central, manifestada primariamente pela depressão respiratória. As outras opções estão incorretas: Tiopental (A) é um barbitúrico de indução, não de manutenção em mal epiléptico, e o risco principal não é arritmia cardíaca; Midazolam (B) é um benzodiazepínico e não é a próxima linha após falha de fenitoína; Propofol (C) é um agente anestésico/sedativo, e embora possa causar instabilidade hemodinâmica, o fenobarbital é mais alinhado com as opções de segunda linha em protocolos estabelecidos, e a depressão respiratória é o risco mais proeminente do fenobarbital.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O protocolo de tratamento de mal epiléptico, após falha com benzodiazepínicos (diazepam) e anticonvulsivantes de primeira linha (fenitoína), geralmente avança para agentes de segunda linha. O fenobarbital sódico é uma opção clássica nesse cenário. O principal risco associado ao uso de fenobarbital, especialmente em doses terapêuticas para controle convulsivo, é a depressão do sistema nervoso central, manifestada primariamente pela depressão respiratória. As outras opções estão incorretas: Tiopental (A) é um barbitúrico de indução, não de manutenção em mal epiléptico, e o risco principal não é arritmia cardíaca; Midazolam (B) é um benzodiazepínico e não é a próxima linha após falha de fenitoína; Propofol (C) é um agente anestésico/sedativo, e embora possa causar instabilidade hemodinâmica, o fenobarbital é mais alinhado com as opções de segunda linha em protocolos estabelecidos, e a depressão respiratória é o risco mais proeminente do fenobarbital.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e6ae13d3-04af-4732-b63d-a000fce6d886",
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 476,
+    "total_tokens": 721,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

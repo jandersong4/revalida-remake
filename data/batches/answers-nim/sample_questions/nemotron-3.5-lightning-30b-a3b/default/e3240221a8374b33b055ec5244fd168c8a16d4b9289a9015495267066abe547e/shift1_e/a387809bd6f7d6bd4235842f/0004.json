@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:53:16.241754+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fab70f8d0532c30764527ee14862c092c23e3b123cb0886f40b7fa7b64c83106",
+  "elapsed_seconds": 2.301,
+  "text": "{\"answer\":\"A\",\"justification\":\"O quadro clínico descreve um paciente pós-operatório imediato (5 dias) com obstrução intestinal funcional (ileus paralítico), caracterizada por dor abdominal, distensão, vômitos e ausência de evacuação e flatulência. O exame físico revela abdome distendido e doloroso com ruídos hidroaéreos diminuídos. A conduta inicial padrão para suspeita de obstrução intestinal pós-operatória é a realização de uma radiografia simples do abdome em duas projeções (pé e decúbito) para confirmar a diluição intestinal e a presença de fezes ou gases, sendo este o exame de imagem de primeira linha mais rápido e acessível. A tomografia computadorizada (D) seria indicada em casos de suspeita de complicações ou obstrução mecânica complexa, mas não é a conduta inicial mais adequada neste cenário estável. A substituição ou manutenção de antibióticos (B e C) não é a conduta prioritária, pois o quadro principal é o de obstrução funcional, não necessariamente infecção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico descreve um paciente pós-operatório imediato (5 dias) com obstrução intestinal funcional (ileus paralítico), caracterizada por dor abdominal, distensão, vômitos e ausência de evacuação e flatulência. O exame físico revela abdome distendido e doloroso com ruídos hidroaéreos diminuídos. A conduta inicial padrão para suspeita de obstrução intestinal pós-operatória é a realização de uma radiografia simples do abdome em duas projeções (pé e decúbito) para confirmar a diluição intestinal e a presença de fezes ou gases, sendo este o exame de imagem de primeira linha mais rápido e acessível. A tomografia computadorizada (D) seria indicada em casos de suspeita de complicações ou obstrução mecânica complexa, mas não é a conduta inicial mais adequada neste cenário estável. A substituição ou manutenção de antibióticos (B e C) não é a conduta prioritária, pois o quadro principal é o de obstrução funcional, não necessariamente infecção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-17720752-5c3c-4e47-86ff-6190e5dc9c64",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 372,
+    "total_tokens": 623,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

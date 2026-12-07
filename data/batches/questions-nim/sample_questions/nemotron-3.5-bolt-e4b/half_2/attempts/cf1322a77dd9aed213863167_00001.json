@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_72",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "666f5fc2cc3112e77c787517b53305b74d2bc4ee57f83064427670cc923d02cc",
+  "timestamp": "2026-11-27T14:10:09.501730+00:00",
+  "raw_response": {
+    "id": "chatcmpl-dd1f04e6-b50f-4e56-9c58-abaf96e6db4a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com suspeita clínica de embolia aérea após inserção de cateter venoso central, e apresentando hipoxemia inexplicável e colapso cardiocirculatório, a conduta inicial mais segura e eficaz para a remoção do ar, visando a estabilização hemodinâmica imediata, é:\\nApós a inserção do cateter, o paciente apresentou hipoxemia inexplicável e colapso cardiocirculatório. A suspeita é de embolia aérea. Nesse caso, a conduta mais adequada é a aspiração do ar\\nA) por procedimento endovascular de urgência, sob radioscopia.\\nB) por toracotomia lateral direita e punção cardíaca sob visão direta.\\nC) pelo mesmo cateter, na posição de Trendelenburg em decúbito lateral esquerdo.\\nD) por meio da passagem imediata de outro cateter em veia subclávia contralateral.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788609,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 363,
+      "total_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-dd1f04e6-b50f-4e56-9c58-abaf96e6db4a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com suspeita clínica de embolia aérea após inserção de cateter venoso central, e apresentando hipoxemia inexplicável e colapso cardiocirculatório, a conduta inicial mais segura e eficaz para a remoção do ar, visando a estabilização hemodinâmica imediata, é:\\nApós a inserção do cateter, o paciente apresentou hipoxemia inexplicável e colapso cardiocirculatório. A suspeita é de embolia aérea. Nesse caso, a conduta mais adequada é a aspiração do ar\\nA) por procedimento endovascular de urgência, sob radioscopia.\\nB) por toracotomia lateral direita e punção cardíaca sob visão direta.\\nC) pelo mesmo cateter, na posição de Trendelenburg em decúbito lateral esquerdo.\\nD) por meio da passagem imediata de outro cateter em veia subclávia contralateral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 363,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

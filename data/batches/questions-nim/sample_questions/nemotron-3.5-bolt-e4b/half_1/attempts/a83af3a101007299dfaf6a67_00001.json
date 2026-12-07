@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_39",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "8656a977f9085ce56149186bcb7c196ced866d6463300edf6e986959e1367f34",
+  "timestamp": "2026-11-27T13:52:56.005756+00:00",
+  "raw_response": {
+    "id": "chatcmpl-be28d5fc-9f78-4c10-a25d-76e5a136075e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Mulher com 42 anos de idade foi atendida em unidade básica de saúde referindo, há 5 dias, dor na panturrilha direita que se acentuava ao realizar a flexão dorsal do pé. A dor piorou há 2 dias, aparecendo inchaço, palidez cutânea e dificuldade para deambular. **Considerando a apresentação clínica sugestiva de trombose venosa profunda (TVP) em contexto ambulatorial inicial, qual é o exame diagnóstico de escolha para confirmar a suspeita?**\\nA) Solicitar Eco-Doppler colorido venoso de membro inferior.\\nB) Indicar tratamento imediato em hospital terciário.\\nC) Prescrever repouso, analgésicos e heparina ou enoxaparina por via subcutânea.\\nD) Prescrever repouso, anti-inflamatório não hormonal e ácido acetil salicílico 100 mg ao dia.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787577,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 396,
+      "total_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-be28d5fc-9f78-4c10-a25d-76e5a136075e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Mulher com 42 anos de idade foi atendida em unidade básica de saúde referindo, há 5 dias, dor na panturrilha direita que se acentuava ao realizar a flexão dorsal do pé. A dor piorou há 2 dias, aparecendo inchaço, palidez cutânea e dificuldade para deambular. **Considerando a apresentação clínica sugestiva de trombose venosa profunda (TVP) em contexto ambulatorial inicial, qual é o exame diagnóstico de escolha para confirmar a suspeita?**\\nA) Solicitar Eco-Doppler colorido venoso de membro inferior.\\nB) Indicar tratamento imediato em hospital terciário.\\nC) Prescrever repouso, analgésicos e heparina ou enoxaparina por via subcutânea.\\nD) Prescrever repouso, anti-inflamatório não hormonal e ácido acetil salicílico 100 mg ao dia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 396,
+    "total_tokens": 599,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

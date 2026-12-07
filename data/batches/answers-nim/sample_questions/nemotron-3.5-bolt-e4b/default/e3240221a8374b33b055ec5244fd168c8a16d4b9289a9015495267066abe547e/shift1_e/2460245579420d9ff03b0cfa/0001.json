@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:54.285666+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "687dd13e58d473a99b5a7564fbd6c630d61acea0ca541211eb4bbc53ed575d94",
+  "elapsed_seconds": 2.767,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta um quadro clássico de pielonefrite (febre alta, calafrios, dor lombar intensa à direita, toxemia e dor à palpação do ângulo costovertebral direito - CVA). O fato de ela estar com sinais de toxemia e febre alta sugere uma infecção renal mais grave do que uma ITU não complicada (D). Embora a sepse (B) seja uma complicação possível, o quadro clínico primário e mais específico é de pielonefrite grave, que é a infecção renal estabelecida. A bacteriúria assintomática (C) não se aplica, pois ela está sintomática e grave. A pielonefrite grave (A) descreve melhor a gravidade e a localização da infecção renal, que é o foco principal do quadro, antes de se classificar como sepse (que é uma resposta sistêmica à infecção).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta um quadro clássico de pielonefrite (febre alta, calafrios, dor lombar intensa à direita, toxemia e dor à palpação do ângulo costovertebral direito - CVA). O fato de ela estar com sinais de toxemia e febre alta sugere uma infecção renal mais grave do que uma ITU não complicada (D). Embora a sepse (B) seja uma complicação possível, o quadro clínico primário e mais específico é de pielonefrite grave, que é a infecção renal estabelecida. A bacteriúria assintomática (C) não se aplica, pois ela está sintomática e grave. A pielonefrite grave (A) descreve melhor a gravidade e a localização da infecção renal, que é o foco principal do quadro, antes de se classificar como sepse (que é uma resposta sistêmica à infecção).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7c54ef15-6414-4a7e-a5c9-b917a4bf878b",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 332,
+    "total_tokens": 535,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

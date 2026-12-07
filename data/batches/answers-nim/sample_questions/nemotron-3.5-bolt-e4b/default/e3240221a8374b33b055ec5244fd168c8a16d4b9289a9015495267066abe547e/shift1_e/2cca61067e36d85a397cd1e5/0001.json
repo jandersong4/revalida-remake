@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:36.445724+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9221f9869e3efd279d9f0ee40cc474d39e894d45a9cd325b4ffb65135e1954fa",
+  "elapsed_seconds": 4.78,
+  "text": "{\"answer\": \"E\", \"justification\": \"O quadro clínico (dor abdominal difusa, distensão, ausência de eliminação de gases/fezes há 24h, vômitos biliosos, histórico de cirurgia abdominal por úlcera perfurada) é altamente sugestivo de íleo adinâmico ou obstrução intestinal, especialmente em um paciente idoso com histórico cirúrgico. A presença de ruídos hidroaéreos aumentados, embora possa ocorrer em íleo, não é patognomônica de obstrução mecânica, mas a distensão e a ausência de eliminação sugerem um quadro obstrutivo ou íleo paralítico. A principal ferramenta diagnóstica inicial para avaliar obstrução intestinal ou íleo é a radiografia de abdome (em decúbito dorsal e ortostática) para buscar níveis hidroaéreos, e, subsequentemente, a Tomografia Computadorizada (TC) de abdome com contraste. As opções A, B e C focam em diagnósticos específicos (diverticulite, neoplasia, diverticulite) que não são o foco primário inicial, e a TC é mais adequada que a colonoscopia ou PET-TC neste cenário agudo. A opção D sugere radiografias, mas a diverticulite aguda não é o diagnóstico mais provável apenas com base nos sintomas apresentados (que apontam mais para obstrução/íleo). Portanto, nenhuma das alternativas descreve o exame complementar e a explicação mais adequados para confirmar o diagnóstico mais provável (obstrução/íleo) neste momento agudo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O quadro clínico (dor abdominal difusa, distensão, ausência de eliminação de gases/fezes há 24h, vômitos biliosos, histórico de cirurgia abdominal por úlcera perfurada) é altamente sugestivo de íleo adinâmico ou obstrução intestinal, especialmente em um paciente idoso com histórico cirúrgico. A presença de ruídos hidroaéreos aumentados, embora possa ocorrer em íleo, não é patognomônica de obstrução mecânica, mas a distensão e a ausência de eliminação sugerem um quadro obstrutivo ou íleo paralítico. A principal ferramenta diagnóstica inicial para avaliar obstrução intestinal ou íleo é a radiografia de abdome (em decúbito dorsal e ortostática) para buscar níveis hidroaéreos, e, subsequentemente, a Tomografia Computadorizada (TC) de abdome com contraste. As opções A, B e C focam em diagnósticos específicos (diverticulite, neoplasia, diverticulite) que não são o foco primário inicial, e a TC é mais adequada que a colonoscopia ou PET-TC neste cenário agudo. A opção D sugere radiografias, mas a diverticulite aguda não é o diagnóstico mais provável apenas com base nos sintomas apresentados (que apontam mais para obstrução/íleo). Portanto, nenhuma das alternativas descreve o exame complementar e a explicação mais adequados para confirmar o diagnóstico mais provável (obstrução/íleo) neste momento agudo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a11bb164-022e-4580-84bb-f57641395a51",
+  "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 454,
+    "total_tokens": 790,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

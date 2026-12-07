@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:31.695488+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5285db7572ae2292aecfb60fdfd6a784e0c60dd9e61153159f9d6bb49b486dee",
+  "elapsed_seconds": 3.369,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está em quimioterapia paliativa para câncer gástrico avançado e possui uma diretiva antecipada de vontade clara de não ser submetido a procedimentos invasivos. A prioridade no cuidado paliativo é o conforto e o alívio dos sintomas, e não a cura ou a prolongação da vida a qualquer custo, respeitando a autonomia do paciente. A dispneia neste contexto é primariamente um sintoma de doença avançada e linfangite carcinomatosa, e não uma falência respiratória reversível que justifique a intubação invasiva (A e D). A morfina é o tratamento de primeira linha e mais eficaz para controle da dispneia refratária em pacientes oncológicos paliativos, aliviando o sofrimento sem invadir a vontade do paciente. A toracocentese (C) pode ser útil para o derrame, mas não trata a dispneia de forma primária e invasiva, e a intubação (A e D) viola a diretiva antecipada de vontade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está em quimioterapia paliativa para câncer gástrico avançado e possui uma diretiva antecipada de vontade clara de não ser submetido a procedimentos invasivos. A prioridade no cuidado paliativo é o conforto e o alívio dos sintomas, e não a cura ou a prolongação da vida a qualquer custo, respeitando a autonomia do paciente. A dispneia neste contexto é primariamente um sintoma de doença avançada e linfangite carcinomatosa, e não uma falência respiratória reversível que justifique a intubação invasiva (A e D). A morfina é o tratamento de primeira linha e mais eficaz para controle da dispneia refratária em pacientes oncológicos paliativos, aliviando o sofrimento sem invadir a vontade do paciente. A toracocentese (C) pode ser útil para o derrame, mas não trata a dispneia de forma primária e invasiva, e a intubação (A e D) viola a diretiva antecipada de vontade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-34520364-0c5c-40df-944d-ec4f709f0b8b",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 379,
+    "total_tokens": 611,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

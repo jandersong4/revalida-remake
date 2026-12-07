@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:39.748450+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d240caa9a702d083242495ab0b8763ea49b3a556b6cd459b726170cf25f074aa",
+  "elapsed_seconds": 3.348,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sinais claros de choque hipovolêmico (hipotensão severa: 80x50 mmHg, taquicardia: 128 bpm, pulso filiforme, palidez, sudorese e rebaixamento do nível de consciência). Estes achados indicam instabilidade hemodinâmica grave, provavelmente secundária a hemorragia pós-parto (sangramento vaginal após cesárea). Em casos de instabilidade, a prioridade absoluta é a ressuscitação imediata (reposição volêmica, monitorização avançada e investigação/controle da fonte de sangramento), não apenas a monitorização ou a preocupação isolada com dano cerebral. As alternativas B e C estão incorretas pois a paciente está instável. A alternativa D foca apenas no dano cerebral, ignorando a causa primária e mais urgente: o choque hipovolêmico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sinais claros de choque hipovolêmico (hipotensão severa: 80x50 mmHg, taquicardia: 128 bpm, pulso filiforme, palidez, sudorese e rebaixamento do nível de consciência). Estes achados indicam instabilidade hemodinâmica grave, provavelmente secundária a hemorragia pós-parto (sangramento vaginal após cesárea). Em casos de instabilidade, a prioridade absoluta é a ressuscitação imediata (reposição volêmica, monitorização avançada e investigação/controle da fonte de sangramento), não apenas a monitorização ou a preocupação isolada com dano cerebral. As alternativas B e C estão incorretas pois a paciente está instável. A alternativa D foca apenas no dano cerebral, ignorando a causa primária e mais urgente: o choque hipovolêmico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1f8ea03f-b09f-4554-b4de-37f1f9da5368",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 379,
+    "total_tokens": 578,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

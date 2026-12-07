@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:02:17.362214+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b65e0aeface93d984ae6c244d98c3adc2553de8710abb27bd3a865ecb9dcea13",
+  "elapsed_seconds": 4.693,
+  "text": "{\"answer\":\"B\",\"justification\":\"A conduta adequada é a prescrição de morfina por via parenteral. O paciente apresenta câncer gástrico avançado em quimioterapia paliativa, com piora respiratória aguda decorrente de linfangite carcinomatosa bilateral e derrame pleural, com saturação de 86%. A existência de diretiva antecipada de vontade (DAV) explicitando a recusa a procedimentos invasivos é um fator determinante. A intubação orotraqueal (A) e a ventilação mecânica invasiva (D) são procedimentos invasivos contrários à vontade do paciente registrada. A toracocentese (C) pode ser considerada para alívio sintomático do derrame, mas não resolve o quadro de linfangite difusa e a recusa ao tratamento invasivo deve ser respeitada. Nesse contexto de doença avançada, sintomas distressing e recusa a intubação, o foco deve ser no conforto e no manejo da dispneia, sendo a morfina por via parenteral o padrão-ouro para alívio da dispneia em pacientes com câncer avançado, respeitando a autonomia do paciente e a diretiva antecipada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A conduta adequada é a prescrição de morfina por via parenteral. O paciente apresenta câncer gástrico avançado em quimioterapia paliativa, com piora respiratória aguda decorrente de linfangite carcinomatosa bilateral e derrame pleural, com saturação de 86%. A existência de diretiva antecipada de vontade (DAV) explicitando a recusa a procedimentos invasivos é um fator determinante. A intubação orotraqueal (A) e a ventilação mecânica invasiva (D) são procedimentos invasivos contrários à vontade do paciente registrada. A toracocentese (C) pode ser considerada para alívio sintomático do derrame, mas não resolve o quadro de linfangite difusa e a recusa ao tratamento invasivo deve ser respeitada. Nesse contexto de doença avançada, sintomas distressing e recusa a intubação, o foco deve ser no conforto e no manejo da dispneia, sendo a morfina por via parenteral o padrão-ouro para alívio da dispneia em pacientes com câncer avançado, respeitando a autonomia do paciente e a diretiva antecipada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-897097a8-b954-4f40-abc6-a3b776c7702d",
+  "usage": {
+    "completion_tokens": 274,
+    "prompt_tokens": 388,
+    "total_tokens": 662,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

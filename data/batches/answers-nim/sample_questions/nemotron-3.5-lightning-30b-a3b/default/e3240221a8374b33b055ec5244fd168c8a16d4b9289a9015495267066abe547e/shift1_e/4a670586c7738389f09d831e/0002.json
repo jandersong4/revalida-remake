@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:55:22.014494+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4ff7130cfd0aa839c90ccfe263627c56157c465ea4598ab15c7f7372967d7367",
+  "elapsed_seconds": 1.478,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro de obstrução intestinal completa com sinais de peritonite e pneumoperitônio, causado por perfuração de alça jejunal com necrose. A localização da lesão no jejuno e a necessidade de ressecção do segmento necrótico tornam a enterectomia segmentar com anastomose intestinal o procedimento padrão. No entanto, a presença de peritonite generalizada, instabilidade hemodinâmica inicial e a natureza de emergência exigem a criação de uma ileostomia para desviar o conteúdo intestinal, permitindo que o segmento anastomótico descanse e se cure, evitando complicações como fístula anastomótica. Portanto, a enterectomia segmentar com ileostomia é a conduta mais adequada neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro de obstrução intestinal completa com sinais de peritonite e pneumoperitônio, causado por perfuração de alça jejunal com necrose. A localização da lesão no jejuno e a necessidade de ressecção do segmento necrótico tornam a enterectomia segmentar com anastomose intestinal o procedimento padrão. No entanto, a presença de peritonite generalizada, instabilidade hemodinâmica inicial e a natureza de emergência exigem a criação de uma ileostomia para desviar o conteúdo intestinal, permitindo que o segmento anastomótico descanse e se cure, evitando complicações como fístula anastomótica. Portanto, a enterectomia segmentar com ileostomia é a conduta mais adequada neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6062d4e2-5526-4065-ade3-fbe2a983bb9c",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 418,
+    "total_tokens": 594,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

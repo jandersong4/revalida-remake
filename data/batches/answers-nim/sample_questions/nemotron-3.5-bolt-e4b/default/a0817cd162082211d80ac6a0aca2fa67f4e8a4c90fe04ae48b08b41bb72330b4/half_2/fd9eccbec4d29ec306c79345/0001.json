@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:42:29.879092+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_98",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bdb71ef4afcb97a7661c1d5b5d69323c4eb6dc5eb87eeeb12eaabb8c9c14bcec",
+  "elapsed_seconds": 3.172,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente teve colecistectomia há 2 anos e apresenta dor abdominal em hipocôndrio direito com episódios recorrentes, sem sinais agudos de inflamação (febre, irritação peritoneal). A colecistectomia, especialmente se realizada por via laparoscópica ou com ressecção significativa, pode levar a alterações na motilidade intestinal e na absorção de gorduras, predispondo à Síndrome de Dumping ou a esteatorreia/má absorção. A Síndrome de Dumping é caracterizada por sintomas gastrointestinais após refeições ricas em carboidratos, mas a má absorção de gordura (esteatorreia) é uma complicação comum a longo prazo. A dosagem de gordura e pH fecal é o exame padrão-ouro para confirmar esteatorreia/má absorção, que se encaixa no contexto de complicações tardias da colecistectomia, mais provável do que colelitíase (que seria improvável após a cirurgia), hérnia incisional ou problemas esofágicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente teve colecistectomia há 2 anos e apresenta dor abdominal em hipocôndrio direito com episódios recorrentes, sem sinais agudos de inflamação (febre, irritação peritoneal). A colecistectomia, especialmente se realizada por via laparoscópica ou com ressecção significativa, pode levar a alterações na motilidade intestinal e na absorção de gorduras, predispondo à Síndrome de Dumping ou a esteatorreia/má absorção. A Síndrome de Dumping é caracterizada por sintomas gastrointestinais após refeições ricas em carboidratos, mas a má absorção de gordura (esteatorreia) é uma complicação comum a longo prazo. A dosagem de gordura e pH fecal é o exame padrão-ouro para confirmar esteatorreia/má absorção, que se encaixa no contexto de complicações tardias da colecistectomia, mais provável do que colelitíase (que seria improvável após a cirurgia), hérnia incisional ou problemas esofágicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a17301bd-c698-4abd-a38f-fd4dbdf8a40b",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 390,
+    "total_tokens": 627,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

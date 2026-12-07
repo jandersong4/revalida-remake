@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:08.551443+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "67ffc9cf23878b3b7ab1c274cedfd4fff033ed95b0ab3b2ebf9a31537ab67f97",
+  "elapsed_seconds": 3.049,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está em tratamento estável para HIV com carga viral indetectável, o que sugere boa imunossupressão controlada. Os sintomas respiratórios leves e o escarro negativo para BAAR (Bacilo Álcool Ácido Resistente) em um contexto de suspeita de tuberculose (TB) exigem investigação, mas não justificam a suspensão imediata do tratamento antirretroviral (TARV), pois isso pode levar à falha terapêutica e resistência viral. A TB em pacientes com HIV deve ser tratada empiricamente (iniciada) quando há suspeita clínica e/ou radiológica, mesmo antes da confirmação laboratorial definitiva (cultura), especialmente se houver indicação clínica forte. A conduta correta é manter o TARV e iniciar o tratamento antituberculoso de forma concomitante, monitorando a evolução clínica e aguardando o resultado da cultura para ajuste terapêutico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está em tratamento estável para HIV com carga viral indetectável, o que sugere boa imunossupressão controlada. Os sintomas respiratórios leves e o escarro negativo para BAAR (Bacilo Álcool Ácido Resistente) em um contexto de suspeita de tuberculose (TB) exigem investigação, mas não justificam a suspensão imediata do tratamento antirretroviral (TARV), pois isso pode levar à falha terapêutica e resistência viral. A TB em pacientes com HIV deve ser tratada empiricamente (iniciada) quando há suspeita clínica e/ou radiológica, mesmo antes da confirmação laboratorial definitiva (cultura), especialmente se houver indicação clínica forte. A conduta correta é manter o TARV e iniciar o tratamento antituberculoso de forma concomitante, monitorando a evolução clínica e aguardando o resultado da cultura para ajuste terapêutico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6d35c991-8ba4-40d5-8637-66a9f9a11085",
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 371,
+    "total_tokens": 577,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

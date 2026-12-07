@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:11.620942+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4f9ea154e50610a63a42a6f3909e8c963e884586f6f052cf4a4d603514d3139a",
+  "elapsed_seconds": 4.776,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta múltiplos pólipos adenomatosos (5 tubulares e 2 túbulo-vilosos) e um adenocarcinoma de cólon, além de um forte histórico familiar de câncer colorretal (avô paterno e primo por parte de mãe com câncer de cólon em idades jovens: 60 e 50 anos). A Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide) é caracterizada por um risco aumentado de câncer colorretal e outros tumores (como câncer de endométrio e colo de útero, presente na mãe), sem a presença de polipose extensa. A presença de câncer em parentes de primeiro grau em idade jovem, associada a adenomas e a ausência de polipose maciça, torna a Síndrome de Lynch a hipótese mais provável em detrimento da Polipose Adenomatosa Familiar (FAP, que exige ≥100 adenomas ou pólipos grandes) e da Síndrome de Polipose Recessiva (que é mais rara e tipicamente associada a pólipos adenomatosos/vilosos, mas o quadro clínico se encaixa melhor em Lynch dada a história familiar e a natureza dos tumores). O câncer colorretal esporádico não explica o forte componente hereditário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta múltiplos pólipos adenomatosos (5 tubulares e 2 túbulo-vilosos) e um adenocarcinoma de cólon, além de um forte histórico familiar de câncer colorretal (avô paterno e primo por parte de mãe com câncer de cólon em idades jovens: 60 e 50 anos). A Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide) é caracterizada por um risco aumentado de câncer colorretal e outros tumores (como câncer de endométrio e colo de útero, presente na mãe), sem a presença de polipose extensa. A presença de câncer em parentes de primeiro grau em idade jovem, associada a adenomas e a ausência de polipose maciça, torna a Síndrome de Lynch a hipótese mais provável em detrimento da Polipose Adenomatosa Familiar (FAP, que exige ≥100 adenomas ou pólipos grandes) e da Síndrome de Polipose Recessiva (que é mais rara e tipicamente associada a pólipos adenomatosos/vilosos, mas o quadro clínico se encaixa melhor em Lynch dada a história familiar e a natureza dos tumores). O câncer colorretal esporádico não explica o forte componente hereditário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d3dc5793-7495-49ab-ab01-0237d0d3839d",
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 407,
+    "total_tokens": 696,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

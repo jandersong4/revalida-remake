@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:14.193302+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "798dfb8fa286e853af959e19730502e699f32be5eb1e2dc51984bf780c5e8eed",
+  "elapsed_seconds": 1.394,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais completa e correta. Ela inclui todas as etapas essenciais para o manejo suspeito de tuberculose, especialmente a forma multirresistente: avaliação clínica, coleta de 3 amostras de escarro (o padrão ouro para diagnóstico), solicitação de raio-X, teste rápido para HIV (importante para estadiamento e manejo), orientação de uso de máscara cirúrgica (medida de controle de infecção), investigação de contatos e encaminhamento para serviço de referência. O encaminhamento para serviço de referência é crucial no caso de suspeita de tuberculose multirresistente, que requer tratamento específico e acompanhamento especializado. As outras alternativas apresentam falhas: A não menciona encaminhamento para referência; C e D solicitam apenas 2 amostras de escarro (insuficiente para baciloscopia padrão); D orienta o uso de máscara N-95 para o paciente (inadequado, o paciente deve usar máscara cirúrgica e o profissional N-95).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais completa e correta. Ela inclui todas as etapas essenciais para o manejo suspeito de tuberculose, especialmente a forma multirresistente: avaliação clínica, coleta de 3 amostras de escarro (o padrão ouro para diagnóstico), solicitação de raio-X, teste rápido para HIV (importante para estadiamento e manejo), orientação de uso de máscara cirúrgica (medida de controle de infecção), investigação de contatos e encaminhamento para serviço de referência. O encaminhamento para serviço de referência é crucial no caso de suspeita de tuberculose multirresistente, que requer tratamento específico e acompanhamento especializado. As outras alternativas apresentam falhas: A não menciona encaminhamento para referência; C e D solicitam apenas 2 amostras de escarro (insuficiente para baciloscopia padrão); D orienta o uso de máscara N-95 para o paciente (inadequado, o paciente deve usar máscara cirúrgica e o profissional N-95).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5c5016b3-4d60-4aae-83aa-e659ca2bb1e1",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 646,
+    "total_tokens": 894,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

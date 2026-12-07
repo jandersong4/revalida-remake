@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_43",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "f10eb0a72403af2c2f5923526f4b042933b3e32fe254ea8e43f374ad24fdeea4",
+  "timestamp": "2026-11-27T13:38:07.884819+00:00",
+  "raw_response": {
+    "id": "chatcmpl-cd30be38-add9-4399-9355-917f49e461ff",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Encontra-se na maternidade um recém-nascido a termo, peso 3 kg, estatura 50 cm, Apgar 9/10, cujo pré-natal e parto transcorreram sem intercorrências. Os exames físico e neurológico não apresentaram alterações. Sabe-se que ambos os pais são portadores heterozigotos (HbAS) para a anemia falciforme, e o pai possui fenótipo normal (HbAS). \\nA) O paciente apresenta 25% de chance de apresentar o traço falciforme.\\nB) O paciente apresenta 25% de chance de desenvolver anemia falciforme.\\nC) O pai não transmitiu o gene alterado pois a anemia falciforme é herança ligada ao sexo.\\nD) O pai teve 50% de chance de ter transmitido a hemoglobina S para o recém-nascido.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786689,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 398,
+      "total_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-cd30be38-add9-4399-9355-917f49e461ff",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Encontra-se na maternidade um recém-nascido a termo, peso 3 kg, estatura 50 cm, Apgar 9/10, cujo pré-natal e parto transcorreram sem intercorrências. Os exames físico e neurológico não apresentaram alterações. Sabe-se que ambos os pais são portadores heterozigotos (HbAS) para a anemia falciforme, e o pai possui fenótipo normal (HbAS). \\nA) O paciente apresenta 25% de chance de apresentar o traço falciforme.\\nB) O paciente apresenta 25% de chance de desenvolver anemia falciforme.\\nC) O pai não transmitiu o gene alterado pois a anemia falciforme é herança ligada ao sexo.\\nD) O pai teve 50% de chance de ter transmitido a hemoglobina S para o recém-nascido.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 398,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

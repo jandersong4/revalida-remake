@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:16.170954+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e6902b7c613699ce8b75245cee934fb8af0b0b622f402520c523f2403004dfe1",
+  "elapsed_seconds": 3.588,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sinais de exacerbação grave de fibrose cística (FC) em adolescente: tosse produtiva, expectoração purulenta, febre, piora da dispneia, taquipneia (32 irpm), hipoxemia grave (SatO2 87% em ar ambiente) e sinais de comprometimento pulmonar (sibilos, diminuição do MV). A hipoxemia grave e o desconforto respiratório moderado/grave indicam necessidade de internação. O tratamento inicial deve ser suporte (oxigenoterapia) e tratamento etiológico (antibioticoterapia intravenosa, pois a infecção bacteriana é a causa mais provável da exacerbação em FC). A cultura de escarro é essencial para guiar a terapia antimicrobiana, mas não deve atrasar o início do tratamento empírico inicial. As outras opções são inadequadas: B foca em corticoterapia (uso mais restrito em exacerbações agudas de FC, dependendo do protocolo, mas não é a prioridade inicial sobre oxigênio/antibiótico) e drenagem postural isolada não resolve a hipoxemia; C é inadequada por ser ambulatorial com hipoxemia grave; D atrasa o tratamento vital (oxigênio e antibiótico) para exames diagnósticos, sendo a estabilização clínica a prioridade imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de exacerbação grave de fibrose cística (FC) em adolescente: tosse produtiva, expectoração purulenta, febre, piora da dispneia, taquipneia (32 irpm), hipoxemia grave (SatO2 87% em ar ambiente) e sinais de comprometimento pulmonar (sibilos, diminuição do MV). A hipoxemia grave e o desconforto respiratório moderado/grave indicam necessidade de internação. O tratamento inicial deve ser suporte (oxigenoterapia) e tratamento etiológico (antibioticoterapia intravenosa, pois a infecção bacteriana é a causa mais provável da exacerbação em FC). A cultura de escarro é essencial para guiar a terapia antimicrobiana, mas não deve atrasar o início do tratamento empírico inicial. As outras opções são inadequadas: B foca em corticoterapia (uso mais restrito em exacerbações agudas de FC, dependendo do protocolo, mas não é a prioridade inicial sobre oxigênio/antibiótico) e drenagem postural isolada não resolve a hipoxemia; C é inadequada por ser ambulatorial com hipoxemia grave; D atrasa o tratamento vital (oxigênio e antibiótico) para exames diagnósticos, sendo a estabilização clínica a prioridade imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d773c609-023a-4be4-93d5-3a8f6ba0a5dd",
+  "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 425,
+    "total_tokens": 732,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_63",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c3201534aaa411cab4d42c002463a6257792b2c0557725463bf1bc6ae078da31",
+  "timestamp": "2026-11-27T13:43:48.995554+00:00",
+  "raw_response": {
+    "id": "chatcmpl-bcb53730-f481-4324-937b-dd768fd9f211",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um menino com 2 anos chega para atendimento no serviço de urgência com a mãe, que conta que ele ingeriu desinfetante há menos de uma hora. Ao exame, a criança apresenta-se consciente, irritada, chorosa, normotérmica, corada e hidratada, exalando um leve odor de desinfetante pela boca. Considerando a natureza do agente ingerido (desinfetante) e o quadro clínico inicial estável, qual conduta inicial é a mais apropriada e segura para monitoramento e manejo imediato?\\nA) usar agentes neutralizantes ou substâncias diluentes, como leite e água.\\nB) fazer lavagem gástrica e utilizar carvão ativado para adsorver a substância.\\nC) induzir vômito para eliminar a maior quantidade possível da substância ingerida.\\nD) examinar a mucosa oral e observar por 2 a 4 horas para verificar se permanece íntegra.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787030,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 397,
+      "total_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-bcb53730-f481-4324-937b-dd768fd9f211",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um menino com 2 anos chega para atendimento no serviço de urgência com a mãe, que conta que ele ingeriu desinfetante há menos de uma hora. Ao exame, a criança apresenta-se consciente, irritada, chorosa, normotérmica, corada e hidratada, exalando um leve odor de desinfetante pela boca. Considerando a natureza do agente ingerido (desinfetante) e o quadro clínico inicial estável, qual conduta inicial é a mais apropriada e segura para monitoramento e manejo imediato?\\nA) usar agentes neutralizantes ou substâncias diluentes, como leite e água.\\nB) fazer lavagem gástrica e utilizar carvão ativado para adsorver a substância.\\nC) induzir vômito para eliminar a maior quantidade possível da substância ingerida.\\nD) examinar a mucosa oral e observar por 2 a 4 horas para verificar se permanece íntegra.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 397,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

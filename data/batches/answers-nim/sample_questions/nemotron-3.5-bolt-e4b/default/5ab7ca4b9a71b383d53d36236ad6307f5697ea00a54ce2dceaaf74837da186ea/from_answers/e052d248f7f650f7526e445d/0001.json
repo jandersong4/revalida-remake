@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:28:30.059444+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_54",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "41709d45485e3e9f74640c5e8f0b578740eb667f09d5ad6993283af2688b1050",
+  "elapsed_seconds": 4.227,
+  "text": "{\"answer\": \"D\", \"justification\": \"Os critérios diagnósticos para diabetes gestacional (DG) no Brasil (e internacionalmente, seguindo diretrizes como as do IADPSG ou ADA, adaptadas ao contexto brasileiro) geralmente envolvem glicemia de jejum $\\\\ge 92 \\\\text{ mg/dL}$ ou glicemia $\\\\ge 180 \\\\text{ mg/dL}$ em qualquer momento do teste de 75g, ou valores alterados em outros pontos. Os resultados apresentados (Jejum: 96 mg/dL; 1h: 185 mg/dL; 2h: 162 mg/dL) indicam claramente a presença de intolerância à glicose/diabetes gestacional, especialmente a glicemia em 1 hora ($\\\\ge 140 \\\\text{ mg/dL}$) e em 2 horas ($\\\\ge 120 \\\\text{ mg/dL}$). O diagnóstico de DG deve ser estabelecido e, na maioria dos casos, o tratamento inicial é modificação do estilo de vida (dieta e atividade física). A alternativa A está incorreta porque o diagnóstico já foi estabelecido com os resultados atuais, não sendo necessário repetir o teste apenas por pré-diabetes. A alternativa B está incorreta porque o teste já foi realizado e os resultados são patológicos, não necessitando de um teste de jejum isolado para confirmação. A alternativa C está incorreta porque o tratamento inicial para DG, se os valores não forem extremamente elevados, é sempre a modificação do estilo de vida, e a insulina é reservada para casos refratários à dieta e exercício.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Os critérios diagnósticos para diabetes gestacional (DG) no Brasil (e internacionalmente, seguindo diretrizes como as do IADPSG ou ADA, adaptadas ao contexto brasileiro) geralmente envolvem glicemia de jejum $\\ge 92 \\text{ mg/dL}$ ou glicemia $\\ge 180 \\text{ mg/dL}$ em qualquer momento do teste de 75g, ou valores alterados em outros pontos. Os resultados apresentados (Jejum: 96 mg/dL; 1h: 185 mg/dL; 2h: 162 mg/dL) indicam claramente a presença de intolerância à glicose/diabetes gestacional, especialmente a glicemia em 1 hora ($\\ge 140 \\text{ mg/dL}$) e em 2 horas ($\\ge 120 \\text{ mg/dL}$). O diagnóstico de DG deve ser estabelecido e, na maioria dos casos, o tratamento inicial é modificação do estilo de vida (dieta e atividade física). A alternativa A está incorreta porque o diagnóstico já foi estabelecido com os resultados atuais, não sendo necessário repetir o teste apenas por pré-diabetes. A alternativa B está incorreta porque o teste já foi realizado e os resultados são patológicos, não necessitando de um teste de jejum isolado para confirmação. A alternativa C está incorreta porque o tratamento inicial para DG, se os valores não forem extremamente elevados, é sempre a modificação do estilo de vida, e a insulina é reservada para casos refratários à dieta e exercício.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ff35a6a5-bccd-4899-947b-327ab9eb573d",
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 405,
+    "total_tokens": 753,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

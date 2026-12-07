@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:35.936722+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2880505435a6d10ebcc537ea3f5bf19e71daa5f90706ad7e5946db8cdf8cba25",
+  "elapsed_seconds": 2.392,
+  "text": "{\"answer\": \"A\", \"justification\": \"O resultado IgG positivo e IgM negativo para toxoplasmose em gestante indica imunidade prévia (infecção adquirida antes da gestação), pois o IgG é um anticorpo de memória e o IgM é um marcador de infecção recente/ativa. Não há risco de transmissão fetal aguda neste momento. Não há necessidade de tratamento medicamentoso (como espiramicina ou pirimetamina/sulfadiazina) ou monitoramento intensivo imediato, exceto seguindo o protocolo padrão de pré-natal. As opções B e D descrevem infecção recente/ativa (IgM positivo), e a opção C sugere repetição frequente desnecessária para confirmar imunidade estabelecida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O resultado IgG positivo e IgM negativo para toxoplasmose em gestante indica imunidade prévia (infecção adquirida antes da gestação), pois o IgG é um anticorpo de memória e o IgM é um marcador de infecção recente/ativa. Não há risco de transmissão fetal aguda neste momento. Não há necessidade de tratamento medicamentoso (como espiramicina ou pirimetamina/sulfadiazina) ou monitoramento intensivo imediato, exceto seguindo o protocolo padrão de pré-natal. As opções B e D descrevem infecção recente/ativa (IgM positivo), e a opção C sugere repetição frequente desnecessária para confirmar imunidade estabelecida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a9a15963-4206-41fb-8146-3d0ee309e6bd",
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 295,
+    "total_tokens": 450,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:49.626022+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_41",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7d3ed633b028b898706f70f96db960870127c2c825931f5220fb4425667dd35a",
+  "elapsed_seconds": 2.716,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta doença de Graves com bócio volumoso e sintomas compressivos cervicais importantes, além de intolerância a antitireoidianos (como o metimazol). Nesses casos, a intervenção cirúrgica é indicada. A tireoidectomia subtotal (remoção de parte da glândula) é frequentemente preferida em pacientes com bócio volumoso e sintomas compressivos, pois permite o controle do hipertireoidismo enquanto preserva uma função tireoidiana residual, minimizando o risco de hipotireoidismo permanente, o que é mais adequado do que a tireoidectomia total (D) ou o iodo radioativo (A), que não são ideais devido à intolerância medicamentosa. A opção B (metimazol) está contraindicada pelo quadro clínico apresentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta doença de Graves com bócio volumoso e sintomas compressivos cervicais importantes, além de intolerância a antitireoidianos (como o metimazol). Nesses casos, a intervenção cirúrgica é indicada. A tireoidectomia subtotal (remoção de parte da glândula) é frequentemente preferida em pacientes com bócio volumoso e sintomas compressivos, pois permite o controle do hipertireoidismo enquanto preserva uma função tireoidiana residual, minimizando o risco de hipotireoidismo permanente, o que é mais adequado do que a tireoidectomia total (D) ou o iodo radioativo (A), que não são ideais devido à intolerância medicamentosa. A opção B (metimazol) está contraindicada pelo quadro clínico apresentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b33d9df3-a9cf-4e3b-9f64-4dc6b6783eeb",
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 295,
+    "total_tokens": 475,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

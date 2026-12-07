@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:40:14.511791+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8d00a4f03cd15bfa8998a8deb8bc9f912171d22c6943d186f6e151f0d730d6a3",
+  "elapsed_seconds": 1.46,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta sinais de trauma torácico contuso (dor e crepitação), mas está hemodinamicamente estável, com saturação normal e sem sinais de emergência respiratória imediata. Nesses casos, a conduta inicial padrão é a realização de uma radiografia de tórax para avaliar a extensão do trauma (possível pneumotórax, hemotórax ou fratura de costela) e orientar o manejo subsequente. A tomografia computadorizada (A) é geralmente reservada para casos complexos ou quando a radiografia for inconclusiva. A intubação (B) não é indicada por apresentar saturação adequada e sem comprometimento respiratório grave. A punção no 5º espaço intercostal (C) é um procedimento terapêutico para pneumotórax tensão, que não é o quadro clínico descrito, pois o paciente é estável e não apresenta sinais de distresse respiratória aguda ou desvio de traqueia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais de trauma torácico contuso (dor e crepitação), mas está hemodinamicamente estável, com saturação normal e sem sinais de emergência respiratória imediata. Nesses casos, a conduta inicial padrão é a realização de uma radiografia de tórax para avaliar a extensão do trauma (possível pneumotórax, hemotórax ou fratura de costela) e orientar o manejo subsequente. A tomografia computadorizada (A) é geralmente reservada para casos complexos ou quando a radiografia for inconclusiva. A intubação (B) não é indicada por apresentar saturação adequada e sem comprometimento respiratório grave. A punção no 5º espaço intercostal (C) é um procedimento terapêutico para pneumotórax tensão, que não é o quadro clínico descrito, pois o paciente é estável e não apresenta sinais de distresse respiratória aguda ou desvio de traqueia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f97b51a3-3eef-459f-9ce2-8660149aeaf9",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 329,
+    "total_tokens": 558,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

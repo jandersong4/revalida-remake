@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:12.713954+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3a02d052de8ae0a5809594272a8667784ecb03a9d6db0f289254ce5b3fd06790",
+  "elapsed_seconds": 3.949,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta TSH discretamente elevado (6,0 mUI/L) com T4 livre normal, o que configura hipotireoidismo subclínico. O quadro inicial de constipação melhorou significativamente com mudanças no estilo de vida (dieta e atividade física), e ela não apresenta outros sintomas de hipotireoidismo. Em pacientes assintomáticas ou com sintomas resolvidos por intervenções não farmacológicas, a conduta atual das diretrizes clínicas (como as brasileiras e internacionais) é monitorar o TSH periodicamente sem iniciar terapia de reposição hormonal (levotiroxina), evitando iatrogenia e os riscos associados ao tratamento desnecessário. As opções A e B estão incorretas porque o quadro é subclínico, não necessariamente primário ou secundário, e o tratamento não é indicado neste momento. A opção D (cintilografia) é um exame de imagem usado para diferenciar etiologias (ex: nódulos, tireoidite) e não é necessário para a conduta inicial em hipotireoidismo subclínico assintomático/melhorado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta TSH discretamente elevado (6,0 mUI/L) com T4 livre normal, o que configura hipotireoidismo subclínico. O quadro inicial de constipação melhorou significativamente com mudanças no estilo de vida (dieta e atividade física), e ela não apresenta outros sintomas de hipotireoidismo. Em pacientes assintomáticas ou com sintomas resolvidos por intervenções não farmacológicas, a conduta atual das diretrizes clínicas (como as brasileiras e internacionais) é monitorar o TSH periodicamente sem iniciar terapia de reposição hormonal (levotiroxina), evitando iatrogenia e os riscos associados ao tratamento desnecessário. As opções A e B estão incorretas porque o quadro é subclínico, não necessariamente primário ou secundário, e o tratamento não é indicado neste momento. A opção D (cintilografia) é um exame de imagem usado para diferenciar etiologias (ex: nódulos, tireoidite) e não é necessário para a conduta inicial em hipotireoidismo subclínico assintomático/melhorado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6b50999d-a474-407e-9233-3e48ffc6e54b",
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 489,
+    "total_tokens": 734,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

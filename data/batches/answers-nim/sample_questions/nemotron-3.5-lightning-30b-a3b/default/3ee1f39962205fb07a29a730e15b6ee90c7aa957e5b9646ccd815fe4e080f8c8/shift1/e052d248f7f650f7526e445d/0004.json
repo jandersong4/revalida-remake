@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:39:42.565363+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_54",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "64c5551ee3b05f26654f7544273da81f4859ffe18290d4986c0c6e29d9049b04",
+  "elapsed_seconds": 1.207,
+  "text": "{\"answer\":\"A\",\"justification\":\"A paciente tem 41 anos e é primigesta, fatores de risco para diabetes gestacional. A glicemia de jejum de 95 mg/dL está na faixa de pré-diabetes (imparidade de glicose em jejum). Segundo as diretrizes atuais, gestantes com fatores de risco ou glicemia em jejum entre 92-125 mg/dL devem realizar o teste oral de tolerância à glicose (TOGT) entre 24 e 28 semanas (ou entre 30 e 34 semanas em alguns protocolos), e não o teste de glicemia isolado. As outras alternativas estão incorretas: B sugere glicemia de jejum para diagnóstico, mas o padrão é o TOGT; C e D iniciam tratamento indevidamente, pois não há diagnóstico confirmado de diabetes gestacional.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente tem 41 anos e é primigesta, fatores de risco para diabetes gestacional. A glicemia de jejum de 95 mg/dL está na faixa de pré-diabetes (imparidade de glicose em jejum). Segundo as diretrizes atuais, gestantes com fatores de risco ou glicemia em jejum entre 92-125 mg/dL devem realizar o teste oral de tolerância à glicose (TOGT) entre 24 e 28 semanas (ou entre 30 e 34 semanas em alguns protocolos), e não o teste de glicemia isolado. As outras alternativas estão incorretas: B sugere glicemia de jejum para diagnóstico, mas o padrão é o TOGT; C e D iniciam tratamento indevidamente, pois não há diagnóstico confirmado de diabetes gestacional.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-576f9998-28e4-4841-a6ea-fda9ba030afb",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 421,
+    "total_tokens": 621,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

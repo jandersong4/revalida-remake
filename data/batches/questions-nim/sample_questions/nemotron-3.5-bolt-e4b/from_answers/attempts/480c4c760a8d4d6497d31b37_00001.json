@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_21",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "5b26ea0f7cf1b4228b45b586bd884e3091f18d59be4eda4ef1720cc0bcbd46f6",
+  "timestamp": "2026-11-27T05:10:36.283297+00:00",
+  "raw_response": {
+    "id": "chatcmpl-6ae86b32-d419-4b59-85ae-1c0ec30f2aed",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com histórico de infecção respiratória aguda, qual das seguintes complicações é classicamente associada a um quadro infeccioso bacteriano e manifesta-se por acúmulo de líquido no espaço pleural?\\nA) pneumonia viral complicada com atelectasia.\\nB) neoplasia de pulmão complicada com atelectasia.\\nC) tuberculose pulmonar complicada com pneumotórax.\\nD) pneumonia bacteriana complicada com derrame pleural.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756236,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 101,
+      "prompt_tokens": 281,
+      "total_tokens": 382,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-6ae86b32-d419-4b59-85ae-1c0ec30f2aed",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com histórico de infecção respiratória aguda, qual das seguintes complicações é classicamente associada a um quadro infeccioso bacteriano e manifesta-se por acúmulo de líquido no espaço pleural?\\nA) pneumonia viral complicada com atelectasia.\\nB) neoplasia de pulmão complicada com atelectasia.\\nC) tuberculose pulmonar complicada com pneumotórax.\\nD) pneumonia bacteriana complicada com derrame pleural.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 281,
+    "total_tokens": 382,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

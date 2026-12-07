@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:45.578821+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5d61c37391448a7961e308d8e6c47b951be5d383b533c370f8520fb28c3225ef",
+  "elapsed_seconds": 5.559,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta um quadro sugestivo de Acidente Vascular Cerebral (AVC) isquêmico agudo (disartria e hemiparesia direita de início súbito há 3 horas). A TC de crânio inicial não mostra hemorragia nem lesão isquêmica extensa, o que é um pré-requisito para trombólise intravenosa (Alteplase). No entanto, a decisão de administrar Alteplase (opção C) depende de critérios rigorosos de tempo (janela terapêutica de até 4,5 horas) e exclusão de contraindicações. Como o tempo é de 3 horas, ela está dentro da janela, mas a conduta inicial mais segura e padrão, antes de confirmar a elegibilidade para trombólise (que requer avaliação neurológica detalhada e exames laboratoriais), é iniciar medidas de suporte e tratamento antiagregante (AAS), enquanto se prepara para a avaliação mais aprofundada (incluindo angiografia/trombectomia se indicado). O encaminhamento endovascular (A) é reservado para grandes oclusões em território elegível. A UTI (B) é excessiva neste momento, a menos que haja instabilidade hemodinâmica ou neurológica grave. A opção D (AAS e observação em semi-intensiva) representa o manejo inicial padrão para AVC isquêmico não trombólise-elegível ou enquanto se aguarda a confirmação de elegibilidade, visando prevenção secundária e monitoramento rigoroso, sendo mais cautelosa e adequada que a administração imediata de Alteplase sem todos os dados clínicos e laboratoriais completos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta um quadro sugestivo de Acidente Vascular Cerebral (AVC) isquêmico agudo (disartria e hemiparesia direita de início súbito há 3 horas). A TC de crânio inicial não mostra hemorragia nem lesão isquêmica extensa, o que é um pré-requisito para trombólise intravenosa (Alteplase). No entanto, a decisão de administrar Alteplase (opção C) depende de critérios rigorosos de tempo (janela terapêutica de até 4,5 horas) e exclusão de contraindicações. Como o tempo é de 3 horas, ela está dentro da janela, mas a conduta inicial mais segura e padrão, antes de confirmar a elegibilidade para trombólise (que requer avaliação neurológica detalhada e exames laboratoriais), é iniciar medidas de suporte e tratamento antiagregante (AAS), enquanto se prepara para a avaliação mais aprofundada (incluindo angiografia/trombectomia se indicado). O encaminhamento endovascular (A) é reservado para grandes oclusões em território elegível. A UTI (B) é excessiva neste momento, a menos que haja instabilidade hemodinâmica ou neurológica grave. A opção D (AAS e observação em semi-intensiva) representa o manejo inicial padrão para AVC isquêmico não trombólise-elegível ou enquanto se aguarda a confirmação de elegibilidade, visando prevenção secundária e monitoramento rigoroso, sendo mais cautelosa e adequada que a administração imediata de Alteplase sem todos os dados clínicos e laboratoriais completos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1636d611-99c8-4e2e-8de6-13a3cc8d5389",
+  "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 435,
+    "total_tokens": 793,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

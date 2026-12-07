@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_24",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "dfd5288b04c575a85e0cf8b89915d000c855d19fa1b1a9dcdf1877b7e2e8bfe3",
+  "timestamp": "2026-11-27T04:31:30.327492+00:00",
+  "raw_response": {
+    "id": "chatcmpl-8f9b9d00-7c54-4f01-869b-b729e7da8325",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 61 anos, em acompanhamento ambulatorial por dor em hipocôndrio direito e vômitos há 3 dias, com histórico de colelitíase confirmada por ultrassonografia e sem sinais de inflamação aguda ou complicações graves no momento da consulta, deve ser orientada sobre a conduta mais adequada, considerando o quadro clínico estável?\\nA) Indicar tratamento operatório se apresentar dor novamente.\\nB) Tratar as doenças clínicas e realizar controle com ultrassonografia anual.\\nC) Encaminhar ao pronto-socorro para tratamento operatório.\\nD) Compensar melhor a glicemia e indicar tratamento operatório eletivo.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753890,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 147,
+      "prompt_tokens": 561,
+      "total_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-8f9b9d00-7c54-4f01-869b-b729e7da8325",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 61 anos, em acompanhamento ambulatorial por dor em hipocôndrio direito e vômitos há 3 dias, com histórico de colelitíase confirmada por ultrassonografia e sem sinais de inflamação aguda ou complicações graves no momento da consulta, deve ser orientada sobre a conduta mais adequada, considerando o quadro clínico estável?\\nA) Indicar tratamento operatório se apresentar dor novamente.\\nB) Tratar as doenças clínicas e realizar controle com ultrassonografia anual.\\nC) Encaminhar ao pronto-socorro para tratamento operatório.\\nD) Compensar melhor a glicemia e indicar tratamento operatório eletivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 561,
+    "total_tokens": 708,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

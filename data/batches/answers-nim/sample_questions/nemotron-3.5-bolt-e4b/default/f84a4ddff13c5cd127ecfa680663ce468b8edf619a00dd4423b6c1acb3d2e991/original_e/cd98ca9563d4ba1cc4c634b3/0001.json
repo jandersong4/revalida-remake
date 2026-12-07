@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:07:39.385870+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "24bf9d9ba4eaf5a0896d01225a9fafd749e5b32e26da8e13e3c05e563e99efc0",
+  "elapsed_seconds": 4.673,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais claros de choque (hipotensão arterial 88x48 mmHg, taquicardia 120 bpm, lactato elevado 5,1 mmol/L) associados a uma infecção (febre, broncoaspiração, roncos/estertores) e desidratação. A causa mais provável é sepse/pneumonia associada à broncoaspiração. Em pacientes em choque séptico, a prioridade imediata, antes de intervenções mais complexas (como diálise ou transfusão maciça), é a ressuscitação volêmica com cristaloides intravenosos para restaurar a perfusão tecidual e elevar a pressão arterial, conforme diretrizes de sepse. A insuficiência renal aguda (creatinina 2,3 mg/dL) e a anemia (Hb 8,5 g/dL) são complicações do choque/sepse e serão manejadas após a estabilização hemodinâmica inicial. Não há evidência clínica imediata de insuficiência adrenal que justifique glicocorticoides como prioridade, nem indicação imediata de hemodiálise, nem necessidade de transfusão maciça nas primeiras horas, sendo a reposição volêmica a conduta mais urgente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais claros de choque (hipotensão arterial 88x48 mmHg, taquicardia 120 bpm, lactato elevado 5,1 mmol/L) associados a uma infecção (febre, broncoaspiração, roncos/estertores) e desidratação. A causa mais provável é sepse/pneumonia associada à broncoaspiração. Em pacientes em choque séptico, a prioridade imediata, antes de intervenções mais complexas (como diálise ou transfusão maciça), é a ressuscitação volêmica com cristaloides intravenosos para restaurar a perfusão tecidual e elevar a pressão arterial, conforme diretrizes de sepse. A insuficiência renal aguda (creatinina 2,3 mg/dL) e a anemia (Hb 8,5 g/dL) são complicações do choque/sepse e serão manejadas após a estabilização hemodinâmica inicial. Não há evidência clínica imediata de insuficiência adrenal que justifique glicocorticoides como prioridade, nem indicação imediata de hemodiálise, nem necessidade de transfusão maciça nas primeiras horas, sendo a reposição volêmica a conduta mais urgente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1e8e9a87-291c-4023-bf73-642deff16fb0",
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 698,
+    "total_tokens": 971,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 608
+    }
+  }
+}

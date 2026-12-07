@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:09.036003+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a7599d094b09000e439d5d9ac5742997c0dc006f52564b4231649bb8e777ac25",
+  "elapsed_seconds": 2.817,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta um quadro de trauma craniano leve (Glasgow 15, sem sinais de gravidade imediata como perda de consciência, vômitos ou déficits focais). Em casos de trauma leve, a conduta inicial não é a tomografia de crânio de rotina, mas sim a observação clínica seriada. A tomografia de crânio deve ser reservada para sinais de piora neurológica (ex: queda do Glasgow abaixo de 15 após o período de observação, como 2 horas) ou surgimento de sintomas tardios (ex: vômitos, cefaleia progressiva). As alternativas A e B sugerem TC imediata sem indicação clara, e D classifica o trauma como moderado, o que não se aplica ao quadro clínico apresentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta um quadro de trauma craniano leve (Glasgow 15, sem sinais de gravidade imediata como perda de consciência, vômitos ou déficits focais). Em casos de trauma leve, a conduta inicial não é a tomografia de crânio de rotina, mas sim a observação clínica seriada. A tomografia de crânio deve ser reservada para sinais de piora neurológica (ex: queda do Glasgow abaixo de 15 após o período de observação, como 2 horas) ou surgimento de sintomas tardios (ex: vômitos, cefaleia progressiva). As alternativas A e B sugerem TC imediata sem indicação clara, e D classifica o trauma como moderado, o que não se aplica ao quadro clínico apresentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b47e9f51-ab8f-4ef1-8bfb-bf206c575595",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 361,
+    "total_tokens": 539,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

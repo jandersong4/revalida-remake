@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_15",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "46cc4a552f337cf4b1ede901fdeb265ab319ba549ee896c896afdb7545b5df85",
+  "timestamp": "2026-11-27T13:36:54.270528+00:00",
+  "raw_response": {
+    "id": "chatcmpl-90cc7187-6894-4ddb-bf78-2b026591ac8b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um homem de 45 anos, que trabalha na criação de porcos, vai à consulta na unidade básica de saúde com queixa de lesões nos pés há 6 meses. Ao exame físico, nota-se lesões de pele papulosas, múltiplas, amareladas, não purulentas e com pontos enegrecidos centrais. **O quadro clínico é altamente sugestivo de Cutulíase (ou Oncocercose cutânea), uma zoonose transmitida por larvas de filárias encontradas no solo contaminado por fezes de porcos. Qual conduta terapêutica e de controle ambiental é a mais adequada para o manejo inicial deste paciente e prevenção de novas infecções?**\\nA) recomendar o uso de sapatos fechados e restrição da circulação nos reservatórios onde ficam os porcos e aguardar a resolução espontânea das lesões.\\nB) administrar amoxicilina via oral por 1 semana e pomada antialérgica para os pés, recomendar calçados adequados e agendar retorno para o paciente em 15 dias.\\nC) acionar a zoonose, tratar as pulgas dos porcos para interromper o ciclo, impedindo, assim, a transmissão de doença pela picada desses insetos, e prescrever vacina antitetânica.\\nD) realizar a retirada de larva dos pés, administrar tiabendazol via oral ou ivermectina, conceder orientações sobre saúde, tratar animais e solo e prescrever vacinação antitetânica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786615,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 322,
+      "prompt_tokens": 479,
+      "total_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-90cc7187-6894-4ddb-bf78-2b026591ac8b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um homem de 45 anos, que trabalha na criação de porcos, vai à consulta na unidade básica de saúde com queixa de lesões nos pés há 6 meses. Ao exame físico, nota-se lesões de pele papulosas, múltiplas, amareladas, não purulentas e com pontos enegrecidos centrais. **O quadro clínico é altamente sugestivo de Cutulíase (ou Oncocercose cutânea), uma zoonose transmitida por larvas de filárias encontradas no solo contaminado por fezes de porcos. Qual conduta terapêutica e de controle ambiental é a mais adequada para o manejo inicial deste paciente e prevenção de novas infecções?**\\nA) recomendar o uso de sapatos fechados e restrição da circulação nos reservatórios onde ficam os porcos e aguardar a resolução espontânea das lesões.\\nB) administrar amoxicilina via oral por 1 semana e pomada antialérgica para os pés, recomendar calçados adequados e agendar retorno para o paciente em 15 dias.\\nC) acionar a zoonose, tratar as pulgas dos porcos para interromper o ciclo, impedindo, assim, a transmissão de doença pela picada desses insetos, e prescrever vacina antitetânica.\\nD) realizar a retirada de larva dos pés, administrar tiabendazol via oral ou ivermectina, conceder orientações sobre saúde, tratar animais e solo e prescrever vacinação antitetânica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 479,
+    "total_tokens": 801,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

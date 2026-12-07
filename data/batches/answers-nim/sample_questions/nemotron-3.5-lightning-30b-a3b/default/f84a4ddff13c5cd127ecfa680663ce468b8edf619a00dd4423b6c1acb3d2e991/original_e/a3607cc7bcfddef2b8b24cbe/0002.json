@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:54:17.133001+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_79",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4777e168fbf99db9c167d299c9c8fd6d8895090e922d57451b56b8786f5d6146",
+  "elapsed_seconds": 1.629,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta hipertensão arterial crônica com início antes da gestação (12 semanas) e uso irregular de captopril, que é contraindicado na gestação devido ao risco de toxicidade fetal (síndrome do crânio espinhoso, oligohidramnios). A pressão arterial de 150x100 mmHg, persistente após decúbito lateral esquerdo, com proteinúria negativa, caracteriza hipertensão gestacional sobreposta à hipertensão crônica (ou pré-eclâmpsia sem proteinúria). A conduta adequada é a interrupção do captopril e o início de antihipertensivo seguro na gestação, sendo a metildopa o primeiro linha. A hidralazina endovenosa (A) é indicada para emergências hipertensivas com sinais de comprometimento orgânico. A curva pressórica sozinha (B e D) não resolve o uso do medicamento teratogeno. Portanto, a alternativa C é a mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta hipertensão arterial crônica com início antes da gestação (12 semanas) e uso irregular de captopril, que é contraindicado na gestação devido ao risco de toxicidade fetal (síndrome do crânio espinhoso, oligohidramnios). A pressão arterial de 150x100 mmHg, persistente após decúbito lateral esquerdo, com proteinúria negativa, caracteriza hipertensão gestacional sobreposta à hipertensão crônica (ou pré-eclâmpsia sem proteinúria). A conduta adequada é a interrupção do captopril e o início de antihipertensivo seguro na gestação, sendo a metildopa o primeiro linha. A hidralazina endovenosa (A) é indicada para emergências hipertensivas com sinais de comprometimento orgânico. A curva pressórica sozinha (B e D) não resolve o uso do medicamento teratogeno. Portanto, a alternativa C é a mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-20bff484-7b4b-45fd-ac57-dcbd206ae4cc",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 398,
+    "total_tokens": 632,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

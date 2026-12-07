@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:57:43.908806+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_42",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ea78b43c2cea22887ae23371b345c135906384deccbf0b41877aa7beddb50398",
+  "elapsed_seconds": 2.101,
+  "text": "{\"answer\":\"B\",\"justification\":\"A classificação da cirurgia é 'contaminada' porque a presença de hiperemia e calor na incisão operatória no 10º dia pós-operatório indica sinais de infecção superficial incipiente, caracterizando o caso como contaminado (infecção já estabelecida). A melhor conduta pré-operatória para evitar infecção pós-operatória em cirurgias contaminadas ou limpas-contaminadas é a antibioticoprofilaxia com administração de cefazolina 2g IV uma hora antes do ato cirúrgico, seguindo o protocolo de dose única para garantir níveis terapêuticos no momento da incisão. A alternativa A está incorreta pois a dose de 1g é insuficiente para o perfil de contaminação, e a C está errada pois a cirurgia não pode ser classificada como limpa-contaminada diante dos sinais de infecção já presentes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A classificação da cirurgia é 'contaminada' porque a presença de hiperemia e calor na incisão operatória no 10º dia pós-operatório indica sinais de infecção superficial incipiente, caracterizando o caso como contaminado (infecção já estabelecida). A melhor conduta pré-operatória para evitar infecção pós-operatória em cirurgias contaminadas ou limpas-contaminadas é a antibioticoprofilaxia com administração de cefazolina 2g IV uma hora antes do ato cirúrgico, seguindo o protocolo de dose única para garantir níveis terapêuticos no momento da incisão. A alternativa A está incorreta pois a dose de 1g é insuficiente para o perfil de contaminação, e a C está errada pois a cirurgia não pode ser classificada como limpa-contaminada diante dos sinais de infecção já presentes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-95f60be8-b424-4da2-aa60-e35dc822d1a3",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 444,
+    "total_tokens": 646,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

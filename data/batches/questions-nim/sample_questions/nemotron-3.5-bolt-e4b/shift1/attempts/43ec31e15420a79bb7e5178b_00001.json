@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_28",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "d2a39aedcfdb0446e0946da3f8b1844751e598425ab5b769f310a4f92ab54e46",
+  "timestamp": "2026-11-27T04:25:56.897203+00:00",
+  "raw_response": {
+    "id": "chatcmpl-505d8749-985a-4892-8e40-590836281b55",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma criança de 11 meses apresenta um peso de 9.500 g, e o cálculo do score z para peso/idade resulta em um valor de +1.5, de acordo com os pontos de corte da Caderneta da Criança do Ministério da Saúde (≥ -3 e < -2 para baixo peso).\\nA) Peso baixo para a idade.\\nB) Peso elevado para a idade.\\nC) Peso adequado para a idade.\\nD) Peso muito baixo para a idade.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753557,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 111,
+      "prompt_tokens": 471,
+      "total_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-505d8749-985a-4892-8e40-590836281b55",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma criança de 11 meses apresenta um peso de 9.500 g, e o cálculo do score z para peso/idade resulta em um valor de +1.5, de acordo com os pontos de corte da Caderneta da Criança do Ministério da Saúde (≥ -3 e < -2 para baixo peso).\\nA) Peso baixo para a idade.\\nB) Peso elevado para a idade.\\nC) Peso adequado para a idade.\\nD) Peso muito baixo para a idade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 471,
+    "total_tokens": 582,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

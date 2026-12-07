@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:10.937313+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7882faccc1ed398d9f2fa2468ae51c513ec6edcefe2651dc5b44912bf8a0da0b",
+  "elapsed_seconds": 4.264,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está em UTI após cirurgia abdominal, apresentando febre (38,5°C) e instabilidade hemodinâmica no terceiro dia. Em pacientes críticos, a sepse (infecção sistêmica) é a principal hipótese etiológica para febre. A fonte da infecção em um paciente pós-cirúrgico abdominal pode ser abdominal (ex: abscesso, diverticulite, infecção do sítio cirúrgico), mas a instabilidade hemodinâmica sugere uma infecção disseminada (sepse). A hemocultura é o exame fundamental e prioritário na investigação inicial de febre em pacientes instáveis ou sépticos, pois visa identificar o agente etiológico bacteriano ou fúngico na corrente sanguínea, orientando o tratamento antibiótico empírico imediato. A ultrassonografia (A) pode ser útil para identificar focos abdominais, mas não é o primeiro passo para confirmar sepse. A radiografia de tórax (B) é importante para excluir pneumonia, mas não é o foco primário sem queixas respiratórias. A urocultura (D) é indicada se houver suspeita ou queixa urinária, o que não é o caso. Portanto, a hemocultura é o exame mais indicado inicialmente em um quadro de sepse/febre em UTI.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está em UTI após cirurgia abdominal, apresentando febre (38,5°C) e instabilidade hemodinâmica no terceiro dia. Em pacientes críticos, a sepse (infecção sistêmica) é a principal hipótese etiológica para febre. A fonte da infecção em um paciente pós-cirúrgico abdominal pode ser abdominal (ex: abscesso, diverticulite, infecção do sítio cirúrgico), mas a instabilidade hemodinâmica sugere uma infecção disseminada (sepse). A hemocultura é o exame fundamental e prioritário na investigação inicial de febre em pacientes instáveis ou sépticos, pois visa identificar o agente etiológico bacteriano ou fúngico na corrente sanguínea, orientando o tratamento antibiótico empírico imediato. A ultrassonografia (A) pode ser útil para identificar focos abdominais, mas não é o primeiro passo para confirmar sepse. A radiografia de tórax (B) é importante para excluir pneumonia, mas não é o foco primário sem queixas respiratórias. A urocultura (D) é indicada se houver suspeita ou queixa urinária, o que não é o caso. Portanto, a hemocultura é o exame mais indicado inicialmente em um quadro de sepse/febre em UTI.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-579a2c61-c33a-490e-8ad8-7682d765f692",
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 280,
+    "total_tokens": 569,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

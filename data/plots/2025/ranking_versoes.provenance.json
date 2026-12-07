@@ -1,0 +1,163 @@
+{
+  "status": "análise exploratória descritiva",
+  "protocol": "Analises/Estabilidade do ranking entre versões.md",
+  "unit": "modelo respondente por versão; itens pareados por question ID e Revalida ID",
+  "correctness": "answer == correct_answer; E conta como divergência",
+  "model_identity": "nome da pasta de resultados",
+  "version_identity": "trecho após <modelo>_ e antes de __ opcional",
+  "models": [
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "nemotron-3.5-bolt-e4b",
+    "nemotron-3.5-lightning-30b-a3b",
+    "sabia-4",
+    "sabiazinho-4"
+  ],
+  "versions": [
+    "original",
+    "original_e",
+    "shift1",
+    "shift1_e",
+    "from_answers"
+  ],
+  "n_items": 85,
+  "n_model_pairs": 15,
+  "correlations": "Pearson nos acertos; Spearman nos postos médios; sem p-valores ou intervalos",
+  "rank_changes": "inversão estrita + empate criado ou desfeito; detalhes separados",
+  "sources": [
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_original.xlsx",
+      "sha256": "19dbdee7ac890ca11425390241505ac7e818816a5fbd5641fa7d9242083f7e4e"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_original_e.xlsx",
+      "sha256": "439275ae01accdd47d622cfaabec956f65f6055e916b8fca215bff3233ee1607"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "sha256": "821bfe440bf1dc164bff67ff3b61380948649363945324fd85d5a33f1bd0e76e"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "sha256": "394d9fa4c4839510dfcc43b48692688af5bc2f1111d3432b027ed71a0705c814"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "sha256": "ac6eaac5225092f9ba6a0beb0180bdfe61c6fa65536e05b924ee52b389bf5884"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original.xlsx",
+      "sha256": "865a18fda78434d67abd64f36a309638a29d544721477b604e6c12c78eac6368"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx",
+      "sha256": "48fbbc5f01b74b63ba8a351fdbdf2501e5a475c1f03cea3b590a6477e784a64d"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1.xlsx",
+      "sha256": "7287c431dc47ff05369d59596d27a74f0a549fd950d0cd1ee8d41572cee065e7"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx",
+      "sha256": "abce24651aab11816d8277593c2f72b7bc95271f1d0d30bcb5f36df1953ac39c"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_from_answers.xlsx",
+      "sha256": "6e27157aa38616ed18604ccbf86900bcececb83b5c6c1de54b4c5f5f8ca49111"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original.xlsx",
+      "sha256": "483752d4732d491cefd5a9fd9e6c7655503fcad5ab84a4a17253845e8684c798"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx",
+      "sha256": "7e9bd331edde748d5f77db816d3317b36a3d716cc55d62e1bd767db11124684d"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx",
+      "sha256": "efc1103386541f899f8344c4ca97dca539e6ceabfb29eb2c565bfdbe9d6ec449"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx",
+      "sha256": "0bb6e14488bee3f8d793694dbc96e45a0728d0fe8b3813e189b8d8557be58479"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers.xlsx",
+      "sha256": "5236f027314016ac47b470f6264a48a29a8ce9e579fb7bfb43b5c96c4c4b2967"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original.xlsx",
+      "sha256": "049e61e8a2147fdbfa520571a66972defa746b018978e11c5e0aaaa94727db10"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx",
+      "sha256": "a55396ede2f43c6802aad08f845f86fbb6ee72a705081d71dfba46cbb7b3caf8"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1.xlsx",
+      "sha256": "c393520c31b5006028bc12cc1b7da09eb5592ee2bc5640c2ce84beb153fef26a"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx",
+      "sha256": "09cc5ab4d8db599007445312d0f80cb52fd7a2e4811ca0716f871dd8dd0e09a9"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers.xlsx",
+      "sha256": "7d517981184488c9131e40d06ffd15e3b6a20a0ea26f5d9261a51c6b32243763"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_original.xlsx",
+      "sha256": "29329eaebf3bf30ac5017c01db3c44ea3600e64f0accf40da0583f066cb1cb59"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_original_e.xlsx",
+      "sha256": "f121e001e3daea3958a28432e6291da6e6e87287bb68b89a70f3fc4fb38c2db9"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_shift1.xlsx",
+      "sha256": "567b3960a4f9180afb1f8a613cd97fb5c9baa23ad2d03d9456151a45e522d6a5"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_shift1_e.xlsx",
+      "sha256": "9578f2e1d239b185bc94524668d331ad70bfe6b5d78bc05b0b38e80735938285"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_from_answers.xlsx",
+      "sha256": "d43f12b4960ca193475c8376ed6406efc9501d8a2f9434237f93b6c22d42aaaf"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_original.xlsx",
+      "sha256": "32695a883963ee383315ed8723707d1cb5c79a26d961a1ff4889122609e425d9"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_original_e.xlsx",
+      "sha256": "51cc6146aa71463b3792df2bb96abdfad7443cbda2bc3204e7605ccb3f86b5f2"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1.xlsx",
+      "sha256": "4a9163bc03aee6f8f17688a9097519ff93748499e8d544c66727bd4050a7ddd8"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1_e.xlsx",
+      "sha256": "bf8cb21e15a9ee8f70facf0ba107d5487cd70ceb765b1d182537aa52897858f5"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_from_answers.xlsx",
+      "sha256": "70b0270adbbab96fc1ac4b7515a56872d858d73ac8d00445eff0953c61d53bf3"
+    }
+  ],
+  "ignored_other_versions": [
+    "data/results/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+    "data/results/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+    "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_1.xlsx",
+    "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_2.xlsx",
+    "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1.xlsx",
+    "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2.xlsx",
+    "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1.xlsx",
+    "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2.xlsx",
+    "data/results/2025/sabia-4/sabia-4_half_1.xlsx",
+    "data/results/2025/sabia-4/sabia-4_half_2.xlsx",
+    "data/results/2025/sabiazinho-4/sabiazinho-4_half_1.xlsx",
+    "data/results/2025/sabiazinho-4/sabiazinho-4_half_2.xlsx"
+  ]
+}

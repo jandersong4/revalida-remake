@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:27.583481+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "871bb080b0c14443d0b446d9d84df6adf3fdf7d0adb36e8f7830daa29baef0f8",
+  "elapsed_seconds": 3.322,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico de diarreia aquosa intensa leva à perda de bicarbonato ($\\text{HCO}_3^-$) no trato gastrointestinal, o que causa uma acidose metabólica. A acidose metabólica é classificada como hiperclorêmica quando a causa primária é a perda de bicarbonato (como na diarreia), pois o cloro ($\\text{Cl}^-$) é retido ou aumenta proporcionalmente para manter a neutralidade elétrica. Os achados laboratoriais confirmam isso: pH arterial baixo (acidose) e bicarbonato reduzido (metabólica). O aumento do cloro sérico é característico da acidose metabólica hiperclorêmica (ou não anion gap elevado, dependendo da interpretação, mas a perda de $\\text{HCO}_3^-$ leva à retenção de $\\text{Cl}^-$). Portanto, a acidose metabólica hiperclorêmica é o distúrbio esperado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico de diarreia aquosa intensa leva à perda de bicarbonato ($\text{HCO}_3^-$) no trato gastrointestinal, o que causa uma acidose metabólica. A acidose metabólica é classificada como hiperclorêmica quando a causa primária é a perda de bicarbonato (como na diarreia), pois o cloro ($\text{Cl}^-$) é retido ou aumenta proporcionalmente para manter a neutralidade elétrica. Os achados laboratoriais confirmam isso: pH arterial baixo (acidose) e bicarbonato reduzido (metabólica). O aumento do cloro sérico é característico da acidose metabólica hiperclorêmica (ou não anion gap elevado, dependendo da interpretação, mas a perda de $\text{HCO}_3^-$ leva à retenção de $\text{Cl}^-$). Portanto, a acidose metabólica hiperclorêmica é o distúrbio esperado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-583080dd-f8dc-49c6-9a5d-3ab61650f31b",
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 309,
+    "total_tokens": 517,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

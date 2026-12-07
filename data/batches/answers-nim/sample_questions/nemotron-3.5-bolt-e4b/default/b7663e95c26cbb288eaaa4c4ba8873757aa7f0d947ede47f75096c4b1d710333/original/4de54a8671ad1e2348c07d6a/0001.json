@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:08.943253+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d11d299c54f0cee831375aba867ffb64a6affb85b31023ff0d1b8d42de113b99",
+  "elapsed_seconds": 5.272,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente é um usuário de drogas ilícitas injetáveis, o que o coloca em alto risco para infecções virais transmitidas por via parenteral, como Hepatite B (HBV) e Hepatite C (HCV). O quadro clínico agudo (mal-estar, febre, mialgias, disgeusia, anosmia, seguido de icterícia e elevação marcante das transaminases - TGO/ALT > 1000 UI/L) é altamente sugestivo de hepatite viral aguda. Embora a Hepatite C seja comum em usuários de drogas, a Hepatite B também é uma infecção de alta prevalência nesse grupo e causa um quadro agudo grave. A alternativa C foca na Hepatite B, ligando-a diretamente ao fator de risco (uso de drogas injetáveis), o que é uma associação epidemiológica forte. As outras opções são menos prováveis: A) HCV é possível, mas a associação direta com HBV em usuários de drogas é clássica. B) Hepatite autoimune geralmente tem um curso crônico ou é diagnosticada por outros marcadores, não primariamente por este quadro agudo em homem jovem. D) Leptospirose causa icterícia e elevação de transaminases, mas o quadro inicial (sintomas respiratórios/gastrointestinais seguidos de icterícia) e o fator de risco (uso de drogas injetáveis) apontam mais fortemente para hepatite viral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente é um usuário de drogas ilícitas injetáveis, o que o coloca em alto risco para infecções virais transmitidas por via parenteral, como Hepatite B (HBV) e Hepatite C (HCV). O quadro clínico agudo (mal-estar, febre, mialgias, disgeusia, anosmia, seguido de icterícia e elevação marcante das transaminases - TGO/ALT > 1000 UI/L) é altamente sugestivo de hepatite viral aguda. Embora a Hepatite C seja comum em usuários de drogas, a Hepatite B também é uma infecção de alta prevalência nesse grupo e causa um quadro agudo grave. A alternativa C foca na Hepatite B, ligando-a diretamente ao fator de risco (uso de drogas injetáveis), o que é uma associação epidemiológica forte. As outras opções são menos prováveis: A) HCV é possível, mas a associação direta com HBV em usuários de drogas é clássica. B) Hepatite autoimune geralmente tem um curso crônico ou é diagnosticada por outros marcadores, não primariamente por este quadro agudo em homem jovem. D) Leptospirose causa icterícia e elevação de transaminases, mas o quadro inicial (sintomas respiratórios/gastrointestinais seguidos de icterícia) e o fator de risco (uso de drogas injetáveis) apontam mais fortemente para hepatite viral.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9db67b46-6dc8-44bc-91e7-971a63d20bc5",
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 766,
+    "total_tokens": 1087,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

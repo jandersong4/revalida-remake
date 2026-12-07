@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:55:20.479173+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f1d305ec2b800ba2367e6d46eccb25ed4bc59c1690272a7b102a575c50907c14",
+  "elapsed_seconds": 2.4,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta anemia grave (Hb 5,8 g/dL) secundária à insuficiência renal crônica, com sintomas de hipóxia tecidual (fraqueza, palpitações, dispneia). A anemia é crônica e a saturação de oxigênio está preservada (96%), indicando que o corpo se adaptou parcialmente, mas o nível de hemoglobina está clinicamente crítico. A conduta prioritária em casos de anemia grave assintomática ou com sintomas é a reposição de hemácias para melhorar a capacidade de transporte de oxigênio. A hemodiálise (A) não é a medida emergencial imediata para correção da anemia, embora seja necessária para controle da sobrecarga de líquidos e uremia. Cristaloides (B) são indicados para choque hipovolêmico, não para anemia. Glicocorticoides (D) são indicados para insuficiência adrenal, não para anemia por insuficiência renal. Portanto, a hemotransfusão é a medida mais adequada para estabilizar o paciente rapidamente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia grave (Hb 5,8 g/dL) secundária à insuficiência renal crônica, com sintomas de hipóxia tecidual (fraqueza, palpitações, dispneia). A anemia é crônica e a saturação de oxigênio está preservada (96%), indicando que o corpo se adaptou parcialmente, mas o nível de hemoglobina está clinicamente crítico. A conduta prioritária em casos de anemia grave assintomática ou com sintomas é a reposição de hemácias para melhorar a capacidade de transporte de oxigênio. A hemodiálise (A) não é a medida emergencial imediata para correção da anemia, embora seja necessária para controle da sobrecarga de líquidos e uremia. Cristaloides (B) são indicados para choque hipovolêmico, não para anemia. Glicocorticoides (D) são indicados para insuficiência adrenal, não para anemia por insuficiência renal. Portanto, a hemotransfusão é a medida mais adequada para estabilizar o paciente rapidamente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d1ea01cd-af3f-4fe7-a822-180d85f526ea",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 485,
+    "total_tokens": 733,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_13",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "76326792f88aa63b0148bb52caf25fbe3b2731b10cabca7af6e99702fcf83f1b",
+  "timestamp": "2026-11-27T13:51:38.038821+00:00",
+  "raw_response": {
+    "id": "chatcmpl-1fbadff6-f4ad-46df-8d71-e8cf851acb48",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher de 48 anos de idade é trazida por familiares à unidade de emergência de hospital de alta complexidade com quadro de confusão mental, cefaleia e amaurose bilateral. Segundo familiares, a paciente é portadora de hipertensão arterial sistêmica há 2 anos, vindo em investigação diagnóstica por ser classificada como hipertensão arterial resistente. Nas últimas 2 semanas, a paciente passou a não tomar seus fármacos anti-hipertensivos, em razão de acreditar que o tratamento não estava mais funcionando. Na véspera, a paciente começou a se queixar de cefaleia holocraniana, pouco responsiva a fármacos, além de turvação visual. No dia de hoje, a paciente tornou-se um pouco confusa e começou a se queixar de que não estava conseguindo enxergar nada, razão porque foi trazida, às pressas, à unidade de emergência. Ao exame físico, a paciente mostra-se confusa, sonolenta, atendendo com dificuldade a algumas solicitações verbais. Considerando o quadro de emergência hipertensiva com risco de lesão neurológica, qual conduta inicial farmacológica é mais adequada para controle pressórico imediato e seguro em ambiente hospitalar?\\nA) o alvo terapêutico no caso seria a normalização da pressão arterial em, no máximo, 2 horas.\\nB) após compensação clínica, seria fundamental ressecar o tumor adrenal secretor presente à direita.\\nC) nicardipina e labetalol por via intravenosa seriam excelentes escolhas farmacológicas para a redução da PA da paciente.\\nD) em razão da presença de trombose da artéria basilar, deveria ser adicionada anticoagulação plena com heparina de baixo peso molecular.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787499,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 372,
+      "prompt_tokens": 565,
+      "total_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-1fbadff6-f4ad-46df-8d71-e8cf851acb48",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher de 48 anos de idade é trazida por familiares à unidade de emergência de hospital de alta complexidade com quadro de confusão mental, cefaleia e amaurose bilateral. Segundo familiares, a paciente é portadora de hipertensão arterial sistêmica há 2 anos, vindo em investigação diagnóstica por ser classificada como hipertensão arterial resistente. Nas últimas 2 semanas, a paciente passou a não tomar seus fármacos anti-hipertensivos, em razão de acreditar que o tratamento não estava mais funcionando. Na véspera, a paciente começou a se queixar de cefaleia holocraniana, pouco responsiva a fármacos, além de turvação visual. No dia de hoje, a paciente tornou-se um pouco confusa e começou a se queixar de que não estava conseguindo enxergar nada, razão porque foi trazida, às pressas, à unidade de emergência. Ao exame físico, a paciente mostra-se confusa, sonolenta, atendendo com dificuldade a algumas solicitações verbais. Considerando o quadro de emergência hipertensiva com risco de lesão neurológica, qual conduta inicial farmacológica é mais adequada para controle pressórico imediato e seguro em ambiente hospitalar?\\nA) o alvo terapêutico no caso seria a normalização da pressão arterial em, no máximo, 2 horas.\\nB) após compensação clínica, seria fundamental ressecar o tumor adrenal secretor presente à direita.\\nC) nicardipina e labetalol por via intravenosa seriam excelentes escolhas farmacológicas para a redução da PA da paciente.\\nD) em razão da presença de trombose da artéria basilar, deveria ser adicionada anticoagulação plena com heparina de baixo peso molecular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 372,
+    "prompt_tokens": 565,
+    "total_tokens": 937,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

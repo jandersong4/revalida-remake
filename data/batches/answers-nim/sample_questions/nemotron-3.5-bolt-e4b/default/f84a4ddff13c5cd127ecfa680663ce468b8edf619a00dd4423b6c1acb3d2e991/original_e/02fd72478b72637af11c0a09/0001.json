@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:25.637698+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8d1ce3b1451173229b694b1a010c22c5897746b1caf7c9ef9b5c01c86591c28b",
+  "elapsed_seconds": 5.361,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está no 5º dia pós-operatório de gastroduodenopancreatectomia. A presença de drenagem (500 mL/24h) é esperada, mas a avaliação de complicação infecciosa é crucial. A secreção é descrita como clara e límpida, sem sinais flogísticos na ferida. No entanto, para diagnosticar uma infecção (como colecistite, pancreatite ou infecção do sítio cirúrgico), a coleta da secreção para cultura e antibiograma é o padrão-ouro para identificar o agente etiológico e guiar a terapia antimicrobiana. As outras opções são menos indicadas neste momento: A (USG endoscópica) e D (CPRE) são mais para avaliação de vias biliares/pancreáticas obstrutivas, não primariamente para infecção da drenagem. C (Amilase/Lipase) pode ser útil, mas a cultura é mais específica para confirmar infecção bacteriana, que é a complicação mais imediata a ser investigada com a drenagem.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está no 5º dia pós-operatório de gastroduodenopancreatectomia. A presença de drenagem (500 mL/24h) é esperada, mas a avaliação de complicação infecciosa é crucial. A secreção é descrita como clara e límpida, sem sinais flogísticos na ferida. No entanto, para diagnosticar uma infecção (como colecistite, pancreatite ou infecção do sítio cirúrgico), a coleta da secreção para cultura e antibiograma é o padrão-ouro para identificar o agente etiológico e guiar a terapia antimicrobiana. As outras opções são menos indicadas neste momento: A (USG endoscópica) e D (CPRE) são mais para avaliação de vias biliares/pancreáticas obstrutivas, não primariamente para infecção da drenagem. C (Amilase/Lipase) pode ser útil, mas a cultura é mais específica para confirmar infecção bacteriana, que é a complicação mais imediata a ser investigada com a drenagem.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-067d1c32-8e5f-4a6d-9df0-70b6501b5c5d",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 337,
+    "total_tokens": 580,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

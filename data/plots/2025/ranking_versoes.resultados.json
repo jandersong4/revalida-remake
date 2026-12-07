@@ -1,0 +1,766 @@
+{
+  "status": "análise exploratória descritiva",
+  "n_items": 85,
+  "models": [
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "nemotron-3.5-bolt-e4b",
+    "nemotron-3.5-lightning-30b-a3b",
+    "sabia-4",
+    "sabiazinho-4"
+  ],
+  "versions": [
+    "original",
+    "original_e",
+    "shift1",
+    "shift1_e",
+    "from_answers"
+  ],
+  "scores": {
+    "original": {
+      "gpt-4.1": 75,
+      "gpt-4.1-mini": 68,
+      "nemotron-3.5-bolt-e4b": 61,
+      "nemotron-3.5-lightning-30b-a3b": 60,
+      "sabia-4": 75,
+      "sabiazinho-4": 69
+    },
+    "original_e": {
+      "gpt-4.1": 73,
+      "gpt-4.1-mini": 66,
+      "nemotron-3.5-bolt-e4b": 55,
+      "nemotron-3.5-lightning-30b-a3b": 60,
+      "sabia-4": 76,
+      "sabiazinho-4": 62
+    },
+    "shift1": {
+      "gpt-4.1": 42,
+      "gpt-4.1-mini": 45,
+      "nemotron-3.5-bolt-e4b": 42,
+      "nemotron-3.5-lightning-30b-a3b": 38,
+      "sabia-4": 44,
+      "sabiazinho-4": 41
+    },
+    "shift1_e": {
+      "gpt-4.1": 39,
+      "gpt-4.1-mini": 39,
+      "nemotron-3.5-bolt-e4b": 36,
+      "nemotron-3.5-lightning-30b-a3b": 34,
+      "sabia-4": 35,
+      "sabiazinho-4": 32
+    },
+    "from_answers": {
+      "gpt-4.1": 79,
+      "gpt-4.1-mini": 75,
+      "nemotron-3.5-bolt-e4b": 65,
+      "nemotron-3.5-lightning-30b-a3b": 66,
+      "sabia-4": 77,
+      "sabiazinho-4": 73
+    }
+  },
+  "ranks": {
+    "original": {
+      "gpt-4.1": 1.5,
+      "gpt-4.1-mini": 4.0,
+      "nemotron-3.5-bolt-e4b": 5.0,
+      "nemotron-3.5-lightning-30b-a3b": 6.0,
+      "sabia-4": 1.5,
+      "sabiazinho-4": 3.0
+    },
+    "original_e": {
+      "gpt-4.1": 2.0,
+      "gpt-4.1-mini": 3.0,
+      "nemotron-3.5-bolt-e4b": 6.0,
+      "nemotron-3.5-lightning-30b-a3b": 5.0,
+      "sabia-4": 1.0,
+      "sabiazinho-4": 4.0
+    },
+    "shift1": {
+      "gpt-4.1": 3.5,
+      "gpt-4.1-mini": 1.0,
+      "nemotron-3.5-bolt-e4b": 3.5,
+      "nemotron-3.5-lightning-30b-a3b": 6.0,
+      "sabia-4": 2.0,
+      "sabiazinho-4": 5.0
+    },
+    "shift1_e": {
+      "gpt-4.1": 1.5,
+      "gpt-4.1-mini": 1.5,
+      "nemotron-3.5-bolt-e4b": 3.0,
+      "nemotron-3.5-lightning-30b-a3b": 5.0,
+      "sabia-4": 4.0,
+      "sabiazinho-4": 6.0
+    },
+    "from_answers": {
+      "gpt-4.1": 1.0,
+      "gpt-4.1-mini": 3.0,
+      "nemotron-3.5-bolt-e4b": 6.0,
+      "nemotron-3.5-lightning-30b-a3b": 5.0,
+      "sabia-4": 2.0,
+      "sabiazinho-4": 4.0
+    }
+  },
+  "comparisons": [
+    {
+      "origem": "original",
+      "destino": "original_e",
+      "tipo": "somente alternativa E",
+      "Pearson": 0.9224040137,
+      "Spearman": 0.8696565535,
+      "inversões estritas": 2,
+      "empates criados": 0,
+      "empates desfeitos": 1,
+      "mudanças totais": 3,
+      "inalterados": 12
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.5642660954,
+      "Spearman": 0.4264705882,
+      "inversões estritas": 4,
+      "empates criados": 1,
+      "empates desfeitos": 1,
+      "mudanças totais": 6,
+      "inalterados": 9
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.2865517613,
+      "Spearman": 0.2205882353,
+      "inversões estritas": 5,
+      "empates criados": 1,
+      "empates desfeitos": 1,
+      "mudanças totais": 7,
+      "inalterados": 8
+    },
+    {
+      "origem": "original",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.9658196829,
+      "Spearman": 0.8696565535,
+      "inversões estritas": 2,
+      "empates criados": 0,
+      "empates desfeitos": 1,
+      "mudanças totais": 3,
+      "inalterados": 12
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.4904090577,
+      "Spearman": 0.5507824839,
+      "inversões estritas": 4,
+      "empates criados": 1,
+      "empates desfeitos": 0,
+      "mudanças totais": 5,
+      "inalterados": 10
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.3442326999,
+      "Spearman": 0.2898855178,
+      "inversões estritas": 6,
+      "empates criados": 1,
+      "empates desfeitos": 0,
+      "mudanças totais": 7,
+      "inalterados": 8
+    },
+    {
+      "origem": "original_e",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.9080081819,
+      "Spearman": 0.9428571429,
+      "inversões estritas": 1,
+      "empates criados": 0,
+      "empates desfeitos": 0,
+      "mudanças totais": 1,
+      "inalterados": 14
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "tipo": "somente alternativa E",
+      "Pearson": 0.5566607985,
+      "Spearman": 0.6911764706,
+      "inversões estritas": 3,
+      "empates criados": 1,
+      "empates desfeitos": 1,
+      "mudanças totais": 5,
+      "inalterados": 10
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente",
+      "Pearson": 0.5924903173,
+      "Spearman": 0.4638168285,
+      "inversões estritas": 5,
+      "empates criados": 0,
+      "empates desfeitos": 1,
+      "mudanças totais": 6,
+      "inalterados": 9
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "tipo": "enunciado diferente + E diferente",
+      "Pearson": 0.4153699421,
+      "Spearman": 0.4348282767,
+      "inversões estritas": 5,
+      "empates criados": 0,
+      "empates desfeitos": 1,
+      "mudanças totais": 6,
+      "inalterados": 9
+    }
+  ],
+  "changed_model_pairs": [
+    {
+      "origem": "original",
+      "destino": "original_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 75,
+      "acertos 2 origem": 75,
+      "acertos 1 destino": 73,
+      "acertos 2 destino": 76,
+      "situação": "empate desfeito"
+    },
+    {
+      "origem": "original",
+      "destino": "original_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 68,
+      "acertos 2 origem": 69,
+      "acertos 1 destino": 66,
+      "acertos 2 destino": 62,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "original_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 61,
+      "acertos 2 origem": 60,
+      "acertos 1 destino": 55,
+      "acertos 2 destino": 60,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 75,
+      "acertos 2 origem": 68,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 45,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "nemotron-3.5-bolt-e4b",
+      "acertos 1 origem": 75,
+      "acertos 2 origem": 61,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 42,
+      "situação": "empate criado"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 75,
+      "acertos 2 origem": 75,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 44,
+      "situação": "empate desfeito"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 68,
+      "acertos 2 origem": 75,
+      "acertos 1 destino": 45,
+      "acertos 2 destino": 44,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 68,
+      "acertos 2 origem": 69,
+      "acertos 1 destino": 45,
+      "acertos 2 destino": 41,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 61,
+      "acertos 2 origem": 69,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 41,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 75,
+      "acertos 2 origem": 68,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 39,
+      "situação": "empate criado"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 75,
+      "acertos 2 origem": 75,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 35,
+      "situação": "empate desfeito"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 68,
+      "acertos 2 origem": 75,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 35,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 68,
+      "acertos 2 origem": 69,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 32,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 61,
+      "acertos 2 origem": 75,
+      "acertos 1 destino": 36,
+      "acertos 2 destino": 35,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 61,
+      "acertos 2 origem": 69,
+      "acertos 1 destino": 36,
+      "acertos 2 destino": 32,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 60,
+      "acertos 2 origem": 69,
+      "acertos 1 destino": 34,
+      "acertos 2 destino": 32,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 75,
+      "acertos 2 origem": 75,
+      "acertos 1 destino": 79,
+      "acertos 2 destino": 77,
+      "situação": "empate desfeito"
+    },
+    {
+      "origem": "original",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 68,
+      "acertos 2 origem": 69,
+      "acertos 1 destino": 75,
+      "acertos 2 destino": 73,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 61,
+      "acertos 2 origem": 60,
+      "acertos 1 destino": 65,
+      "acertos 2 destino": 66,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 73,
+      "acertos 2 origem": 66,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 45,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "nemotron-3.5-bolt-e4b",
+      "acertos 1 origem": 73,
+      "acertos 2 origem": 55,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 42,
+      "situação": "empate criado"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 66,
+      "acertos 2 origem": 76,
+      "acertos 1 destino": 45,
+      "acertos 2 destino": 44,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 55,
+      "acertos 2 origem": 60,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 38,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 55,
+      "acertos 2 origem": 62,
+      "acertos 1 destino": 42,
+      "acertos 2 destino": 41,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 73,
+      "acertos 2 origem": 66,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 39,
+      "situação": "empate criado"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 73,
+      "acertos 2 origem": 76,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 35,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 66,
+      "acertos 2 origem": 76,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 35,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 55,
+      "acertos 2 origem": 60,
+      "acertos 1 destino": 36,
+      "acertos 2 destino": 34,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 55,
+      "acertos 2 origem": 76,
+      "acertos 1 destino": 36,
+      "acertos 2 destino": 35,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 55,
+      "acertos 2 origem": 62,
+      "acertos 1 destino": 36,
+      "acertos 2 destino": 32,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 60,
+      "acertos 2 origem": 62,
+      "acertos 1 destino": 34,
+      "acertos 2 destino": 32,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "original_e",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 73,
+      "acertos 2 origem": 76,
+      "acertos 1 destino": 79,
+      "acertos 2 destino": 77,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 45,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 39,
+      "situação": "empate criado"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "nemotron-3.5-bolt-e4b",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 42,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 36,
+      "situação": "empate desfeito"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 44,
+      "acertos 1 destino": 39,
+      "acertos 2 destino": 35,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 44,
+      "acertos 1 destino": 36,
+      "acertos 2 destino": 35,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "shift1_e",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 38,
+      "acertos 2 origem": 41,
+      "acertos 1 destino": 34,
+      "acertos 2 destino": 32,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 45,
+      "acertos 1 destino": 79,
+      "acertos 2 destino": 75,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "nemotron-3.5-bolt-e4b",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 42,
+      "acertos 1 destino": 79,
+      "acertos 2 destino": 65,
+      "situação": "empate desfeito"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 44,
+      "acertos 1 destino": 79,
+      "acertos 2 destino": 77,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 45,
+      "acertos 2 origem": 44,
+      "acertos 1 destino": 75,
+      "acertos 2 destino": 77,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 38,
+      "acertos 1 destino": 65,
+      "acertos 2 destino": 66,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 42,
+      "acertos 2 origem": 41,
+      "acertos 1 destino": 65,
+      "acertos 2 destino": 73,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1",
+      "modelo 2": "gpt-4.1-mini",
+      "acertos 1 origem": 39,
+      "acertos 2 origem": 39,
+      "acertos 1 destino": 79,
+      "acertos 2 destino": 75,
+      "situação": "empate desfeito"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "gpt-4.1-mini",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 39,
+      "acertos 2 origem": 35,
+      "acertos 1 destino": 75,
+      "acertos 2 destino": 77,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "nemotron-3.5-lightning-30b-a3b",
+      "acertos 1 origem": 36,
+      "acertos 2 origem": 34,
+      "acertos 1 destino": 65,
+      "acertos 2 destino": 66,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabia-4",
+      "acertos 1 origem": 36,
+      "acertos 2 origem": 35,
+      "acertos 1 destino": 65,
+      "acertos 2 destino": 77,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-bolt-e4b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 36,
+      "acertos 2 origem": 32,
+      "acertos 1 destino": 65,
+      "acertos 2 destino": 73,
+      "situação": "inversão estrita"
+    },
+    {
+      "origem": "shift1_e",
+      "destino": "from_answers",
+      "modelo 1": "nemotron-3.5-lightning-30b-a3b",
+      "modelo 2": "sabiazinho-4",
+      "acertos 1 origem": 34,
+      "acertos 2 origem": 32,
+      "acertos 1 destino": 66,
+      "acertos 2 destino": 73,
+      "situação": "inversão estrita"
+    }
+  ]
+}

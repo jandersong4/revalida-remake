@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:05.790228+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b95345e5dd6f5b694316ed4e4e9d3da3c75f5c49afb28f55db0e7ab66193c291",
+  "elapsed_seconds": 1.326,
+  "text": "{\"answer\":\"C\",\"justification\":\"De acordo com as diretrizes de reanimação neonatal (NRP - Neonatal Resuscitation Program), quando o recém-nascido permanece com frequência cardíaca abaixo de 60 bpm após 30 segundos de ventilação com pressão positiva adequada, a conduta seguinte é a realização de intubação orotraqueal para garantir ventilação eficaz e administração de oxigênio e/ou compressões torácicas, se necessário. A ventilação contínua com máscara (alternativa A) já foi realizada sem sucesso. A massagem cardíaca (alternativa B) só deve ser iniciada concomitantemente com a intubação, e não como primeira medida isolada. A aspiração traqueal (alternativa D) não é a conduta prioritária neste cenário, pois a causa provável é insuficiência ventilatória e não obstrução de secreções.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com as diretrizes de reanimação neonatal (NRP - Neonatal Resuscitation Program), quando o recém-nascido permanece com frequência cardíaca abaixo de 60 bpm após 30 segundos de ventilação com pressão positiva adequada, a conduta seguinte é a realização de intubação orotraqueal para garantir ventilação eficaz e administração de oxigênio e/ou compressões torácicas, se necessário. A ventilação contínua com máscara (alternativa A) já foi realizada sem sucesso. A massagem cardíaca (alternativa B) só deve ser iniciada concomitantemente com a intubação, e não como primeira medida isolada. A aspiração traqueal (alternativa D) não é a conduta prioritária neste cenário, pois a causa provável é insuficiência ventilatória e não obstrução de secreções.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-90e143c0-2ad4-4259-82a7-fd3b33a278aa",
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 363,
+    "total_tokens": 569,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

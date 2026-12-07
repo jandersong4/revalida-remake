@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:14.863348+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7a5e8b4b1b9a4e7aed61a91f7ba4b563fc42bdcd1f77a02711ee76af7d6194ab",
+  "elapsed_seconds": 3.318,
+  "text": "{\"answer\": \"B\", \"justification\": \"A indicação de Terapia de Substituição Renal (TSR) é baseada no acúmulo de toxinas urêmicas (como a ureia) que causam sintomas significativos (náuseas, vômitos, prurido) e não respondem a medidas conservadoras (hidratação e sintomáticas). No caso, o paciente apresenta ureia muito elevada (250 mg/dL) e sintomas urêmicos persistentes apesar da hidratação, o que configura uremia sintomática refratária, sendo a elevação da ureia o principal marcador sintomático e indicativo para a necessidade de TSR neste cenário, diferentemente da hipercalemia (K=4,8 mEq/L, normal) ou acidose metabólica (HCO3=22 mmol/L, levemente baixo, mas não refratária o suficiente para ser o gatilho primário neste contexto sintomático).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A indicação de Terapia de Substituição Renal (TSR) é baseada no acúmulo de toxinas urêmicas (como a ureia) que causam sintomas significativos (náuseas, vômitos, prurido) e não respondem a medidas conservadoras (hidratação e sintomáticas). No caso, o paciente apresenta ureia muito elevada (250 mg/dL) e sintomas urêmicos persistentes apesar da hidratação, o que configura uremia sintomática refratária, sendo a elevação da ureia o principal marcador sintomático e indicativo para a necessidade de TSR neste cenário, diferentemente da hipercalemia (K=4,8 mEq/L, normal) ou acidose metabólica (HCO3=22 mmol/L, levemente baixo, mas não refratária o suficiente para ser o gatilho primário neste contexto sintomático).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-eff8f10f-1718-473c-80ae-a26061eda275",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 376,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

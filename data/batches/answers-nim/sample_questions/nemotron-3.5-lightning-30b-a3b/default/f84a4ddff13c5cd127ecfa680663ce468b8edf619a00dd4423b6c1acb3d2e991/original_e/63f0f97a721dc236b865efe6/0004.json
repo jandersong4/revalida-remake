@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:36:39.124955+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_98",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b2c73f76e033232d3c77ab04a18556e8c89a1e74358d78beeb30e66fb9f59e11",
+  "elapsed_seconds": 1.882,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta sinais de desidratação grave com oligúria, associada a um quadro de diarreia e vômitos. O exame laboratorial revela hiponatremia (Na 128 mEq/L), hipercloremia (K 4,8 mEq/L) e acidose metabólica (HCO3 13 mEq/L). A fração de excreção de sódio < 1% indica que o rim está tentando conservar volume, o que é típico de desidratação prerenal. A oligúria e a pressão arterial adequada sugerem descompensação inicial. A conduta imediata, após estabilização e acesso venoso, é a expansão volêmica com soro salino 0,9% para repor o volume extracelular, corrigir a hiponatremia e melhorar a perfusão renal, revertendo a oligúria. O bicarbonato (B) não é a primeira linha sem correção do volume. A furosemida (D) estaria contraindicada em desidratação. A substituição renal (C) não é indicada inicialmente. Portanto, a expansão volêmica endovenosa com NaCl 0,9% é a conduta mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de desidratação grave com oligúria, associada a um quadro de diarreia e vômitos. O exame laboratorial revela hiponatremia (Na 128 mEq/L), hipercloremia (K 4,8 mEq/L) e acidose metabólica (HCO3 13 mEq/L). A fração de excreção de sódio < 1% indica que o rim está tentando conservar volume, o que é típico de desidratação prerenal. A oligúria e a pressão arterial adequada sugerem descompensação inicial. A conduta imediata, após estabilização e acesso venoso, é a expansão volêmica com soro salino 0,9% para repor o volume extracelular, corrigir a hiponatremia e melhorar a perfusão renal, revertendo a oligúria. O bicarbonato (B) não é a primeira linha sem correção do volume. A furosemida (D) estaria contraindicada em desidratação. A substituição renal (C) não é indicada inicialmente. Portanto, a expansão volêmica endovenosa com NaCl 0,9% é a conduta mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-79057816-8730-4a9d-aedd-c8db0ce57d6d",
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 494,
+    "total_tokens": 785,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

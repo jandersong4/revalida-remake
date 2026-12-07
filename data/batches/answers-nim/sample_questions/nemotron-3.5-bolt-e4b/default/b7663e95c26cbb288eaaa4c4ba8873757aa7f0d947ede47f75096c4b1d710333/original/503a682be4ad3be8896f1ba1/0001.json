@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:57.556067+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_69",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f4d48db5671cdbb873cb54dc1c08fc7580151ba01d4c423b252bf5185f5c9cd2",
+  "elapsed_seconds": 4.243,
+  "text": "{\"answer\": \"C\", \"justification\": \"As diretrizes atuais (como as do Ministério da Saúde e da SBD/FEBRASGO) recomendam o rastreamento da Diabetes Gestacional (DG) com Teste Oral de Tolerância à Glicose (TOTG) de 75g, geralmente entre 24 e 28 semanas de gestação. A paciente está com 10 semanas, portanto, o rastreamento ainda não é indicado neste momento. Além disso, o diagnóstico de DG com o teste de 75g é estabelecido quando pelo menos dois dos valores (jejum, 1h e 2h) estão alterados, conforme os limites fornecidos (Jejum $\\\\ge 92$ mg/dL, 1h $\\\\ge 180$ mg/dL, 2h $\\\\ge 153$ mg/dL). As opções A e D utilizam o teste de 100g, que é menos comum para rastreamento primário, e as opções B e C diferem na janela de tempo e no critério diagnóstico. A opção C reflete o protocolo mais aceito (75g, janela adequada, critério de $\\\\ge 2$ valores alterados) para a definição diagnóstica, embora a paciente ainda não deva realizar o teste por estar em 10 semanas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "As diretrizes atuais (como as do Ministério da Saúde e da SBD/FEBRASGO) recomendam o rastreamento da Diabetes Gestacional (DG) com Teste Oral de Tolerância à Glicose (TOTG) de 75g, geralmente entre 24 e 28 semanas de gestação. A paciente está com 10 semanas, portanto, o rastreamento ainda não é indicado neste momento. Além disso, o diagnóstico de DG com o teste de 75g é estabelecido quando pelo menos dois dos valores (jejum, 1h e 2h) estão alterados, conforme os limites fornecidos (Jejum $\\ge 92$ mg/dL, 1h $\\ge 180$ mg/dL, 2h $\\ge 153$ mg/dL). As opções A e D utilizam o teste de 100g, que é menos comum para rastreamento primário, e as opções B e C diferem na janela de tempo e no critério diagnóstico. A opção C reflete o protocolo mais aceito (75g, janela adequada, critério de $\\ge 2$ valores alterados) para a definição diagnóstica, embora a paciente ainda não deva realizar o teste por estar em 10 semanas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-00ca6b55-161c-4cee-89df-e9488738edd1",
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 446,
+    "total_tokens": 739,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

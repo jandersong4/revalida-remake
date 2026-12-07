@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:14.058725+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "05419c1848fe3684ff310ff485fda50c459bba948fcb10f800a78e0042e7347a",
+  "elapsed_seconds": 3.313,
+  "text": "{\"answer\": \"C\", \"justification\": \"O prontuário médico contém tanto documentos técnicos (relacionados aos atos médicos, como evolução, prescrições, laudos) quanto administrativos (relacionados à internação, como pedidos, guias). A guarda e a responsabilidade legal pela manutenção do prontuário são do estabelecimento de saúde (hospital/clínica), mas o conteúdo do prontuário é um registro do paciente e, portanto, é de propriedade do paciente, conforme a legislação brasileira (Lei nº 13.709/2018 - LGPD, e resoluções do CFM). As alternativas A e B estão incorretas porque generalizam a propriedade para o hospital. A alternativa D está incorreta porque restringe o prontuário apenas aos atos técnicos, ignorando os documentos administrativos essenciais da internação. A alternativa C reflete corretamente a dualidade de guarda/responsabilidade do hospital e propriedade do paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O prontuário médico contém tanto documentos técnicos (relacionados aos atos médicos, como evolução, prescrições, laudos) quanto administrativos (relacionados à internação, como pedidos, guias). A guarda e a responsabilidade legal pela manutenção do prontuário são do estabelecimento de saúde (hospital/clínica), mas o conteúdo do prontuário é um registro do paciente e, portanto, é de propriedade do paciente, conforme a legislação brasileira (Lei nº 13.709/2018 - LGPD, e resoluções do CFM). As alternativas A e B estão incorretas porque generalizam a propriedade para o hospital. A alternativa D está incorreta porque restringe o prontuário apenas aos atos técnicos, ignorando os documentos administrativos essenciais da internação. A alternativa C reflete corretamente a dualidade de guarda/responsabilidade do hospital e propriedade do paciente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-43ebbce3-1e05-4167-80c3-3d2a7aa0321c",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 361,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

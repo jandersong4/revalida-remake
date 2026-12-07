@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:35:56.763977+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "005a809ca6e1bb753f5ed1f96e8b01bf9d92169127a36adbbeeba360271f9cb3",
+  "elapsed_seconds": 2.009,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta quadro clássico de eletrochoque com entrada e saída de corrente, sinais de trombose superficial (indicando lesão vascular), dor e urina escura (sugestão de rabdomiólise). O tratamento inicial deve focar na estabilização hemodinâmica com reposição de fluidos endovenosos, monitorização cardíaca devido ao risco de arritmias e transferência para centro especializado, dada a gravidade do trauma elétrico e o risco de complicações renais e musculares. A fasciotomia (A) não é a conduta inicial sem confirmação de síndrome compartimental estabelecida. A sondagem vesical (B) pode ser necessária, mas não é a conduta prioritária inicial. A queimadura de 9% (C) subestima a gravidade, pois o trauma elétrico causa danos internos extensos não visíveis na superfície. A analgesia sozinha (implícita em B) é insuficiente sem monitoramento e hidratação adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro clássico de eletrochoque com entrada e saída de corrente, sinais de trombose superficial (indicando lesão vascular), dor e urina escura (sugestão de rabdomiólise). O tratamento inicial deve focar na estabilização hemodinâmica com reposição de fluidos endovenosos, monitorização cardíaca devido ao risco de arritmias e transferência para centro especializado, dada a gravidade do trauma elétrico e o risco de complicações renais e musculares. A fasciotomia (A) não é a conduta inicial sem confirmação de síndrome compartimental estabelecida. A sondagem vesical (B) pode ser necessária, mas não é a conduta prioritária inicial. A queimadura de 9% (C) subestima a gravidade, pois o trauma elétrico causa danos internos extensos não visíveis na superfície. A analgesia sozinha (implícita em B) é insuficiente sem monitoramento e hidratação adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-91d01fe6-6ebb-4fcb-a64f-c822c6d3e367",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 460,
+    "total_tokens": 693,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

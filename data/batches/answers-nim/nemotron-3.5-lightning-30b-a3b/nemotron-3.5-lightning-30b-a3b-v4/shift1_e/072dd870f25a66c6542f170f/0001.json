@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:07:35.930932+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "127a5dbac4a364f22a92db6ae24f093f8b398724d7cd070e89b0b5eceb1c0325",
+  "elapsed_seconds": 3.475,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro clínico sugestivo de colecistite aguda (dor no quadrante superior direito, febre baixa, náuseas, vômitos, dor à palpação e parede vesical espessada na ultrassonografia). A ultrassonografia mostra vesícula com parede espessada e múltiplos cálculos, sem dilatação das vias biliares, o que descarta obstrução completa da via biliar principal. O sinal de Murphy negativo e a ausência de icterícia são consistentes com o diagnóstico. Na colecistite aguda simples (sem sinais de sepse ou obstrução), a conduta padrão é a colecistectomia laparoscópica, que pode ser realizada de forma eletiva ou urgente, dependendo da estabilidade do paciente. Não há indicação de antibióticos como tratamento isolado (A), necessidade de TC prévia (B) ou CPRE (D), já que não há obstrução da via biliar principal evidenciada pelo exame de imagem.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clínico sugestivo de colecistite aguda (dor no quadrante superior direito, febre baixa, náuseas, vômitos, dor à palpação e parede vesical espessada na ultrassonografia). A ultrassonografia mostra vesícula com parede espessada e múltiplos cálculos, sem dilatação das vias biliares, o que descarta obstrução completa da via biliar principal. O sinal de Murphy negativo e a ausência de icterícia são consistentes com o diagnóstico. Na colecistite aguda simples (sem sinais de sepse ou obstrução), a conduta padrão é a colecistectomia laparoscópica, que pode ser realizada de forma eletiva ou urgente, dependendo da estabilidade do paciente. Não há indicação de antibióticos como tratamento isolado (A), necessidade de TC prévia (B) ou CPRE (D), já que não há obstrução da via biliar principal evidenciada pelo exame de imagem.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-489308b5-9f5f-45c9-802b-135609270fe4",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 454,
+    "total_tokens": 688,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

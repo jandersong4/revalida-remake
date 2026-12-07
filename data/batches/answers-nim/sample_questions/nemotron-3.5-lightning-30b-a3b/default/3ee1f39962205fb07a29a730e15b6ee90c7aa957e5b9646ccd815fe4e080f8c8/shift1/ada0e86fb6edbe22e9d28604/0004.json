@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:14.665598+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e8f43014525138b257d3b852fb6645ebd9a25111162a4842d5276780b9d02c41",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sinais e sintomas de toxicidade aguda do sulfato de magnésio. A diurese reduzida para 20 mL/h, a dispneia, as crepitações pulmonares e a frequência respiratória aumentada (24 irpm) sugerem retenção de fluidos e possível insuficiência respiratória associada ao efeito bloqueador neuromuscular do magnésio. A pressão arterial ainda está alta, mas o quadro clínico atual prioriza o manejo da toxicidade. O antídoto específico para a toxicidade do sulfato de magnésio é o gluconato de cálcio, que contrabalanceia os efeitos do magnésio no sistema nervoso e muscular. A administração intravenosa lenta de 1g de gluconato de cálcio é a conduta imediata e mais adequada para reverter os sintomas de toxicidade e estabilizar o paciente, antes de ajustar a dose do fármaco ou adicionar novos anti-hipertensivos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas de toxicidade aguda do sulfato de magnésio. A diurese reduzida para 20 mL/h, a dispneia, as crepitações pulmonares e a frequência respiratória aumentada (24 irpm) sugerem retenção de fluidos e possível insuficiência respiratória associada ao efeito bloqueador neuromuscular do magnésio. A pressão arterial ainda está alta, mas o quadro clínico atual prioriza o manejo da toxicidade. O antídoto específico para a toxicidade do sulfato de magnésio é o gluconato de cálcio, que contrabalanceia os efeitos do magnésio no sistema nervoso e muscular. A administração intravenosa lenta de 1g de gluconato de cálcio é a conduta imediata e mais adequada para reverter os sintomas de toxicidade e estabilizar o paciente, antes de ajustar a dose do fármaco ou adicionar novos anti-hipertensivos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f5f7aec8-5067-4f00-8bee-003f0d7454be",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 390,
+    "total_tokens": 616,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

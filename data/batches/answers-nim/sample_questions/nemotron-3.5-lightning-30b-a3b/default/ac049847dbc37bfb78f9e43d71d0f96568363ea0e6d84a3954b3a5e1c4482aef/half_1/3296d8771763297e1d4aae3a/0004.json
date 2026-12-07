@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:23.463737+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "aea9153ca039a916d51495c93f7982aabc9161b1ed0dc8dda918b30754845a2b",
+  "elapsed_seconds": 8.125,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro de infarto agudo do miocárdio com supradesnivelamento do segmento ST (STEMI). O padrão de alterações no ECG (supradesnivelamento em DII, DIII e aVF, com infradesnivelamento em V2 e V3) sugere infarto na região inferoapical. A hipotensão (PA 102 x 70 mmHg) e a piora clínica após administração de nitroglicerina são sinais de alerta para envolvimento do ventrículo direito. Em infartos inferiores, a artéria coronária direita (ou circunflexa) costuma ser o vaso ocluído, e o ventrículo direito depende da perfusão coronária para o seu preenchimento. A nitroglicerina, ao reduzir o retorno venoso, pode causar uma queda acentuada da pressão arterial nesses pacientes. O tratamento adequado inclui fluidos intravenosos e evitar hipovolemia, não o uso de vasodilatadores como nitroglicerina em doses altas. Portanto, a medicação (nitroglicerina) foi inadequada na coexistência de infarto de ventrículo direito, explicando a queda de pressão e o piora dos sintomas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro de infarto agudo do miocárdio com supradesnivelamento do segmento ST (STEMI). O padrão de alterações no ECG (supradesnivelamento em DII, DIII e aVF, com infradesnivelamento em V2 e V3) sugere infarto na região inferoapical. A hipotensão (PA 102 x 70 mmHg) e a piora clínica após administração de nitroglicerina são sinais de alerta para envolvimento do ventrículo direito. Em infartos inferiores, a artéria coronária direita (ou circunflexa) costuma ser o vaso ocluído, e o ventrículo direito depende da perfusão coronária para o seu preenchimento. A nitroglicerina, ao reduzir o retorno venoso, pode causar uma queda acentuada da pressão arterial nesses pacientes. O tratamento adequado inclui fluidos intravenosos e evitar hipovolemia, não o uso de vasodilatadores como nitroglicerina em doses altas. Portanto, a medicação (nitroglicerina) foi inadequada na coexistência de infarto de ventrículo direito, explicando a queda de pressão e o piora dos sintomas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-aebaeddd-ca4e-4368-9776-dc4bd4dd102a",
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 566,
+    "total_tokens": 852,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

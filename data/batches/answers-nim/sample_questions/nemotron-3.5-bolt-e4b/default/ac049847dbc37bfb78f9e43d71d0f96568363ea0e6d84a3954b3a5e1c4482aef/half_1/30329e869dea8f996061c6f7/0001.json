@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:48.073775+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b3e68b6ce728e5f7ec45c07e0dbcac212774372bee1a7600bfdfa0af5937c24e",
+  "elapsed_seconds": 2.438,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais de inalação de fumaça (fuligem em narinas e orofaringe) e comprometimento respiratório progressivo (rouquidão e estridor). O estridor é um sinal de obstrução de via aérea superior. Em casos de queimaduras por fumaça, o edema de via aérea é tardio e progressivo, podendo levar à obstrução total. A prioridade absoluta no atendimento pré-hospitalar e inicial é garantir a permeabilidade da via aérea. A intubação traqueal precoce é mandatória para prevenir a asfixia, superando as outras prioridades (tratamento de queimaduras, hidratação e analgesia) neste cenário de risco iminente de morte por via aérea.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de inalação de fumaça (fuligem em narinas e orofaringe) e comprometimento respiratório progressivo (rouquidão e estridor). O estridor é um sinal de obstrução de via aérea superior. Em casos de queimaduras por fumaça, o edema de via aérea é tardio e progressivo, podendo levar à obstrução total. A prioridade absoluta no atendimento pré-hospitalar e inicial é garantir a permeabilidade da via aérea. A intubação traqueal precoce é mandatória para prevenir a asfixia, superando as outras prioridades (tratamento de queimaduras, hidratação e analgesia) neste cenário de risco iminente de morte por via aérea.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a5269443-6722-45f2-9aa7-db3e637c02f5",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 319,
+    "total_tokens": 487,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

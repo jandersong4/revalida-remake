@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:06:27.701804+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "69285305f10252de8a6b603c13cf4ab7da02252ecc1bdf84a2c0b423f1dc275f",
+  "elapsed_seconds": 4.043,
+  "text": "{\"answer\": \"C\", \"justification\": \"O teste rápido positivo para sífilis em um quadro clínico sugestivo de sífilis primária (lesão endurecida indolor na vulva, nódulo inguinal que regrediu) é altamente indicativo. O tratamento padrão ouro para sífilis primária, secundária e latente recente é a penicilina benzatina. A dose recomendada para sífilis primária/secundária é de 2,4 milhões de unidades em dose única. O acompanhamento da cura é feito pelo monitoramento serológico, tipicamente com VDRL ou RPR, que deve apresentar queda ou ausência de títulos após o tratamento. As opções D está incorreta quanto à frequência da dose (não é semanal por 3 semanas para primária/secundária) e as opções A e B são desnecessárias como *primeira* conduta, pois o teste rápido já é um forte indicador clínico-laboratorial, e o tratamento deve ser iniciado prontamente após a confirmação clínica/rápida, seguido pelo monitoramento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O teste rápido positivo para sífilis em um quadro clínico sugestivo de sífilis primária (lesão endurecida indolor na vulva, nódulo inguinal que regrediu) é altamente indicativo. O tratamento padrão ouro para sífilis primária, secundária e latente recente é a penicilina benzatina. A dose recomendada para sífilis primária/secundária é de 2,4 milhões de unidades em dose única. O acompanhamento da cura é feito pelo monitoramento serológico, tipicamente com VDRL ou RPR, que deve apresentar queda ou ausência de títulos após o tratamento. As opções D está incorreta quanto à frequência da dose (não é semanal por 3 semanas para primária/secundária) e as opções A e B são desnecessárias como *primeira* conduta, pois o teste rápido já é um forte indicador clínico-laboratorial, e o tratamento deve ser iniciado prontamente após a confirmação clínica/rápida, seguido pelo monitoramento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-35d6a87f-78d5-4cf0-bd46-c31a4d67666b",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 364,
+    "total_tokens": 592,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:08:04.075759+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_13",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c2473df51d0efe926676aae074cb91e528e9bdac8e68903b3535565c87f157f4",
+  "elapsed_seconds": 1.998,
+  "text": "{\"answer\":\"E\",\"justification\":\"A criança de 1 ano já recebeu uma dose da vacina tríplice viral aos 9 meses devido ao surto. Segundo o Calendário Vacinal do Ministério da Saúde, a primeira dose de rotina da vacina tríplice viral (ou antissarampo) deve ser aplicada aos 12 meses. Como a criança já recebeu uma dose aos 9 meses (dose de surto), ela deve completar o esquema com a dose de rotina aos 12 meses. Não há recomendação para a vacina tetraviral (que inclui a vacina contra a varicela) no esquema de sarampo para crianças de 1 ano, pois a tetraviral é indicada aos 15 meses como parte do calendário vacinal rotineiro, mas a questão foca no esquema de sarampo. Portanto, a alternativa correta seria a aplicação da tríplice viral aos 12 meses, mas como nenhuma das opções A, B, C ou D descreve corretamente esse esquema (especialmente pela inclusão indevida da tetraviral ou pela idade inadequada), a alternativa E é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "A criança de 1 ano já recebeu uma dose da vacina tríplice viral aos 9 meses devido ao surto. Segundo o Calendário Vacinal do Ministério da Saúde, a primeira dose de rotina da vacina tríplice viral (ou antissarampo) deve ser aplicada aos 12 meses. Como a criança já recebeu uma dose aos 9 meses (dose de surto), ela deve completar o esquema com a dose de rotina aos 12 meses. Não há recomendação para a vacina tetraviral (que inclui a vacina contra a varicela) no esquema de sarampo para crianças de 1 ano, pois a tetraviral é indicada aos 15 meses como parte do calendário vacinal rotineiro, mas a questão foca no esquema de sarampo. Portanto, a alternativa correta seria a aplicação da tríplice viral aos 12 meses, mas como nenhuma das opções A, B, C ou D descreve corretamente esse esquema (especialmente pela inclusão indevida da tetraviral ou pela idade inadequada), a alternativa E é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-38ff31af-8665-49d8-a7b3-2acbb8b2b50c",
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 375,
+    "total_tokens": 625,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

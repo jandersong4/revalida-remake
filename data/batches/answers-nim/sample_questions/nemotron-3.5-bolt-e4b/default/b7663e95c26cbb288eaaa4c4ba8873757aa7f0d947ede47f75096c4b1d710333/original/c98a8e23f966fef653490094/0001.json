@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:22.710530+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9ed745fafca5834cf15e9d1936013360a6995a633bcf6f0a2b541332821a6854",
+  "elapsed_seconds": 2.703,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente já foi tratado endoscopicamente (injeção submucosa de adrenalina e eletrocoagulação térmica) com sucesso inicial, mas apresentou nova hematêmese moderada, estando estável hemodinamicamente. Em casos de sangramento digestivo alto (SDH) que não param após o tratamento endoscópico inicial, mas onde o paciente está estável, a abordagem subsequente primária deve ser a reavaliação e tentativa de controle endoscópico adicional (re-endoscopia ou técnicas avançadas de controle local), antes de escalar para cirurgia. A opção C (IBP venoso) é parte do tratamento clínico, mas não é suficiente para controlar um sangramento ativo. As opções A e B (cirurgia) são reservadas para falha terapêutica endoscópica refratária, instabilidade hemodinâmica persistente ou complicações graves, o que não é o caso aqui. Portanto, a continuidade do manejo endoscópico (D) é o passo mais adequado e menos invasivo neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente já foi tratado endoscopicamente (injeção submucosa de adrenalina e eletrocoagulação térmica) com sucesso inicial, mas apresentou nova hematêmese moderada, estando estável hemodinamicamente. Em casos de sangramento digestivo alto (SDH) que não param após o tratamento endoscópico inicial, mas onde o paciente está estável, a abordagem subsequente primária deve ser a reavaliação e tentativa de controle endoscópico adicional (re-endoscopia ou técnicas avançadas de controle local), antes de escalar para cirurgia. A opção C (IBP venoso) é parte do tratamento clínico, mas não é suficiente para controlar um sangramento ativo. As opções A e B (cirurgia) são reservadas para falha terapêutica endoscópica refratária, instabilidade hemodinâmica persistente ou complicações graves, o que não é o caso aqui. Portanto, a continuidade do manejo endoscópico (D) é o passo mais adequado e menos invasivo neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-43a1f147-6889-4be6-a347-6724971b2dd8",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 346,
+    "total_tokens": 577,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

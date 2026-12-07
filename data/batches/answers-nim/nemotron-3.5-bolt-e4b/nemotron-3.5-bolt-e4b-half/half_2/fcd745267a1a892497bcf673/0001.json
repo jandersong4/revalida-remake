@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:07.878363+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_61",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4cc4910752c31c06f0a8c61416020350a94973ca2c9832808c888f479387bbdb",
+  "elapsed_seconds": 3.157,
+  "text": "{\"answer\": \"A\", \"justification\": \"Os achados clínicos apresentados (febre persistente, sudorese noturna, perda de peso, histórico de uso de drogas injetáveis, esplenomegalia, sopro cardíaco sistólico, hemorragias subungueais e lesão fundoscópica arredondada com borda eritematosa e centro pálido) são altamente sugestivos de endocardite infecciosa (EI). O uso de drogas injetáveis é um fator de risco majoritário para EI, especialmente em válvulas protéticas ou nativas. As manifestações em extremidades (hemorragias subungueais) e em órgãos (lesão fundoscópica, esplenomegalia) são clássicas de embolias sépticas ou manifestações imunológicas da EI. Embora outras condições (como leucemia ou lúpus) possam causar febre e esplenomegalia, a tríade de febre + uso de drogas injetáveis + sopro cardíaco aponta fortemente para EI. A vasculite leucocitoclástica e o lúpus não explicam tão bem a combinação de sopro cardíaco e histórico de uso de drogas injetáveis.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Os achados clínicos apresentados (febre persistente, sudorese noturna, perda de peso, histórico de uso de drogas injetáveis, esplenomegalia, sopro cardíaco sistólico, hemorragias subungueais e lesão fundoscópica arredondada com borda eritematosa e centro pálido) são altamente sugestivos de endocardite infecciosa (EI). O uso de drogas injetáveis é um fator de risco majoritário para EI, especialmente em válvulas protéticas ou nativas. As manifestações em extremidades (hemorragias subungueais) e em órgãos (lesão fundoscópica, esplenomegalia) são clássicas de embolias sépticas ou manifestações imunológicas da EI. Embora outras condições (como leucemia ou lúpus) possam causar febre e esplenomegalia, a tríade de febre + uso de drogas injetáveis + sopro cardíaco aponta fortemente para EI. A vasculite leucocitoclástica e o lúpus não explicam tão bem a combinação de sopro cardíaco e histórico de uso de drogas injetáveis.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6d847e35-9efa-4018-95f4-9c32837fee63",
+  "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 350,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

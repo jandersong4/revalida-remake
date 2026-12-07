@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:08:12.239090+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ee5b6d01077cfbaf7b7caa523d54776a20f22a24cf758a9f8d2b8f7a4c7159cc",
+  "elapsed_seconds": 3.47,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta dispneia progressiva e dor torácica à esquerda, com achados físicos de murmúrio vesicular abolido e macicez à percussão na base esquerda, compatíveis com derrame pleural significativo. A tomografia confirma volumoso derrame pleural à esquerda. A dispneia e o desconforto respiratório neste cenário são frequentemente causados pela compressão pulmonar pelo líquido acumulado. A toracocentese terapêutica é a conduta adequada para alívio imediato dos sintomas, pois permite a remoção do líquido pleural, reexpansão pulmonar e melhora da oxigenação e da dispneia. As outras opções são inadequadas: intubação orotraqueal (A) e ventilação não invasiva (D) não resolvem a causa mecânica da obstrução; a morfina (B) pode mascarar sintomas ou piorar a depressão respiratória sem tratar a causa subjacente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta dispneia progressiva e dor torácica à esquerda, com achados físicos de murmúrio vesicular abolido e macicez à percussão na base esquerda, compatíveis com derrame pleural significativo. A tomografia confirma volumoso derrame pleural à esquerda. A dispneia e o desconforto respiratório neste cenário são frequentemente causados pela compressão pulmonar pelo líquido acumulado. A toracocentese terapêutica é a conduta adequada para alívio imediato dos sintomas, pois permite a remoção do líquido pleural, reexpansão pulmonar e melhora da oxigenação e da dispneia. As outras opções são inadequadas: intubação orotraqueal (A) e ventilação não invasiva (D) não resolvem a causa mecânica da obstrução; a morfina (B) pode mascarar sintomas ou piorar a depressão respiratória sem tratar a causa subjacente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7bd3b35b-874a-4dbd-a759-90fdf5d1d29f",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 380,
+    "total_tokens": 604,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

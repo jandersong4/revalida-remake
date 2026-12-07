@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:49:47.094089+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_63",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "afafe1c96fc018f433080116839271ace812bc67a61477c3daa23f2f4b307def",
+  "elapsed_seconds": 1.027,
+  "text": "{\"answer\":\"B\",\"justification\":\"A saturação pós-ductal superior à pré-ductal com diferença de 2% é um achado fisiológico esperado em recém-nascidos devido à transição circulatoriana após o nascimento. Nesse período, o ducto arterial está se fechando, mas ainda há fluxo preferencial para a circulação pulmonar, resultando em oxigenação mais eficiente no lado pós-ductal. Portanto, o resultado do teste da oximetria de pulso é considerado normal, não configurando patologia nem necessidade de repetição imediata, desde que realizado dentro dos protocolos adequados para a idade gestacional e postnatal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A saturação pós-ductal superior à pré-ductal com diferença de 2% é um achado fisiológico esperado em recém-nascidos devido à transição circulatoriana após o nascimento. Nesse período, o ducto arterial está se fechando, mas ainda há fluxo preferencial para a circulação pulmonar, resultando em oxigenação mais eficiente no lado pós-ductal. Portanto, o resultado do teste da oximetria de pulso é considerado normal, não configurando patologia nem necessidade de repetição imediata, desde que realizado dentro dos protocolos adequados para a idade gestacional e postnatal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4bb45b0f-da75-4368-bd00-f5b88ddd5fe9",
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 341,
+    "total_tokens": 488,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

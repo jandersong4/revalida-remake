@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:09.186478+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "15fa55cf771c61fc393062dad6953e6dcb03f3ac2c10d58578df2448b9bcb250",
+  "elapsed_seconds": 5.067,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sinais e sintomas de Insuficiência Cardíaca Descompensada (dispneia, ortopneia, edema, turgência jugular, crepitações bibasais) em contexto de HAS e IC prévia, com sinais de congestão pulmonar e sobrecarga ventricular esquerda. A pressão arterial (160x100 mmHg) está elevada, mas não em nível de emergência hipertensiva que exija intubação imediata (opção A). A opção B (nitroprussiato) é mais indicada em emergências hipertensivas graves ou choque, e não é a primeira linha para descompensação IC com congestão. A opção D é inadequada, pois o quadro é de descompensação aguda que requer manejo hospitalar imediato, não apenas observação ambulatorial. A conduta mais adequada (opção C) é a internação em enfermaria (não UTI, a menos que haja hipoxemia refratária ou instabilidade hemodinâmica grave), o início do tratamento específico para IC descompensada (diuréticos para alívio da congestão, IECA/BRA e betabloqueadores para controle da remodelação e PA) e solicitação de exames de imagem (RM) para estratificação prognóstica e avaliação da função cardíaca, sendo um manejo ambulatorial inadequado para este nível de descompensação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais e sintomas de Insuficiência Cardíaca Descompensada (dispneia, ortopneia, edema, turgência jugular, crepitações bibasais) em contexto de HAS e IC prévia, com sinais de congestão pulmonar e sobrecarga ventricular esquerda. A pressão arterial (160x100 mmHg) está elevada, mas não em nível de emergência hipertensiva que exija intubação imediata (opção A). A opção B (nitroprussiato) é mais indicada em emergências hipertensivas graves ou choque, e não é a primeira linha para descompensação IC com congestão. A opção D é inadequada, pois o quadro é de descompensação aguda que requer manejo hospitalar imediato, não apenas observação ambulatorial. A conduta mais adequada (opção C) é a internação em enfermaria (não UTI, a menos que haja hipoxemia refratária ou instabilidade hemodinâmica grave), o início do tratamento específico para IC descompensada (diuréticos para alívio da congestão, IECA/BRA e betabloqueadores para controle da remodelação e PA) e solicitação de exames de imagem (RM) para estratificação prognóstica e avaliação da função cardíaca, sendo um manejo ambulatorial inadequado para este nível de descompensação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a0a24cd3-37c0-410b-a7e1-19301b4986be",
+  "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 449,
+    "total_tokens": 753,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

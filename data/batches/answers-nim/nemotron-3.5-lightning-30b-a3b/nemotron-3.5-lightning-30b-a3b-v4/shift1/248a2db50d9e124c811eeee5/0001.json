@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:47.669297+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_56",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "947c10cda33c2aefbdc1dc99f7eff2ac01c10d2ad7468b6c53eade97d7f19836",
+  "elapsed_seconds": 8.21,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta mordedura profunda de animal desconhecido em área rural, com laceração extensa e risco de exposição à raiva. Segundo as diretrizes da profilaxia da raiva humana, quando o animal não pode ser capturado para observação e não há histórico de vacinação prévia, o protocolo indica a administração imediata da vacina antirrábica (esquema completo) associada a imunoglobulina antirrábica (IRRA) na área da ferida. A observação por 10 dias (opção A) é viável apenas se o animal for capturado e saudável. A dispensação sem vacina (B) é contraindicada devido ao alto risco de evolução para raiva. O soro antirrábico isoladamente (D) não substitui a vacinação, que é essencial para a imunização ativa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta mordedura profunda de animal desconhecido em área rural, com laceração extensa e risco de exposição à raiva. Segundo as diretrizes da profilaxia da raiva humana, quando o animal não pode ser capturado para observação e não há histórico de vacinação prévia, o protocolo indica a administração imediata da vacina antirrábica (esquema completo) associada a imunoglobulina antirrábica (IRRA) na área da ferida. A observação por 10 dias (opção A) é viável apenas se o animal for capturado e saudável. A dispensação sem vacina (B) é contraindicada devido ao alto risco de evolução para raiva. O soro antirrábico isoladamente (D) não substitui a vacinação, que é essencial para a imunização ativa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5444b24c-214f-4122-9a7c-f285156491a6",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 351,
+    "total_tokens": 554,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

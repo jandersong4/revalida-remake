@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_1",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "ed3c1b3eb7c4f94f8522c5493e727e540ff7667cb5433486091e7681d34a0057",
+  "timestamp": "2026-11-27T14:28:09.494637+00:00",
+  "raw_response": {
+    "id": "chatcmpl-ffbfe0ee-2b6b-4461-9f40-37b353a1bd7a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão foi admitida em serviço de emergência após receber uma infusão de sulfato de magnésio para controle de espasmos musculares. Durante a monitorização, observou-se sinais de toxicidade por magnésio, como reflexo patelar ausente e oligúria. Cerca de 4 horas após início da medicação, a paciente referiu mal-estar e tonturas. Ao exame físico: regular estado geral, sonolenta, PA = 140 x 90 mmHg, frequência respiratória = 14 irpm, frequência cardíaca = 90 bpm, reflexo patelar ausente. Nas últimas 4 horas apresentou diurese total de 70 mL. Nesse caso, é indicado\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789689,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 245,
+      "prompt_tokens": 412,
+      "total_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-ffbfe0ee-2b6b-4461-9f40-37b353a1bd7a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão foi admitida em serviço de emergência após receber uma infusão de sulfato de magnésio para controle de espasmos musculares. Durante a monitorização, observou-se sinais de toxicidade por magnésio, como reflexo patelar ausente e oligúria. Cerca de 4 horas após início da medicação, a paciente referiu mal-estar e tonturas. Ao exame físico: regular estado geral, sonolenta, PA = 140 x 90 mmHg, frequência respiratória = 14 irpm, frequência cardíaca = 90 bpm, reflexo patelar ausente. Nas últimas 4 horas apresentou diurese total de 70 mL. Nesse caso, é indicado\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 412,
+    "total_tokens": 657,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

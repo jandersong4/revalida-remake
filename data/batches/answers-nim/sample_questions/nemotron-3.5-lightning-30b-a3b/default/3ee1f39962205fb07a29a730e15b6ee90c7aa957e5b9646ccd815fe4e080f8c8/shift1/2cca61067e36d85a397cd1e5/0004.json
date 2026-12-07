@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:46:14.042770+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "81bc5275c08e1efccc52ccbf6a46551250d4b34e908a6a62a6ead2132046c094",
+  "elapsed_seconds": 2.096,
+  "text": "{\"answer\":\"D\",\"justification\":\"O quadro clínico descreve uma obstrução intestinal completa (dolor abdominal difusa, distensão, ausência de gases e fezes, vômitos biliosos). O exame físico revela abdome timpânico e ruídos hidroaéreos aumentados, típicos de obstrução mecânica. O histórico de cirurgia abdominal prévia (há 5 anos por úlcera perfurada) é o principal fator de risco para aderências intestinais, que são a causa mais comum de obstrução mecânica neste cenário. A radiografia de abdome em decúbito dorsal e posição ortostática, juntamente com a radiografia de tórax, é o exame de imagem inicial rápido e de baixo custo para confirmar o diagnóstico de obstrução intestinal (sinal de ar livre, níveis hidroaéreos). Embora a TC seja o padrão-ouro para etiologia e complicações, a questão pede o exame para confirmação do diagnóstico 'nesse momento', e a radiografia é o primeiro passo adequado e mais indicado para o diagnóstico inicial de obstrução intestinal suspeita de causa adesional.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico descreve uma obstrução intestinal completa (dolor abdominal difusa, distensão, ausência de gases e fezes, vômitos biliosos). O exame físico revela abdome timpânico e ruídos hidroaéreos aumentados, típicos de obstrução mecânica. O histórico de cirurgia abdominal prévia (há 5 anos por úlcera perfurada) é o principal fator de risco para aderências intestinais, que são a causa mais comum de obstrução mecânica neste cenário. A radiografia de abdome em decúbito dorsal e posição ortostática, juntamente com a radiografia de tórax, é o exame de imagem inicial rápido e de baixo custo para confirmar o diagnóstico de obstrução intestinal (sinal de ar livre, níveis hidroaéreos). Embora a TC seja o padrão-ouro para etiologia e complicações, a questão pede o exame para confirmação do diagnóstico 'nesse momento', e a radiografia é o primeiro passo adequado e mais indicado para o diagnóstico inicial de obstrução intestinal suspeita de causa adesional.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-649c6362-ed47-495e-9383-fb41e67a4987",
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 466,
+    "total_tokens": 719,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

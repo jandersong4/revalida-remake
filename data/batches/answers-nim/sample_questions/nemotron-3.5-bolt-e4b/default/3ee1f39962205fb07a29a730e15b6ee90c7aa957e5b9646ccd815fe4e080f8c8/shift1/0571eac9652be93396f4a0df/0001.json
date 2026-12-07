@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:09.631933+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "44421c6bc6cedddf9ab5fbafde03cdc993e8baf36ee6cdc704edcd0bab88d8d3",
+  "elapsed_seconds": 3.94,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (tosse seca persistente, febre baixa, cefaleia, infiltrado intersticial bilateral em criança) é altamente sugestivo de uma infecção viral respiratória ou, mais especificamente, de uma pneumonia atípica (causada por Mycoplasma pneumoniae ou Chlamydophila pneumoniae) em pediatria, especialmente na ausência de sinais de pneumonia bacteriana típica (condensação, febre alta). Antibióticos como amoxicilina (A) são ineficazes contra patógenos atípicos. Azitromicina (B), claritromicina (C) e, em menor grau, macrolídeos são a primeira linha de tratamento para pneumonias atípicas em pediatria, sendo a azitromicina frequentemente preferida por sua boa penetração tecidual e esquema terapêutico simples. Ceftrixona (D) é uma cefalosporina de terceira geração, indicada para pneumonias bacterianas típicas ou graves, não sendo a escolha inicial para um quadro atípico leve/moderado em ambulatório.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (tosse seca persistente, febre baixa, cefaleia, infiltrado intersticial bilateral em criança) é altamente sugestivo de uma infecção viral respiratória ou, mais especificamente, de uma pneumonia atípica (causada por Mycoplasma pneumoniae ou Chlamydophila pneumoniae) em pediatria, especialmente na ausência de sinais de pneumonia bacteriana típica (condensação, febre alta). Antibióticos como amoxicilina (A) são ineficazes contra patógenos atípicos. Azitromicina (B), claritromicina (C) e, em menor grau, macrolídeos são a primeira linha de tratamento para pneumonias atípicas em pediatria, sendo a azitromicina frequentemente preferida por sua boa penetração tecidual e esquema terapêutico simples. Ceftrixona (D) é uma cefalosporina de terceira geração, indicada para pneumonias bacterianas típicas ou graves, não sendo a escolha inicial para um quadro atípico leve/moderado em ambulatório.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-23759b03-6cd7-47c2-89d8-99aed09d8f63",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 309,
+    "total_tokens": 546,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

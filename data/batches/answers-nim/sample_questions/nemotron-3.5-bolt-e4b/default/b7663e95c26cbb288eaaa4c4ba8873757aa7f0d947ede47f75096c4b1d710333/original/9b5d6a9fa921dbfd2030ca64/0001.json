@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:05.024965+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_22",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7958dc2d83eacd89022a7a6ea0f1a6ac994ef211f2ae79c73f6949ceac3976d1",
+  "elapsed_seconds": 3.35,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro inicial (edema, rubor e dor em pálpebra superior direita com resolução espontânea em 48 horas) é sugestivo de um processo inflamatório agudo, como hordéolo ou canaliculite. No entanto, o achado atual é uma nodulação de 0,3 cm, indolor, sem sinais inflamatórios agudos (ausência de febre, rubor ou dor no momento da avaliação). O calázio é uma cisto inflamatório crônico, geralmente indolor, que se desenvolve a partir de obstrução das glândulas meibomianas, apresentando-se como uma nódulo firme e indolor, o que corresponde melhor ao quadro atual do que o hordéolo (agudo, doloroso) ou a canaliculite (geralmente associada a secreção e inflamação). A dacriocistite é uma infecção da glândula lacrimal, tipicamente associada a dor, inchaço e secreção, não se encaixando no quadro atual.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro inicial (edema, rubor e dor em pálpebra superior direita com resolução espontânea em 48 horas) é sugestivo de um processo inflamatório agudo, como hordéolo ou canaliculite. No entanto, o achado atual é uma nodulação de 0,3 cm, indolor, sem sinais inflamatórios agudos (ausência de febre, rubor ou dor no momento da avaliação). O calázio é uma cisto inflamatório crônico, geralmente indolor, que se desenvolve a partir de obstrução das glândulas meibomianas, apresentando-se como uma nódulo firme e indolor, o que corresponde melhor ao quadro atual do que o hordéolo (agudo, doloroso) ou a canaliculite (geralmente associada a secreção e inflamação). A dacriocistite é uma infecção da glândula lacrimal, tipicamente associada a dor, inchaço e secreção, não se encaixando no quadro atual.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-413d7a5a-df39-4005-b3a1-0d7557a41a46",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 267,
+    "total_tokens": 504,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:35.425515+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "81bc5275c08e1efccc52ccbf6a46551250d4b34e908a6a62a6ead2132046c094",
+  "elapsed_seconds": 4.245,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (dor abdominal difusa, distensão, ausência de eliminação de gases/fezes por 24h, vômitos biliosos) em um paciente com histórico de cirurgia abdominal prévia sugere um quadro de íleo adinâmico ou obstrução intestinal. A ausência de sinais de irritação peritoneal (peritonite) é um fator tranquilizador, mas a suspeita de obstrução/íleo é alta. A radiografia de abdome (em decúbito dorsal e ortostática) é o exame inicial de escolha para avaliar níveis hidroaéreos, alças dilatadas e confirmar a presença de obstrução ou íleo, sendo rápida e não invasiva. A radiografia de tórax é útil para descartar pneumoperitônio (perfuração) ou avaliar desvios diafragmáticos. As opções A, B e C (Colonoscopia, PET-TC, TC com contraste) são exames mais específicos para patologias inflamatórias (diverticulite) ou neoplásicas, mas não são o primeiro passo diagnóstico para confirmar obstrução/íleo agudo, que é a principal suspeita inicial neste contexto. Embora a diverticulite possa causar obstrução, a imagem inicial deve focar na confirmação da obstrução/íleo, o que a radiografia faz melhor neste momento agudo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (dor abdominal difusa, distensão, ausência de eliminação de gases/fezes por 24h, vômitos biliosos) em um paciente com histórico de cirurgia abdominal prévia sugere um quadro de íleo adinâmico ou obstrução intestinal. A ausência de sinais de irritação peritoneal (peritonite) é um fator tranquilizador, mas a suspeita de obstrução/íleo é alta. A radiografia de abdome (em decúbito dorsal e ortostática) é o exame inicial de escolha para avaliar níveis hidroaéreos, alças dilatadas e confirmar a presença de obstrução ou íleo, sendo rápida e não invasiva. A radiografia de tórax é útil para descartar pneumoperitônio (perfuração) ou avaliar desvios diafragmáticos. As opções A, B e C (Colonoscopia, PET-TC, TC com contraste) são exames mais específicos para patologias inflamatórias (diverticulite) ou neoplásicas, mas não são o primeiro passo diagnóstico para confirmar obstrução/íleo agudo, que é a principal suspeita inicial neste contexto. Embora a diverticulite possa causar obstrução, a imagem inicial deve focar na confirmação da obstrução/íleo, o que a radiografia faz melhor neste momento agudo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9fceba04-8b10-4b35-bb57-89b946cb7666",
+  "usage": {
+    "completion_tokens": 299,
+    "prompt_tokens": 438,
+    "total_tokens": 737,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

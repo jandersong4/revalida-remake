@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:45.827784+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_5",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7a67260dc843080dd97fc9191076b14c3ef13da94d0ad35549e04beaf1a3feed",
+  "elapsed_seconds": 4.098,
+  "text": "{\"answer\":\"D\",\"justification\":\"A alternativa D é a mais adequada porque descreve corretamente as medidas de controle e o tratamento farmacológico recomendados para o surto de escabiose. A escabiose é transmitida pelo contato prolongado e direto com a pele de um indivíduo infestado, sendo o tratamento com ivermectina oral a estratégia recomendada para surtos em ambientes fechados e superlotados, como penitenciárias, devido à sua alta eficácia e facilidade de administração em massa. A dose deve ser calculada conforme o peso do paciente e o esquema de repetição em 15 dias é essencial para eliminar as larvas que eclodem dos ovos. Além disso, as medidas de higiene ambiental (limpeza e lavagem de roupas de cama e vestuário) são complementares necessárias para interromper a transmissão. As outras alternativas contêm erros: a A sugere isolamento indevido nas celas (não é o padrão de controle para escabiose, que requer tratamento de todos os contactantes); a B recomenda sprays e fumigantes, que não são eficazes contra a ácaro Sarcoptes scabiei, que vive na pele; e a C indica fluconazol, que é um antifúngico e não tem ação sobre os ácaros responsáveis pela escabiose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A alternativa D é a mais adequada porque descreve corretamente as medidas de controle e o tratamento farmacológico recomendados para o surto de escabiose. A escabiose é transmitida pelo contato prolongado e direto com a pele de um indivíduo infestado, sendo o tratamento com ivermectina oral a estratégia recomendada para surtos em ambientes fechados e superlotados, como penitenciárias, devido à sua alta eficácia e facilidade de administração em massa. A dose deve ser calculada conforme o peso do paciente e o esquema de repetição em 15 dias é essencial para eliminar as larvas que eclodem dos ovos. Além disso, as medidas de higiene ambiental (limpeza e lavagem de roupas de cama e vestuário) são complementares necessárias para interromper a transmissão. As outras alternativas contêm erros: a A sugere isolamento indevido nas celas (não é o padrão de controle para escabiose, que requer tratamento de todos os contactantes); a B recomenda sprays e fumigantes, que não são eficazes contra a ácaro Sarcoptes scabiei, que vive na pele; e a C indica fluconazol, que é um antifúngico e não tem ação sobre os ácaros responsáveis pela escabiose.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-101c4d5c-d852-46f6-91b9-c701c1e2a7d2",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 505,
+    "total_tokens": 801,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

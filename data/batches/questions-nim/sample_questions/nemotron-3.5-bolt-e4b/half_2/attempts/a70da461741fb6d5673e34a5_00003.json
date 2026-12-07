@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_86",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 3,
+  "attempt_in_pass": 3,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "4ddbeee22fb92ebbb40fc2884514cc06c6deda6370c8e3de51fd73dd7ee94619",
+  "timestamp": "2026-11-27T14:45:40.587953+00:00",
+  "raw_response": {
+    "id": "chatcmpl-4beb6ed8-3875-41d0-8ac5-364c5ff958af",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente também apresenta sinais clínicos de artrite poliarticular simétrica em pequenas articulações das mãos e punhos, com dor e inchaço matinais, e histórico de episódios de serosite (pleurite) em consultas anteriores. Havia histórico familiar de artrite reumatoide, lupus eritematoso e tireoidite de Hashimoto. A paciente negava tabagismo e etilismo, referindo apenas uso regular de contraceptivo hormonal oral. Os resultados dos exames complementares solicitados à ocasião da 1.ª consulta revelaram: hemoglobina = 10,2 g/dL (valor de referência: 12 a 15,5 g/dL); contagem de plaquetas = 102000/mm³ (valor de referência: 150000 a 400000/mm³); leucograma (incluindo diferencial) normal; TSH = 8 UI/mL (valor de referência: 0,5 a 5,0 UI/mL); T4 livre = 1,2 ng/dL (valor de referência: 0,9 a 1,9 ng/dL); FAN = presente em título 1:640 (valor de referência < 1:80), padrão periférico; anti-DNAds: presente em título 1:240 (valor de referência < 1:100); C3: 33 mg/dL (valor de referência: 90 a 180 mg/dL); VDRL + 1:4 (valor de referência: negativo); IgG anticardiolipina: 12 GPL (valor de referência < 10 GPL); ureia: 44 mg/dL (valor de referência: 20 a 40 mg/dL); creatinina = 1,2 mg/dL (valor de referência: 0,7 a 1,1 mg/dL); exame de urina tipo I com hematúria microscópica e proteinúria leve a moderada; SPOT urinário com proteinúria estimada de 560 mg (valor de referência < 151 mg). Diante dos dados apresentados, a melhor explicação diagnóstica para o caso é\\nA) lúpus eritematoso sistêmico com síndrome do anticorpo antifosfolipídio.\\nB) lúpus eritematoso sistêmico evoluindo com nefrite lúpica.\\nC) hipotireoidismo associado com síndrome do anticorpo antifosfolipídio.\\nD) glomerulonefrite aguda secundária a sífilis associada com hipotireoidismo.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790740,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 581,
+      "prompt_tokens": 760,
+      "total_tokens": 1341,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-4beb6ed8-3875-41d0-8ac5-364c5ff958af",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente também apresenta sinais clínicos de artrite poliarticular simétrica em pequenas articulações das mãos e punhos, com dor e inchaço matinais, e histórico de episódios de serosite (pleurite) em consultas anteriores. Havia histórico familiar de artrite reumatoide, lupus eritematoso e tireoidite de Hashimoto. A paciente negava tabagismo e etilismo, referindo apenas uso regular de contraceptivo hormonal oral. Os resultados dos exames complementares solicitados à ocasião da 1.ª consulta revelaram: hemoglobina = 10,2 g/dL (valor de referência: 12 a 15,5 g/dL); contagem de plaquetas = 102000/mm³ (valor de referência: 150000 a 400000/mm³); leucograma (incluindo diferencial) normal; TSH = 8 UI/mL (valor de referência: 0,5 a 5,0 UI/mL); T4 livre = 1,2 ng/dL (valor de referência: 0,9 a 1,9 ng/dL); FAN = presente em título 1:640 (valor de referência < 1:80), padrão periférico; anti-DNAds: presente em título 1:240 (valor de referência < 1:100); C3: 33 mg/dL (valor de referência: 90 a 180 mg/dL); VDRL + 1:4 (valor de referência: negativo); IgG anticardiolipina: 12 GPL (valor de referência < 10 GPL); ureia: 44 mg/dL (valor de referência: 20 a 40 mg/dL); creatinina = 1,2 mg/dL (valor de referência: 0,7 a 1,1 mg/dL); exame de urina tipo I com hematúria microscópica e proteinúria leve a moderada; SPOT urinário com proteinúria estimada de 560 mg (valor de referência < 151 mg). Diante dos dados apresentados, a melhor explicação diagnóstica para o caso é\\nA) lúpus eritematoso sistêmico com síndrome do anticorpo antifosfolipídio.\\nB) lúpus eritematoso sistêmico evoluindo com nefrite lúpica.\\nC) hipotireoidismo associado com síndrome do anticorpo antifosfolipídio.\\nD) glomerulonefrite aguda secundária a sífilis associada com hipotireoidismo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 581,
+    "prompt_tokens": 760,
+    "total_tokens": 1341,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

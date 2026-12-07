@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:21:04.525621+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_87",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fbb6bb31e1c8df51cb5c00d03ffe5d83c4c57f5b696c2c4eaa6c0f8aef5f2eed",
+  "elapsed_seconds": 1.472,
+  "text": "{\"answer\":\"A\",\"justification\":\"O resultado de IgM negativo e IgG positivo, associado a uma avidez de IgG 'forte', indica infecção ocorrida antes da gestação. A avidez de IgG é um marcador de maturação do anticorpo; valores altos sugerem que a infecção aconteceu há bastante tempo, conferindo imunidade. Nesse cenário, não há risco de transmissão congênita ao feto, portanto não há necessidade de tratamento antiparasitário ou condutas específicas para gestação de risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O resultado de IgM negativo e IgG positivo, associado a uma avidez de IgG 'forte', indica infecção ocorrida antes da gestação. A avidez de IgG é um marcador de maturação do anticorpo; valores altos sugerem que a infecção aconteceu há bastante tempo, conferindo imunidade. Nesse cenário, não há risco de transmissão congênita ao feto, portanto não há necessidade de tratamento antiparasitário ou condutas específicas para gestação de risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e1f0dd92-4914-4564-8933-a6c87ffa909b",
+  "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 343,
+    "total_tokens": 464,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

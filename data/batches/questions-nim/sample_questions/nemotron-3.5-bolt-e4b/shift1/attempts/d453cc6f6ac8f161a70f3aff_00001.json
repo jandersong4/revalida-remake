@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_75",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "109853d2567fb2fdb9429e9b8caf277ecb53029b63259e37aa90d316ce7f2b18",
+  "timestamp": "2026-11-27T04:33:31.118049+00:00",
+  "raw_response": {
+    "id": "chatcmpl-595b50e2-e663-4345-a195-2ea47a961a57",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com suspeita clínica de doença pulmonar obstrutiva crônica (DPOC), qual achado espirométrico, quando presente, sugere um padrão de fluxo aéreo normal ou restritivo, e não obstrutivo?\\nA) FEF25-75 superior a 100% do previsto.\\nB) REB com aumento do VEF1 maior que 200 mL.\\nC) VEF1 inferior a 80% do previsto antes ou após broncodilatador.\\nD) VEF1/CVF inferior a 0,7 mesmo após broncodilatador.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795754011,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 138,
+      "prompt_tokens": 549,
+      "total_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-595b50e2-e663-4345-a195-2ea47a961a57",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com suspeita clínica de doença pulmonar obstrutiva crônica (DPOC), qual achado espirométrico, quando presente, sugere um padrão de fluxo aéreo normal ou restritivo, e não obstrutivo?\\nA) FEF25-75 superior a 100% do previsto.\\nB) REB com aumento do VEF1 maior que 200 mL.\\nC) VEF1 inferior a 80% do previsto antes ou após broncodilatador.\\nD) VEF1/CVF inferior a 0,7 mesmo após broncodilatador.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 138,
+    "prompt_tokens": 549,
+    "total_tokens": 687,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

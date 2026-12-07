@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:44.029178+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c44e258f65e4c8c93ea17df4ce82362953357256b7ed1f4f69a6766623fc27de",
+  "elapsed_seconds": 5.216,
+  "text": "{\"answer\": \"E\", \"justification\": \"As diretrizes brasileiras de ventilação mecânica (AMIB) não estabelecem um tempo fixo (como 7 ou 14 dias) para a realização de traqueostomia ou a tentativa de extubação/ventilação não invasiva com base apenas no tempo de entubação. A decisão de realizar traqueostomia ou extubação deve ser guiada por critérios clínicos (ex: falha na extubação, necessidade de suporte prolongado, risco de pneumonia associada à ventilação mecânica, necessidade de acesso traqueal mais estável) e não por um cronograma rígido. No caso apresentado, o paciente está grave (SARA, Glasgow < 8, em VM há 7 dias), necessitando de avaliação contínua. A traqueostomia precoce (B) ou tardia (A) não é uma regra absoluta. A cricotireoidostomia (C) é um procedimento de emergência, não uma conduta de rotina após 7 dias. A extubação precoce (D) é contraindicada em pacientes com Glasgow < 8 e SARA grave sem estabilização. Portanto, nenhuma das alternativas A, B, C ou D reflete a conduta baseada nas diretrizes clínicas atuais da AMIB, sendo a alternativa E a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "As diretrizes brasileiras de ventilação mecânica (AMIB) não estabelecem um tempo fixo (como 7 ou 14 dias) para a realização de traqueostomia ou a tentativa de extubação/ventilação não invasiva com base apenas no tempo de entubação. A decisão de realizar traqueostomia ou extubação deve ser guiada por critérios clínicos (ex: falha na extubação, necessidade de suporte prolongado, risco de pneumonia associada à ventilação mecânica, necessidade de acesso traqueal mais estável) e não por um cronograma rígido. No caso apresentado, o paciente está grave (SARA, Glasgow < 8, em VM há 7 dias), necessitando de avaliação contínua. A traqueostomia precoce (B) ou tardia (A) não é uma regra absoluta. A cricotireoidostomia (C) é um procedimento de emergência, não uma conduta de rotina após 7 dias. A extubação precoce (D) é contraindicada em pacientes com Glasgow < 8 e SARA grave sem estabilização. Portanto, nenhuma das alternativas A, B, C ou D reflete a conduta baseada nas diretrizes clínicas atuais da AMIB, sendo a alternativa E a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ef89cf00-2815-4ca7-841a-0c7ae220513b",
+  "usage": {
+    "completion_tokens": 292,
+    "prompt_tokens": 553,
+    "total_tokens": 845,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 448
+    }
+  }
+}

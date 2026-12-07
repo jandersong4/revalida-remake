@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:37:03.455834+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_40",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ecf768135ec93a08bc23cb18827c0f458163c4be11d637f4753bbf1cbd81f6ba",
+  "elapsed_seconds": 4.542,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta o quadro clássico da doença de Parkinson. Os principais sinais e sintomas descritos são: tremor de repouso (inicialmente no braço direito, progredindo para ambos os lados), rigidez (dificuldade para levantar-se da posição sentada e iniciar o andar), bradicinesia (dificuldade para iniciar o movimento e parar de caminhar) e instabilidade postural (perda de equilíbrio, quedas). O fato de o tremor piorar com o estresse e melhorar com a atividade motora (cozinhar ou comer) é característico do tremor essencial, mas a presença dos sintomas motores adicionais (bradicinesia, rigidez e instabilidade postural) diferencia inequocavelmente a doença de Parkinson. A paralisia supranuclear progressiva também apresenta instabilidade postural precoce, mas geralmente sem tremor e com movimentos lentos e rigidez. A doença de Huntington apresenta coreia e sintomas psiquiátricos. Portanto, o diagnóstico correto é a doença de Parkinson.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta o quadro clássico da doença de Parkinson. Os principais sinais e sintomas descritos são: tremor de repouso (inicialmente no braço direito, progredindo para ambos os lados), rigidez (dificuldade para levantar-se da posição sentada e iniciar o andar), bradicinesia (dificuldade para iniciar o movimento e parar de caminhar) e instabilidade postural (perda de equilíbrio, quedas). O fato de o tremor piorar com o estresse e melhorar com a atividade motora (cozinhar ou comer) é característico do tremor essencial, mas a presença dos sintomas motores adicionais (bradicinesia, rigidez e instabilidade postural) diferencia inequocavelmente a doença de Parkinson. A paralisia supranuclear progressiva também apresenta instabilidade postural precoce, mas geralmente sem tremor e com movimentos lentos e rigidez. A doença de Huntington apresenta coreia e sintomas psiquiátricos. Portanto, o diagnóstico correto é a doença de Parkinson.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8f67e109-b182-4702-bd4f-d3841b708908",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 378,
+    "total_tokens": 610,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

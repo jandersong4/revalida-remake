@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:30.102904+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "105a58a844883aab500b35e940e2eb908452a9878d6ed8be9ff282cb23fb22fe",
+  "elapsed_seconds": 3.222,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (hematúria macroscópica indolor com coágulos) exige investigação detalhada do trato urinário, tanto superior quanto inferior. A ultrassonografia inicial foi normal, mas não exclui lesões pequenas ou do trato inferior. A Uretrocistografia Miccional (UCM) é o exame padrão-ouro para avaliar a anatomia da uretra e da bexiga (trato urinário inferior), sendo crucial na investigação de hematúria, pois pode identificar lesões vesicais ou uretrais que não são visíveis em USG. A Cintilografia DMSA avalia a função e a estrutura cortical renal (trato superior), mas não o trato inferior. A Urografia excretora está obsoleta e tem menor resolução que a TC ou RM. A Ressonância Magnética é útil, mas a UCM é mais específica e frequentemente o próximo passo após USG em hematúria para avaliar o trato inferior.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (hematúria macroscópica indolor com coágulos) exige investigação detalhada do trato urinário, tanto superior quanto inferior. A ultrassonografia inicial foi normal, mas não exclui lesões pequenas ou do trato inferior. A Uretrocistografia Miccional (UCM) é o exame padrão-ouro para avaliar a anatomia da uretra e da bexiga (trato urinário inferior), sendo crucial na investigação de hematúria, pois pode identificar lesões vesicais ou uretrais que não são visíveis em USG. A Cintilografia DMSA avalia a função e a estrutura cortical renal (trato superior), mas não o trato inferior. A Urografia excretora está obsoleta e tem menor resolução que a TC ou RM. A Ressonância Magnética é útil, mas a UCM é mais específica e frequentemente o próximo passo após USG em hematúria para avaliar o trato inferior.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c253f92e-0db3-4d1e-aeb8-687568511a38",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 290,
+    "total_tokens": 504,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

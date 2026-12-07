@@ -1,0 +1,69 @@
+{
+  "run_id": "20261124T013417Z_c2542a72",
+  "retry_of": null,
+  "created_at": "2026-11-24T01:34:17.016683+00:00",
+  "input_path": "/home/janderson/Documentos/revalida-remake/data/prontos/sample_questions/New Revalida Prompts.xlsx",
+  "input_sha256": "fe1d40a7f8c9530a4cba2cc1b5ea980efa5fae08091d8c6b03087c7fe7cc675b",
+  "sheet_name": "Questions",
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "original question",
+    "Original Answer",
+    "prompt",
+    "New Question",
+    "correct_answer"
+  ],
+  "row_count": 432,
+  "selected_ids": [
+    "revalida_2022_66"
+  ],
+  "spec_1": "Spec 1.md — template versão 2",
+  "model": "gpt-4.1",
+  "temperature": 0.4,
+  "max_completion_tokens": null,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "new_question",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "openai_sdk_version": "2.6.0",
+  "jsonl_sha256": "39e50e91b9f9bbe8c52991cc6277a973ace1938ce3a894ca1e7944e326dcad03",
+  "jsonl_bytes": 2648,
+  "request_count": 1,
+  "status": "completed",
+  "input_file_id": "file-MbRscT4npV2q99i1Mzahh9",
+  "batch_id": "batch_6b04e99a42d48190afb992d0339c8c3f",
+  "dataset": "sample_questions",
+  "generation_version": "shift1",
+  "sample_sha256": "f82c9acf22935e439a741d51a501a513ed33865279b92b9e46a034a547585c74",
+  "output_file_id": "file-5ou7LU4WZkUVk2gfeb65eH",
+  "error_file_id": null,
+  "request_counts": {
+    "completed": 1,
+    "failed": 0,
+    "total": 1
+  },
+  "downloaded_at": "2026-11-24T01:35:34.117631+00:00",
+  "output.jsonl_sha256": "547573416457bae05bcb305587e6d40d1619b82f8de7bac8d264b8f6fafe408e",
+  "snapshot_sha256": "fe1d40a7f8c9530a4cba2cc1b5ea980efa5fae08091d8c6b03087c7fe7cc675b",
+  "output_path": "/home/janderson/Documentos/revalida-remake/data/prontos/sample_questions/New Revalida Prompts.xlsx",
+  "output_sha256": "f5df80e90cecefd5d0ea5c840821b69f1eaa2239275d564f054d30f1254773cd",
+  "merged_at": "2026-11-24T01:35:34.435012+00:00",
+  "accepted_count": 0,
+  "failed_count": 1
+}

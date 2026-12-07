@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:46:23.567905+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ddfad90cd5eab30103fa348815076152c185ed022eb2e3412ece339e349258ac",
+  "elapsed_seconds": 1.62,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta um AVC isquêmico agudo com início de sintomas há 14 horas. A tomografia computadorizada de crânio sem sangramento e a estabilidade hemodinâmica são critérios para o uso de trombolíticos. A janela terapêutica para administração de Alteplase (tPA) endovenosa geralmente se estende até 4,5 horas a partir do início dos sintomas, mas em alguns casos selecionados e com imagem de perfusão adequada, pode ser estendida. Diante da apresentação clássica de AVC isquêmico (hemiparesia e disartria), a conduta imediata correta é a administração de Alteplase, desde que não haja contraindicações absolutas não mencionadas no caso. As outras opções são inadequadas: a endovascularização (A) é um procedimento de segunda linha ou para casos de grande vaso; a admissão em UTI (B) é para estabilização, mas o paciente está estável; e o ácido acetil salicílico (D) é para secundária prevenção, não para o tratamento agudo da fase aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta um AVC isquêmico agudo com início de sintomas há 14 horas. A tomografia computadorizada de crânio sem sangramento e a estabilidade hemodinâmica são critérios para o uso de trombolíticos. A janela terapêutica para administração de Alteplase (tPA) endovenosa geralmente se estende até 4,5 horas a partir do início dos sintomas, mas em alguns casos selecionados e com imagem de perfusão adequada, pode ser estendida. Diante da apresentação clássica de AVC isquêmico (hemiparesia e disartria), a conduta imediata correta é a administração de Alteplase, desde que não haja contraindicações absolutas não mencionadas no caso. As outras opções são inadequadas: a endovascularização (A) é um procedimento de segunda linha ou para casos de grande vaso; a admissão em UTI (B) é para estabilização, mas o paciente está estável; e o ácido acetil salicílico (D) é para secundária prevenção, não para o tratamento agudo da fase aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-37866acc-b54e-48c2-aea6-18d7806b3ba8",
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 382,
+    "total_tokens": 648,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

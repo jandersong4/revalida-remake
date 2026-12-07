@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:12:25.504292+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2024_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "68a5bf5c36777a3e64114f8c7153490569a1e4ac665439f7af94b415e12c539a",
+  "elapsed_seconds": 3.592,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta hipertensão gestacional (PA 150x100 mmHg em gestação, sem proteinúria significativa para pré-eclâmpsia grave, mas com proteinúria de 350mg/24h) e gestação a termo incompleta (31 semanas). A pressão de 150x100 mmHg, embora elevada, não configura pré-eclâmpsia grave (que exige PA $\\\\geq 160/110$ mmHg ou sinais de disfunção orgânica). O tratamento inicial para hipertensão gestacional não grave, em gestações pré-termo, é monitoramento rigoroso, controle de fatores de risco e, se necessário, uso de anti-hipertensivos seguros na gestação (como metildopa ou labetalol), e não a administração imediata de sulfato de magnésio (reservado para eclampsia ou pré-eclâmpsia grave com risco de convulsão). O captopril (B) é contraindicado na gestação. A hidralazina e nifedipina (C) são opções, mas o sulfato de magnésio (D) é inadequado como conduta inicial sem sinais de gravidade (como convulsões ou PA $\\\\geq 160/110$ mmHg). Portanto, a conduta inicial correta é monitoramento e avaliação mais detalhada, não uma das opções terapêuticas propostas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta hipertensão gestacional (PA 150x100 mmHg em gestação, sem proteinúria significativa para pré-eclâmpsia grave, mas com proteinúria de 350mg/24h) e gestação a termo incompleta (31 semanas). A pressão de 150x100 mmHg, embora elevada, não configura pré-eclâmpsia grave (que exige PA $\\geq 160/110$ mmHg ou sinais de disfunção orgânica). O tratamento inicial para hipertensão gestacional não grave, em gestações pré-termo, é monitoramento rigoroso, controle de fatores de risco e, se necessário, uso de anti-hipertensivos seguros na gestação (como metildopa ou labetalol), e não a administração imediata de sulfato de magnésio (reservado para eclampsia ou pré-eclâmpsia grave com risco de convulsão). O captopril (B) é contraindicado na gestação. A hidralazina e nifedipina (C) são opções, mas o sulfato de magnésio (D) é inadequado como conduta inicial sem sinais de gravidade (como convulsões ou PA $\\geq 160/110$ mmHg). Portanto, a conduta inicial correta é monitoramento e avaliação mais detalhada, não uma das opções terapêuticas propostas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5227b5af-84b1-4958-b4a1-7005d7ee6260",
+  "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 369,
+    "total_tokens": 688,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:22.714078+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_41",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "99a288bf5e44aab1d52e967400edb8a9b45d3a85baedcdedb639b814120f3104",
+  "elapsed_seconds": 7.028,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sinais e sintomas clássicos de meningite (febre alta, cefaleia intensa, rigidez de nuca, Kernig e Brudzinski positivos). Em casos de suspeita de meningite, a punção lombar (coleta de líquor) é essencial. A opção D está incorreta porque a indicação de TC pré-punção lombar é geralmente reservada para sinais de hipertensão intracraniana (ex: alteração do nível de consciência grave, déficits focais neurológicos, história de trauma recente ou uso de anticoagulantes), o que não é o caso primário aqui (a paciente está lúcida e orientada). A opção A está incorreta, pois a punção lombar (região lombar) é o método padrão, e a punção suboccipital é mais invasiva e reservada para situações específicas. A opção B está incorreta porque a coloração de Gram é útil, mas não é suficiente para *confirmar* o diagnóstico de meningite pneumocócica; o diagnóstico requer análise completa do líquor (contagem celular, glicose, proteínas) e, idealmente, cultura. A opção C é a mais correta, pois a análise bioquímica do líquor (contagem celular, glicose, proteínas) é fundamental para diferenciar meningite bacteriana (geralmente pleocitose com predomínio de neutrófilos, hipoglicorraquia) de viral (geralmente pleocitose com predomínio de linfócitos, glicorraquia normal), orientando imediatamente o tratamento (antibioticoterapia imediata em suspeita bacteriana, mesmo antes da confirmação laboratorial).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais e sintomas clássicos de meningite (febre alta, cefaleia intensa, rigidez de nuca, Kernig e Brudzinski positivos). Em casos de suspeita de meningite, a punção lombar (coleta de líquor) é essencial. A opção D está incorreta porque a indicação de TC pré-punção lombar é geralmente reservada para sinais de hipertensão intracraniana (ex: alteração do nível de consciência grave, déficits focais neurológicos, história de trauma recente ou uso de anticoagulantes), o que não é o caso primário aqui (a paciente está lúcida e orientada). A opção A está incorreta, pois a punção lombar (região lombar) é o método padrão, e a punção suboccipital é mais invasiva e reservada para situações específicas. A opção B está incorreta porque a coloração de Gram é útil, mas não é suficiente para *confirmar* o diagnóstico de meningite pneumocócica; o diagnóstico requer análise completa do líquor (contagem celular, glicose, proteínas) e, idealmente, cultura. A opção C é a mais correta, pois a análise bioquímica do líquor (contagem celular, glicose, proteínas) é fundamental para diferenciar meningite bacteriana (geralmente pleocitose com predomínio de neutrófilos, hipoglicorraquia) de viral (geralmente pleocitose com predomínio de linfócitos, glicorraquia normal), orientando imediatamente o tratamento (antibioticoterapia imediata em suspeita bacteriana, mesmo antes da confirmação laboratorial).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fe56805b-c403-4f48-9c63-b15c51895e58",
+  "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 601,
+    "total_tokens": 959,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

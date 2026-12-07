@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:17:01.212096+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a02070f81a514d41955f4c5c77c7e2387efb484854ac84a02b322201174e415a",
+  "elapsed_seconds": 1.311,
+  "text": "{\"answer\":\"C\",\"justification\":\"Conforme as diretrizes brasileiras de rastreamento de câncer colorretal, o paciente é classificado como risco baixo, pois tem histórico familiar de câncer colorretal em primeiro grau diagnosticado após os 60 anos de idade (pai aos 68 anos). Para indivíduos de risco baixo, a estratégia recomendada é a pesquisa anual de sangue oculto nas fezes (FOBT) ou teste imunológico de fezes, e não a colonoscopia anual, que é indicada para grupos de risco moderado ou alto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Conforme as diretrizes brasileiras de rastreamento de câncer colorretal, o paciente é classificado como risco baixo, pois tem histórico familiar de câncer colorretal em primeiro grau diagnosticado após os 60 anos de idade (pai aos 68 anos). Para indivíduos de risco baixo, a estratégia recomendada é a pesquisa anual de sangue oculto nas fezes (FOBT) ou teste imunológico de fezes, e não a colonoscopia anual, que é indicada para grupos de risco moderado ou alto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2bc8d6de-0488-49d7-bc5a-a52221ca40eb",
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 341,
+    "total_tokens": 468,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_55",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "ab1eef6f0b39198d37243bbd228882f263fccdaabbe2898e5fe97bc78707c000",
+  "timestamp": "2026-11-27T04:16:57.207365+00:00",
+  "raw_response": {
+    "id": "chatcmpl-651d4571-71a3-41d1-a8f2-92fb62ce6115",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma comunidade com alta prevalência de tabagismo, um plano de ação visa a redução efetiva do consumo, alinhado às diretrizes do Ministério da Saúde. Qual estratégia demonstra maior potencial de intervenção individualizada e suporte farmacológico para cessação do tabagismo?\\nA) Implementar consultas individuais semanais para os fumantes, fornecendo orientações personalizadas.\\nB) Promover campanha semanal contra o tabagismo, ofertando palestras sobre seus malefícios.\\nC) Organizar grupo de apoio para cessação do tabagismo, com encontro semanal no primeiro mês.\\nD) Realizar visitas domiciliares semanais para incentivar o uso de adesivo e de medicamentos.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753017,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 150,
+      "prompt_tokens": 385,
+      "total_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-651d4571-71a3-41d1-a8f2-92fb62ce6115",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma comunidade com alta prevalência de tabagismo, um plano de ação visa a redução efetiva do consumo, alinhado às diretrizes do Ministério da Saúde. Qual estratégia demonstra maior potencial de intervenção individualizada e suporte farmacológico para cessação do tabagismo?\\nA) Implementar consultas individuais semanais para os fumantes, fornecendo orientações personalizadas.\\nB) Promover campanha semanal contra o tabagismo, ofertando palestras sobre seus malefícios.\\nC) Organizar grupo de apoio para cessação do tabagismo, com encontro semanal no primeiro mês.\\nD) Realizar visitas domiciliares semanais para incentivar o uso de adesivo e de medicamentos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 385,
+    "total_tokens": 535,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

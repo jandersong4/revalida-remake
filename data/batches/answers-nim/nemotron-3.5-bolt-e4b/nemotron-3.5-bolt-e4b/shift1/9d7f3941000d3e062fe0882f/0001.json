@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:08.221625+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efb8546e028c86703e71e8db56f8667a648b3a5390c8327fb90e3159f09d8d22",
+  "elapsed_seconds": 2.044,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (dor lombar direita, febre, calafrios, disúria, dor em flanco direito, piúria/bacteriúria) é altamente sugestivo de pielonefrite aguda direita. A dor à punho-percussão (ou sinal de Giordano positivo) na região lombar direita é um sinal clássico de inflamação ou infecção do parênquima renal (pielonefrite), confirmando a localização da dor e reforçando o diagnóstico mais provável. As outras opções não são características primárias de pielonefrite: B e D sugerem patologias intestinais (peritonite/diverticulite), e C sugere colecistite ou patologia hepática/biliar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (dor lombar direita, febre, calafrios, disúria, dor em flanco direito, piúria/bacteriúria) é altamente sugestivo de pielonefrite aguda direita. A dor à punho-percussão (ou sinal de Giordano positivo) na região lombar direita é um sinal clássico de inflamação ou infecção do parênquima renal (pielonefrite), confirmando a localização da dor e reforçando o diagnóstico mais provável. As outras opções não são características primárias de pielonefrite: B e D sugerem patologias intestinais (peritonite/diverticulite), e C sugere colecistite ou patologia hepática/biliar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-953001ca-1780-43da-b945-9e5f2101b91c",
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 357,
+    "total_tokens": 529,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

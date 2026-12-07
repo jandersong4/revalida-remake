@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:57.319843+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_77",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f7e02a771b3c337763e0e0037a54b9799ce714dd06492c8370566b1ad076ac7e",
+  "elapsed_seconds": 2.62,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em um paciente politraumatizado com rebaixamento do nível de consciência (Glasgow 7) e instabilidade hemodinâmica, a prioridade absoluta no atendimento ao trauma segue o protocolo ATLS (Advanced Trauma Life Support), que é a avaliação primária (ABCDE). O rebaixamento do nível de consciência e a intubação prévia indicam comprometimento das vias aéreas e da proteção da via aérea. Portanto, a avaliação e garantia das vias aéreas (A - Airway) é a prioridade máxima antes de qualquer outra intervenção diagnóstica (como tomografias) ou terapêutica (como administração de ácido tranexâmico ou foco exclusivo na coluna cervical, embora esta seja importante, ela vem após a garantia das vias aéreas e respiração).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em um paciente politraumatizado com rebaixamento do nível de consciência (Glasgow 7) e instabilidade hemodinâmica, a prioridade absoluta no atendimento ao trauma segue o protocolo ATLS (Advanced Trauma Life Support), que é a avaliação primária (ABCDE). O rebaixamento do nível de consciência e a intubação prévia indicam comprometimento das vias aéreas e da proteção da via aérea. Portanto, a avaliação e garantia das vias aéreas (A - Airway) é a prioridade máxima antes de qualquer outra intervenção diagnóstica (como tomografias) ou terapêutica (como administração de ácido tranexâmico ou foco exclusivo na coluna cervical, embora esta seja importante, ela vem após a garantia das vias aéreas e respiração).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9ddd15ef-911d-4249-a61c-0a9283eb00ee",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 314,
+    "total_tokens": 487,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

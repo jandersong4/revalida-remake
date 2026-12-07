@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:03.199988+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_20",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d9e6cd1755cf125da6a56e7f1eba507197adc8fb564304586c10b696d9a6fb33",
+  "elapsed_seconds": 2.245,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C está correta porque o paciente se encontra na fase de pré-contemplação. Segundo o modelo das fases da mudança (Transtheoretical Model), o indivíduo nesta fase não reconhece que tem um problema ou subestima os efeitos negativos do comportamento. No caso descrito, o paciente reconhece que o hábito causa conflitos e dificuldades financeiras, mas nega que seja um problema grave e não demonstra intenção de mudar, o que caracteriza a pré-contemplação. As outras alternativas estão incorretas: A (Ação) requer que o paciente já esteja tomando medidas concretas para mudar; B (Contemplação) envolve a admissão do problema e ambivalência, com intenção de mudar no futuro próximo; e D (Preparação) envolve o planejamento de mudanças específicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C está correta porque o paciente se encontra na fase de pré-contemplação. Segundo o modelo das fases da mudança (Transtheoretical Model), o indivíduo nesta fase não reconhece que tem um problema ou subestima os efeitos negativos do comportamento. No caso descrito, o paciente reconhece que o hábito causa conflitos e dificuldades financeiras, mas nega que seja um problema grave e não demonstra intenção de mudar, o que caracteriza a pré-contemplação. As outras alternativas estão incorretas: A (Ação) requer que o paciente já esteja tomando medidas concretas para mudar; B (Contemplação) envolve a admissão do problema e ambivalência, com intenção de mudar no futuro próximo; e D (Preparação) envolve o planejamento de mudanças específicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2320b135-dd4e-44d4-9502-599596ca61d2",
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 387,
+    "total_tokens": 575,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:23.517137+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6e886f1a00d625fcd6b72c6d0d616960f3d683fe48ed5e2c36735530806aa5db",
+  "elapsed_seconds": 3.947,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta dor em hipocôndrio direito, náuseas/vômitos, e achados ultrassonográficos de vesícula distendida, paredes espessadas e cálculos. Estes são sinais clássicos de colelitíase sintomática, evoluindo para colecistite aguda. A ausência de febre, colúria ou acolia fecal, e a ausência de dilatação das vias biliares (intra ou extra-hepáticas) no ultrassom, excluem a colangite aguda (que geralmente cursa com tríade de Charcot: dor, febre e icterícia). A colecistite aguda, neste estágio inicial e sem sinais de sepse ou perfuração (sem irritação peritoneal), é primariamente tratada com antibioticoterapia venosa, hidratação e analgesia. A colecistectomia é o tratamento definitivo, mas não é uma emergência imediata se não houver sinais de complicações graves (como perfuração ou sepse), permitindo manejo inicial conservador com antibióticos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta dor em hipocôndrio direito, náuseas/vômitos, e achados ultrassonográficos de vesícula distendida, paredes espessadas e cálculos. Estes são sinais clássicos de colelitíase sintomática, evoluindo para colecistite aguda. A ausência de febre, colúria ou acolia fecal, e a ausência de dilatação das vias biliares (intra ou extra-hepáticas) no ultrassom, excluem a colangite aguda (que geralmente cursa com tríade de Charcot: dor, febre e icterícia). A colecistite aguda, neste estágio inicial e sem sinais de sepse ou perfuração (sem irritação peritoneal), é primariamente tratada com antibioticoterapia venosa, hidratação e analgesia. A colecistectomia é o tratamento definitivo, mas não é uma emergência imediata se não houver sinais de complicações graves (como perfuração ou sepse), permitindo manejo inicial conservador com antibióticos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-40c23d0e-daab-4b44-880f-f2ee039c61de",
+  "usage": {
+    "completion_tokens": 236,
+    "prompt_tokens": 370,
+    "total_tokens": 606,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

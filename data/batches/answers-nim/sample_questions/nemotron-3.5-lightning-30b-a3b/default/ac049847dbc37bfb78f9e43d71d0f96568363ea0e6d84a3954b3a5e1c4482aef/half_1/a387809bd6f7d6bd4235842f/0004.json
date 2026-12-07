@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:10:11.688051+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5d9fd7b84d2c0bb9cd4228f589851f539c11946617c80e280ad36447917dc5fb",
+  "elapsed_seconds": 1.603,
+  "text": "{\"answer\":\"D\",\"justification\":\"A suspeita de complicação intra-abdominal, como abscesso ou fístula enterocutânea, após apendicectomia com drenagem de abscesso, justifica a realização de tomografia computadorizada. Este exame é o padrão-ouro para avaliar a anatomia intra-abdominal, identificar coleções de líquido, pneumoperitônio ou obstrução intestinal, e guiar o manejo clínico ou intervencionista. A radiografia simples (opção A) tem sensibilidade limitada para essas complicações. A substituição de antibióticos (opção B) ou a manutenção sem novos exames (opção C) não investigam a causa estrutural da febre e da obstrução adinâmica, que requer imagem para definição do diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A suspeita de complicação intra-abdominal, como abscesso ou fístula enterocutânea, após apendicectomia com drenagem de abscesso, justifica a realização de tomografia computadorizada. Este exame é o padrão-ouro para avaliar a anatomia intra-abdominal, identificar coleções de líquido, pneumoperitônio ou obstrução intestinal, e guiar o manejo clínico ou intervencionista. A radiografia simples (opção A) tem sensibilidade limitada para essas complicações. A substituição de antibióticos (opção B) ou a manutenção sem novos exames (opção C) não investigam a causa estrutural da febre e da obstrução adinâmica, que requer imagem para definição do diagnóstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4e2d043a-0b8c-4524-843b-d907f0313459",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 498,
+    "total_tokens": 680,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

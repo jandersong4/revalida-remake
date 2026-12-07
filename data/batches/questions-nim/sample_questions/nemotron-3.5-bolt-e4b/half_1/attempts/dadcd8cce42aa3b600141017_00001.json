@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_72",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "9268ceab417354ce258a33c874a6eaf26e15e903b26270ff6a7598ab53db2836",
+  "timestamp": "2026-11-27T13:54:32.009990+00:00",
+  "raw_response": {
+    "id": "chatcmpl-45dd8e85-55fb-4856-883f-6c2f0709422a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um escolar de 7 anos de idade, de sexo masculino, é admitido no pronto atendimento com queixa de febre há 5 dias, acompanhada de cefaleia, dor retro-orbital, mialgia, prostração e anorexia. Hoje, houve aparecimento de exantema maculopapular pruriginoso por todo corpo. O quadro clínico é altamente sugestivo de sarampo, e o protocolo institucional exige avaliação laboratorial inicial antes de definir a conduta de observação ou internação.\\nA) Grupo A: acompanhar ambulatorialmente com orientação de reidratação oral e sintomáticos.\\nB) Grupo A: solicitar hemograma e orientar retorno em 24 horas para checagem do resultado.\\nC) Grupo B: solicitar hemograma e manter em observação até obtenção do resultado do exame.\\nD) Grupo B: solicitar hemograma e manter em leito de internação por pelo menos 48 horas.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787673,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 206,
+      "prompt_tokens": 406,
+      "total_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-45dd8e85-55fb-4856-883f-6c2f0709422a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um escolar de 7 anos de idade, de sexo masculino, é admitido no pronto atendimento com queixa de febre há 5 dias, acompanhada de cefaleia, dor retro-orbital, mialgia, prostração e anorexia. Hoje, houve aparecimento de exantema maculopapular pruriginoso por todo corpo. O quadro clínico é altamente sugestivo de sarampo, e o protocolo institucional exige avaliação laboratorial inicial antes de definir a conduta de observação ou internação.\\nA) Grupo A: acompanhar ambulatorialmente com orientação de reidratação oral e sintomáticos.\\nB) Grupo A: solicitar hemograma e orientar retorno em 24 horas para checagem do resultado.\\nC) Grupo B: solicitar hemograma e manter em observação até obtenção do resultado do exame.\\nD) Grupo B: solicitar hemograma e manter em leito de internação por pelo menos 48 horas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 406,
+    "total_tokens": 612,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

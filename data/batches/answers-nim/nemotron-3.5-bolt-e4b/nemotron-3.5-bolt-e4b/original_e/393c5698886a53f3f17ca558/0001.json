@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:21.855650+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_77",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "114a8ac80212a222baa43ac0ef04e33101f6dac39174b867c8f5a257cdae3d43",
+  "elapsed_seconds": 4.955,
+  "text": "{\"answer\": \"D\", \"justification\": \"O ATLS (Advanced Trauma Life Support) segue a abordagem primária ABCDE (Airway, Breathing, Circulation, Disability, Exposure). No cenário apresentado, o paciente já foi intubado (garantindo a via aérea - A) e está em um contexto de trauma cranioencefálico (queda de altura de 4m) com rebaixamento do nível de consciência (Glasgow 7). Embora a avaliação das vias aéreas (C) já tenha sido realizada (intubação), a prioridade imediata em qualquer trauma de alta energia, especialmente com alteração do nível de consciência, é a estabilização da coluna cervical (parte do 'D' - Disability, mas a imobilização cervical é um passo inicial crucial antes de exames ou outras intervenções, prevenindo lesões secundárias). A estabilização da coluna cervical deve ser mantida desde a chegada e é uma prioridade inicial no manejo do trauma, antes de se focar em exames de imagem (A) ou medicações específicas (B). A avaliação neurológica (D - Disability) é feita após a estabilização das vias aéreas e respiração, mas a imobilização cervical é um pilar do manejo inicial do trauma.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O ATLS (Advanced Trauma Life Support) segue a abordagem primária ABCDE (Airway, Breathing, Circulation, Disability, Exposure). No cenário apresentado, o paciente já foi intubado (garantindo a via aérea - A) e está em um contexto de trauma cranioencefálico (queda de altura de 4m) com rebaixamento do nível de consciência (Glasgow 7). Embora a avaliação das vias aéreas (C) já tenha sido realizada (intubação), a prioridade imediata em qualquer trauma de alta energia, especialmente com alteração do nível de consciência, é a estabilização da coluna cervical (parte do 'D' - Disability, mas a imobilização cervical é um passo inicial crucial antes de exames ou outras intervenções, prevenindo lesões secundárias). A estabilização da coluna cervical deve ser mantida desde a chegada e é uma prioridade inicial no manejo do trauma, antes de se focar em exames de imagem (A) ou medicações específicas (B). A avaliação neurológica (D - Disability) é feita após a estabilização das vias aéreas e respiração, mas a imobilização cervical é um pilar do manejo inicial do trauma.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-63b6da4c-855c-4327-a0b3-92bd9c9ef249",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 363,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

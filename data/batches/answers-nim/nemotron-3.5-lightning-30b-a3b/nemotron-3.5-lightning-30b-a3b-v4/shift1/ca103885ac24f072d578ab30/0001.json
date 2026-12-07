@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:40.878645+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_97",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2e5cd1b5735a6372269fc8668c7ec50d3212e924224b61bc82d615dee58b55d6",
+  "elapsed_seconds": 10.419,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta um carcinoma epidermoide invasivo do esôfago com estenose importante. A conduta inicial mais apropriada é a dilatação endoscópica para alívio imediato da obstrução e o uso de inibidor de bomba de prótons para controlar o refluxo e auxiliar na cicatrização ou preparo para eventuais tratamentos oncológicos. As outras opções são inapropriadas: a esofagectomia (A) é um tratamento cirúrgico definitivo, geralmente reservado para estágios iniciais ou após quimioterapia/radioterapia; a toxina botulínica (B) é usada para disfagia por achalasia, não para obstrução neoplásica; e a fundoplicatura (C) é indicada para refluxo gastroesofágico sintomático, não como conduta inicial em paciente com câncer esofagiano avançado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um carcinoma epidermoide invasivo do esôfago com estenose importante. A conduta inicial mais apropriada é a dilatação endoscópica para alívio imediato da obstrução e o uso de inibidor de bomba de prótons para controlar o refluxo e auxiliar na cicatrização ou preparo para eventuais tratamentos oncológicos. As outras opções são inapropriadas: a esofagectomia (A) é um tratamento cirúrgico definitivo, geralmente reservado para estágios iniciais ou após quimioterapia/radioterapia; a toxina botulínica (B) é usada para disfagia por achalasia, não para obstrução neoplásica; e a fundoplicatura (C) é indicada para refluxo gastroesofágico sintomático, não como conduta inicial em paciente com câncer esofagiano avançado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-948220fb-5386-4a11-8528-b54920cbd456",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 359,
+    "total_tokens": 573,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

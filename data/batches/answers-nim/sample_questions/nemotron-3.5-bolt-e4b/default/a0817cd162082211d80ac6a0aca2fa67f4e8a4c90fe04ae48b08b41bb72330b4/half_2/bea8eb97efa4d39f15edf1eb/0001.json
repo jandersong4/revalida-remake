@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:16.074489+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "11106d426a60b97da44b99fa52bb6e6b4a5183c33a041a0e4dfbb7e18b6ff1e4",
+  "elapsed_seconds": 5.365,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (dor torácica, dispneia, pulso paradoxal, turgência jugular, bulhas abafadas, sinais de choque, hipotensão grave (60 mmHg) e taquicardia (140 bpm)) é altamente sugestivo de tamponamento cardíaco, uma emergência pericárdica. O tamponamento impede o enchimento diastólico do coração, levando ao choque obstrutivo. O manejo inicial prioritário é a estabilização hemodinâmica (manutenção de vias aéreas e suporte circulatório) e a confirmação diagnóstica/tratamento definitivo, que é a pericardiocentese (drenagem do líquido pericárdico). As outras opções são inadequadas: A) Toracocentese é para pneumotórax/derrame pleural, não para tamponamento. C) Entubação é necessária, mas a ultrassonografia de tórax (FAST/POCUS) é crucial para confirmar o tamponamento, e o tratamento definitivo é a drenagem, não apenas a imagem. D) Cricotireoidostomia e toracotomia são procedimentos invasivos de resgate, não o manejo inicial mais adequado para um quadro de tamponamento, que requer drenagem pericárdica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (dor torácica, dispneia, pulso paradoxal, turgência jugular, bulhas abafadas, sinais de choque, hipotensão grave (60 mmHg) e taquicardia (140 bpm)) é altamente sugestivo de tamponamento cardíaco, uma emergência pericárdica. O tamponamento impede o enchimento diastólico do coração, levando ao choque obstrutivo. O manejo inicial prioritário é a estabilização hemodinâmica (manutenção de vias aéreas e suporte circulatório) e a confirmação diagnóstica/tratamento definitivo, que é a pericardiocentese (drenagem do líquido pericárdico). As outras opções são inadequadas: A) Toracocentese é para pneumotórax/derrame pleural, não para tamponamento. C) Entubação é necessária, mas a ultrassonografia de tórax (FAST/POCUS) é crucial para confirmar o tamponamento, e o tratamento definitivo é a drenagem, não apenas a imagem. D) Cricotireoidostomia e toracotomia são procedimentos invasivos de resgate, não o manejo inicial mais adequado para um quadro de tamponamento, que requer drenagem pericárdica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d95cc42d-8a69-4275-b436-eadedfc270a4",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 355,
+    "total_tokens": 627,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

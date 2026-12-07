@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:24.808224+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2435b3df63652233a1d48848949f4a061ab2b9af411e5d62dc1f2d0b9a0a5b0d",
+  "elapsed_seconds": 3.323,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor abdominal intensa, distensão progressiva, parada de eliminação há 48h, taquicardia, hipotensão, febre, sinais de irritação peritoneal) associado aos achados radiológicos (distensão volumosa de cólon/ceco > 12 cm com níveis hidroaéreos, sem distensão de delgado) é altamente sugestivo de íleo paralítico ou, mais provavelmente, obstrução colônica com sinais de isquemia/perfuração (peritonite). A presença de sinais de irritação peritoneal em um quadro obstrutivo/ileal grave indica emergência cirúrgica. A laparotomia exploradora é necessária para confirmar a causa (obstrução mecânica, isquemia, perfuração) e realizar o tratamento definitivo, enquanto as outras opções (SNG, observação, clister) são inadequadas ou tardias diante de sinais de sepse/peritonite.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor abdominal intensa, distensão progressiva, parada de eliminação há 48h, taquicardia, hipotensão, febre, sinais de irritação peritoneal) associado aos achados radiológicos (distensão volumosa de cólon/ceco > 12 cm com níveis hidroaéreos, sem distensão de delgado) é altamente sugestivo de íleo paralítico ou, mais provavelmente, obstrução colônica com sinais de isquemia/perfuração (peritonite). A presença de sinais de irritação peritoneal em um quadro obstrutivo/ileal grave indica emergência cirúrgica. A laparotomia exploradora é necessária para confirmar a causa (obstrução mecânica, isquemia, perfuração) e realizar o tratamento definitivo, enquanto as outras opções (SNG, observação, clister) são inadequadas ou tardias diante de sinais de sepse/peritonite.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-50901f67-2a40-42b7-886f-2dfd4f87c3d9",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 367,
+    "total_tokens": 577,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:25.422981+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d5da85b947ca323a32288dfe5ab8cfca09b052ecad4f06d69924b8e607676339",
+  "elapsed_seconds": 3.611,
+  "text": "{\"answer\": \"A\", \"justification\": \"De acordo com as diretrizes de reanimação neonatal (como as do NRP/AHA), a sequência de ações iniciais após as manobras básicas (secagem, estímulo, posicionamento) é a avaliação da frequência cardíaca (FC). Se a FC for menor que 100 bpm após 30 segundos de manobras iniciais, a próxima intervenção é a ventilação com pressão positiva (VPP) com máscara facial. A FC de 80 bpm após 30 segundos indica necessidade de VPP. A massagem cardíaca (B) é indicada se a FC permanecer < 60 bpm após 30 segundos de VPP eficaz. A intubação (C) e a aspiração traqueal (D) não são as primeiras condutas indicadas neste momento, sendo a VPP a prioridade para otimizar a oxigenação e aumentar a FC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com as diretrizes de reanimação neonatal (como as do NRP/AHA), a sequência de ações iniciais após as manobras básicas (secagem, estímulo, posicionamento) é a avaliação da frequência cardíaca (FC). Se a FC for menor que 100 bpm após 30 segundos de manobras iniciais, a próxima intervenção é a ventilação com pressão positiva (VPP) com máscara facial. A FC de 80 bpm após 30 segundos indica necessidade de VPP. A massagem cardíaca (B) é indicada se a FC permanecer < 60 bpm após 30 segundos de VPP eficaz. A intubação (C) e a aspiração traqueal (D) não são as primeiras condutas indicadas neste momento, sendo a VPP a prioridade para otimizar a oxigenação e aumentar a FC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a81570a9-922b-4068-9c40-31a788171966",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 381,
+    "total_tokens": 584,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

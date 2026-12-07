@@ -1,0 +1,423 @@
+{
+  "migration": "model_id_naming",
+  "timestamp_utc": "2026-11-13T21:37:12.394408+00:00",
+  "rule": "basename of API model ID, lower case; model column is question generator",
+  "files": [
+    {
+      "old_path": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_shift_1.xlsx",
+      "new_path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "old_sha256": "2d5a17676b7f772a49c6ffc7e85a5bb8a73054c7726cc130e8b68ffa6643191a",
+      "new_sha256": "737c498db87b31e99046ab63816b7483bb93577c2e8efc0eadbf48c07147c167",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/Teacher Questions/2025/GPT-4.1/GPT-4.1_shift_1.xlsx"
+    },
+    {
+      "old_path": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_shift_1_E.xlsx",
+      "new_path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "old_sha256": "de2fcb69a5f5ce8e06f7a497828952b2a5050855ccb6c6ad58a3093a47c83d23",
+      "new_sha256": "3eb1289165fb45e1ed4de2077ebf5294b6c47666ace5949364f4b41463b91997",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/Teacher Questions/2025/GPT-4.1/GPT-4.1_shift_1_E.xlsx"
+    },
+    {
+      "old_path": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_from_answers.xlsx",
+      "new_path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "old_sha256": "38cc76c2b81082073afe99ca88e8d08def4c1ee2e2906c7d7f702057eda116c9",
+      "new_sha256": "52b90df187bb60f1507ee003554687b7d647e1506f10874185efa5c82faf78a4",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/Teacher Questions/2025/GPT-4.1/GPT-4.1_from_answers.xlsx"
+    },
+    {
+      "old_path": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_1.xlsx",
+      "new_path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "old_sha256": "3468a951d8bcf18c203c34bc9d174654a78269e05874f29307029f3bbd3a1e0e",
+      "new_sha256": "d6f21e1fd53021901700ff07af1f433f72e1a7d9e9190e9a2a857c9f9b17c12d",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_1.xlsx"
+    },
+    {
+      "old_path": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_1.provenance.json",
+      "new_path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_1.provenance.json",
+      "old_sha256": "906974d5da52d2980de520f447d6e2119a34866641cd14894ad6fdc7fc8b0471",
+      "new_sha256": "ccd7acb2d9db6d75f9d26be2e0b97c5c86c93aa634f5b41f04017119dcd8706b",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_1.provenance.json"
+    },
+    {
+      "old_path": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_2.xlsx",
+      "new_path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "old_sha256": "70c4a423fde64f27b347919353495b52e05ff96412ca88d14f1c1f5238341979",
+      "new_sha256": "f43065a22e1513927e5ce9c18cbf61ab11803e0c5d9f2125996bbf9d51349fd8",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_2.xlsx"
+    },
+    {
+      "old_path": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_2.provenance.json",
+      "new_path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_2.provenance.json",
+      "old_sha256": "987bc7e480dfd44c2b26961a1331fd878c5eb36ba2619f329886e9f7672d85ec",
+      "new_sha256": "ff91b296b31e8f50c0440d27d8562ce01ff3f149407e3add50d96bbd4f45426b",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_2.provenance.json"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/batches__half.json",
+      "new_path": "data/results/2025/gpt-4.1/batches__half.json",
+      "old_sha256": "bd458c77a69bbb9736da33d6510f601a915d3ca90ae37b9904f05f72f9db6798",
+      "new_sha256": "bd458c77a69bbb9736da33d6510f601a915d3ca90ae37b9904f05f72f9db6798",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/gpt-4.1_shift1.xlsx",
+      "new_path": "data/results/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "old_sha256": "15c6456141d74448e59ffe6949b820510c45ed652b5d9cc758a0ffd3627ffbc2",
+      "new_sha256": "57336aff3913389219e949a3989b24bb2adf95541cf9b56ae4e18a29849c0eaf",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1/gpt-4.1_shift1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/gpt-4.1_shift1_e.xlsx",
+      "new_path": "data/results/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "old_sha256": "f12170dd157a4cdbc56311aea19e3814ba7f08f3cc4b979f269e8b0ebd57bb11",
+      "new_sha256": "4c46819006fbb856fc8253b4555bba02fb5858576d691a762d6ec3fe3cc3c984",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/gpt-4.1_original.xlsx",
+      "new_path": "data/results/2025/gpt-4.1/gpt-4.1_original.xlsx",
+      "old_sha256": "e483c13813963cc2eaa05ae8f11b3336fe8fe20a2bf0eb446beed3832ee05ab9",
+      "new_sha256": "e483c13813963cc2eaa05ae8f11b3336fe8fe20a2bf0eb446beed3832ee05ab9",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/gpt-4.1_half_2.xlsx",
+      "new_path": "data/results/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "old_sha256": "8b5935317055ad33f0b11ab3ab64baba0234e68c04d13bd51c806e81996b1875",
+      "new_sha256": "3b1d54032c9be84c692b8b91e22d02b3271cf96637e4e6818a91598359b749cd",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1/gpt-4.1_half_2.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/gpt-4.1_original_e.xlsx",
+      "new_path": "data/results/2025/gpt-4.1/gpt-4.1_original_e.xlsx",
+      "old_sha256": "ccb4959be17346b5fdbd867b5a1721714e3a3c11f3933c8ae15f320a0256309c",
+      "new_sha256": "ccb4959be17346b5fdbd867b5a1721714e3a3c11f3933c8ae15f320a0256309c",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/gpt-4.1_half_1.xlsx",
+      "new_path": "data/results/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "old_sha256": "56fadc468da2c3fed7abb7b8438365634d5e72415d8439fce8e9ba53635a3bab",
+      "new_sha256": "dcbdfc2dcf5f2672f3ce7c51514e0f70692436672035172a1d54757ae8d76517",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1/gpt-4.1_half_1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1/gpt-4.1_from_answers.xlsx",
+      "new_path": "data/results/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "old_sha256": "12b45886b68c5c5ba569ade91e8d6eb8c19d6b9f8700b8e7459cd1369663b661",
+      "new_sha256": "861e7a696694e81a82bb93f94fda0303b791b4a691f9799858e8bfbcefc1ae25",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1/gpt-4.1_from_answers.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_from_answers.xlsx",
+      "new_path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_from_answers.xlsx",
+      "old_sha256": "cafc775f31a227d2d0884884d485e96180d9634d52896394c934b2e72a643683",
+      "new_sha256": "bbe3bcad076b15c29baf3471dcc969918a8f5da1372b98a6fc0618d08d06e992",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_from_answers.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/batches__half.json",
+      "new_path": "data/results/2025/gpt-4.1-mini/batches__half.json",
+      "old_sha256": "6379224c7011bd230cd90b8dcade53cebafbb94ee2cdc258fe7c0144c38a2418",
+      "new_sha256": "6379224c7011bd230cd90b8dcade53cebafbb94ee2cdc258fe7c0144c38a2418",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_original_e.xlsx",
+      "new_path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx",
+      "old_sha256": "59bae735e8f6c0bb4bfce103776d208746c864cfe7e8711a6f3fd23585fc1a01",
+      "new_sha256": "59bae735e8f6c0bb4bfce103776d208746c864cfe7e8711a6f3fd23585fc1a01",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_shift1.xlsx",
+      "new_path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1.xlsx",
+      "old_sha256": "7e357accd9d72619d4d8bc0ae0c8193e9275fdba637992d09f65fec5d5e4525b",
+      "new_sha256": "91da2fccd02fbf1f8862296394bd3c0db1296a4c729f1b767e47915e5b8adf4d",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_shift1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_original.xlsx",
+      "new_path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original.xlsx",
+      "old_sha256": "b149b6cf807d438c34e6c147efe4ed8d8805bf2045f1696e1bb5a8018e98941f",
+      "new_sha256": "b149b6cf807d438c34e6c147efe4ed8d8805bf2045f1696e1bb5a8018e98941f",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_half_2.xlsx",
+      "new_path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_2.xlsx",
+      "old_sha256": "31841612e914bc3e0f204fdb6cc726f99ca3868b4ea2045604b91e7a17b9a7e2",
+      "new_sha256": "c604f978e2da96c2bf1fef3267c077ed56faa89d8ce81807ef63516c8b0173a0",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_half_2.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_half_1.xlsx",
+      "new_path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_1.xlsx",
+      "old_sha256": "e259ba645626ade7994f80145cddbd525e8e43b2386456804e42bf2f6ec9d5b4",
+      "new_sha256": "a4457947750377d80adc0921b64beba2e379b4ed81c81727790e5042092059ec",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_half_1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_shift1_e.xlsx",
+      "new_path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx",
+      "old_sha256": "10ec7f9a38ec376e0de537d526794f79ccb6556bdefc3f896d36e5c3ae7880d5",
+      "new_sha256": "30a97d45d0bc53d1882c9bed98e396ff88964a7d670f3ea6446eefeb3ab42677",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/batches__half.json",
+      "new_path": "data/results/2025/sabia-4/batches__half.json",
+      "old_sha256": "050969e973fb3af503152e22d35ac3df0c0c519260ab8c3e8d80f921a0c4d908",
+      "new_sha256": "050969e973fb3af503152e22d35ac3df0c0c519260ab8c3e8d80f921a0c4d908",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/sabia-4_shift1_e.xlsx",
+      "new_path": "data/results/2025/sabia-4/sabia-4_shift1_e.xlsx",
+      "old_sha256": "312cdb7bc17b8e8b15e091900e0a5690bb7fc108423d4fbb9ce3a30442736d7a",
+      "new_sha256": "a142595c336583af156bdf2a5ae5d00c2a6758012077bc842d4899d553da0530",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiá 4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/sabia-4_from_answers.xlsx",
+      "new_path": "data/results/2025/sabia-4/sabia-4_from_answers.xlsx",
+      "old_sha256": "2b258dae3569752baa367d175eca158f01dd082b6db9e76afea200dbc1f4a5bc",
+      "new_sha256": "fb42e44826cf19143cc92a49163df939ed4669e85582a8fb0cf4181562cbbadf",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiá 4/sabia-4_from_answers.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/sabia-4_original.xlsx",
+      "new_path": "data/results/2025/sabia-4/sabia-4_original.xlsx",
+      "old_sha256": "de9cd090b2f6ce0280d09b3d766839bb42bb479102a2f9fdef80509afbc48912",
+      "new_sha256": "de9cd090b2f6ce0280d09b3d766839bb42bb479102a2f9fdef80509afbc48912",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/sabia-4_half_1.xlsx",
+      "new_path": "data/results/2025/sabia-4/sabia-4_half_1.xlsx",
+      "old_sha256": "491588f9845229b5817528eb6075f6cd5a88e42e5119906f1087094f8d10f2cb",
+      "new_sha256": "7419653a8031891776a067edce3610f25f3ce68f8a325d58494bfac201d7abae",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiá 4/sabia-4_half_1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/sabia-4_original_e.xlsx",
+      "new_path": "data/results/2025/sabia-4/sabia-4_original_e.xlsx",
+      "old_sha256": "afab8e12b9c45bbfc9e95c5677fed878b73134656303102730a2c2b562f3033f",
+      "new_sha256": "afab8e12b9c45bbfc9e95c5677fed878b73134656303102730a2c2b562f3033f",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/sabia-4_half_2.xlsx",
+      "new_path": "data/results/2025/sabia-4/sabia-4_half_2.xlsx",
+      "old_sha256": "ad8c865a0f613034c1b4384150a1d2a457f37d30c16405cf20d1ec5c99c0b64e",
+      "new_sha256": "0b86fcc36f09466c01d36f06a486d65e105269398247bd71adb0325efbb86d36",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiá 4/sabia-4_half_2.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiá 4/sabia-4_shift1.xlsx",
+      "new_path": "data/results/2025/sabia-4/sabia-4_shift1.xlsx",
+      "old_sha256": "a5d2e617bd527524321617cd01908fc9733238b377e9d90711936a11df5fbaee",
+      "new_sha256": "363dfda53dd54db6a830f5fd360242f282232ac2cd64b7e2fe5f963bd64f8efa",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiá 4/sabia-4_shift1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/batches__half.json",
+      "new_path": "data/results/2025/sabiazinho-4/batches__half.json",
+      "old_sha256": "aebf4a27e40fe83c965bad7714a4f31541634f6fd094c31ed1a78cbcf65d27c1",
+      "new_sha256": "aebf4a27e40fe83c965bad7714a4f31541634f6fd094c31ed1a78cbcf65d27c1",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/sabiazinho-4_from_answers.xlsx",
+      "new_path": "data/results/2025/sabiazinho-4/sabiazinho-4_from_answers.xlsx",
+      "old_sha256": "4f229c4566f00a2194b697eb86d2b9963ad300d6c3a9199e53caef7f15e0ab8f",
+      "new_sha256": "53eebd80a1e4f2cec3dd90d7fb5359b19859e16a82710e647fac245d6426864f",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiazinho 4/sabiazinho-4_from_answers.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/execution_manifest.json",
+      "new_path": "data/results/2025/sabiazinho-4/execution_manifest.json",
+      "old_sha256": "dff5d65d63ca7643f08b9e0cb7fde686b0b0a63ce886960804554798058cda3a",
+      "new_sha256": "dff5d65d63ca7643f08b9e0cb7fde686b0b0a63ce886960804554798058cda3a",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/sabiazinho-4_half_1.xlsx",
+      "new_path": "data/results/2025/sabiazinho-4/sabiazinho-4_half_1.xlsx",
+      "old_sha256": "09b0ffb6d6fa048378e08f1f03ea7d8aeca1613c008bcc0a078c0a0ad9fb45d7",
+      "new_sha256": "e0aeb552086744306f27e7121e23f89d66f4f2e363f2a48cb8776574e21b157a",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiazinho 4/sabiazinho-4_half_1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/sabiazinho-4_original_e.xlsx",
+      "new_path": "data/results/2025/sabiazinho-4/sabiazinho-4_original_e.xlsx",
+      "old_sha256": "87980e216baa608f5fe65c27efc1098c03d095db03c74affdccbe1d8350ca7b5",
+      "new_sha256": "87980e216baa608f5fe65c27efc1098c03d095db03c74affdccbe1d8350ca7b5",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/sabiazinho-4_shift1_e.xlsx",
+      "new_path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1_e.xlsx",
+      "old_sha256": "04beb5bcd1cddc66e28b754646475253753b36999c4c3b451c42811ed06198ba",
+      "new_sha256": "f3b3196a6d9c8eaa8160664866c82922d11e3969d76dd3572b4527ba0a9ee95b",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiazinho 4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/sabiazinho-4_half_2.xlsx",
+      "new_path": "data/results/2025/sabiazinho-4/sabiazinho-4_half_2.xlsx",
+      "old_sha256": "54b10cd5d73ad09f92ecf4c32683ea476f818a1c2487d7deecde9d13756b98d1",
+      "new_sha256": "bf01fcbabdd91e510b266e3b7d542e9c40b3a72b100dd083378f2e60185243de",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiazinho 4/sabiazinho-4_half_2.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/sabiazinho-4_original.xlsx",
+      "new_path": "data/results/2025/sabiazinho-4/sabiazinho-4_original.xlsx",
+      "old_sha256": "f688ade63e0751fe15b811fff0e4e7005443c250232d2fdc5d23476d8d15494a",
+      "new_sha256": "f688ade63e0751fe15b811fff0e4e7005443c250232d2fdc5d23476d8d15494a",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/Sabiazinho 4/sabiazinho-4_shift1.xlsx",
+      "new_path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1.xlsx",
+      "old_sha256": "a552b569b3f2a9c2a312ba97626b8e39ec97c6cdcd305652af3b7613abde88ab",
+      "new_sha256": "6160768798ac69444e73d72b608f4a619a3e9589af096035d3b4ba6d345d5f58",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/Sabiazinho 4/sabiazinho-4_shift1.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_from_answers__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers__nemotron-3.5-bolt-e4b.xlsx",
+      "old_sha256": "d604daa7d5af7befc116b2d1a3c74b332a787035080e3aa61d71ea7fbd075093",
+      "new_sha256": "bc0cb88ccaa4f6229fadfec7b5531ed05f79843aa195b856f49c5a4a17fe6b39",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_from_answers__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_shift1__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1__nemotron-3.5-bolt-e4b.xlsx",
+      "old_sha256": "ac8d3dbbcf1216a817c025e5f2a6442423443d9a851a294585c9be99188914dd",
+      "new_sha256": "000792291c723f4fc9a0252f2382f69fcf7d2f1a8962b4b03d2871a04a745f6b",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_shift1__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nim_campaign__nemotron-3.5-bolt-e4b.json",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nim_campaign__nemotron-3.5-bolt-e4b.json",
+      "old_sha256": "7a850347e2411ecdf42165dc3030576736214c047f7f4ddd96dc66289578f074",
+      "new_sha256": "7a850347e2411ecdf42165dc3030576736214c047f7f4ddd96dc66289578f074",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_half_1__nemotron-3.5-bolt-e4b-half.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1__nemotron-3.5-bolt-e4b-half.xlsx",
+      "old_sha256": "72e9dc12aba0c20cf3d7742daec94e5135f44bde42286af403061d3c5227c332",
+      "new_sha256": "b3495d3863aa5d100fda4a900e44343ebcd34156b905da84b327198c928558d6",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_half_1__nemotron-3.5-bolt-e4b-half.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_original_e__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e__nemotron-3.5-bolt-e4b.xlsx",
+      "old_sha256": "8237e8ffcd2d68f9c41773800689213e8934ec32ed096a0eaea0401ce72f5f7d",
+      "new_sha256": "8237e8ffcd2d68f9c41773800689213e8934ec32ed096a0eaea0401ce72f5f7d",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_half_2__nemotron-3.5-bolt-e4b-half.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2__nemotron-3.5-bolt-e4b-half.xlsx",
+      "old_sha256": "0664e92e9a0db1ff430ff1ef4fd278c15178a838e81e544a0bf904a33f7ed411",
+      "new_sha256": "a11e51f4a49cd8cfdebc84f596fb00b75edb6f6888d7befad78ba723cddf0561",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_half_2__nemotron-3.5-bolt-e4b-half.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_original__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original__nemotron-3.5-bolt-e4b.xlsx",
+      "old_sha256": "afa73b1e2b9db1401e0a1cc366a508529ce86877e479f4972480a27ae3a5af01",
+      "new_sha256": "afa73b1e2b9db1401e0a1cc366a508529ce86877e479f4972480a27ae3a5af01",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_shift1_e__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e__nemotron-3.5-bolt-e4b.xlsx",
+      "old_sha256": "b52e56bcb395181f280c72b6ffa9c23fb70d6f3217d28030d5e2c0bf37c42289",
+      "new_sha256": "045a4248980a416c168e4cf05a078a1d40231f5a84e0c647831d5f9db87bfeaf",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nvidia-nemotron-3.5-bolt-e4b-50853202_shift1_e__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-bolt-e4b-50853202/nim_campaign__half__nemotron-3.5-bolt-e4b-half.json",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nim_campaign__half__nemotron-3.5-bolt-e4b-half.json",
+      "old_sha256": "bf7d786eb1a5d44a717f19dd45a438b8b93e207c2161aabf127a14a436e76410",
+      "new_sha256": "bf7d786eb1a5d44a717f19dd45a438b8b93e207c2161aabf127a14a436e76410",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nim_campaign__nemotron-3.5-lightning-30b-a3b-v4.json",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nim_campaign__nemotron-3.5-lightning-30b-a3b-v4.json",
+      "old_sha256": "0d110e620f593e40a45adcf4fa8f77d9e8b9a806433adf8e5a990aebc3a894bf",
+      "new_sha256": "0d110e620f593e40a45adcf4fa8f77d9e8b9a806433adf8e5a990aebc3a894bf",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_shift1_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "old_sha256": "f5f19ec666775d274a799b3cefe07e4150af7441ac48033f7d6a1d221c9ebb38",
+      "new_sha256": "6a491f21633a7de73ba1195570c9f550e72bd4a858638edd259b12551dd9c22d",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_shift1_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_original_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "old_sha256": "4f88bb43b12594dbf942ca97aa588e851f52f9006ec11da9fbd63407f482791f",
+      "new_sha256": "4f88bb43b12594dbf942ca97aa588e851f52f9006ec11da9fbd63407f482791f",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_from_answers__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "old_sha256": "3f758ee049a8e2c946e0f739cdd47abdfe7cd6ac87493fa74518a6c19474bb5d",
+      "new_sha256": "298de1b40fd0f0be0036fef7c1e4748a7abed8c11b4056d22a5d9fe7b3511e3d",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_from_answers__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nim_campaign__half__nemotron-3.5-lightning-30b-a3b-half-pilot.json",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nim_campaign__half__nemotron-3.5-lightning-30b-a3b-half-pilot.json",
+      "old_sha256": "1bc64641d65a391d88197347ad2c90302e06db764f56ee64ee30175cd172bcbf",
+      "new_sha256": "1bc64641d65a391d88197347ad2c90302e06db764f56ee64ee30175cd172bcbf",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_half_2__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx",
+      "old_sha256": "674be2a228f02683ad0cf4b60774360b68e0d1953008105aaa5d9c79f441574b",
+      "new_sha256": "b890efdfdf93a5be1dbd630034ca3ffa316108472223fb52c35a3c7a273c83f1",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_half_2__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_shift1__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "old_sha256": "d7a0aec8076a1dfa4a711f3a74e7998aaac19abf8f06fa155de29b2c05538a11",
+      "new_sha256": "1fdc5b4da027964780f7f7c955e86c6ebc84c4d2f1760c4f01afb5f7be8bd712",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_shift1__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_original__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "old_sha256": "e1a972980a817fbd37d0cefe9a36d4f90934bb24d100d068bb31277fd023fba6",
+      "new_sha256": "e1a972980a817fbd37d0cefe9a36d4f90934bb24d100d068bb31277fd023fba6",
+      "archive_path": null
+    },
+    {
+      "old_path": "data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_half_1__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx",
+      "old_sha256": "d391d8e0621e50deba19fdc1f889f44020ababf0a860115f3a010033f8bdebd3",
+      "new_sha256": "b04088f447e24c50994ecec633b31c3bec3b75bf1119201148d531b430b5cf42",
+      "archive_path": "data/provenance/model_id_naming_20261113/originals/data/results/2025/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204_half_1__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx"
+    }
+  ],
+  "directories": [
+    {
+      "old_path": "data/batches/answers-nim/nvidia-nemotron-3.5-bolt-e4b-50853202",
+      "new_path": "data/batches/answers-nim/nemotron-3.5-bolt-e4b"
+    },
+    {
+      "old_path": "data/batches/answers-nim/nvidia-nemotron-3.5-lightning-30b-a3b-57b7e204",
+      "new_path": "data/batches/answers-nim/nemotron-3.5-lightning-30b-a3b"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:41:18.929460+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_39",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "88ef710c66f2483eab4ba6f0544c186bdfa8940df70c4d12e5dcd812e605d296",
+  "elapsed_seconds": 3.007,
+  "text": "{\"answer\": \"C\", \"justification\": \"A gestante está em termo (39 semanas) com sinais de maturação cervical (Índice de Bishop = 8) e sem contraindicações obstétricas imediatas (PA normal, ausência de sofrimento fetal agudo persistente, boa movimentação fetal). A cardiotocografia (CTG) mostra um padrão reativo (FC basal 130 bpm, variabilidade 20 bpm) com acelerações presentes (aumento abrupto $\\\\ge$ 15 bpm por $\\\\ge$ 15 segundos), o que é considerado um sinal de bem-estar fetal. De acordo com as diretrizes do Ministério da Saúde para gestações a termo com critérios favoráveis à indução (Bishop $\\\\ge$ 8), a conduta adequada é a indução do trabalho de parto, visando o parto vaginal em tempo oportuno, e não a espera ou exames complementares desnecessários neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A gestante está em termo (39 semanas) com sinais de maturação cervical (Índice de Bishop = 8) e sem contraindicações obstétricas imediatas (PA normal, ausência de sofrimento fetal agudo persistente, boa movimentação fetal). A cardiotocografia (CTG) mostra um padrão reativo (FC basal 130 bpm, variabilidade 20 bpm) com acelerações presentes (aumento abrupto $\\ge$ 15 bpm por $\\ge$ 15 segundos), o que é considerado um sinal de bem-estar fetal. De acordo com as diretrizes do Ministério da Saúde para gestações a termo com critérios favoráveis à indução (Bishop $\\ge$ 8), a conduta adequada é a indução do trabalho de parto, visando o parto vaginal em tempo oportuno, e não a espera ou exames complementares desnecessários neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d62d680c-ff13-4874-8457-d2b5b3ec0b14",
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 425,
+    "total_tokens": 633,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

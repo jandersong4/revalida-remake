@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:02:55.406857+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_6",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d726caa45408402b4516039d919b6471fe754add9fcb00381b970e12b2ec15cd",
+  "elapsed_seconds": 3.988,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta deficiência congênita de IgA e insucesso terapêutico em tratamento de erradicação de H. pylori com esquema padrão (omeprazol, amoxicilina e claritromicina). A deficiência de IgA está associada a maior risco de reações alérgicas a transfusões e possíveis sensibilidades, embora o risco imediato com amoxicilina seja baixo. O insucesso terapêutico atribuído ao uso recorrente de macrolídeos e fluoroquinolonas indica resistência a esses agentes. O tratamento de segunda linha recomendado para insucesso primário ou com resistência a macrolídeos é o esquema de bismuto quadruplo (inibidor de bomba de prótons, subcitrato de bismuto coloidal, doxiciclina e metronidazol por 14 dias), que não depende de macrolídeos ou fluoroquinolonas e é eficaz mesmo em cenários de resistência múltipla. As outras alternativas mantêm ou reintroduzem agentes a que o paciente já falhou ou são esquemas de primeira linha ineficazes neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta deficiência congênita de IgA e insucesso terapêutico em tratamento de erradicação de H. pylori com esquema padrão (omeprazol, amoxicilina e claritromicina). A deficiência de IgA está associada a maior risco de reações alérgicas a transfusões e possíveis sensibilidades, embora o risco imediato com amoxicilina seja baixo. O insucesso terapêutico atribuído ao uso recorrente de macrolídeos e fluoroquinolonas indica resistência a esses agentes. O tratamento de segunda linha recomendado para insucesso primário ou com resistência a macrolídeos é o esquema de bismuto quadruplo (inibidor de bomba de prótons, subcitrato de bismuto coloidal, doxiciclina e metronidazol por 14 dias), que não depende de macrolídeos ou fluoroquinolonas e é eficaz mesmo em cenários de resistência múltipla. As outras alternativas mantêm ou reintroduzem agentes a que o paciente já falhou ou são esquemas de primeira linha ineficazes neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-32a0e23a-09bb-470e-baea-004cd23f0e88",
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 434,
+    "total_tokens": 700,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

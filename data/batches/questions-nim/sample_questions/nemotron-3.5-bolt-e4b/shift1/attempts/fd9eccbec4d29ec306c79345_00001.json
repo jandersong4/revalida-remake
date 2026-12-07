@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_98",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "aa5b13456b25a7da4b6e724a3fdff3095dcfce8c4a0440bf0547332f7f9251b7",
+  "timestamp": "2026-11-27T04:19:37.873934+00:00",
+  "raw_response": {
+    "id": "chatcmpl-3a972aa3-c794-435c-b18c-8d7fde3f83f9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 65 anos, previamente hipertenso e diabético, é admitido em emergência com dor abdominal em quadrante inferior direito há 12 horas, associada a febre baixa e anorexia. O exame físico revela dor à palpação em FID e defesa abdominal localizada. A tomografia computadorizada de abdome não demonstra apendicite aguda. Considerando a idade do paciente e a persistência dos sintomas, qual a principal suspeita diagnóstica e o exame complementar mais adequado para confirmar a condição?\\nA) Colelitíase; ultrassonografia abdominal.\\nB) Hérnia incisional; radiografia de abdome.\\nC) Síndrome de Dumping; dosagem de gordura e pH fecal.\\nD) Dilatação esofágica e esofagite; endoscopia digestiva alta.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753177,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 179,
+      "prompt_tokens": 441,
+      "total_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-3a972aa3-c794-435c-b18c-8d7fde3f83f9",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 65 anos, previamente hipertenso e diabético, é admitido em emergência com dor abdominal em quadrante inferior direito há 12 horas, associada a febre baixa e anorexia. O exame físico revela dor à palpação em FID e defesa abdominal localizada. A tomografia computadorizada de abdome não demonstra apendicite aguda. Considerando a idade do paciente e a persistência dos sintomas, qual a principal suspeita diagnóstica e o exame complementar mais adequado para confirmar a condição?\\nA) Colelitíase; ultrassonografia abdominal.\\nB) Hérnia incisional; radiografia de abdome.\\nC) Síndrome de Dumping; dosagem de gordura e pH fecal.\\nD) Dilatação esofágica e esofagite; endoscopia digestiva alta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 441,
+    "total_tokens": 620,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

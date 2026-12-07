@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:07:50.031859+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "469a6cbe0ba0d0c82aaef45850066cf6adfc85f032d6bb0babee63bb5570596d",
+  "elapsed_seconds": 4.386,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais de sangramento digestivo alto (melena, epigastralgia) associado a erosões gástricas, provavelmente induzidas pelo uso de AINEs. Os exames laboratoriais mostram anemia leve (Hb 13%, Ht 39%) e sinais de desidratação/distúrbio renal leve (Ureia 45 mg/dL). O estado hemodinâmico é estável (PA 120x80 mmHg, FC 90 bpm, TEP 2s). A conduta inicial prioritária em sangramento digestivo alto estável é a estabilização hemodinâmica (reposição volêmica com cristaloides) e a terapia hemostática/protetora da mucosa (IBP). A transfusão de concentrado de hemácias (alternativa B) só é indicada em instabilidade hemodinâmica, choque, ou anemia muito grave (geralmente Hb < 7 g/dL ou queda rápida). As alternativas A e D são inadequadas, pois não há indicação de transfusão de plaquetas ou plasma fresco congelado (INR normal). A alternativa C aborda a estabilização inicial e o tratamento etiológico/protetor (IBP), sendo a mais adequada para um paciente estável com sangramento leve a moderado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de sangramento digestivo alto (melena, epigastralgia) associado a erosões gástricas, provavelmente induzidas pelo uso de AINEs. Os exames laboratoriais mostram anemia leve (Hb 13%, Ht 39%) e sinais de desidratação/distúrbio renal leve (Ureia 45 mg/dL). O estado hemodinâmico é estável (PA 120x80 mmHg, FC 90 bpm, TEP 2s). A conduta inicial prioritária em sangramento digestivo alto estável é a estabilização hemodinâmica (reposição volêmica com cristaloides) e a terapia hemostática/protetora da mucosa (IBP). A transfusão de concentrado de hemácias (alternativa B) só é indicada em instabilidade hemodinâmica, choque, ou anemia muito grave (geralmente Hb < 7 g/dL ou queda rápida). As alternativas A e D são inadequadas, pois não há indicação de transfusão de plaquetas ou plasma fresco congelado (INR normal). A alternativa C aborda a estabilização inicial e o tratamento etiológico/protetor (IBP), sendo a mais adequada para um paciente estável com sangramento leve a moderado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-75f47666-8c10-429f-a09b-1cf1e4612646",
+  "usage": {
+    "completion_tokens": 295,
+    "prompt_tokens": 619,
+    "total_tokens": 914,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 512
+    }
+  }
+}

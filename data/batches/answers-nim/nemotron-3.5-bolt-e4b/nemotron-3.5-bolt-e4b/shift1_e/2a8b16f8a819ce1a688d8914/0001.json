@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:26.202205+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f696dc6ebd355dee47da039fce9b6f15d4bf50ad09cee31f39e2c089328b878d",
+  "elapsed_seconds": 3.083,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em gestantes, a mamografia é contraindicada ou deve ser realizada com proteção abdominal (placa de chumbo) devido à radiação, e a ultrassonografia é o método de imagem de primeira linha para caracterizar nódulos mamários, sendo segura na gestação. O nódulo descrito (móvel, bem definido, indolor) requer investigação diagnóstica inicial. A opção C combina a investigação segura (ultrassonografia) com a consideração da mamografia adaptada (com proteção), sendo a conduta mais adequada para o rastreio e caracterização inicial em gestantes, diferentemente da opção A (biópsia precoce sem imagem prévia) ou D (adiar a investigação, o que não é recomendado para nódulos palpáveis). A opção B é incompleta, pois não define a conduta diagnóstica específica para o nódulo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em gestantes, a mamografia é contraindicada ou deve ser realizada com proteção abdominal (placa de chumbo) devido à radiação, e a ultrassonografia é o método de imagem de primeira linha para caracterizar nódulos mamários, sendo segura na gestação. O nódulo descrito (móvel, bem definido, indolor) requer investigação diagnóstica inicial. A opção C combina a investigação segura (ultrassonografia) com a consideração da mamografia adaptada (com proteção), sendo a conduta mais adequada para o rastreio e caracterização inicial em gestantes, diferentemente da opção A (biópsia precoce sem imagem prévia) ou D (adiar a investigação, o que não é recomendado para nódulos palpáveis). A opção B é incompleta, pois não define a conduta diagnóstica específica para o nódulo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cd112a79-71a9-4cd4-bb7e-f9ba5511ccdb",
+  "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 348,
+    "total_tokens": 546,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

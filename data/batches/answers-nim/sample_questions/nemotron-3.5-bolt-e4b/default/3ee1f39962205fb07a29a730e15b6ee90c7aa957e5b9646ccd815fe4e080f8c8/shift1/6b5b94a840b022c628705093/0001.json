@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:03.799829+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3968ea7dd4b53182c0e48a77eaca81dcc48100ad5e36049cf420af66cf77f1cc",
+  "elapsed_seconds": 3.953,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta choque hipovolêmico grave (PA 80/50 mmHg, FC 130 bpm, tempo de enchimento capilar > 3s) secundário a hematêmese volumosa em contexto de cirrose avançada. A prioridade absoluta no choque hemorrágico é a ressuscitação volêmica imediata com cristaloides (ex: Ringer Lactato ou SF 0,9%) para restaurar a perfusão tecidual. O tratamento da causa (hematêmese) deve ser iniciado rapidamente, e o uso de Inibidores da Bomba Protônica (IBP) é essencial para reduzir a secreção ácida gástrica e prevenir novas hemorragias. A transfusão de hemácias deve ser feita conforme a necessidade hemodinâmica (instabilidade) e não apenas pelo nível de Hb (6 g/dL), especialmente em choque. A transfusão de plaquetas (40.000/mm³) e PFC (INR 2,5) é indicada se houver sangramento ativo ou necessidade de procedimentos invasivos, mas a estabilização hemodinâmica e controle da fonte de sangramento (IBP) são prioritários. A dieta zero é uma medida de suporte, mas a conduta inicial mais crítica é a reposição volêmica e o controle da hemorragia com IBP.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta choque hipovolêmico grave (PA 80/50 mmHg, FC 130 bpm, tempo de enchimento capilar > 3s) secundário a hematêmese volumosa em contexto de cirrose avançada. A prioridade absoluta no choque hemorrágico é a ressuscitação volêmica imediata com cristaloides (ex: Ringer Lactato ou SF 0,9%) para restaurar a perfusão tecidual. O tratamento da causa (hematêmese) deve ser iniciado rapidamente, e o uso de Inibidores da Bomba Protônica (IBP) é essencial para reduzir a secreção ácida gástrica e prevenir novas hemorragias. A transfusão de hemácias deve ser feita conforme a necessidade hemodinâmica (instabilidade) e não apenas pelo nível de Hb (6 g/dL), especialmente em choque. A transfusão de plaquetas (40.000/mm³) e PFC (INR 2,5) é indicada se houver sangramento ativo ou necessidade de procedimentos invasivos, mas a estabilização hemodinâmica e controle da fonte de sangramento (IBP) são prioritários. A dieta zero é uma medida de suporte, mas a conduta inicial mais crítica é a reposição volêmica e o controle da hemorragia com IBP.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d5a772d3-d082-493f-abfd-5a59cdc8ef23",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 418,
+    "total_tokens": 714,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

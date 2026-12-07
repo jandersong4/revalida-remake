@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:37:39.698546+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_68",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e9b9bb4146e5f3cd2a6f2b9dc457f51d9c8d4f4a03b0bf9b43dd195d5a4bb2ab",
+  "elapsed_seconds": 1.608,
+  "text": "{\"answer\":\"C\",\"justification\":\"A Hiperplasia Adrenal Congênita (HAC) é uma doença genética que pode ser influenciada pela exposição materna a corticosteroides. A mãe fez uso de prednisona oral durante toda a gestação. A prednisona é um glucocorticoide que atravessa a placenta e pode suprimir a produção de hormônios suprarrenais do feto. Isso pode mascarar ou alterar os resultados do teste de triagem neonatal para HAC, que detecta a deficiência da enzima 21-hidroxilase, resultando em níveis elevados de 17-hidroxiprogesterona. Portanto, a condição clínica materna (uso de prednisona) pode modificar o resultado desse exame específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A Hiperplasia Adrenal Congênita (HAC) é uma doença genética que pode ser influenciada pela exposição materna a corticosteroides. A mãe fez uso de prednisona oral durante toda a gestação. A prednisona é um glucocorticoide que atravessa a placenta e pode suprimir a produção de hormônios suprarrenais do feto. Isso pode mascarar ou alterar os resultados do teste de triagem neonatal para HAC, que detecta a deficiência da enzima 21-hidroxilase, resultando em níveis elevados de 17-hidroxiprogesterona. Portanto, a condição clínica materna (uso de prednisona) pode modificar o resultado desse exame específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3d81e96a-e6da-45ce-9195-50c244737c1c",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 400,
+    "total_tokens": 576,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

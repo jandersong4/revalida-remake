@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_13",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "308f69ce9d21fb231f15d45e5f0a2b6c37115b73e326395cda422f8bb49703b4",
+  "timestamp": "2026-11-27T14:29:58.670764+00:00",
+  "raw_response": {
+    "id": "chatcmpl-942ac6eb-80b1-4147-927f-f80add17686f",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão é uma mulher de 65 anos, com histórico de hipertensão arterial sistêmica de longa data e sem outras comorbidades relevantes, apresentando quadro agudo de emergência hipertensiva secundária a uma lesão adrenal. Sua pressão arterial (PA) encontra-se em 240 x 160 mmHg em ambos os membros superiores, enquanto a frequência cardíaca é de 96 bpm. Um sopro é auscultado no flanco direito de seu abdome. Iniciado tratamento anti-hipertensivo intravenoso, a paciente é submetida a uma tomografia computadorizada de crânio em que foram detectadas áreas hipodensas em regiões occipitais. A paciente é, então, encaminhada para realização de uma ressonância magnética de encéfalo que, na imagem pesada em T2, revela a presença de hiperintensidade de sinal nos lobos occipitais, sem limites muito bem definidos. Instituído o tratamento indicado, a paciente evolui com regressão completa dos déficits neurológicos previamente descritos. Acerca do tratamento da paciente em questão, pode-se afirmar que\\nA) o alvo terapêutico no caso seria a normalização da pressão arterial em, no máximo, 2 horas.\\nB) após compensação clínica, seria fundamental ressecar o tumor adrenal secretor presente à direita.\\nC) nicardipina e labetalol por via intravenosa seriam excelentes escolhas farmacológicas para a redução da PA da paciente.\\nD) em razão da presença de trombose da artéria basilar, deveria ser adicionada anticoagulação plena com heparina de baixo peso molecular.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789798,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 356,
+      "prompt_tokens": 536,
+      "total_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-942ac6eb-80b1-4147-927f-f80add17686f",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão é uma mulher de 65 anos, com histórico de hipertensão arterial sistêmica de longa data e sem outras comorbidades relevantes, apresentando quadro agudo de emergência hipertensiva secundária a uma lesão adrenal. Sua pressão arterial (PA) encontra-se em 240 x 160 mmHg em ambos os membros superiores, enquanto a frequência cardíaca é de 96 bpm. Um sopro é auscultado no flanco direito de seu abdome. Iniciado tratamento anti-hipertensivo intravenoso, a paciente é submetida a uma tomografia computadorizada de crânio em que foram detectadas áreas hipodensas em regiões occipitais. A paciente é, então, encaminhada para realização de uma ressonância magnética de encéfalo que, na imagem pesada em T2, revela a presença de hiperintensidade de sinal nos lobos occipitais, sem limites muito bem definidos. Instituído o tratamento indicado, a paciente evolui com regressão completa dos déficits neurológicos previamente descritos. Acerca do tratamento da paciente em questão, pode-se afirmar que\\nA) o alvo terapêutico no caso seria a normalização da pressão arterial em, no máximo, 2 horas.\\nB) após compensação clínica, seria fundamental ressecar o tumor adrenal secretor presente à direita.\\nC) nicardipina e labetalol por via intravenosa seriam excelentes escolhas farmacológicas para a redução da PA da paciente.\\nD) em razão da presença de trombose da artéria basilar, deveria ser adicionada anticoagulação plena com heparina de baixo peso molecular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 356,
+    "prompt_tokens": 536,
+    "total_tokens": 892,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:42:29.264179+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "614a6ba2c4acba9cf9812c8edc1bd332b6f514c8c1983cf7ff76371f0358163e",
+  "elapsed_seconds": 4.979,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sinais e sintomas de encefalopatia/confusão mental em contexto de síndrome nefrótica (glomerulonefrite membranosa), com hiponatremia grave (108 mEq/L) e edema cerebral difuso na TC. A hiponatremia em síndrome nefrótica é frequentemente causada por hipovolemia relativa e/ou inadequada secreção de ADH (SIADH) ou retenção de água, exacerbada pela perda de proteínas e alteração renal. A taxa de excreção urinária de sódio (>25 mEq/dia) sugere que o rim está excretando sódio, o que é incomum em SIADH puro, mas a hiponatremia grave e o edema cerebral exigem correção cuidadosa. A conduta primária em hiponatremia euvolêmica/hipovolêmica relativa associada a síndrome nefrótica, especialmente com edema cerebral, é a restrição hídrica para corrigir a diluição, evitando a sobrecarga volêmica. A infusão de solução salina hipertônica (A) é reservada para hiponatremia sintomática grave com risco iminente de edema cerebral, mas deve ser feita de forma cautelosa. Corticosteroides (B) não são o tratamento primário para edema cerebral secundário à hiponatremia. Desmopressina (C) seria contraindicada, pois estimula a retenção hídrica, piorando a hiponatremia e o edema cerebral. Portanto, a restrição hídrica (D) é a medida inicial mais segura e adequada para tratar a hiponatremia dilucional e o edema cerebral neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais e sintomas de encefalopatia/confusão mental em contexto de síndrome nefrótica (glomerulonefrite membranosa), com hiponatremia grave (108 mEq/L) e edema cerebral difuso na TC. A hiponatremia em síndrome nefrótica é frequentemente causada por hipovolemia relativa e/ou inadequada secreção de ADH (SIADH) ou retenção de água, exacerbada pela perda de proteínas e alteração renal. A taxa de excreção urinária de sódio (>25 mEq/dia) sugere que o rim está excretando sódio, o que é incomum em SIADH puro, mas a hiponatremia grave e o edema cerebral exigem correção cuidadosa. A conduta primária em hiponatremia euvolêmica/hipovolêmica relativa associada a síndrome nefrótica, especialmente com edema cerebral, é a restrição hídrica para corrigir a diluição, evitando a sobrecarga volêmica. A infusão de solução salina hipertônica (A) é reservada para hiponatremia sintomática grave com risco iminente de edema cerebral, mas deve ser feita de forma cautelosa. Corticosteroides (B) não são o tratamento primário para edema cerebral secundário à hiponatremia. Desmopressina (C) seria contraindicada, pois estimula a retenção hídrica, piorando a hiponatremia e o edema cerebral. Portanto, a restrição hídrica (D) é a medida inicial mais segura e adequada para tratar a hiponatremia dilucional e o edema cerebral neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ec3fb98d-029c-4f9a-9ea0-674370f504d1",
+  "usage": {
+    "completion_tokens": 353,
+    "prompt_tokens": 527,
+    "total_tokens": 880,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

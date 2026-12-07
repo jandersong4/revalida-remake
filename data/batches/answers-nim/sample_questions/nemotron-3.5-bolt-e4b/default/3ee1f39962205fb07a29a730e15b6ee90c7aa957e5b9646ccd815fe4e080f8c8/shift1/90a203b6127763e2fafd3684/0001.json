@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:26.026855+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "360e238ce45129a7790defc8525762e23a334583f546024a265545af6246a242",
+  "elapsed_seconds": 2.472,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresentou úlcera genital indolor há 10 dias, o que é compatível com sífilis primária (embora a lesão já tenha cicatrizado). A parceira foi diagnosticada com sífilis. O teste rápido positivo no paciente indica infecção. O tratamento da sífilis primária (e secundária, se houver lesões) é feito com Penicilina Benzatina. É mandatório rastrear HIV em casos de sífilis, especialmente em parceiros sexuais, devido ao risco de coinfecção. O tratamento deve ser iniciado com base na suspeita clínica e no teste rápido positivo, considerando a fase primária, e não apenas aguardando outros testes ou tratando com esquemas incorretos (como latente tardia ou secundária sem confirmação clínica).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresentou úlcera genital indolor há 10 dias, o que é compatível com sífilis primária (embora a lesão já tenha cicatrizado). A parceira foi diagnosticada com sífilis. O teste rápido positivo no paciente indica infecção. O tratamento da sífilis primária (e secundária, se houver lesões) é feito com Penicilina Benzatina. É mandatório rastrear HIV em casos de sífilis, especialmente em parceiros sexuais, devido ao risco de coinfecção. O tratamento deve ser iniciado com base na suspeita clínica e no teste rápido positivo, considerando a fase primária, e não apenas aguardando outros testes ou tratando com esquemas incorretos (como latente tardia ou secundária sem confirmação clínica).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0c00bdef-95fa-4ed6-9172-0260e93fb44e",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 320,
+    "total_tokens": 502,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

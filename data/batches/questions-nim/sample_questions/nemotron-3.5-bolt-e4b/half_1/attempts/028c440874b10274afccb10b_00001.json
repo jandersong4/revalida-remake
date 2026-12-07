@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_54",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "f5213655dda7bb4c75491f2a3c0fa118e103867e8de8a6891d39333292a2aa10",
+  "timestamp": "2026-11-27T13:53:42.680850+00:00",
+  "raw_response": {
+    "id": "chatcmpl-ff36f519-b951-4418-a1c7-e5a288e21d32",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma lactente do sexo feminino, de 18 meses de idade, chega para atendimento em Unidade Básica de Saúde. A mãe informa que, há 3 dias, a criança apresentou quadro de convulsão tônico-clônica generalizada acompanhada de versão ocular, liberação de esfíncter vesical e sialorreia, com duração de aproximadamente 10 minutos. No momento, apresentava temperatura axilar de 38 °C. Foi levada ao pronto atendimento, onde chegou sem crise e recebeu alta após 4 horas com diagnóstico de resfriado comum. **Este é o primeiro episódio convulsivo febril da criança, e os sinais clínicos são típicos de convulsão febril benigna.**\\nA) convulsão febril simples. A mãe deve ser orientada quanto à abordagem nos episódios febris e a criança deve manter acompanhamento de rotina na UBS pelo caráter benigno do quadro.\\nB) convulsão febril simples. O médico deve prescrever benzodiazepínico (diazepam ou nitrazepam) para uso durante os episódios febris, com objetivo de prevenir epilepsia futura.\\nC) convulsão febril complexa. A criança deve realizar eletroencefalograma e tomografia computadorizada de crânio por não ser o primeiro episódio convulsivo febril apresentado.\\nD) convulsão febril complexa. Os familiares precisam ser alertados sobre a possibilidade de a criança apresentar desempenho escolar fraco futuramente como sequela dos episódios convulsivos.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787623,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 324,
+      "prompt_tokens": 526,
+      "total_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-ff36f519-b951-4418-a1c7-e5a288e21d32",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma lactente do sexo feminino, de 18 meses de idade, chega para atendimento em Unidade Básica de Saúde. A mãe informa que, há 3 dias, a criança apresentou quadro de convulsão tônico-clônica generalizada acompanhada de versão ocular, liberação de esfíncter vesical e sialorreia, com duração de aproximadamente 10 minutos. No momento, apresentava temperatura axilar de 38 °C. Foi levada ao pronto atendimento, onde chegou sem crise e recebeu alta após 4 horas com diagnóstico de resfriado comum. **Este é o primeiro episódio convulsivo febril da criança, e os sinais clínicos são típicos de convulsão febril benigna.**\\nA) convulsão febril simples. A mãe deve ser orientada quanto à abordagem nos episódios febris e a criança deve manter acompanhamento de rotina na UBS pelo caráter benigno do quadro.\\nB) convulsão febril simples. O médico deve prescrever benzodiazepínico (diazepam ou nitrazepam) para uso durante os episódios febris, com objetivo de prevenir epilepsia futura.\\nC) convulsão febril complexa. A criança deve realizar eletroencefalograma e tomografia computadorizada de crânio por não ser o primeiro episódio convulsivo febril apresentado.\\nD) convulsão febril complexa. Os familiares precisam ser alertados sobre a possibilidade de a criança apresentar desempenho escolar fraco futuramente como sequela dos episódios convulsivos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 324,
+    "prompt_tokens": 526,
+    "total_tokens": 850,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

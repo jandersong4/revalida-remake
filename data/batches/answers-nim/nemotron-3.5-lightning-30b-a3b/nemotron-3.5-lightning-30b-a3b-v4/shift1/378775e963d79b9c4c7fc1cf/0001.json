@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:21.538651+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e0b1804e9b4a952499a5fd32eda4bd927c3a0d05649cd2c1b3e53acb4b8f1d13",
+  "elapsed_seconds": 3.981,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta dispneia progressiva e dor torácica com achados físicos de derrame pleural à esquerda (murmúrio vesicular abolido e macicez à percussão). A tomografia confirma volumoso derrame pleural. A conduta adequada para alívio imediato dos sintomas é a toracocentese terapêutica, que promove a remoção do líquido pleural, melhora a expansão pulmonar e alivia a dispneia. A intubação orotraqueal (A) e a ventilação não invasiva (D) são indicadas para insuficiência respiratória grave ou falha da toracocentese, mas não são a primeira linha para drenagem de derrame. A morfina (B) pode ser usada para controle da dor, mas não resolve a causa mecânica da dispneia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta dispneia progressiva e dor torácica com achados físicos de derrame pleural à esquerda (murmúrio vesicular abolido e macicez à percussão). A tomografia confirma volumoso derrame pleural. A conduta adequada para alívio imediato dos sintomas é a toracocentese terapêutica, que promove a remoção do líquido pleural, melhora a expansão pulmonar e alivia a dispneia. A intubação orotraqueal (A) e a ventilação não invasiva (D) são indicadas para insuficiência respiratória grave ou falha da toracocentese, mas não são a primeira linha para drenagem de derrame. A morfina (B) pode ser usada para controle da dor, mas não resolve a causa mecânica da dispneia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-02c2b20f-5699-4b6e-b619-4c0dc39b6ae8",
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 364,
+    "total_tokens": 561,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

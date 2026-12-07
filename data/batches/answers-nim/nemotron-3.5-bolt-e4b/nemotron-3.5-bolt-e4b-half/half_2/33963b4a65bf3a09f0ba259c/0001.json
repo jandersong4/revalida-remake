@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:04.709794+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2e955d5c5cf56d0b8aecd22dc5ed14d512f1a0e000ec76aafc7308baf584d203",
+  "elapsed_seconds": 3.587,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente de 12 anos apresenta asma persistente leve a moderada, caracterizada por sintomas diurnos mais de duas vezes por semana, despertares noturnos ocasionais e limitação física, com controle inadequado apesar do uso frequente de SABA (salbutamol). Os achados espirométricos (VEF1 de 70% do previsto, VEF1/CVF = 0,8, e reversibilidade de 15% após broncodilatador) confirmam o diagnóstico de asma reversível. De acordo com as diretrizes atuais (GINA/pediátricas), o tratamento de manutenção para asma persistente leve a moderada deve incluir um Corticoide Inalatório (CI). A adição de um LABA (Beta-agonista de Longa Duração) ao CI é recomendada para controle mais eficaz em casos de controle inadequado ou sintomas mais frequentes, conforme o esquema de terapia combinada (CI + LABA). O SABA deve ser mantido como medicação de resgate para alívio rápido dos sintomas agudos. As outras opções estão incorretas: A) O CI deve ser de manutenção, não apenas durante exacerbações; C) Corticoide oral é reservado para exacerbações graves, não para manutenção; D) Corticoide oral não é tratamento de manutenção padrão e o brometo de ipratrópio não é a primeira linha de tratamento de manutenção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente de 12 anos apresenta asma persistente leve a moderada, caracterizada por sintomas diurnos mais de duas vezes por semana, despertares noturnos ocasionais e limitação física, com controle inadequado apesar do uso frequente de SABA (salbutamol). Os achados espirométricos (VEF1 de 70% do previsto, VEF1/CVF = 0,8, e reversibilidade de 15% após broncodilatador) confirmam o diagnóstico de asma reversível. De acordo com as diretrizes atuais (GINA/pediátricas), o tratamento de manutenção para asma persistente leve a moderada deve incluir um Corticoide Inalatório (CI). A adição de um LABA (Beta-agonista de Longa Duração) ao CI é recomendada para controle mais eficaz em casos de controle inadequado ou sintomas mais frequentes, conforme o esquema de terapia combinada (CI + LABA). O SABA deve ser mantido como medicação de resgate para alívio rápido dos sintomas agudos. As outras opções estão incorretas: A) O CI deve ser de manutenção, não apenas durante exacerbações; C) Corticoide oral é reservado para exacerbações graves, não para manutenção; D) Corticoide oral não é tratamento de manutenção padrão e o brometo de ipratrópio não é a primeira linha de tratamento de manutenção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-368d85eb-cdc2-4844-b81f-7be4e3909aeb",
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 443,
+    "total_tokens": 764,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

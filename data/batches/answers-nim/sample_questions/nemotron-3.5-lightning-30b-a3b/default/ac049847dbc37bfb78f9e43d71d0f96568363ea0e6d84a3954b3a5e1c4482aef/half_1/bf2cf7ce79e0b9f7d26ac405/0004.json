@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:06:13.974373+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0fb9fff0428ae236b295b35245e57bb013b5e3c2266c13f0dd0fbfa712bd9e05",
+  "elapsed_seconds": 3.52,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta fibrilação atrial com resposta ventricular rápida e instabilidade hemodinâmica (pressão arterial 80×62 mmHg, sudorese, desconforto respiratório). Na fibrilação atrial instável, a cardioversão elétrica é a conduta imediata mais adequada para restabelecer o ritmo sinusal e estabilizar o paciente. As outras opções são indicadas para situações diferentes: a cineangiocoronariografia (A) é para síndrome coronariana aguda com suspeita de oclusão coronariana; o cateterismo com estudo eletrofisiológico (B) é para investigação de arritmias sintomáticas sem instabilidade aguda; e o marca-passo provisório (C) é para bradicardias sintomáticas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta fibrilação atrial com resposta ventricular rápida e instabilidade hemodinâmica (pressão arterial 80×62 mmHg, sudorese, desconforto respiratório). Na fibrilação atrial instável, a cardioversão elétrica é a conduta imediata mais adequada para restabelecer o ritmo sinusal e estabilizar o paciente. As outras opções são indicadas para situações diferentes: a cineangiocoronariografia (A) é para síndrome coronariana aguda com suspeita de oclusão coronariana; o cateterismo com estudo eletrofisiológico (B) é para investigação de arritmias sintomáticas sem instabilidade aguda; e o marca-passo provisório (C) é para bradicardias sintomáticas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-543cfdf6-d73c-417a-be01-f5b27fbc4f1b",
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 454,
+    "total_tokens": 638,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

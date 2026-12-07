@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_49",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "8ca4c85cab3c4c5353d8386412145d9698f16ccd2e7cce305451569a5566ca83",
+  "timestamp": "2026-11-27T04:26:46.473551+00:00",
+  "raw_response": {
+    "id": "chatcmpl-5dd6bf7f-f695-4695-b23c-d3c72a176fdf",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 28 anos, com histórico de gestações prévias, busca aconselhamento contraceptivo em atenção primária. Ela não possui contraindicações conhecidas para métodos contraceptivos e não deseja engravidar no futuro próximo, mas também não planeja procedimentos cirúrgicos imediatos. Qual método contraceptivo é uma opção altamente eficaz, reversível e não hormonal, adequada para sua situação clínica?\\nA) realização de laqueadura tubária associada ao uso de preservativo.\\nB) uso de anticoncepcional hormonal associado ao uso de preservativo.\\nC) uso do Dispositivo Intrauterino (DIU) de cobre.\\nD) realização de vasectomia.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753606,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 489,
+      "total_tokens": 641,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-5dd6bf7f-f695-4695-b23c-d3c72a176fdf",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 28 anos, com histórico de gestações prévias, busca aconselhamento contraceptivo em atenção primária. Ela não possui contraindicações conhecidas para métodos contraceptivos e não deseja engravidar no futuro próximo, mas também não planeja procedimentos cirúrgicos imediatos. Qual método contraceptivo é uma opção altamente eficaz, reversível e não hormonal, adequada para sua situação clínica?\\nA) realização de laqueadura tubária associada ao uso de preservativo.\\nB) uso de anticoncepcional hormonal associado ao uso de preservativo.\\nC) uso do Dispositivo Intrauterino (DIU) de cobre.\\nD) realização de vasectomia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 489,
+    "total_tokens": 641,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

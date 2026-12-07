@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:23.315616+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b96b2b78047d43d200f0fa64948fcf1c2f9689d3ca20009f4ad46bc2699df774",
+  "elapsed_seconds": 5.212,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta choque hipovolêmico grave secundário a hematêmese volumosa em contexto de cirrose avançada. A prioridade imediata no manejo do choque hemorrágico é a ressuscitação volêmica rápida com cristaloides (ex: Ringer Lactato ou SF 0,9%) para restaurar a perfusão tecidual, antes de iniciar transfusões maciças, a menos que haja instabilidade hemodinâmica refratária à reposição volêmica inicial. A dieta zero é indicada em casos de encefalopatia hepática associada à cirrose. O tratamento da causa da hemorragia digestiva alta (HDA) em cirrose (geralmente varizes esofágicas) exige a profilaxia e tratamento da lesão com Inibidores da Bomba Protônica (IBP) em dose alta. A transfusão de hemácias (B) é necessária, mas a reposição volêmica e o IBP são as condutas *iniciais* mais urgentes para estabilização hemodinâmica e controle da lesão, respectivamente. A alternativa C combina a reposição volêmica inicial com o tratamento etiológico (IBP), sendo a conduta mais adequada como primeira etapa, enquanto as transfusões (A e D) são etapas subsequentes, dependendo da resposta à ressuscitação inicial. A alternativa B é incompleta, pois ignora o tratamento da causa (IBP) e a reposição volêmica inicial. A alternativa D é excessiva como conduta *inicial* (transfusão de plaquetas não é prioritária com plaquetas em 40.000/mm² no choque, e a transfusão de hemácias deve ser guiada pela resposta volêmica inicial).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta choque hipovolêmico grave secundário a hematêmese volumosa em contexto de cirrose avançada. A prioridade imediata no manejo do choque hemorrágico é a ressuscitação volêmica rápida com cristaloides (ex: Ringer Lactato ou SF 0,9%) para restaurar a perfusão tecidual, antes de iniciar transfusões maciças, a menos que haja instabilidade hemodinâmica refratária à reposição volêmica inicial. A dieta zero é indicada em casos de encefalopatia hepática associada à cirrose. O tratamento da causa da hemorragia digestiva alta (HDA) em cirrose (geralmente varizes esofágicas) exige a profilaxia e tratamento da lesão com Inibidores da Bomba Protônica (IBP) em dose alta. A transfusão de hemácias (B) é necessária, mas a reposição volêmica e o IBP são as condutas *iniciais* mais urgentes para estabilização hemodinâmica e controle da lesão, respectivamente. A alternativa C combina a reposição volêmica inicial com o tratamento etiológico (IBP), sendo a conduta mais adequada como primeira etapa, enquanto as transfusões (A e D) são etapas subsequentes, dependendo da resposta à ressuscitação inicial. A alternativa B é incompleta, pois ignora o tratamento da causa (IBP) e a reposição volêmica inicial. A alternativa D é excessiva como conduta *inicial* (transfusão de plaquetas não é prioritária com plaquetas em 40.000/mm² no choque, e a transfusão de hemácias deve ser guiada pela resposta volêmica inicial).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-da51c6af-1d9b-425b-b066-903be7d2109d",
+  "usage": {
+    "completion_tokens": 381,
+    "prompt_tokens": 434,
+    "total_tokens": 815,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

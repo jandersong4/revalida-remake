@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:06:09.058667+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_99",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0ffd4f75793d2bfa5e1ceae10cb5819bf8b33fad5ae30dfa511c24ac3dd2da8e",
+  "elapsed_seconds": 1.938,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente apresenta fatores de risco para parto prematuro (história de prematuridade e encurtamento do colo uterino de 20 mm). O tratamento com progesterona é a intervenção de escolha para prevenção do parto prematuro nesses casos, especialmente quando não há contraindicações e não há história de cirurgia uterina. A progesterona natural (17-alpha-hidroxiprogesterona caproato) deve ser iniciada imediatamente e mantida até as 36 semanas gestacionais ou até o parto, conforme protocolo de prevenção do parto prematuro espontâneo. A cerclagem (A) não é indicada como primeira linha sem história de cirurgia prévia ou dilatação cervical. A nifedipina (B) é usada para inibir o trabalho de parto já instaurado, não para prevenção em paciente assintomática. O betametasona (C) é indicado para maturação pulmonar fetal quando há risco de parto prematuro iminente, não como profilaxia rotineira nestas condições.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta fatores de risco para parto prematuro (história de prematuridade e encurtamento do colo uterino de 20 mm). O tratamento com progesterona é a intervenção de escolha para prevenção do parto prematuro nesses casos, especialmente quando não há contraindicações e não há história de cirurgia uterina. A progesterona natural (17-alpha-hidroxiprogesterona caproato) deve ser iniciada imediatamente e mantida até as 36 semanas gestacionais ou até o parto, conforme protocolo de prevenção do parto prematuro espontâneo. A cerclagem (A) não é indicada como primeira linha sem história de cirurgia prévia ou dilatação cervical. A nifedipina (B) é usada para inibir o trabalho de parto já instaurado, não para prevenção em paciente assintomática. O betametasona (C) é indicado para maturação pulmonar fetal quando há risco de parto prematuro iminente, não como profilaxia rotineira nestas condições.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8d27514e-aeb7-42e5-a537-b0c7ae69308a",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 365,
+    "total_tokens": 613,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:49.530452+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5a2ad8a28f73a12f5cc6f4280f3c8e69d94e79fcb30288cfa62040d0d65cf099",
+  "elapsed_seconds": 3.435,
+  "text": "{\"answer\": \"C\", \"justification\": \"O achado ASC-US (atipias celulares de significado indeterminado) em uma paciente nuligesta, sem histórico de lesões prévias, geralmente requer acompanhamento mais próximo do que um intervalo de 3 anos. As diretrizes atuais (como as do Colégio Americano de Obstetras e Ginecologistas - ACOG, ou as brasileiras adaptadas) recomendam a repetição da citologia em um período mais curto, tipicamente 6 meses, para reavaliação, especialmente na presença de inflamação moderada, que pode influenciar o resultado. A cauterização (A) é um tratamento invasivo e não é indicada apenas por ASC-US. Repetir em 3 anos (B) é muito longo para este achado. O uso de metronidazol (D) trata infecções, mas não é o manejo primário para ASC-US, que exige vigilância citológica. Portanto, a repetição em 6 meses (C) é o manejo padrão recomendado para ASC-US.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O achado ASC-US (atipias celulares de significado indeterminado) em uma paciente nuligesta, sem histórico de lesões prévias, geralmente requer acompanhamento mais próximo do que um intervalo de 3 anos. As diretrizes atuais (como as do Colégio Americano de Obstetras e Ginecologistas - ACOG, ou as brasileiras adaptadas) recomendam a repetição da citologia em um período mais curto, tipicamente 6 meses, para reavaliação, especialmente na presença de inflamação moderada, que pode influenciar o resultado. A cauterização (A) é um tratamento invasivo e não é indicada apenas por ASC-US. Repetir em 3 anos (B) é muito longo para este achado. O uso de metronidazol (D) trata infecções, mas não é o manejo primário para ASC-US, que exige vigilância citológica. Portanto, a repetição em 6 meses (C) é o manejo padrão recomendado para ASC-US.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-38772c48-4fc7-44a4-aab0-ff128e38ef28",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 287,
+    "total_tokens": 515,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

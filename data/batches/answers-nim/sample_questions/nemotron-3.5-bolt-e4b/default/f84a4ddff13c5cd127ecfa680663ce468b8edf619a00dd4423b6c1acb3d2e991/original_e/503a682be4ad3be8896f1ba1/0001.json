@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:05.087548+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_69",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "318c9aecad68cb968024d9dfb4d5ace16bca64282f00fcf4d342370ea9f1393a",
+  "elapsed_seconds": 4.244,
+  "text": "{\"answer\": \"E\", \"justification\": \"Os critérios apresentados na questão (limites de 92 mg/dL jejum, 180 mg/dL 1h, 153 mg/dL 2h) e a idade gestacional (10 semanas) não correspondem aos protocolos padrão de rastreamento e diagnóstico de Diabetes Gestacional (DG). O rastreamento padrão geralmente ocorre entre 24 e 28 semanas. O teste de 75g (OGTT de 75g) é o mais utilizado internacionalmente (e no Brasil, seguindo diretrizes como as do Ministério da Saúde/SBDG) para o diagnóstico, e o diagnóstico é feito com pelo menos um valor alterado (dependendo do protocolo específico adotado, mas o rastreamento é feito na janela correta). As opções A e D utilizam 100g, que é um protocolo mais antigo ou específico (como o da OMS/ADA em alguns contextos), e as opções B e C sugerem idades gestacionais incorretas ou critérios de diagnóstico incorretos para o protocolo de 75g. Como a paciente está com 10 semanas, o rastreamento não deve ser realizado neste momento. Portanto, nenhuma das alternativas descreve corretamente a conduta padrão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "Os critérios apresentados na questão (limites de 92 mg/dL jejum, 180 mg/dL 1h, 153 mg/dL 2h) e a idade gestacional (10 semanas) não correspondem aos protocolos padrão de rastreamento e diagnóstico de Diabetes Gestacional (DG). O rastreamento padrão geralmente ocorre entre 24 e 28 semanas. O teste de 75g (OGTT de 75g) é o mais utilizado internacionalmente (e no Brasil, seguindo diretrizes como as do Ministério da Saúde/SBDG) para o diagnóstico, e o diagnóstico é feito com pelo menos um valor alterado (dependendo do protocolo específico adotado, mas o rastreamento é feito na janela correta). As opções A e D utilizam 100g, que é um protocolo mais antigo ou específico (como o da OMS/ADA em alguns contextos), e as opções B e C sugerem idades gestacionais incorretas ou critérios de diagnóstico incorretos para o protocolo de 75g. Como a paciente está com 10 semanas, o rastreamento não deve ser realizado neste momento. Portanto, nenhuma das alternativas descreve corretamente a conduta padrão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9f90bc12-d722-4579-bc44-ccd68f34fdcd",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 462,
+    "total_tokens": 738,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

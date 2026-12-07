@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:16:59.817175+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_91",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7cf2fc91388ae53c04c55ebb7311e2083a1cc94e1b802cc2d664d14135ff7e9f",
+  "elapsed_seconds": 1.583,
+  "text": "{\"answer\":\"C\",\"justification\":\"A apresentação clínica descreve uma cefaleia de novo início em paciente adulto, com evolução para padrão diário, dor progressivamente mais intensa e despertares noturnos. Esses são 'sinais de alarme' (red flags) que exigem investigação para excluir causas orgânicas secundárias, como tumores ou lesões vasculares. A ressonância magnética de encéfalo é o exame de imagem de escolha para avaliar a estrutura cerebral nesses casos, diferentemente da punção lombar (inicial) ou do tratamento empítrico de enxaqueca, que seriam inadequados sem antes descartar patologias graves.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A apresentação clínica descreve uma cefaleia de novo início em paciente adulto, com evolução para padrão diário, dor progressivamente mais intensa e despertares noturnos. Esses são 'sinais de alarme' (red flags) que exigem investigação para excluir causas orgânicas secundárias, como tumores ou lesões vasculares. A ressonância magnética de encéfalo é o exame de imagem de escolha para avaliar a estrutura cerebral nesses casos, diferentemente da punção lombar (inicial) ou do tratamento empítrico de enxaqueca, que seriam inadequados sem antes descartar patologias graves.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e4ae89dd-2ce0-4820-8316-e630a6acf6bb",
+  "usage": {
+    "completion_tokens": 151,
+    "prompt_tokens": 400,
+    "total_tokens": 551,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

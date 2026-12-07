@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:48:04.370167+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "625e5cf8ad95dacc4bd37e4941d02f78ca3a2bff97531b69bbdb3ace5eb64a0b",
+  "elapsed_seconds": 3.478,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta asma persistente moderada, caracterizada por sintomas diurnos frequentes, despertares noturnos semanais e limitação de atividades. As diretrizes atuais (como as da GINA - Global Initiative for Asthma) recomendam o uso de terapia de controle contínua para esta gravidade. O tratamento de primeira linha para asma persistente moderada é a combinação de Corticoide Inalatório (CI) com um Beta-agonista de Longa Ação (LABA). O CI controla a inflamação subjacente, e o LABA oferece broncodilatação de longa duração. O SABA (beta-agonista de curta duração) deve ser mantido como medicação de resgate para alívio rápido dos sintomas agudos. As outras opções estão incorretas: A) Não é o tratamento padrão para persistente moderada; C) Corticoide oral é reservado para exacerbações graves, não para controle diário; D) Corticoide oral não é para controle diário e o brometo de ipratrópio não é o padrão primário para controle nesta gravidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta asma persistente moderada, caracterizada por sintomas diurnos frequentes, despertares noturnos semanais e limitação de atividades. As diretrizes atuais (como as da GINA - Global Initiative for Asthma) recomendam o uso de terapia de controle contínua para esta gravidade. O tratamento de primeira linha para asma persistente moderada é a combinação de Corticoide Inalatório (CI) com um Beta-agonista de Longa Ação (LABA). O CI controla a inflamação subjacente, e o LABA oferece broncodilatação de longa duração. O SABA (beta-agonista de curta duração) deve ser mantido como medicação de resgate para alívio rápido dos sintomas agudos. As outras opções estão incorretas: A) Não é o tratamento padrão para persistente moderada; C) Corticoide oral é reservado para exacerbações graves, não para controle diário; D) Corticoide oral não é para controle diário e o brometo de ipratrópio não é o padrão primário para controle nesta gravidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a75212e9-377f-4647-8ad0-cbaa21c88dac",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 354,
+    "total_tokens": 605,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

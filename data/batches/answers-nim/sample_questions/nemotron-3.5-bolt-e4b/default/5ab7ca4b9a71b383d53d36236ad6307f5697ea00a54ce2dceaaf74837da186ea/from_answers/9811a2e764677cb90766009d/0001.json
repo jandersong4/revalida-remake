@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:57.223861+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "21188f46e627cff2c392590c05ba7429848c1f9dc238173d704cc21a06f00cd8",
+  "elapsed_seconds": 3.334,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta um hematoma subcapsular hepático pequeno, sem sinais de sangramento ativo ou instabilidade hemodinâmica (sinais vitais estáveis). Lesões hepáticas estáveis e pequenas, sem sinais de hemorragia ativa ou instabilidade, geralmente são manejadas de forma conservadora. A internação em unidade de monitorização (não necessariamente UTI, mas monitorização rigorosa) com acompanhamento laboratorial (hematócrito seriado) e reavaliação por imagem (tomografia a cada 48 horas) é o padrão ouro para monitorar a evolução do sangramento sem intervenção cirúrgica imediata. A laparotomia (A e B) é reservada para sangramentos ativos, instabilidade hemodinâmica ou lesões mais graves. A opção C é muito restritiva, pois a UTI é indicada para instabilidade, não apenas para monitoramento de lesão estável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um hematoma subcapsular hepático pequeno, sem sinais de sangramento ativo ou instabilidade hemodinâmica (sinais vitais estáveis). Lesões hepáticas estáveis e pequenas, sem sinais de hemorragia ativa ou instabilidade, geralmente são manejadas de forma conservadora. A internação em unidade de monitorização (não necessariamente UTI, mas monitorização rigorosa) com acompanhamento laboratorial (hematócrito seriado) e reavaliação por imagem (tomografia a cada 48 horas) é o padrão ouro para monitorar a evolução do sangramento sem intervenção cirúrgica imediata. A laparotomia (A e B) é reservada para sangramentos ativos, instabilidade hemodinâmica ou lesões mais graves. A opção C é muito restritiva, pois a UTI é indicada para instabilidade, não apenas para monitoramento de lesão estável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7000e0ef-bfe2-444c-8eb2-2cf048348da2",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 337,
+    "total_tokens": 539,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

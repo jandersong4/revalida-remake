@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:46.861239+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3487fcea0a3a56ddff8978d12f83d45a8e5849a18bdc5a7d55b008f41f07fc59",
+  "elapsed_seconds": 4.865,
+  "text": "{\"answer\": \"E\", \"justification\": \"O paciente apresenta uma queimadura elétrica de baixa voltagem, superficial, localizada na mão, sem sinais de comprometimento vascular ou neurológico, e está hemodinamicamente estável, sem queixas sistêmicas ou alterações renais (urina clara). A conduta inicial deve ser conservadora, focada no manejo da dor, curativo adequado e observação clínica, sem necessidade imediata de procedimentos invasivos ou internação complexa. As opções A, B, C e D sugerem intervenções desnecessárias ou exageradas para este quadro leve:\\n- A: Fasciotomia é para lesões profundas/compartimento, não indicada aqui.\\n- B: Sondagem vesical e pesquisa de mioglobina são indicadas em suspeita de lesão renal/rabdomiólise, o que não há evidência neste caso (urina clara).\\n- C: 9% de superfície corporal queimada (SCQ) é uma estimativa que não se aplica a uma lesão superficial localizada na mão, e a avaliação cirúrgica imediata não é necessária para lesões superficiais estáveis.\\n- D: Reposição endovenosa e transferência para centro especializado são indicadas para queimaduras mais extensas ou com instabilidade, o que não é o caso.\\nPortanto, a conduta inicial correta é manejo ambulatorial/observação no PS com analgesia e cuidados locais, tornando a alternativa E a mais apropriada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente apresenta uma queimadura elétrica de baixa voltagem, superficial, localizada na mão, sem sinais de comprometimento vascular ou neurológico, e está hemodinamicamente estável, sem queixas sistêmicas ou alterações renais (urina clara). A conduta inicial deve ser conservadora, focada no manejo da dor, curativo adequado e observação clínica, sem necessidade imediata de procedimentos invasivos ou internação complexa. As opções A, B, C e D sugerem intervenções desnecessárias ou exageradas para este quadro leve:\n- A: Fasciotomia é para lesões profundas/compartimento, não indicada aqui.\n- B: Sondagem vesical e pesquisa de mioglobina são indicadas em suspeita de lesão renal/rabdomiólise, o que não há evidência neste caso (urina clara).\n- C: 9% de superfície corporal queimada (SCQ) é uma estimativa que não se aplica a uma lesão superficial localizada na mão, e a avaliação cirúrgica imediata não é necessária para lesões superficiais estáveis.\n- D: Reposição endovenosa e transferência para centro especializado são indicadas para queimaduras mais extensas ou com instabilidade, o que não é o caso.\nPortanto, a conduta inicial correta é manejo ambulatorial/observação no PS com analgesia e cuidados locais, tornando a alternativa E a mais apropriada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-209f022b-d4ad-4020-9235-977efbbb8e10",
+  "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 407,
+    "total_tokens": 725,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

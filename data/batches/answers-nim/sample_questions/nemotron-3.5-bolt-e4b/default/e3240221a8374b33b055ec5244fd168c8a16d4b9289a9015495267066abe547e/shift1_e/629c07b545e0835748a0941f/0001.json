@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:44.420370+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "da77f1fa9e3306ff01ec2955c6343ca1b232215b4f8e466d2e31f2422dca6899",
+  "elapsed_seconds": 3.684,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente tem 10 dias de vida, TGA simples com CIA ampla, está em bom estado geral, com pulsos normais e sem sinais de insuficiência cardíaca. O ecocardiograma já confirmou anatomia favorável para correção cirúrgica. Em neonatos estáveis com anatomia adequada, a conduta imediata, após a estabilização inicial (que já está ocorrendo com a prostaglandina e saturação estável), é o encaminhamento para a correção cirúrgica definitiva, pois a manutenção da terapia medicamentosa (prostaglandina) é uma ponte para a cirurgia, e não o tratamento definitivo em si. A atriosseptostomia por balão (A) é uma opção, mas a cirurgia é o padrão ouro quando a anatomia é favorável. A prostaglandina (B) já está sendo administrada. A oxigenoterapia (D) deve ser ajustada para otimizar a saturação, mas não é a conduta *imediata* prioritária sobre a correção definitiva, dado o bom estado clínico e a anatomia favorável. Portanto, o encaminhamento cirúrgico é a conduta mais apropriada neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente tem 10 dias de vida, TGA simples com CIA ampla, está em bom estado geral, com pulsos normais e sem sinais de insuficiência cardíaca. O ecocardiograma já confirmou anatomia favorável para correção cirúrgica. Em neonatos estáveis com anatomia adequada, a conduta imediata, após a estabilização inicial (que já está ocorrendo com a prostaglandina e saturação estável), é o encaminhamento para a correção cirúrgica definitiva, pois a manutenção da terapia medicamentosa (prostaglandina) é uma ponte para a cirurgia, e não o tratamento definitivo em si. A atriosseptostomia por balão (A) é uma opção, mas a cirurgia é o padrão ouro quando a anatomia é favorável. A prostaglandina (B) já está sendo administrada. A oxigenoterapia (D) deve ser ajustada para otimizar a saturação, mas não é a conduta *imediata* prioritária sobre a correção definitiva, dado o bom estado clínico e a anatomia favorável. Portanto, o encaminhamento cirúrgico é a conduta mais apropriada neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-810e3635-ba44-44e9-a6f1-1bf762c5b6dd",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 351,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

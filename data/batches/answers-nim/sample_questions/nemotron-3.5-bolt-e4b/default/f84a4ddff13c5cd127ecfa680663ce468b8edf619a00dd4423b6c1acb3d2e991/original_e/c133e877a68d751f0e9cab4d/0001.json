@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:10.445694+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b6d534a3d785a2350b61cb4243ed8f119bddb347ccebc8ec57d2d90172d80b4d",
+  "elapsed_seconds": 3.86,
+  "text": "{\"answer\": \"A\", \"justification\": \"O recém-nascido apresenta sinais de depressão respiratória (respiração irregular) e bradicardia (FC = 80 bpm) após as manobras iniciais de reanimação (secura, aspiração, posicionamento). De acordo com os protocolos de reanimação neonatal (ex: NRP/AHA), quando as manobras iniciais não restauram a frequência cardíaca acima de 100 bpm ou a respiração eficaz, a próxima etapa crucial é a Ventilação com Pressão Positiva (VPP) com máscara facial. A VPP visa melhorar a oxigenação e a ventilação, o que geralmente leva à melhora da frequência cardíaca. A massagem cardíaca (B) só é indicada se a FC permanecer < 60 bpm após 30 segundos de VPP eficaz. A intubação (C) e a aspiração traqueal (D) são procedimentos mais avançados e não são a conduta imediata após a falha da VPP inicial. Portanto, a VPP é a próxima etapa prioritária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O recém-nascido apresenta sinais de depressão respiratória (respiração irregular) e bradicardia (FC = 80 bpm) após as manobras iniciais de reanimação (secura, aspiração, posicionamento). De acordo com os protocolos de reanimação neonatal (ex: NRP/AHA), quando as manobras iniciais não restauram a frequência cardíaca acima de 100 bpm ou a respiração eficaz, a próxima etapa crucial é a Ventilação com Pressão Positiva (VPP) com máscara facial. A VPP visa melhorar a oxigenação e a ventilação, o que geralmente leva à melhora da frequência cardíaca. A massagem cardíaca (B) só é indicada se a FC permanecer < 60 bpm após 30 segundos de VPP eficaz. A intubação (C) e a aspiração traqueal (D) são procedimentos mais avançados e não são a conduta imediata após a falha da VPP inicial. Portanto, a VPP é a próxima etapa prioritária.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a9cd3711-84d6-4aec-8460-a7271f28bf80",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 390,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

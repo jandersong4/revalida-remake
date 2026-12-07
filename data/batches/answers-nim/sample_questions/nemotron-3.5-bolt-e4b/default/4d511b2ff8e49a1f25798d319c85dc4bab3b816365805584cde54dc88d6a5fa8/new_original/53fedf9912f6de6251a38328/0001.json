@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:11:41.735960+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2024_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2a62c591f33873b46c26b32a5e3de29c7dc7acb09f25bc67cb7d497772891c49",
+  "elapsed_seconds": 3.396,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente é um tabagista pesado (39 anos/maço) e apresenta um nódulo pulmonar sólido único de 18 mm. Nódulos com diâmetro $\\\\ge 15$ mm em pacientes de alto risco (tabagistas pesados) requerem investigação mais aprofundada do que apenas vigilância. Embora a biópsia seja o padrão ouro para diagnóstico definitivo, a broncoscopia com lavagem brônquica (ou biópsia brônquica) é frequentemente o primeiro passo invasivo recomendado para caracterizar o nódulo, especialmente se for acessível por via brônquica, antes de procedimentos mais invasivos como biópsia guiada por ultrassom ou CT, dependendo da localização exata e da avaliação radiológica completa (como o score Fleischner modificado para alto risco). Em muitos protocolos clínicos para nódulos de 15-30 mm em alto risco, a broncoscopia é indicada para obter material diagnóstico, enquanto a vigilância anual (A) é inadequada para um nódulo de 18 mm em alto risco. A biópsia guiada por ultrassom (D) é mais indicada para nódulos periféricos que não são acessíveis por broncoscopia, mas a broncoscopia é um passo inicial crucial para avaliação endobrônquica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente é um tabagista pesado (39 anos/maço) e apresenta um nódulo pulmonar sólido único de 18 mm. Nódulos com diâmetro $\\ge 15$ mm em pacientes de alto risco (tabagistas pesados) requerem investigação mais aprofundada do que apenas vigilância. Embora a biópsia seja o padrão ouro para diagnóstico definitivo, a broncoscopia com lavagem brônquica (ou biópsia brônquica) é frequentemente o primeiro passo invasivo recomendado para caracterizar o nódulo, especialmente se for acessível por via brônquica, antes de procedimentos mais invasivos como biópsia guiada por ultrassom ou CT, dependendo da localização exata e da avaliação radiológica completa (como o score Fleischner modificado para alto risco). Em muitos protocolos clínicos para nódulos de 15-30 mm em alto risco, a broncoscopia é indicada para obter material diagnóstico, enquanto a vigilância anual (A) é inadequada para um nódulo de 18 mm em alto risco. A biópsia guiada por ultrassom (D) é mais indicada para nódulos periféricos que não são acessíveis por broncoscopia, mas a broncoscopia é um passo inicial crucial para avaliação endobrônquica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-00af7936-fa72-437b-8610-62de00cb4229",
+  "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 345,
+    "total_tokens": 646,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:30.020493+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f3cf6927fc3a3b926d4d09dfd551e366d47737e5bd0a733593ebbe2aa539b697",
+  "elapsed_seconds": 3.372,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico descrito (desacelerações tardias recorrentes, bradicardia fetal persistente de 90 bpm por mais de 10 minutos, ausência de resposta a medidas de suporte como mudança de posição e oxigênio, e presença de mecônio espesso) configura sofrimento fetal agudo grave e indica comprometimento fetal significativo. Nesses casos, a conduta imediata e prioritária é a resolução da situação fetal, que, dada a iminência de acidose e hipóxia, é a interrupção da gestação por via obstétrica, sendo a cesariana a via mais segura e indicada para evitar morbimortalidade fetal e materna. As opções B e C são inadequadas pois a aceleração do parto ou o uso de tocolíticos não resolvem a hipóxia fetal estabelecida. A opção D já foi tentada e falhou, não sendo mais suficiente diante da persistência da bradicardia grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico descrito (desacelerações tardias recorrentes, bradicardia fetal persistente de 90 bpm por mais de 10 minutos, ausência de resposta a medidas de suporte como mudança de posição e oxigênio, e presença de mecônio espesso) configura sofrimento fetal agudo grave e indica comprometimento fetal significativo. Nesses casos, a conduta imediata e prioritária é a resolução da situação fetal, que, dada a iminência de acidose e hipóxia, é a interrupção da gestação por via obstétrica, sendo a cesariana a via mais segura e indicada para evitar morbimortalidade fetal e materna. As opções B e C são inadequadas pois a aceleração do parto ou o uso de tocolíticos não resolvem a hipóxia fetal estabelecida. A opção D já foi tentada e falhou, não sendo mais suficiente diante da persistência da bradicardia grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cd18a222-662e-4083-8be5-03b0889e2206",
+  "usage": {
+    "completion_tokens": 212,
+    "prompt_tokens": 388,
+    "total_tokens": 600,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

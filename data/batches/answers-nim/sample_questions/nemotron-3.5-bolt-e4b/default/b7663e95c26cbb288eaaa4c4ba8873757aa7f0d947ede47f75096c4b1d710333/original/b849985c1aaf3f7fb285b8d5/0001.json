@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:47.652717+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b2ffdf3e5f3276a988a991ff2a11bc03e6112745739cdeba5e11c24c3755aaee",
+  "elapsed_seconds": 5.52,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta um quadro sugestivo de infecção (tosse há 8 dias, pápulas com escoriações) e é etilista. A presença de lesões cutâneas (pápulas com escoriações) em um paciente com histórico de etilismo e tosse crônica levanta a suspeita de tuberculose (TB), especialmente em um contexto de vulnerabilidade social (morador de rua). O teste do escarro (BAAR - Baciloscopia direta) é o exame inicial e prioritário para rastreio de TB pulmonar, que é uma doença grave e de notificação compulsória. Embora o teste rápido de sífilis (D) seja importante em pacientes vulneráveis, a combinação de tosse e lesões cutâneas aponta mais fortemente para a necessidade de investigar TB primeiro. A TC de tórax (A) é um exame complementar, não o inicial. A dosagem de Tiamina (B) é relevante em etilistas, mas não é a prioridade diagnóstica para o quadro infeccioso/dermatológico apresentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta um quadro sugestivo de infecção (tosse há 8 dias, pápulas com escoriações) e é etilista. A presença de lesões cutâneas (pápulas com escoriações) em um paciente com histórico de etilismo e tosse crônica levanta a suspeita de tuberculose (TB), especialmente em um contexto de vulnerabilidade social (morador de rua). O teste do escarro (BAAR - Baciloscopia direta) é o exame inicial e prioritário para rastreio de TB pulmonar, que é uma doença grave e de notificação compulsória. Embora o teste rápido de sífilis (D) seja importante em pacientes vulneráveis, a combinação de tosse e lesões cutâneas aponta mais fortemente para a necessidade de investigar TB primeiro. A TC de tórax (A) é um exame complementar, não o inicial. A dosagem de Tiamina (B) é relevante em etilistas, mas não é a prioridade diagnóstica para o quadro infeccioso/dermatológico apresentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3ffb151e-1b07-406f-91af-6a95463e0d66",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 336,
+    "total_tokens": 579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

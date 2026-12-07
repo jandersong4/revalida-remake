@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:31.737808+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8055c00fe3c58973ef22f9bff9228e5829953fde9165625fd8ab19e4e127a0e9",
+  "elapsed_seconds": 4.725,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresentou quadro sugestivo de tuberculose (tosse produtiva > 2 meses, perda de peso, sudorese noturna) e teste rápido molecular (TRM) positivo para TB, com resistência à rifampicina negativa. O diagnóstico de TB pulmonar ativa é altamente provável com o TRM positivo. O tratamento da TB deve ser iniciado o mais rápido possível para evitar a progressão da doença e a disseminação, seguindo os protocolos do Ministério da Saúde (MS). O esquema básico inicial (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE) deve ser iniciado imediatamente. A coleta de cultura de escarro e o teste de sensibilidade (DST) são importantes para confirmação laboratorial e monitoramento, mas não devem atrasar o início do tratamento. Portanto, a conduta correta é iniciar o tratamento imediatamente e reavaliar com os resultados laboratoriais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresentou quadro sugestivo de tuberculose (tosse produtiva > 2 meses, perda de peso, sudorese noturna) e teste rápido molecular (TRM) positivo para TB, com resistência à rifampicina negativa. O diagnóstico de TB pulmonar ativa é altamente provável com o TRM positivo. O tratamento da TB deve ser iniciado o mais rápido possível para evitar a progressão da doença e a disseminação, seguindo os protocolos do Ministério da Saúde (MS). O esquema básico inicial (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE) deve ser iniciado imediatamente. A coleta de cultura de escarro e o teste de sensibilidade (DST) são importantes para confirmação laboratorial e monitoramento, mas não devem atrasar o início do tratamento. Portanto, a conduta correta é iniciar o tratamento imediatamente e reavaliar com os resultados laboratoriais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-95e7861a-7ed6-4faf-a750-cc4e07539172",
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 471,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

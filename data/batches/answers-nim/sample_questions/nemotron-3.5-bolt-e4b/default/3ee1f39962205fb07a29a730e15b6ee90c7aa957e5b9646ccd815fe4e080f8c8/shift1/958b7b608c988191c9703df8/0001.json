@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:42.578173+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_34",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f402f09ebd5eb6f3de540cc2858e904ee423cd36a3a3901fe2222b682890bf22",
+  "elapsed_seconds": 2.822,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta histórico familiar de trombose (mãe e tia materna), o que a coloca em risco aumentado para trombofilias hereditárias. A conduta inicial não é iniciar tratamento (C) nem apenas seguir o pré-natal habitual (A), pois o risco não foi avaliado. A opção B é muito ampla. A conduta correta é investigar as trombofilias hereditárias mais comuns (Anticoagulante Lúpico, Anticardiolipina e Anti-beta-2 Glicoproteína 1) antes de iniciar qualquer terapia profilática (C), pois o tratamento deve ser guiado por exames laboratoriais específicos para confirmar ou excluir a presença de fatores de risco trombofílicos, e não apenas por suspeita clínica baseada em histórico familiar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta histórico familiar de trombose (mãe e tia materna), o que a coloca em risco aumentado para trombofilias hereditárias. A conduta inicial não é iniciar tratamento (C) nem apenas seguir o pré-natal habitual (A), pois o risco não foi avaliado. A opção B é muito ampla. A conduta correta é investigar as trombofilias hereditárias mais comuns (Anticoagulante Lúpico, Anticardiolipina e Anti-beta-2 Glicoproteína 1) antes de iniciar qualquer terapia profilática (C), pois o tratamento deve ser guiado por exames laboratoriais específicos para confirmar ou excluir a presença de fatores de risco trombofílicos, e não apenas por suspeita clínica baseada em histórico familiar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ad524ec0-f0ca-4c60-ae7f-81cf46b80995",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 323,
+    "total_tokens": 498,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

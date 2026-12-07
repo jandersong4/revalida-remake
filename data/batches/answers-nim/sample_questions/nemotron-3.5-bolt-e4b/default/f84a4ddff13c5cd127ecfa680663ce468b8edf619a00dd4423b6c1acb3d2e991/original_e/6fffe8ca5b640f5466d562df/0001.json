@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:29.829899+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a1cb1bc1d630f7cafa9b38c20598b4a2741c8605ad52289e0d57bd59b1b17f45",
+  "elapsed_seconds": 4.499,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais e sintomas de uma infecção pélvica aguda (PID) grave, caracterizada por dor abdominal intensa, febre alta (39,1°C), instabilidade hemodinâmica leve (PA 100x60 mmHg), dor à descompressão brusca (sinal de peritonite/inflamação peritoneal) e sinais de infecção cervical/anexial (secreção purulenta, dor à mobilização do colo e anexos bilateralmente). A presença de febre alta e sinais de inflamação peritoneal/sistêmica exige manejo hospitalar imediato. O tratamento inicial deve ser com antibioticoterapia intravenosa (injetável) para cobrir os patógenos típicos da PID (ex: C. trachomatis, N. gonorrhoeae) e estabilizar a paciente, sem esperar a identificação etiológica (A) ou optar por tratamento ambulatorial (C), que é inadequado para este quadro grave. A cirurgia (D) não é a conduta imediata, a menos que haja sinais de abscesso ou sepse refratária, mas o manejo inicial é clínico-antibiótico em ambiente hospitalar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas de uma infecção pélvica aguda (PID) grave, caracterizada por dor abdominal intensa, febre alta (39,1°C), instabilidade hemodinâmica leve (PA 100x60 mmHg), dor à descompressão brusca (sinal de peritonite/inflamação peritoneal) e sinais de infecção cervical/anexial (secreção purulenta, dor à mobilização do colo e anexos bilateralmente). A presença de febre alta e sinais de inflamação peritoneal/sistêmica exige manejo hospitalar imediato. O tratamento inicial deve ser com antibioticoterapia intravenosa (injetável) para cobrir os patógenos típicos da PID (ex: C. trachomatis, N. gonorrhoeae) e estabilizar a paciente, sem esperar a identificação etiológica (A) ou optar por tratamento ambulatorial (C), que é inadequado para este quadro grave. A cirurgia (D) não é a conduta imediata, a menos que haja sinais de abscesso ou sepse refratária, mas o manejo inicial é clínico-antibiótico em ambiente hospitalar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0dab207d-bb53-483e-a326-ae117975f768",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 463,
+    "total_tokens": 728,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:05.317605+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "863a4b11b7a67f4f6072b5d6fa5455059c9af54dd4be7f9246655af59197d7d3",
+  "elapsed_seconds": 3.395,
+  "text": "{\"answer\": \"D\", \"justification\": \"A territorialização na Atenção Básica (AB) envolve um processo sequencial: primeiro a definição do território (macro/meso/microárea), depois o cadastramento das famílias dentro desse território. Embora os Agentes Comunitários de Saúde (ACS) sejam cruciais na coleta de dados, o processo de territorialização e o cadastramento das famílias são responsabilidades compartilhadas e coordenadas por toda a equipe de saúde (médico, enfermeiro, técnico, etc.), e não apenas dos ACS. As alternativas A, B e C apresentam incorreções: A) Dados socioeconômicos não são primariamente coletados no sistema de agravos de notificação; B) A delimitação não é estritamente geográfica/administrativa, mas sim populacional e de adscrição; C) O processo não finaliza apenas com o cadastramento, mas com o planejamento das ações baseado nesses dados, e é uma responsabilidade da equipe, não apenas dos ACS.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A territorialização na Atenção Básica (AB) envolve um processo sequencial: primeiro a definição do território (macro/meso/microárea), depois o cadastramento das famílias dentro desse território. Embora os Agentes Comunitários de Saúde (ACS) sejam cruciais na coleta de dados, o processo de territorialização e o cadastramento das famílias são responsabilidades compartilhadas e coordenadas por toda a equipe de saúde (médico, enfermeiro, técnico, etc.), e não apenas dos ACS. As alternativas A, B e C apresentam incorreções: A) Dados socioeconômicos não são primariamente coletados no sistema de agravos de notificação; B) A delimitação não é estritamente geográfica/administrativa, mas sim populacional e de adscrição; C) O processo não finaliza apenas com o cadastramento, mas com o planejamento das ações baseado nesses dados, e é uma responsabilidade da equipe, não apenas dos ACS.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6c4e09d5-3f0a-4998-bd79-b47513d96e2b",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 369,
+    "total_tokens": 583,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

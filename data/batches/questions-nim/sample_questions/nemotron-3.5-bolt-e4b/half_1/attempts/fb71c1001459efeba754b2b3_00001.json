@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_53",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "0bd8558590b83a95b049d097724db871490e8d83b48ce1abdbcae18cede3552f",
+  "timestamp": "2026-11-27T13:53:39.498640+00:00",
+  "raw_response": {
+    "id": "chatcmpl-acc09b18-7d7c-4b4c-8d71-1e8b76010d49",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 35 anos de idade, vivendo com HIV/AIDS há alguns anos, sem adesão à terapia antirretroviral indicada (TARV), é internado em hospital de média complexidade com quadro de tosse produtiva, febre e dor torácica, associados à imagem radiológica compatível com condensação em base direita, sendo iniciado tratamento com amoxicilina-clavulanato. Dada a alta prevalência de tuberculose multirresistente (TB-MDR) em pacientes imunossuprimidos e a necessidade de diagnóstico rápido para direcionamento terapêutico adequado, qual exame laboratorial é o mais recomendado inicialmente para triagem e detecção de resistência à rifampicina?\\nA) pesquisa de bacilo álcool-ácido resistente no escarro.\\nB) realização de ensaio de liberação de gama-interferon no sangue periférico.\\nC) amplificação automatizada de ácido nucleico (ensaio Xpert MTB/RIF) no escarro.\\nD) cultura de escarro (meio de Lowenstein-Jensen).\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787620,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 233,
+      "prompt_tokens": 405,
+      "total_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-acc09b18-7d7c-4b4c-8d71-1e8b76010d49",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 35 anos de idade, vivendo com HIV/AIDS há alguns anos, sem adesão à terapia antirretroviral indicada (TARV), é internado em hospital de média complexidade com quadro de tosse produtiva, febre e dor torácica, associados à imagem radiológica compatível com condensação em base direita, sendo iniciado tratamento com amoxicilina-clavulanato. Dada a alta prevalência de tuberculose multirresistente (TB-MDR) em pacientes imunossuprimidos e a necessidade de diagnóstico rápido para direcionamento terapêutico adequado, qual exame laboratorial é o mais recomendado inicialmente para triagem e detecção de resistência à rifampicina?\\nA) pesquisa de bacilo álcool-ácido resistente no escarro.\\nB) realização de ensaio de liberação de gama-interferon no sangue periférico.\\nC) amplificação automatizada de ácido nucleico (ensaio Xpert MTB/RIF) no escarro.\\nD) cultura de escarro (meio de Lowenstein-Jensen).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 405,
+    "total_tokens": 638,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

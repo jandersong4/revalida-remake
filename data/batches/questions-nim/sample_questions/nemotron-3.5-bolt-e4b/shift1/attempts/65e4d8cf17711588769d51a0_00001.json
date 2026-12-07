@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_70",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "ad73732556eb953f344b55bc7b87338eed65468493e0edc5abd1dc22787c4d0a",
+  "timestamp": "2026-11-27T04:33:15.999160+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c97354cb-298d-40e0-b041-0bd7cb5d4355",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma gestante de 34 semanas, com histórico de hipertensão gestacional controlada e sangramento vaginal abundante associado a dor intensa e sinais de sofrimento fetal (FCF 120 bpm sem variabilidade), o exame especular revela sangramento proveniente do canal cervical, com colo impérvio. Qual a conduta mais apropriada diante deste quadro clínico?\\nA) a cesariana está bem indicada, pois o diagnóstico mais provável é descolamento prematuro de placenta e não há sinais de parto iminente.\\nB) a cesariana está bem indicada, pois o diagnóstico mais provável é placenta prévia, que é uma indicação absoluta de via alta.\\nC) a cesariana não deve ser indicada antes de realizar um ultrassom para avaliar a causa do sangramento.\\nD) a cesariana não está bem indicada, pois casos de hipertensão com uma cesárea prévia não indicam absolutamente cesariana.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753996,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 207,
+      "prompt_tokens": 653,
+      "total_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c97354cb-298d-40e0-b041-0bd7cb5d4355",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma gestante de 34 semanas, com histórico de hipertensão gestacional controlada e sangramento vaginal abundante associado a dor intensa e sinais de sofrimento fetal (FCF 120 bpm sem variabilidade), o exame especular revela sangramento proveniente do canal cervical, com colo impérvio. Qual a conduta mais apropriada diante deste quadro clínico?\\nA) a cesariana está bem indicada, pois o diagnóstico mais provável é descolamento prematuro de placenta e não há sinais de parto iminente.\\nB) a cesariana está bem indicada, pois o diagnóstico mais provável é placenta prévia, que é uma indicação absoluta de via alta.\\nC) a cesariana não deve ser indicada antes de realizar um ultrassom para avaliar a causa do sangramento.\\nD) a cesariana não está bem indicada, pois casos de hipertensão com uma cesárea prévia não indicam absolutamente cesariana.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 653,
+    "total_tokens": 860,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

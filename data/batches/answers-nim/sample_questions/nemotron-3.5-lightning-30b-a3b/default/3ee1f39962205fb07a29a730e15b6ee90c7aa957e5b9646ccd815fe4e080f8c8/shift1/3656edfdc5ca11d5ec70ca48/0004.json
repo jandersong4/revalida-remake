@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:31.418579+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_45",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e785590605b3433c44425403a6a16d5d3b3de7c15153b8275a115d026d32f794",
+  "elapsed_seconds": 1.415,
+  "text": "{\"answer\":\"D\",\"justification\":\"A conduta mais adequada é iniciar o tratamento antituberculoso padrão (rifampicina, isoniazida, pirazinamida e etambutol) imediatamente, dada a alta suspeita clínica de tuberculose pulmonar com sintomas há 3 meses, mesmo com baciloscopias negativas. O diagnóstico de tuberculose baseia-se na clínica e na resposta ao tratamento, e não apenas nos exames laboratoriais iniciais. O início precoce do tratamento é crucial para evitar complicações e transmissão. A cultura de escarro e o teste de sensibilidade devem ser solicitados concomitantemente para monitorar a adesão ao tratamento e identificar resistência medicamentosa, permitindo reavaliação do esquema se necessário. Portanto, iniciar o tratamento básico e reavaliar após os resultados complementares é a conduta correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A conduta mais adequada é iniciar o tratamento antituberculoso padrão (rifampicina, isoniazida, pirazinamida e etambutol) imediatamente, dada a alta suspeita clínica de tuberculose pulmonar com sintomas há 3 meses, mesmo com baciloscopias negativas. O diagnóstico de tuberculose baseia-se na clínica e na resposta ao tratamento, e não apenas nos exames laboratoriais iniciais. O início precoce do tratamento é crucial para evitar complicações e transmissão. A cultura de escarro e o teste de sensibilidade devem ser solicitados concomitantemente para monitorar a adesão ao tratamento e identificar resistência medicamentosa, permitindo reavaliação do esquema se necessário. Portanto, iniciar o tratamento básico e reavaliar após os resultados complementares é a conduta correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6295f20b-504a-4089-b207-563aa8441922",
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 403,
+    "total_tokens": 598,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

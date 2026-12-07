@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:37.212550+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "99e1a761f710843493a9db8e2da63cd2f2aa17218cf28d4e488eeb91b68f363c",
+  "elapsed_seconds": 3.923,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta exacerbação de asma moderada, com sintomas persistentes (sibilos, FR elevada, O2 95-96%, Peak Flow 60% do previsto) apesar do tratamento inicial (SABA + corticoide oral). O próximo passo é otimizar o broncodilatador e adicionar um anticolinérgico (ipratrópio). A manutenção em observação é necessária, mas a terapia deve ser intensificada. A opção C propõe a internação (enfermaria) para monitorização adequada e a administração combinada de salbutamol e ipratrópio em intervalos curtos (1/1 hora) até a estabilização, o que é o manejo padrão para exacerbações moderadas que não respondem totalmente ao tratamento inicial ambulatorial. A opção A sugere sulfato de magnésio, que é mais indicado em crises graves ou refratárias, e a combinação de Ipratrópio/Salbutamol é mais imediata. A opção B é insuficiente, pois o tratamento precisa ser escalonado. A opção D (intubação) é inadequada, pois a paciente está estável hemodinamicamente e com saturação >95% em O2 suplementar, sem sinais de insuficiência respiratória iminente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta exacerbação de asma moderada, com sintomas persistentes (sibilos, FR elevada, O2 95-96%, Peak Flow 60% do previsto) apesar do tratamento inicial (SABA + corticoide oral). O próximo passo é otimizar o broncodilatador e adicionar um anticolinérgico (ipratrópio). A manutenção em observação é necessária, mas a terapia deve ser intensificada. A opção C propõe a internação (enfermaria) para monitorização adequada e a administração combinada de salbutamol e ipratrópio em intervalos curtos (1/1 hora) até a estabilização, o que é o manejo padrão para exacerbações moderadas que não respondem totalmente ao tratamento inicial ambulatorial. A opção A sugere sulfato de magnésio, que é mais indicado em crises graves ou refratárias, e a combinação de Ipratrópio/Salbutamol é mais imediata. A opção B é insuficiente, pois o tratamento precisa ser escalonado. A opção D (intubação) é inadequada, pois a paciente está estável hemodinamicamente e com saturação >95% em O2 suplementar, sem sinais de insuficiência respiratória iminente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7fc16f6c-7a30-4bc5-af93-fbef271caf82",
+  "usage": {
+    "completion_tokens": 287,
+    "prompt_tokens": 616,
+    "total_tokens": 903,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 512
+    }
+  }
+}

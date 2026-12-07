@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:38.503708+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9a4adb8d44d5038ccd4658cdc82d762220139a4b794b6a26c0b77e86084b9b32",
+  "elapsed_seconds": 1.083,
+  "text": "{\"answer\":\"A\",\"justification\":\"A mulher tem 34 anos e realizou um exame citopatológico normal há 3 anos. Segundo as diretrizes do Ministério da Saúde para o rastreamento do câncer do colo do útero, o intervalo recomendado para mulheres com resultados normais é de 3 anos. Como o exame anterior foi há mais de 3 anos e não há registro recente no prontuário, o médico de família deve repetir o exame citopatológico do colo uterino no momento da consulta. As outras alternativas sugerem tempos de retorno inadequados (6 ou 12 meses) ou encaminhamentos diretos para colposcopia, que não são indicados para o rastreamento rotineiro em paciente assintomática com histórico de exame normal há 3 anos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A mulher tem 34 anos e realizou um exame citopatológico normal há 3 anos. Segundo as diretrizes do Ministério da Saúde para o rastreamento do câncer do colo do útero, o intervalo recomendado para mulheres com resultados normais é de 3 anos. Como o exame anterior foi há mais de 3 anos e não há registro recente no prontuário, o médico de família deve repetir o exame citopatológico do colo uterino no momento da consulta. As outras alternativas sugerem tempos de retorno inadequados (6 ou 12 meses) ou encaminhamentos diretos para colposcopia, que não são indicados para o rastreamento rotineiro em paciente assintomática com histórico de exame normal há 3 anos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7084344c-ccc2-452d-9f57-7a07c2a0d122",
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 455,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

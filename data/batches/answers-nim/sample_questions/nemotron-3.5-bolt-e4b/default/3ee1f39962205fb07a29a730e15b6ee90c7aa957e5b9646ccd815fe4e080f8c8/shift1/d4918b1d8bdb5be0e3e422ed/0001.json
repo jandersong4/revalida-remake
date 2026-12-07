@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:35.704467+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "81aedae08717b72b2672ed8e3f6757c25da6889901fe978d43d614519850da0e",
+  "elapsed_seconds": 3.271,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta dor lombar irradiada (ciatalgia) compatível com protrusão discal em L4-L5, mas não há sinais de síndrome de cauda equina (ausência de alterações urinárias ou anestesia perineal) nem compressão radicular importante na RM. A presença de hipoestesia lateral da coxa e perna esquerda sugere comprometimento radicular leve a moderado. A conduta inicial para radiculopatia não complicada é o tratamento conservador (repouso relativo, fisioterapia, modificação de atividades) associado ao uso de anti-inflamatórios não esteroidais (AINEs) para controle da dor e inflamação. Opioides (B) não são a primeira linha, e a descompressão cirúrgica de urgência (A) é reservada para déficits neurológicos graves ou cauda equina. A sondagem vesical (C) é desnecessária, pois não há sinais de disfunção esfincteriana.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta dor lombar irradiada (ciatalgia) compatível com protrusão discal em L4-L5, mas não há sinais de síndrome de cauda equina (ausência de alterações urinárias ou anestesia perineal) nem compressão radicular importante na RM. A presença de hipoestesia lateral da coxa e perna esquerda sugere comprometimento radicular leve a moderado. A conduta inicial para radiculopatia não complicada é o tratamento conservador (repouso relativo, fisioterapia, modificação de atividades) associado ao uso de anti-inflamatórios não esteroidais (AINEs) para controle da dor e inflamação. Opioides (B) não são a primeira linha, e a descompressão cirúrgica de urgência (A) é reservada para déficits neurológicos graves ou cauda equina. A sondagem vesical (C) é desnecessária, pois não há sinais de disfunção esfincteriana.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9c4bbdf4-5532-44b6-ba56-42f57d3c49c4",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 393,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

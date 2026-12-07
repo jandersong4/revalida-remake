@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:02.589457+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_19",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d31e2dc082286dc5e1f90e7613962382c5ca716b13bdf1836d3f8cdcd4b2a61c",
+  "elapsed_seconds": 3.161,
+  "text": "{\"answer\":\"A\",\"justification\":\"O quadro clínico descrito caracteriza sofrimento fetal agudo. As desacelerações tardias recorrentes, a bradicardia fetal persistente (90 bpm) por mais de 10 minutos sem recuperação após medidas de suporte (mudança de posição e oxigênio), a presença de mecônio espesso no líquido amniótico e a ausência de progressão do trabalho de parto são indicadores de hipóxia fetal grave e iminente. Nesses casos, a conduta adequada e imediata é a cesariana para garantir a entrega rápida do feto e evitar complicações como acidente vascular cerebral fetal ou morte intrauterina. A administração de ocitocina (B) ou o uso de tocolíticos (C) estariam contraindicados, pois podem piorar a hipóxia. A simples reavaliação com oxigênio e mudança de posição (D) já foi realizada sem sucesso, caracterizando a necessidade de intervenção cirúrgica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico descrito caracteriza sofrimento fetal agudo. As desacelerações tardias recorrentes, a bradicardia fetal persistente (90 bpm) por mais de 10 minutos sem recuperação após medidas de suporte (mudança de posição e oxigênio), a presença de mecônio espesso no líquido amniótico e a ausência de progressão do trabalho de parto são indicadores de hipóxia fetal grave e iminente. Nesses casos, a conduta adequada e imediata é a cesariana para garantir a entrega rápida do feto e evitar complicações como acidente vascular cerebral fetal ou morte intrauterina. A administração de ocitocina (B) ou o uso de tocolíticos (C) estariam contraindicados, pois podem piorar a hipóxia. A simples reavaliação com oxigênio e mudança de posição (D) já foi realizada sem sucesso, caracterizando a necessidade de intervenção cirúrgica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8eef1566-30b3-4ca5-b932-cbf4e23363c2",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 408,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

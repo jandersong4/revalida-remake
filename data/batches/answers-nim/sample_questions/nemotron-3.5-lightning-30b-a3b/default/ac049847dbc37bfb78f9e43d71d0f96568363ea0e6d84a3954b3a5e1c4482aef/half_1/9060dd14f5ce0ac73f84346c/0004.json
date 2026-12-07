@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:10:05.851905+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a3b48155c98c4943a278adad001f3d0ab0fd4008419b34d5d48da5afd13d4a9e",
+  "elapsed_seconds": 5.101,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque o caso descreve um paciente com Trauma Cranioencefálico (TCE) leve à admissão (GCS 15, sem déficits neurológicos focais), que evoluiu para um quadro de rebaixamento do nível de consciência, anisocoria (sinal de lesão massiva ou hipertensão intracraniana) e bradicardia associada à hipertensão (triade de Cushing, indicativa de aumento da pressão intracraniana). A evolução para hipertensão intracraniana e possível herniação doúncus justifica a necessidade de avaliação neurocirúrgica imediata para descompressão. As outras alternativas são incorretas: A e B sugerem choque hipovolêmico ou neurogênico sem a devida justificativa clínica baseada nos sinais de hérnia; D sugere choque de origem indeterminada, o que não se encaixa no quadro de sinais de hérnia crescentes descritos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque o caso descreve um paciente com Trauma Cranioencefálico (TCE) leve à admissão (GCS 15, sem déficits neurológicos focais), que evoluiu para um quadro de rebaixamento do nível de consciência, anisocoria (sinal de lesão massiva ou hipertensão intracraniana) e bradicardia associada à hipertensão (triade de Cushing, indicativa de aumento da pressão intracraniana). A evolução para hipertensão intracraniana e possível herniação doúncus justifica a necessidade de avaliação neurocirúrgica imediata para descompressão. As outras alternativas são incorretas: A e B sugerem choque hipovolêmico ou neurogênico sem a devida justificativa clínica baseada nos sinais de hérnia; D sugere choque de origem indeterminada, o que não se encaixa no quadro de sinais de hérnia crescentes descritos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7bc5e60e-3304-4f67-84cb-16a07493026b",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 754,
+    "total_tokens": 986,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

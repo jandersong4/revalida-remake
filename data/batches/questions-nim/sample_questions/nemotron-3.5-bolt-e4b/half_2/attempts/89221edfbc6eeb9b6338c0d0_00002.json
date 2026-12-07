@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_29",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "6f5b72038c8e16804a9208dcc7c891988f823be53bf73d14b3599224f59157d0",
+  "timestamp": "2026-11-27T14:32:16.043747+00:00",
+  "raw_response": {
+    "id": "chatcmpl-141fa6a2-b5de-4ceb-810a-d3bdc6efd538",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um serviço de geriatria, a equipe de saúde identifica que os cuidadores de idosos estão apresentando sinais de estresse e esgotamento, necessitando de um instrumento validado para mensurar essa condição. Sugere que seja realizada intervenção de apoio e suporte aos cuidadores e para isso propõe aplicar escala que tem por objetivo “avaliar a sobrecarga dos cuidadores de idosos”. Trata-se da\\nA) Escala de Zarit.\\nB) Escala de Barthel.\\nC) Escala de Desempenho de Karnofsky.\\nD) Escala de Avaliação Multidimensional do Idoso.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789936,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 139,
+      "prompt_tokens": 325,
+      "total_tokens": 464,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-141fa6a2-b5de-4ceb-810a-d3bdc6efd538",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um serviço de geriatria, a equipe de saúde identifica que os cuidadores de idosos estão apresentando sinais de estresse e esgotamento, necessitando de um instrumento validado para mensurar essa condição. Sugere que seja realizada intervenção de apoio e suporte aos cuidadores e para isso propõe aplicar escala que tem por objetivo “avaliar a sobrecarga dos cuidadores de idosos”. Trata-se da\\nA) Escala de Zarit.\\nB) Escala de Barthel.\\nC) Escala de Desempenho de Karnofsky.\\nD) Escala de Avaliação Multidimensional do Idoso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 325,
+    "total_tokens": 464,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

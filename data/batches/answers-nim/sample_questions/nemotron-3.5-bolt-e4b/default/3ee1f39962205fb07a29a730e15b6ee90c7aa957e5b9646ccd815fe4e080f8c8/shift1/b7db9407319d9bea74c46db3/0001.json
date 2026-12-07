@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:30.632495+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_80",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c7684fb1f2879df2d1420f7877099077c169bcd455b85f7ef9ea02c22d1dd930",
+  "elapsed_seconds": 2.503,
+  "text": "{\"answer\": \"C\", \"justification\": \"Para áreas não endêmicas, a orientação do Ministério da Saúde (e diretrizes epidemiológicas) foca na identificação e tratamento dos casos positivos e de seus contatos (conviventes) para interromper a transmissão, mesmo que a prevalência geral seja baixa. A opção A é incompleta, pois a busca ativa deve incluir contatos. A opção B (coletivamente a comunidade) é excessiva para áreas não endêmicas, pois não justifica a intervenção em toda a população sem evidência de transmissão ativa. A opção D (somente casos confirmados por segundo exame) atrasa a intervenção necessária para controle de surto/transmissão, sendo menos proativa que a identificação de conviventes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Para áreas não endêmicas, a orientação do Ministério da Saúde (e diretrizes epidemiológicas) foca na identificação e tratamento dos casos positivos e de seus contatos (conviventes) para interromper a transmissão, mesmo que a prevalência geral seja baixa. A opção A é incompleta, pois a busca ativa deve incluir contatos. A opção B (coletivamente a comunidade) é excessiva para áreas não endêmicas, pois não justifica a intervenção em toda a população sem evidência de transmissão ativa. A opção D (somente casos confirmados por segundo exame) atrasa a intervenção necessária para controle de surto/transmissão, sendo menos proativa que a identificação de conviventes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-67694026-3df1-4ff3-bcdc-54b0cb446c12",
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 268,
+    "total_tokens": 430,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

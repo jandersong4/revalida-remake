@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:19.985410+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ce550778391f9887783498296103caab5d78b84aafd363d6deca2a407906af53",
+  "elapsed_seconds": 3.881,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta choque hemorrágico instável (PA 70/40 mmHg, FC 120 bpm) secundário a úlcera gástrica sangrante refratária à hemostasia endoscópica inicial. Em casos de sangramento digestivo alto maciço e instabilidade hemodinâmica persistente após medidas conservadoras (reposição volêmica e IBP IV), a conduta padrão é a estabilização em Terapia Intensiva (UTI) e a escalada terapêutica para intervenção cirúrgica, que é o tratamento definitivo para sangramento refratário. A opção B engloba a estabilização crítica (UTI), o suporte medicamentoso (IBP) e a necessidade de intervenção definitiva (tratamento operatório). As opções A e C são insuficientes ou incompletas, pois a instabilidade hemodinâmica exige suporte intensivo imediato. A opção D é inadequada, pois dobrar a dose de IBP não resolverá o sangramento ativo e instabilidade circulatória.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta choque hemorrágico instável (PA 70/40 mmHg, FC 120 bpm) secundário a úlcera gástrica sangrante refratária à hemostasia endoscópica inicial. Em casos de sangramento digestivo alto maciço e instabilidade hemodinâmica persistente após medidas conservadoras (reposição volêmica e IBP IV), a conduta padrão é a estabilização em Terapia Intensiva (UTI) e a escalada terapêutica para intervenção cirúrgica, que é o tratamento definitivo para sangramento refratário. A opção B engloba a estabilização crítica (UTI), o suporte medicamentoso (IBP) e a necessidade de intervenção definitiva (tratamento operatório). As opções A e C são insuficientes ou incompletas, pois a instabilidade hemodinâmica exige suporte intensivo imediato. A opção D é inadequada, pois dobrar a dose de IBP não resolverá o sangramento ativo e instabilidade circulatória.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-48cd8046-7c92-442f-a0c0-7d780704b651",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 383,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

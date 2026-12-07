@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:19.349895+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cdf0f4fc0044c42f943f9592cc50aab35aa873c7938d64089614c526b75ac3b4",
+  "elapsed_seconds": 3.01,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresentou teste rápido positivo para dengue e, segundo o enunciado, enquadra-se no Grupo B de classificação de risco. O Grupo B, conforme o protocolo do Ministério da Saúde, requer solicitação de hemograma e observação clínica até a obtenção dos resultados laboratoriais para monitorar sinais de agravamento, mas não necessariamente internação imediata (diferente do Grupo C ou D). As opções A e B descrevem condutas para o Grupo A. A opção D (internação por 48h) é mais restritiva do que o necessário para o Grupo B, que exige observação monitorada, mas não necessariamente leito de internação prolongada sem critérios de gravidade mais elevados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresentou teste rápido positivo para dengue e, segundo o enunciado, enquadra-se no Grupo B de classificação de risco. O Grupo B, conforme o protocolo do Ministério da Saúde, requer solicitação de hemograma e observação clínica até a obtenção dos resultados laboratoriais para monitorar sinais de agravamento, mas não necessariamente internação imediata (diferente do Grupo C ou D). As opções A e B descrevem condutas para o Grupo A. A opção D (internação por 48h) é mais restritiva do que o necessário para o Grupo B, que exige observação monitorada, mas não necessariamente leito de internação prolongada sem critérios de gravidade mais elevados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cc528f11-f6af-4657-a20b-68cf31758b72",
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 370,
+    "total_tokens": 530,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

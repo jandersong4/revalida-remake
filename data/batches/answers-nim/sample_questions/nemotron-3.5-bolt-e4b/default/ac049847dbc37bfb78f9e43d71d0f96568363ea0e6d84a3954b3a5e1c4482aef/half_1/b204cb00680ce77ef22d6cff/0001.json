@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:16.394674+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_21",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8fda0f145fe4afe94a62a50eada638a595a76f90262cf87a9a5d6dc47b982bcc",
+  "elapsed_seconds": 3.326,
+  "text": "{\"answer\": \"D\", \"justification\": \"A suspeita diagnóstica, dada a idade, sangramento/muco retal, alteração do hábito intestinal e lesão vegetante em reto médio, é neoplasia colorretal (câncer de reto). A colonoscopia é o padrão-ouro para a avaliação de lesões anorretais e colorretais, pois permite a visualização direta da lesão, a realização de biópsia (confirmação histopatológica) e, simultaneamente, a avaliação do estadiamento local (extensão da lesão). As outras opções são menos adequadas: a ultrassonografia e a ressonância magnética são úteis para estadiamento local avançado (T, N, M), mas não substituem a biópsia diagnóstica. O enema baritado é um método obsoleto para diagnóstico de lesões retais, sendo superado pela colonoscopia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A suspeita diagnóstica, dada a idade, sangramento/muco retal, alteração do hábito intestinal e lesão vegetante em reto médio, é neoplasia colorretal (câncer de reto). A colonoscopia é o padrão-ouro para a avaliação de lesões anorretais e colorretais, pois permite a visualização direta da lesão, a realização de biópsia (confirmação histopatológica) e, simultaneamente, a avaliação do estadiamento local (extensão da lesão). As outras opções são menos adequadas: a ultrassonografia e a ressonância magnética são úteis para estadiamento local avançado (T, N, M), mas não substituem a biópsia diagnóstica. O enema baritado é um método obsoleto para diagnóstico de lesões retais, sendo superado pela colonoscopia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-48dc64cd-d864-4a6c-aaae-3712dcc80267",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 312,
+    "total_tokens": 512,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

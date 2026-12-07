@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_40",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "7ef39f2f0e8d071bca7ff6d0b59dea55b3fdda4d01af3e039209e7c51303fb4a",
+  "timestamp": "2026-11-27T04:26:28.345477+00:00",
+  "raw_response": {
+    "id": "chatcmpl-126c9f74-96bf-4805-a53d-7c1596dec6c1",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma área rural com histórico de manejo inadequado de resíduos e presença de habitações precárias, observou-se um aumento sazonal de casos de acidentes com animais peçonhentos, notadamente escorpiões, em uma comunidade atendida por uma Equipe de Saúde da Família. Qual problema de saúde esse médico deverá priorizar na ação educativa, considerando o contexto ambiental e social apresentado?\\nA) Acidentes ofídicos.\\nB) Acidentes com arraia.\\nC) acidentes escorpiônicos.\\nD) Intoxicação por mercúrio.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753588,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 133,
+      "prompt_tokens": 432,
+      "total_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-126c9f74-96bf-4805-a53d-7c1596dec6c1",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma área rural com histórico de manejo inadequado de resíduos e presença de habitações precárias, observou-se um aumento sazonal de casos de acidentes com animais peçonhentos, notadamente escorpiões, em uma comunidade atendida por uma Equipe de Saúde da Família. Qual problema de saúde esse médico deverá priorizar na ação educativa, considerando o contexto ambiental e social apresentado?\\nA) Acidentes ofídicos.\\nB) Acidentes com arraia.\\nC) acidentes escorpiônicos.\\nD) Intoxicação por mercúrio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 432,
+    "total_tokens": 565,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

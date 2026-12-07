@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:11.312887+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fa4df5a6a012fc8fbe0cde97f4948bee2378e20a2593b386f23bd22a7b145939",
+  "elapsed_seconds": 3.534,
+  "text": "{\"answer\": \"C\", \"justification\": \"A principal preocupação em choques elétricos, mesmo em pacientes estáveis inicialmente, é a natureza da lesão (elétrica) e o local da lesão (extremidade do corpo com passagem de corrente). Queimaduras elétricas, mesmo que pareçam superficiais inicialmente, podem causar lesões internas graves (neurológicas, cardiovasculares, musculares) que não são evidentes no exame físico inicial. A presença de lesão profunda (esbranquiçada) no calcâneo, um ponto de contato, e a natureza do trauma elétrico justificam a avaliação especializada em UTQ, independentemente do percentual de superfície corporal (que não foi quantificado, mas a natureza da lesão é o fator determinante para a transferência imediata em casos elétricos complexos, especialmente em crianças). As opções A e B focam apenas em percentual de SC, o que é insuficiente para justificar a transferência imediata em trauma elétrico. A opção D é incorreta, pois a classificação de baixa voltagem não anula o risco inerente ao trauma elétrico, especialmente quando há lesão profunda em ponto de contato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A principal preocupação em choques elétricos, mesmo em pacientes estáveis inicialmente, é a natureza da lesão (elétrica) e o local da lesão (extremidade do corpo com passagem de corrente). Queimaduras elétricas, mesmo que pareçam superficiais inicialmente, podem causar lesões internas graves (neurológicas, cardiovasculares, musculares) que não são evidentes no exame físico inicial. A presença de lesão profunda (esbranquiçada) no calcâneo, um ponto de contato, e a natureza do trauma elétrico justificam a avaliação especializada em UTQ, independentemente do percentual de superfície corporal (que não foi quantificado, mas a natureza da lesão é o fator determinante para a transferência imediata em casos elétricos complexos, especialmente em crianças). As opções A e B focam apenas em percentual de SC, o que é insuficiente para justificar a transferência imediata em trauma elétrico. A opção D é incorreta, pois a classificação de baixa voltagem não anula o risco inerente ao trauma elétrico, especialmente quando há lesão profunda em ponto de contato.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0da41fe0-8165-404c-b59b-0cf6873aacb0",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 402,
+    "total_tokens": 649,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

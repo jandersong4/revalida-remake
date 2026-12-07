@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:43.509055+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "83611d82ec90eed9a7efdf6bb3ac861b2fd5b28114f8d2b85445b0ad23bb5601",
+  "elapsed_seconds": 3.652,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta hipertensão gestacional (PA 160/110 mmHg em gestação) associada a proteinúria e edema, configurando pré-eclâmpsia (ou pré-eclâmpsia sem sinais de gravidade, dependendo da classificação exata, mas a PA já está elevada). No entanto, a PA de 160/110 mmHg já ultrapassa os limiares de urgência/gravidade (≥160/110 mmHg) e a presença de proteinúria confirma a patologia. Mesmo sem sinais de eclâmpsia (convulsões), a elevação pressórica e a proteinúria exigem monitoramento rigoroso em ambiente hospitalar para prevenir a progressão para eclâmpsia ou outras complicações maternas e fetais (como restrição de crescimento ou sofrimento fetal). As opções B, C e D são inadequadas: B (Captopril) é contraindicado na gestação; C (Hidralazina/Nifedipina) é tratamento para emergência hipertensiva, não para estabilização inicial sem avaliação completa; D (Sulfato de magnésio) é indicado para prevenção/tratamento de convulsões (eclâmpsia), não apenas para normalização pressórica isolada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta hipertensão gestacional (PA 160/110 mmHg em gestação) associada a proteinúria e edema, configurando pré-eclâmpsia (ou pré-eclâmpsia sem sinais de gravidade, dependendo da classificação exata, mas a PA já está elevada). No entanto, a PA de 160/110 mmHg já ultrapassa os limiares de urgência/gravidade (≥160/110 mmHg) e a presença de proteinúria confirma a patologia. Mesmo sem sinais de eclâmpsia (convulsões), a elevação pressórica e a proteinúria exigem monitoramento rigoroso em ambiente hospitalar para prevenir a progressão para eclâmpsia ou outras complicações maternas e fetais (como restrição de crescimento ou sofrimento fetal). As opções B, C e D são inadequadas: B (Captopril) é contraindicado na gestação; C (Hidralazina/Nifedipina) é tratamento para emergência hipertensiva, não para estabilização inicial sem avaliação completa; D (Sulfato de magnésio) é indicado para prevenção/tratamento de convulsões (eclâmpsia), não apenas para normalização pressórica isolada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1c1f31f0-5efd-410e-9b64-f63f87c90a5e",
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 325,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

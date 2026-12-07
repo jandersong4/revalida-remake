@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:59.725170+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6f48ab39eeee108358eaf8522b8368fa55affeac664664295f5f87c4c81a9988",
+  "elapsed_seconds": 4.572,
+  "text": "{\"answer\": \"C\", \"justification\": \"A Atenção Primária à Saúde (APS), representada pela UBS, deve ser o ponto de cuidado contínuo e coordenador do cuidado. O paciente já possui diagnóstico estabelecido (esquizofrenia há 7 anos) e está em tratamento (uso de psicofármacos), com boa estabilidade recente (sem crise nos últimos 3 anos). A conduta inicial deve ser a continuidade do cuidado, incluindo a renovação da receita (garantindo a adesão ao tratamento psiquiátrico), mas integrando o cuidado às necessidades identificadas na APS (risco metabólico: glicemia 110 mg/dL, colesterol 220 mg/dL, IMC 29 kg/m²). O seguimento deve ser multiprofissional (médico de família, enfermeiro, nutricionista, etc.) dentro do núcleo ampliado da saúde da família, promovendo a integralidade. Não é necessário encaminhar imediatamente para psiquiatria (pois já está em acompanhamento no CAPS) nem suspender a receita. A opção C abrange a continuidade do tratamento psiquiátrico, a integração da APS e o manejo das comorbidades metabólicas de forma coordenada, sem desnecessários encaminhamentos imediatos para especialistas externos, priorizando o vínculo na UBS.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A Atenção Primária à Saúde (APS), representada pela UBS, deve ser o ponto de cuidado contínuo e coordenador do cuidado. O paciente já possui diagnóstico estabelecido (esquizofrenia há 7 anos) e está em tratamento (uso de psicofármacos), com boa estabilidade recente (sem crise nos últimos 3 anos). A conduta inicial deve ser a continuidade do cuidado, incluindo a renovação da receita (garantindo a adesão ao tratamento psiquiátrico), mas integrando o cuidado às necessidades identificadas na APS (risco metabólico: glicemia 110 mg/dL, colesterol 220 mg/dL, IMC 29 kg/m²). O seguimento deve ser multiprofissional (médico de família, enfermeiro, nutricionista, etc.) dentro do núcleo ampliado da saúde da família, promovendo a integralidade. Não é necessário encaminhar imediatamente para psiquiatria (pois já está em acompanhamento no CAPS) nem suspender a receita. A opção C abrange a continuidade do tratamento psiquiátrico, a integração da APS e o manejo das comorbidades metabólicas de forma coordenada, sem desnecessários encaminhamentos imediatos para especialistas externos, priorizando o vínculo na UBS.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-71872d11-ad30-4a72-8a64-60029233c59b",
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 466,
+    "total_tokens": 746,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

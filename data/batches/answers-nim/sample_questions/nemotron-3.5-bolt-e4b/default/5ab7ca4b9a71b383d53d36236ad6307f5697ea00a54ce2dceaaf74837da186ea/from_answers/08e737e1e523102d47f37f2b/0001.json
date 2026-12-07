@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:36.649037+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f5b3e7c8474b5c574306d530a3be9c77eded20b87d99de52b1f831c70681993a",
+  "elapsed_seconds": 3.44,
+  "text": "{\"answer\": \"C\", \"justification\": \"O enunciado destaca que os casos evoluem para quadros graves, necessitando de internação hospitalar. Em contextos de baixa renda, a vulnerabilidade social e a dificuldade de acesso contínuo e oportuno aos serviços de saúde (como acompanhamento regular pela ESF) são determinantes sociais de saúde que agravam o desfecho clínico, mesmo diante de um surto infeccioso. A alternativa A está incorreta porque o tratamento deve ser individualizado e não profilático em massa sem evidências robustas; a virulência é um fator, mas não o principal determinante do desfecho desfavorável em um contexto social vulnerável. A alternativa B está incorreta porque a educação em saúde é importante, mas não é uma estratégia *suficiente* para combater surtos graves, que exigem intervenções ambientais e clínicas imediatas. A alternativa D foca apenas na prevenção da transmissão (água), o que é crucial, mas não aborda diretamente o fator associado ao *desfecho desfavorável* (gravidade e internação), que está ligado à capacidade de resposta do sistema de saúde e à vulnerabilidade do paciente. Portanto, a falta de acesso e acompanhamento adequado (C) explica melhor a progressão para quadros graves em uma comunidade de baixa renda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O enunciado destaca que os casos evoluem para quadros graves, necessitando de internação hospitalar. Em contextos de baixa renda, a vulnerabilidade social e a dificuldade de acesso contínuo e oportuno aos serviços de saúde (como acompanhamento regular pela ESF) são determinantes sociais de saúde que agravam o desfecho clínico, mesmo diante de um surto infeccioso. A alternativa A está incorreta porque o tratamento deve ser individualizado e não profilático em massa sem evidências robustas; a virulência é um fator, mas não o principal determinante do desfecho desfavorável em um contexto social vulnerável. A alternativa B está incorreta porque a educação em saúde é importante, mas não é uma estratégia *suficiente* para combater surtos graves, que exigem intervenções ambientais e clínicas imediatas. A alternativa D foca apenas na prevenção da transmissão (água), o que é crucial, mas não aborda diretamente o fator associado ao *desfecho desfavorável* (gravidade e internação), que está ligado à capacidade de resposta do sistema de saúde e à vulnerabilidade do paciente. Portanto, a falta de acesso e acompanhamento adequado (C) explica melhor a progressão para quadros graves em uma comunidade de baixa renda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a258f903-b006-434d-85d3-86c3f3a28090",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 449,
+    "total_tokens": 728,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

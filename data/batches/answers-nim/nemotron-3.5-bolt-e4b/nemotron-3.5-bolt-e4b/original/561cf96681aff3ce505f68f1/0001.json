@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:57.943909+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3c0f3e653704a1ae97fbd76d285eb32d8cb40c80f8dd5a815c2587a5fa725c0c",
+  "elapsed_seconds": 3.06,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sintomas clássicos de Hiperplasia Prostática Benigna (HPB) (dificuldade para urinar, jato fraco, noctúria), confirmados por exame físico (próstata aumentada, firme, sem nódulos) e ultrassonografia (volume de 40g). O PSA (3,1 ng/mL) está dentro da faixa de normalidade ou limítrofe para a idade, e não há sinais de infecção (ausência de disúria/hematúria). O tratamento inicial com finasterida e doxazosina falhou em melhorar os sintomas. Em casos de HPB sintomática refratária ao tratamento medicamentoso inicial, a conduta mais apropriada, visando alívio sintomático e melhora da qualidade de vida, é a intervenção cirúrgica, como a Ressecção Transuretral da Próstata (RTUP) ou outras técnicas minimamente invasivas, e não a biópsia (que é indicada para suspeita de câncer, não primariamente para HPB), antibióticos (não há infecção) ou repetição de USG (os achados são consistentes com HPB).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sintomas clássicos de Hiperplasia Prostática Benigna (HPB) (dificuldade para urinar, jato fraco, noctúria), confirmados por exame físico (próstata aumentada, firme, sem nódulos) e ultrassonografia (volume de 40g). O PSA (3,1 ng/mL) está dentro da faixa de normalidade ou limítrofe para a idade, e não há sinais de infecção (ausência de disúria/hematúria). O tratamento inicial com finasterida e doxazosina falhou em melhorar os sintomas. Em casos de HPB sintomática refratária ao tratamento medicamentoso inicial, a conduta mais apropriada, visando alívio sintomático e melhora da qualidade de vida, é a intervenção cirúrgica, como a Ressecção Transuretral da Próstata (RTUP) ou outras técnicas minimamente invasivas, e não a biópsia (que é indicada para suspeita de câncer, não primariamente para HPB), antibióticos (não há infecção) ou repetição de USG (os achados são consistentes com HPB).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a28c7424-ccc4-4bea-b699-d10b138f9780",
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 395,
+    "total_tokens": 658,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

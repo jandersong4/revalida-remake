@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:48:35.403562+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_43",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "bd9e1a4183d342b6d1b64c6b3fd16ea481ee92044b37c5996de43c359987c0b9",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"D\",\"justification\":\"O pai é portador do traço falciforme (HbAS), o que significa que ele tem um alelo normal (A) e um alelo mutante (S). Durante a reprodução, há 50% de chance de ele transmitir o alelo S para o filho. A mãe tem padrão HbAA, portanto, transmitirá sempre o alelo A. O filho, portanto, terá 50% de chance de ser HbAS (traço falciforme) e 50% de chance de ser HbAA (normal). As outras alternativas estão incorretas: A sugere 25% (tipicamente para herança autossômica recessiva quando ambos são portadores); B fala em chance de desenvolver anemia, mas o traço falciforme é assintomático; C afirma incorretamente que a anemia falciforme é ligada ao sexo; e E não se aplica, pois a alternativa D está correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O pai é portador do traço falciforme (HbAS), o que significa que ele tem um alelo normal (A) e um alelo mutante (S). Durante a reprodução, há 50% de chance de ele transmitir o alelo S para o filho. A mãe tem padrão HbAA, portanto, transmitirá sempre o alelo A. O filho, portanto, terá 50% de chance de ser HbAS (traço falciforme) e 50% de chance de ser HbAA (normal). As outras alternativas estão incorretas: A sugere 25% (tipicamente para herança autossômica recessiva quando ambos são portadores); B fala em chance de desenvolver anemia, mas o traço falciforme é assintomático; C afirma incorretamente que a anemia falciforme é ligada ao sexo; e E não se aplica, pois a alternativa D está correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5a1a639c-2579-4285-a13b-6f9b2d4fc0fb",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 345,
+    "total_tokens": 556,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

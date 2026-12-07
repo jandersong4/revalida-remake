@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:09:32.703421+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c653a092dd8a001769a761c0c5a548982331c39f57a4ec4fd9579052b1021461",
+  "elapsed_seconds": 3.899,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com as diretrizes atuais de rastreamento do câncer do colo do útero (como as da Sociedade Brasileira de Patologia e do Ministério da Saúde), o resultado ASCUS (Células Escamosas Atípicas de Significado Indeterminado) em uma mulher de 32 anos, que já realizou o exame anteriormente com resultado normal, deve ser seguido por repetição do exame citopatológico em 6 meses. Se a alteração persistir após esse período, então indica-se a colposcopia. A opção D corresponde corretamente a esse protocolo de vigilância ativa, diferindo da repetição imediata (A), do encaminhamento direto para colposcopia (C) ou do intervalo de 12 meses (B), que não é o padrão para esse resultado específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes atuais de rastreamento do câncer do colo do útero (como as da Sociedade Brasileira de Patologia e do Ministério da Saúde), o resultado ASCUS (Células Escamosas Atípicas de Significado Indeterminado) em uma mulher de 32 anos, que já realizou o exame anteriormente com resultado normal, deve ser seguido por repetição do exame citopatológico em 6 meses. Se a alteração persistir após esse período, então indica-se a colposcopia. A opção D corresponde corretamente a esse protocolo de vigilância ativa, diferindo da repetição imediata (A), do encaminhamento direto para colposcopia (C) ou do intervalo de 12 meses (B), que não é o padrão para esse resultado específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a67d920c-faac-4967-be78-dffedf9eac60",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 509,
+    "total_tokens": 701,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

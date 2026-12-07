@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:46:34.935250+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_54",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "899dfd04a6a5c835cbac3737e1609eb569ba1b73782a93dd644c14228d4897d5",
+  "elapsed_seconds": 4.605,
+  "text": "{\"answer\":\"A\",\"justification\":\"A alternativa A é a correta porque o caso descreve uma convulsão febril simples. Os critérios para o diagnóstico de convulsão febril simples incluem: idade entre 6 meses e 5 anos, presença de febre (temperatura > 38°C), início da crise durante o período febril, duração menor que 15 minutos (neste caso, a crise durou exatamente 15 minutos, que é o limite aceitável para o simples, embora alguns critérios considerem < 15 min, o contexto clínico e a ausência de alterações neurológicas focais ou recorrência dentro de 24h apontam para o simples), tipo tônico-clônica generalizada e, o mais importante, o desenvolvimento neuropsicomotor normal e o exame clínico atual sem alterações. Além disso, a mãe relata episódios anteriores semelhantes, caracterizando febre recorrente. Não há indícios de convulsão febril complexa, que exigiria duração maior que 15 minutos, recorrência dentro de 24h ou características focais. Portanto, o manejo é o de rotina, com orientação à mãe sobre o manejo dos episódios febris e acompanhamento de rotina, sem necessidade de exames complementares rotineiros ou medicação profilática com benzodiazepínicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A alternativa A é a correta porque o caso descreve uma convulsão febril simples. Os critérios para o diagnóstico de convulsão febril simples incluem: idade entre 6 meses e 5 anos, presença de febre (temperatura > 38°C), início da crise durante o período febril, duração menor que 15 minutos (neste caso, a crise durou exatamente 15 minutos, que é o limite aceitável para o simples, embora alguns critérios considerem < 15 min, o contexto clínico e a ausência de alterações neurológicas focais ou recorrência dentro de 24h apontam para o simples), tipo tônico-clônica generalizada e, o mais importante, o desenvolvimento neuropsicomotor normal e o exame clínico atual sem alterações. Além disso, a mãe relata episódios anteriores semelhantes, caracterizando febre recorrente. Não há indícios de convulsão febril complexa, que exigiria duração maior que 15 minutos, recorrência dentro de 24h ou características focais. Portanto, o manejo é o de rotina, com orientação à mãe sobre o manejo dos episódios febris e acompanhamento de rotina, sem necessidade de exames complementares rotineiros ou medicação profilática com benzodiazepínicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b4191376-dd25-4e4b-95ad-c87bce77411e",
+  "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 459,
+    "total_tokens": 762,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

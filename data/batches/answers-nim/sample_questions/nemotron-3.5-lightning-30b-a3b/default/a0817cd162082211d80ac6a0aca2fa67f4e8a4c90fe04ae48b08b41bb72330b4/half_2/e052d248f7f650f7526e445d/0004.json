@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:13:25.853755+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_54",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "47d8c9b95ab27aa3a88c02d2e337a0c3058437894bd53e2ae04af7fe3d1e98b5",
+  "elapsed_seconds": 1.71,
+  "text": "{\"answer\":\"A\",\"justification\":\"A paciente apresenta resultados de teste oral de tolerância à glicose (TOGT) de 75g com glicemia em jejum de 95 mg/dL (limite entre normal e alterado) e glicemia em 1 hora de 185 mg/dL (limite entre normal e alterado), mas glicemia em 2 horas de 160 mg/dL, que está abaixo do corte diagnóstico de 180 mg/dL para diabetes gestacional. Portanto, ela não cumpre os critérios para diagnóstico de diabetes gestacional, mas se enquadra no diagnóstico de pré-diabetes gestacional. A conduta recomendada para gestantes com pré-diabetes é a realização de novo TOGT entre 30 e 34 semanas de gestação para avaliar a progressão da glicemia e identificar o desenvolvimento de diabetes gestacional. As outras alternativas estão incorretas: B sugere glicemia de jejum isolada, que não é o padrão ouro para diagnóstico; C propõe insulina indevidamente, pois não há diabetes estabelecida; D incorretamente diagnostica diabetes gestacional, que não foi configurada pelos valores apresentados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta resultados de teste oral de tolerância à glicose (TOGT) de 75g com glicemia em jejum de 95 mg/dL (limite entre normal e alterado) e glicemia em 1 hora de 185 mg/dL (limite entre normal e alterado), mas glicemia em 2 horas de 160 mg/dL, que está abaixo do corte diagnóstico de 180 mg/dL para diabetes gestacional. Portanto, ela não cumpre os critérios para diagnóstico de diabetes gestacional, mas se enquadra no diagnóstico de pré-diabetes gestacional. A conduta recomendada para gestantes com pré-diabetes é a realização de novo TOGT entre 30 e 34 semanas de gestação para avaliar a progressão da glicemia e identificar o desenvolvimento de diabetes gestacional. As outras alternativas estão incorretas: B sugere glicemia de jejum isolada, que não é o padrão ouro para diagnóstico; C propõe insulina indevidamente, pois não há diabetes estabelecida; D incorretamente diagnostica diabetes gestacional, que não foi configurada pelos valores apresentados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-dae38bbf-3992-4f54-8eee-e28db7b2dd66",
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 451,
+    "total_tokens": 719,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

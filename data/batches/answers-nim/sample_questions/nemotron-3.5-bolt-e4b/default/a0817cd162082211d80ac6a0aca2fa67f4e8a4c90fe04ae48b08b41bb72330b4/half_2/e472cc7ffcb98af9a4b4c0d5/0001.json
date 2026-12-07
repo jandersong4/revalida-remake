@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:02.037677+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "97cf6f04ddae9e829cb40eb65f3833bb5000c757a0e12d1ea19ad1cb1e44938e",
+  "elapsed_seconds": 5.488,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta quadro clássico de hipertireoidismo (taquicardia, tremores, perda de peso, intolerância ao calor, bócio difuso, exoftalmia, T4 livre elevado e TSH suprimido). O tratamento inicial para hipertireoidismo, especialmente quando há bócio difuso e sintomas adrenérgicos (palpitações, nervosismo, taquicardia), deve combinar um agente antitiroidiano (como o Metimazol/Tiamazol) para reduzir a produção hormonal, e um betabloqueador (como Propranolol) para controlar os sintomas adrenérgicos (taquicardia, tremores). A opção B combina Metimazol e Propranolol, que é o pilar do tratamento inicial sintomático e etiológico. A opção A usa Levotiroxina, que é um hormônio tireoidiano e seria usado em hipotireoidismo, não em hipertireoidismo. As opções C e D priorizam o betabloqueador ou a radioiodoterapia isoladamente. A radioiodoterapia é uma opção definitiva, mas geralmente é iniciada após o controle sintomático com antitiroidianos e betabloqueadores, e não como primeira linha isolada, especialmente em um quadro não especificado como doença de Graves com tireoidite ou nódulo tóxico, mas sim um quadro difuso com bócio. Portanto, a combinação Metimazol + Propranolol é a melhor terapêutica inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro clássico de hipertireoidismo (taquicardia, tremores, perda de peso, intolerância ao calor, bócio difuso, exoftalmia, T4 livre elevado e TSH suprimido). O tratamento inicial para hipertireoidismo, especialmente quando há bócio difuso e sintomas adrenérgicos (palpitações, nervosismo, taquicardia), deve combinar um agente antitiroidiano (como o Metimazol/Tiamazol) para reduzir a produção hormonal, e um betabloqueador (como Propranolol) para controlar os sintomas adrenérgicos (taquicardia, tremores). A opção B combina Metimazol e Propranolol, que é o pilar do tratamento inicial sintomático e etiológico. A opção A usa Levotiroxina, que é um hormônio tireoidiano e seria usado em hipotireoidismo, não em hipertireoidismo. As opções C e D priorizam o betabloqueador ou a radioiodoterapia isoladamente. A radioiodoterapia é uma opção definitiva, mas geralmente é iniciada após o controle sintomático com antitiroidianos e betabloqueadores, e não como primeira linha isolada, especialmente em um quadro não especificado como doença de Graves com tireoidite ou nódulo tóxico, mas sim um quadro difuso com bócio. Portanto, a combinação Metimazol + Propranolol é a melhor terapêutica inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8b0b1f56-94c2-41a0-8d75-613dad2a7669",
+  "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 580,
+    "total_tokens": 902,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:30.522184+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "27e82532a07d2d1ef7b1f2d2d2af05292cb144a921126ad61f9658526e52d9ff",
+  "elapsed_seconds": 3.853,
+  "text": "{\"answer\": \"C\", \"justification\": \"A presença de bacilo álcool ácido resistente (BAAR) em escarro, mesmo que o resultado final da cultura ainda não esteja disponível, é um sinal de alerta para tuberculose (TB). No entanto, o tratamento para TB deve ser iniciado com base em critérios diagnósticos estabelecidos, e não apenas em um exame preliminar de escarro, especialmente quando a cultura, que é o padrão-ouro, ainda não foi concluída. O paciente está em tratamento estável para HIV com carga viral indetectável. A suspensão do tratamento antirretroviral (TARV) deve ser evitada, pois isso compromete o controle do HIV. O manejo correto é manter o tratamento do HIV e iniciar a investigação/tratamento da TB somente após a confirmação laboratorial (resultado da cultura) ou seguindo protocolos clínicos bem definidos que justifiquem a terapia imediata, o que não é o caso aqui, pois a cultura ainda não está pronta. Portanto, a conduta mais segura e correta é manter o tratamento do HIV e aguardar o resultado da cultura para decidir sobre o início do tratamento antituberculose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A presença de bacilo álcool ácido resistente (BAAR) em escarro, mesmo que o resultado final da cultura ainda não esteja disponível, é um sinal de alerta para tuberculose (TB). No entanto, o tratamento para TB deve ser iniciado com base em critérios diagnósticos estabelecidos, e não apenas em um exame preliminar de escarro, especialmente quando a cultura, que é o padrão-ouro, ainda não foi concluída. O paciente está em tratamento estável para HIV com carga viral indetectável. A suspensão do tratamento antirretroviral (TARV) deve ser evitada, pois isso compromete o controle do HIV. O manejo correto é manter o tratamento do HIV e iniciar a investigação/tratamento da TB somente após a confirmação laboratorial (resultado da cultura) ou seguindo protocolos clínicos bem definidos que justifiquem a terapia imediata, o que não é o caso aqui, pois a cultura ainda não está pronta. Portanto, a conduta mais segura e correta é manter o tratamento do HIV e aguardar o resultado da cultura para decidir sobre o início do tratamento antituberculose.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5ae6cb23-1cfb-4ede-8a3f-58ac760a2d24",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 374,
+    "total_tokens": 620,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

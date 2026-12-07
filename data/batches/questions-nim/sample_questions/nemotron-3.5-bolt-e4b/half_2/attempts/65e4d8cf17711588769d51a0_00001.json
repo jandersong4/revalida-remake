@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_70",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "1bcdb5c653125111abd9f97b9235700ab9bfe2438782a8dba02bea764edfcfb5",
+  "timestamp": "2026-11-27T14:42:57.132873+00:00",
+  "raw_response": {
+    "id": "chatcmpl-4bff7749-5e1a-4b12-8d32-aa10538c8514",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão possui histórico prévio de pré-eclâmpsia grave e está em trabalho de parto com sinais de sofrimento fetal agudo (FCF = 120 bpm, sem variabilidade) associado a sangramento e hipertensão gestacional. Ao exame, apresenta face de dor, descorada, PA = 150/90 mmHg, pulso = 120 bpm. Estado afebril. Dinâmica uterina de difícil avaliação, difícil palpação de partes fetais, dor intensa e tônus aumentado. Batimentos cardíacos fetais = 120 bpm, sem variabilidade. Ao exame especular, apresenta sangramento moderado, visualizado colo impérvio e sangramento proveniente do canal cervical; não foi feito exame de toque vaginal. O médico de plantão opta por fazer uma cesariana de urgência. Com base no caso apresentado, a alternativa correta é\\nA) a cesariana está bem indicada, pois o diagnóstico mais provável é descolamento prematuro de placenta e não há sinais de parto iminente.\\nB) a cesariana está bem indicada, pois o diagnóstico mais provável é placenta prévia, que é uma indicação absoluta de via alta.\\nC) a cesariana não deve ser indicada antes de realizar um ultrassom para avaliar a causa do sangramento.\\nD) a cesariana não está bem indicada, pois casos de hipertensão com uma cesárea prévia não indicam absolutamente cesariana.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790577,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 325,
+      "prompt_tokens": 501,
+      "total_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-4bff7749-5e1a-4b12-8d32-aa10538c8514",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão possui histórico prévio de pré-eclâmpsia grave e está em trabalho de parto com sinais de sofrimento fetal agudo (FCF = 120 bpm, sem variabilidade) associado a sangramento e hipertensão gestacional. Ao exame, apresenta face de dor, descorada, PA = 150/90 mmHg, pulso = 120 bpm. Estado afebril. Dinâmica uterina de difícil avaliação, difícil palpação de partes fetais, dor intensa e tônus aumentado. Batimentos cardíacos fetais = 120 bpm, sem variabilidade. Ao exame especular, apresenta sangramento moderado, visualizado colo impérvio e sangramento proveniente do canal cervical; não foi feito exame de toque vaginal. O médico de plantão opta por fazer uma cesariana de urgência. Com base no caso apresentado, a alternativa correta é\\nA) a cesariana está bem indicada, pois o diagnóstico mais provável é descolamento prematuro de placenta e não há sinais de parto iminente.\\nB) a cesariana está bem indicada, pois o diagnóstico mais provável é placenta prévia, que é uma indicação absoluta de via alta.\\nC) a cesariana não deve ser indicada antes de realizar um ultrassom para avaliar a causa do sangramento.\\nD) a cesariana não está bem indicada, pois casos de hipertensão com uma cesárea prévia não indicam absolutamente cesariana.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 501,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

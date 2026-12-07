@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:25.572160+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8636d6afbc91792a7603165383f0b6c3f31160ca094159afbb2ef91f9edc5cf4",
+  "elapsed_seconds": 3.957,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (dor torácica intensa, sudorese fria, náuseas) em paciente com fatores de risco (DM e HAS) associado a ECG com supradesnivelamento do segmento ST (STEMI) em V1-V4 indica um infarto agudo do miocárdio com supra de ST (IAMCSST) em território anterior. O tratamento imediato e definitivo para IAMCSST é a reperfusão coronariana, que pode ser realizada por angioplastia primária (PCI) após cineangiocoronariografia. As outras opções não são o tratamento primário imediato: B) Estudo eletrofisiológico é diagnóstico/terapêutico para arritmias, não para IAMCSST agudo; C) Marca-passo é para bradicardias sintomáticas, não para IAMCSST; D) Cardioversão elétrica é para taquicardias malignas (ex: FV/TV), e o paciente está taquicárdico (88 bpm) e hipotenso, mas sem indicação clara de cardioversão imediata; E) A alternativa A é o procedimento padrão ouro para reperfusão imediata em IAMCSST.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (dor torácica intensa, sudorese fria, náuseas) em paciente com fatores de risco (DM e HAS) associado a ECG com supradesnivelamento do segmento ST (STEMI) em V1-V4 indica um infarto agudo do miocárdio com supra de ST (IAMCSST) em território anterior. O tratamento imediato e definitivo para IAMCSST é a reperfusão coronariana, que pode ser realizada por angioplastia primária (PCI) após cineangiocoronariografia. As outras opções não são o tratamento primário imediato: B) Estudo eletrofisiológico é diagnóstico/terapêutico para arritmias, não para IAMCSST agudo; C) Marca-passo é para bradicardias sintomáticas, não para IAMCSST; D) Cardioversão elétrica é para taquicardias malignas (ex: FV/TV), e o paciente está taquicárdico (88 bpm) e hipotenso, mas sem indicação clara de cardioversão imediata; E) A alternativa A é o procedimento padrão ouro para reperfusão imediata em IAMCSST.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a49aeaf5-ace3-480d-80fe-102cea4a5411",
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 377,
+    "total_tokens": 643,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

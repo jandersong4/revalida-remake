@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:07:49.486739+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_67",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "db142fa5c70143630023d20f747f0fb55bd82779dfb5627a439249e30b0474f6",
+  "elapsed_seconds": 2.629,
+  "text": "{\"answer\":\"A\",\"justification\":\"O quadro clínico descrito é altamente sugestivo de colecistite aguda com possíveis complicações (como colangite ou pancreatite), dada a associação de dor biliar pós-prandial, sinais de infecção (febre, icterícia, calafrios), sinais de instabilidade hemodinâmica (taquicardia e hipotensão relativa) e achados físicos consistentes (sinal de Murphy positivo e dor à palpação profunda). A presença de hipertensão, diabetes e obesidade mórbida são fatores de risco para complicações graves. A dor progressiva e constante, associada a náuseas/vômitos e sinais de infecção sistêmica, indica uma condição que requer avaliação médica imediata em ambiente hospitalar para diagnóstico por imagem (ultrassonografia) e possível intervenção (antibióticos endovenosos, drenagem ou colecistectomia), descartando emergências como perfuração ou necrose. Portanto, o encaminhamento ao pronto-socorro é a conduta inicial adequada para garantir segurança e tratamento adequado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico descrito é altamente sugestivo de colecistite aguda com possíveis complicações (como colangite ou pancreatite), dada a associação de dor biliar pós-prandial, sinais de infecção (febre, icterícia, calafrios), sinais de instabilidade hemodinâmica (taquicardia e hipotensão relativa) e achados físicos consistentes (sinal de Murphy positivo e dor à palpação profunda). A presença de hipertensão, diabetes e obesidade mórbida são fatores de risco para complicações graves. A dor progressiva e constante, associada a náuseas/vômitos e sinais de infecção sistêmica, indica uma condição que requer avaliação médica imediata em ambiente hospitalar para diagnóstico por imagem (ultrassonografia) e possível intervenção (antibióticos endovenosos, drenagem ou colecistectomia), descartando emergências como perfuração ou necrose. Portanto, o encaminhamento ao pronto-socorro é a conduta inicial adequada para garantir segurança e tratamento adequado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-933ca3bc-8027-4bbf-9786-4d7c8f356eb6",
+  "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 439,
+    "total_tokens": 696,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

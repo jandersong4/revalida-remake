@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:37.894577+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_63",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1ad8e6340e750b3596a752dd2d67242de33aab520630c5e3b41ad1cfee904380",
+  "elapsed_seconds": 5.683,
+  "text": "{\"answer\": \"A\", \"justification\": \"O teste do oxímetro de pulso para triagem de cardiopatias congênitas críticas em recém-nascidos deve ser realizado após 24 horas de vida, o que foi cumprido. No entanto, o critério diagnóstico para suspeita de cardiopatia congênita crítica é a diferença de saturação entre os sítios pré-ductal (mão direita) e pós-ductal (pé). Uma diferença de saturação $\\\\geq 3\\\\%$ (ou $\\\\geq 2\\\\%$ em algumas diretrizes mais recentes, mas o padrão clássico é $\\\\geq 3\\\\%$) é considerada alterada. Neste caso, a diferença é $95\\\\% - 92\\\\% = 3\\\\%$. Embora a diferença de $3\\\\%$ esteja no limite ou atenda ao critério de alteração, a questão afirma que os valores obtidos são $95\\\\%$ (pré-ductal) e $92\\\\%$ (pós-ductal). A diferença de $3\\\\%$ indica uma possível alteração que requer investigação adicional, não sendo considerado normal. As alternativas B, C e D estão incorretas: B está errada porque a saturação pós-ductal (92%) é inferior à pré-ductal (95%), o que é o esperado em casos de shunt direito-esquerdo (como em cardiopatias críticas). C e D estão erradas porque o teste foi realizado após 24 horas de vida, que é o período preconizado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O teste do oxímetro de pulso para triagem de cardiopatias congênitas críticas em recém-nascidos deve ser realizado após 24 horas de vida, o que foi cumprido. No entanto, o critério diagnóstico para suspeita de cardiopatia congênita crítica é a diferença de saturação entre os sítios pré-ductal (mão direita) e pós-ductal (pé). Uma diferença de saturação $\\geq 3\\%$ (ou $\\geq 2\\%$ em algumas diretrizes mais recentes, mas o padrão clássico é $\\geq 3\\%$) é considerada alterada. Neste caso, a diferença é $95\\% - 92\\% = 3\\%$. Embora a diferença de $3\\%$ esteja no limite ou atenda ao critério de alteração, a questão afirma que os valores obtidos são $95\\%$ (pré-ductal) e $92\\%$ (pós-ductal). A diferença de $3\\%$ indica uma possível alteração que requer investigação adicional, não sendo considerado normal. As alternativas B, C e D estão incorretas: B está errada porque a saturação pós-ductal (92%) é inferior à pré-ductal (95%), o que é o esperado em casos de shunt direito-esquerdo (como em cardiopatias críticas). C e D estão erradas porque o teste foi realizado após 24 horas de vida, que é o período preconizado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c5e67179-70dd-452b-86d1-3df5c325e559",
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 360,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

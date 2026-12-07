@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_50",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "347e23f9fdf3227fc27f8afdef91e2e4df4be4ab4d21fafcabac176f2b716c21",
+  "timestamp": "2026-11-27T13:48:29.507997+00:00",
+  "raw_response": {
+    "id": "chatcmpl-615b412a-5f3f-49ed-98e5-14914d590fbb",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente com 55 anos de idade, branco, casado, autônomo,\\nprocura Unidade de Saúde da Família para realização de\\nrastreamento de câncer de próstata por insistência de sua mulher. Paciente nega disúria, polaciúria, hesitação inicial, gotejamento posterior ou outras queixas de prostatismo. Considerando as diretrizes atuais de rastreamento, que enfatizam a autonomia do paciente e a discussão de riscos e benefícios, qual conduta é a mais adequada?\\nA) solicitar PSA e, se alterado, realizar o toque retal.\\nB) solicitar PSA associado à realização do toque retal.\\nC) solicitar PSA e, se alterado, encaminhar ao urologista para a realização do toque retal.\\nD) individualizar e compartilhar a decisão frente aos riscos e benefícios associados ao rastreamento.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787310,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 194,
+      "prompt_tokens": 396,
+      "total_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-615b412a-5f3f-49ed-98e5-14914d590fbb",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente com 55 anos de idade, branco, casado, autônomo,\\nprocura Unidade de Saúde da Família para realização de\\nrastreamento de câncer de próstata por insistência de sua mulher. Paciente nega disúria, polaciúria, hesitação inicial, gotejamento posterior ou outras queixas de prostatismo. Considerando as diretrizes atuais de rastreamento, que enfatizam a autonomia do paciente e a discussão de riscos e benefícios, qual conduta é a mais adequada?\\nA) solicitar PSA e, se alterado, realizar o toque retal.\\nB) solicitar PSA associado à realização do toque retal.\\nC) solicitar PSA e, se alterado, encaminhar ao urologista para a realização do toque retal.\\nD) individualizar e compartilhar a decisão frente aos riscos e benefícios associados ao rastreamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 396,
+    "total_tokens": 590,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

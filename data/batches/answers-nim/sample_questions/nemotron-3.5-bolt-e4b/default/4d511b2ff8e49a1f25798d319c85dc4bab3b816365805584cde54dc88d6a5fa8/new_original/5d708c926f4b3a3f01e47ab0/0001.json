@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:16:40.207751+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f01c10aea443aea9517172bcce4cf25505673d7009d58f971ee3359e652c7686",
+  "elapsed_seconds": 2.762,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro de infecção (swab anal positivo para bacilo Gram-negativo resistente a carbapenêmico) em contexto de internação pós-trauma, mesmo com boa evolução clínica e sem sinais sistêmicos graves (ausência de febre, leucograma relativamente estável). A presença de um patógeno resistente (carbapenem-resistente) exige tratamento direcionado com antibiótico específico conforme o antibiograma. As outras opções são inadequadas: A) O trauma já foi manejado em hospital secundário e a infecção atual é local/associada, não primariamente um problema de manejo de trauma agudo. D) A precaução correta para bacilos Gram-negativos (especialmente em infecções associadas a trato gastrointestinal) é a precaução por contato, não gotículas. A precaução de gotículas é para doenças respiratórias (ex: influenza). Portanto, a conduta mais urgente e adequada é iniciar o tratamento antimicrobiano direcionado (B).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de infecção (swab anal positivo para bacilo Gram-negativo resistente a carbapenêmico) em contexto de internação pós-trauma, mesmo com boa evolução clínica e sem sinais sistêmicos graves (ausência de febre, leucograma relativamente estável). A presença de um patógeno resistente (carbapenem-resistente) exige tratamento direcionado com antibiótico específico conforme o antibiograma. As outras opções são inadequadas: A) O trauma já foi manejado em hospital secundário e a infecção atual é local/associada, não primariamente um problema de manejo de trauma agudo. D) A precaução correta para bacilos Gram-negativos (especialmente em infecções associadas a trato gastrointestinal) é a precaução por contato, não gotículas. A precaução de gotículas é para doenças respiratórias (ex: influenza). Portanto, a conduta mais urgente e adequada é iniciar o tratamento antimicrobiano direcionado (B).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c1ad8a32-0971-44ed-80e9-8985e6c2d23e",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 325,
+    "total_tokens": 551,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

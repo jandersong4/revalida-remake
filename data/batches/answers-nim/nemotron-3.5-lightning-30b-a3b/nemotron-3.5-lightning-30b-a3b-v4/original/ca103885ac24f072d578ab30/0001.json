@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:02:36.614149+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_97",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "bb6f095ad108b9736c53157ed45d0cbc098515b58898d89637b3d5b45c3c1169",
+  "elapsed_seconds": 3.79,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta disfagia progressiva para sólidos e pirose/regeritação crônica, com endoscopia mostrando estenose esofágica distal e esofagite crônica. O diagnóstico mais provável é esofagite por refluxo grave (Doença de Refluxo Gastroesofágico) com estenose por cicatrização. A conduta inicial padrão-ouro para estenose benigna é a dilatação endoscópica para alívio sintomático imediato, associada ao tratamento médico com inibidor de bomba de prótons (IBP) para controlar o refluxo e prevenir recidiva. As outras opções (esofagectomia, toxina botulínica e fundoplicatura) são cirúrgicas ou reservadas para casos refratários ou diagnósticos diferentes (como achalasia), não sendo a conduta inicial mais apropriada neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta disfagia progressiva para sólidos e pirose/regeritação crônica, com endoscopia mostrando estenose esofágica distal e esofagite crônica. O diagnóstico mais provável é esofagite por refluxo grave (Doença de Refluxo Gastroesofágico) com estenose por cicatrização. A conduta inicial padrão-ouro para estenose benigna é a dilatação endoscópica para alívio sintomático imediato, associada ao tratamento médico com inibidor de bomba de prótons (IBP) para controlar o refluxo e prevenir recidiva. As outras opções (esofagectomia, toxina botulínica e fundoplicatura) são cirúrgicas ou reservadas para casos refratários ou diagnósticos diferentes (como achalasia), não sendo a conduta inicial mais apropriada neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-962e2db5-0300-4642-a2db-a3f0b899b487",
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 373,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

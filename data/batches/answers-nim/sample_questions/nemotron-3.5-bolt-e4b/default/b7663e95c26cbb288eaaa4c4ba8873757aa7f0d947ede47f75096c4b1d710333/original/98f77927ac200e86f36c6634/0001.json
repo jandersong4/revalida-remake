@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:24.609301+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5ea2b69f231fd1d48cc46e21b82ad547fa86553884d1394fb21c361656691b2c",
+  "elapsed_seconds": 3.58,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta anemia (Hb 7,6 g/dL) com características de anemia macrocítica (VCM 113 fL), além de citopenias associadas (leucopenia e trombocitopenia). O quadro neurológico (perda de propriocepção e sensibilidade vibratória nos MMII) é altamente sugestivo de neuropatia periférica, classicamente associada à deficiência de vitamina B12. A anemia perniciosa é a causa mais comum de deficiência de B12, resultante da má absorção devido à ausência de Fator Intrínseco. A presença de plurissegmentação dos neutrófilos na hematoscopia é um achado sugestivo de deficiência de vitamina B12 (ou B9), embora não exclusivo. O hipotireoidismo foi descartado como causa dos sintomas por controle hormonal. A anemia hemolítica autoimune (B) não se encaixa no padrão macrocítico e as deficiências de ácido fólico (D) causam macrocitose, mas não tipicamente o quadro neurológico específico de B12, nem a associação tão forte com a neuropatia periférica descrita.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia (Hb 7,6 g/dL) com características de anemia macrocítica (VCM 113 fL), além de citopenias associadas (leucopenia e trombocitopenia). O quadro neurológico (perda de propriocepção e sensibilidade vibratória nos MMII) é altamente sugestivo de neuropatia periférica, classicamente associada à deficiência de vitamina B12. A anemia perniciosa é a causa mais comum de deficiência de B12, resultante da má absorção devido à ausência de Fator Intrínseco. A presença de plurissegmentação dos neutrófilos na hematoscopia é um achado sugestivo de deficiência de vitamina B12 (ou B9), embora não exclusivo. O hipotireoidismo foi descartado como causa dos sintomas por controle hormonal. A anemia hemolítica autoimune (B) não se encaixa no padrão macrocítico e as deficiências de ácido fólico (D) causam macrocitose, mas não tipicamente o quadro neurológico específico de B12, nem a associação tão forte com a neuropatia periférica descrita.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c6805b3c-4cf3-4a90-bb88-ca7b3d54931a",
+  "usage": {
+    "completion_tokens": 262,
+    "prompt_tokens": 708,
+    "total_tokens": 970,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

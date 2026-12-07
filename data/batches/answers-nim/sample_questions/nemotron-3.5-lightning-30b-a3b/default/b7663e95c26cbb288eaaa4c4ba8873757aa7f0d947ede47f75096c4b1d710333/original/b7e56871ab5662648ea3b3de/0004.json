@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:24:54.510819+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9e387d016712e707cb3805c8040c3db0aa8b34de7c871f1af8d4ad630926b4af",
+  "elapsed_seconds": 5.438,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro de gravidez ectópica tubária, caracterizado por BHCG em aumento (de 1.500 para 2.500 mUI/mL em 3 dias), ausência de gestação intrauterina na ecografia e massa anexial. O nível de BHCG está abaixo do limiar de 3.000 mUI/mL geralmente utilizado como contraindicação para o tratamento medicamentoso, e a paciente é hemodinamicamente estável. Diante do desejo de preservação da fertilidade futura e da possibilidade de acompanhamento, a conduta de escolha é o tratamento medicamentoso com metotrexato, que permite a resolução da gestação ectópica preservando a tuba. A cirurgia (opções A e D) seria indicada em casos de ruptura, instabilidade hemodinâmica ou BHCG muito elevado. A conduta expectante (opção B) não é recomendada dada a evidência de crescimento do BHCG.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro de gravidez ectópica tubária, caracterizado por BHCG em aumento (de 1.500 para 2.500 mUI/mL em 3 dias), ausência de gestação intrauterina na ecografia e massa anexial. O nível de BHCG está abaixo do limiar de 3.000 mUI/mL geralmente utilizado como contraindicação para o tratamento medicamentoso, e a paciente é hemodinamicamente estável. Diante do desejo de preservação da fertilidade futura e da possibilidade de acompanhamento, a conduta de escolha é o tratamento medicamentoso com metotrexato, que permite a resolução da gestação ectópica preservando a tuba. A cirurgia (opções A e D) seria indicada em casos de ruptura, instabilidade hemodinâmica ou BHCG muito elevado. A conduta expectante (opção B) não é recomendada dada a evidência de crescimento do BHCG.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-dff5ec55-67e2-4de9-b0a5-347222a82659",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 385,
+    "total_tokens": 614,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:27.972612+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_23",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efde6a55a43e0a2ffec4a4ec03cb7e1f88349d289130ff6e6cdf8327a4a83e74",
+  "elapsed_seconds": 4.204,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico de edema periorbital e em membros inferiores, hematúria (urina escura tipo 'coca-cola') e proteinúria em uma criança, precedido por uma infecção de vias aéreas superiores (faringite) há duas semanas, é altamente sugestivo de glomerulonefrite pós-infecciosa (ou glomerulonefrite difusa aguda, dependendo da classificação). As glomerulonefrites agudas são reações imunomediadas a infecções recentes. O exame laboratorial chave para confirmar e classificar a glomerulonefrite é a dosagem dos níveis de complemento sérico (C3 e C4), que frequentemente estão alterados (diminuídos) em processos inflamatórios glomerulares agudos, diferenciando-os de outras causas de proteinúria/hematúria (como nefrites anejecionais ou tumores). As opções A, B e D (linfoma, tumor de Wilms, neuroblastoma) são neoplasias pediátricas que podem causar hematúria/proteinúria, mas o histórico infeccioso recente e o padrão agudo de edema/hematúria apontam mais fortemente para uma glomerulonefrite. A ultrassonografia ou TC de abdome seriam mais indicadas para avaliar massas (tumores), e não para o diagnóstico primário desta síndrome nefrítica aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico de edema periorbital e em membros inferiores, hematúria (urina escura tipo 'coca-cola') e proteinúria em uma criança, precedido por uma infecção de vias aéreas superiores (faringite) há duas semanas, é altamente sugestivo de glomerulonefrite pós-infecciosa (ou glomerulonefrite difusa aguda, dependendo da classificação). As glomerulonefrites agudas são reações imunomediadas a infecções recentes. O exame laboratorial chave para confirmar e classificar a glomerulonefrite é a dosagem dos níveis de complemento sérico (C3 e C4), que frequentemente estão alterados (diminuídos) em processos inflamatórios glomerulares agudos, diferenciando-os de outras causas de proteinúria/hematúria (como nefrites anejecionais ou tumores). As opções A, B e D (linfoma, tumor de Wilms, neuroblastoma) são neoplasias pediátricas que podem causar hematúria/proteinúria, mas o histórico infeccioso recente e o padrão agudo de edema/hematúria apontam mais fortemente para uma glomerulonefrite. A ultrassonografia ou TC de abdome seriam mais indicadas para avaliar massas (tumores), e não para o diagnóstico primário desta síndrome nefrítica aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5719d4fa-83c0-4a65-94f3-9b1e7e300732",
+  "usage": {
+    "completion_tokens": 302,
+    "prompt_tokens": 360,
+    "total_tokens": 662,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

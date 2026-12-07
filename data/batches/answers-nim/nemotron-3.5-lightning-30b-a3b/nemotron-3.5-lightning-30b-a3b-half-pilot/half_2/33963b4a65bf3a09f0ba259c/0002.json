@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-13T20:08:08.662280+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2e955d5c5cf56d0b8aecd22dc5ed14d512f1a0e000ec76aafc7308baf584d203",
+  "elapsed_seconds": 2.934,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso descreve um paciente com asma mal controlada, com sintomas diurnos frequentes e uso regular de broncodilatador de resgate (salbutamol). De acordo com as diretrizes atuais de manejo da asma (GINA), o tratamento de primeira linha para controle da asma persistente inclui o uso de corticoide inalatório (para controle da inflamação) e um beta-agonista de curta duração (SABA) para alívio dos sintomas. A alternativa A descreve o uso de antileucotrieno via oral (como montelukaste) como terapia de controle diária, associado ao corticoide inalatório durante as exacerbações, o que se alinha com o manejo de pacientes que não toleram ou não respondem adequadamente aos corticoides inalatórios isoladamente, ou como alternativa de passo 2 ou 3 no tratamento. As outras alternativas são inadequadas: a B sugere LABA como tratamento de alívio (risco de segurança sem corticoide); a C propõe corticoide oral (evitar-se-ia por toxicidade em tratamento de manutenção); e a D associa LABA e corticoide oral de forma inadequada para o controle da asma. Portanto, a alternativa A é a mais adequada para o cenário clínico apresentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso descreve um paciente com asma mal controlada, com sintomas diurnos frequentes e uso regular de broncodilatador de resgate (salbutamol). De acordo com as diretrizes atuais de manejo da asma (GINA), o tratamento de primeira linha para controle da asma persistente inclui o uso de corticoide inalatório (para controle da inflamação) e um beta-agonista de curta duração (SABA) para alívio dos sintomas. A alternativa A descreve o uso de antileucotrieno via oral (como montelukaste) como terapia de controle diária, associado ao corticoide inalatório durante as exacerbações, o que se alinha com o manejo de pacientes que não toleram ou não respondem adequadamente aos corticoides inalatórios isoladamente, ou como alternativa de passo 2 ou 3 no tratamento. As outras alternativas são inadequadas: a B sugere LABA como tratamento de alívio (risco de segurança sem corticoide); a C propõe corticoide oral (evitar-se-ia por toxicidade em tratamento de manutenção); e a D associa LABA e corticoide oral de forma inadequada para o controle da asma. Portanto, a alternativa A é a mais adequada para o cenário clínico apresentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bbd1a3c2-1abd-4c81-ac5b-f42418c445d3",
+  "usage": {
+    "completion_tokens": 310,
+    "prompt_tokens": 469,
+    "total_tokens": 779,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

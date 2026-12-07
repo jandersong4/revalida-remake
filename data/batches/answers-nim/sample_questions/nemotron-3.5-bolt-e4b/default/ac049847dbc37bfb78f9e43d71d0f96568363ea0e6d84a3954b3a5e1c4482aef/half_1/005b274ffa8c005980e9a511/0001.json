@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:06.344500+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8970b89bb899af0fdd591b1452025eb6cb71fb9bd20bd80b8944e0234be29dc0",
+  "elapsed_seconds": 3.335,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (náuseas, vômitos, dor abdominal, perda de peso, aumento de apetite e diurese, hálito cetônico, desidratação) é altamente sugestivo de Cetoacidose Diabética (CAD). A complicação neurológica mais relevante no contexto de CAD, especialmente durante o tratamento, é o edema cerebral, que pode levar ao rebaixamento do nível de consciência. A correção da hiperglicemia (geralmente com infusão de insulina, mas a glicose é crucial para evitar hipoglicemia iatrogênica e manter a função cerebral) é prioritária. A administração de glicose (flush de 200 mg/kg) é fundamental para prevenir hipoglicemia enquanto se corrige a CAD, especialmente em crianças, e é uma medida de suporte imediata antes de outras intervenções específicas para edema cerebral (como manitol), que são usadas em casos estabelecidos de encefalopatia hiperosmolar ou edema cerebral grave, e não como primeira conduta imediata para rebaixamento de consciência em CAD em tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (náuseas, vômitos, dor abdominal, perda de peso, aumento de apetite e diurese, hálito cetônico, desidratação) é altamente sugestivo de Cetoacidose Diabética (CAD). A complicação neurológica mais relevante no contexto de CAD, especialmente durante o tratamento, é o edema cerebral, que pode levar ao rebaixamento do nível de consciência. A correção da hiperglicemia (geralmente com infusão de insulina, mas a glicose é crucial para evitar hipoglicemia iatrogênica e manter a função cerebral) é prioritária. A administração de glicose (flush de 200 mg/kg) é fundamental para prevenir hipoglicemia enquanto se corrige a CAD, especialmente em crianças, e é uma medida de suporte imediata antes de outras intervenções específicas para edema cerebral (como manitol), que são usadas em casos estabelecidos de encefalopatia hiperosmolar ou edema cerebral grave, e não como primeira conduta imediata para rebaixamento de consciência em CAD em tratamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-224351bf-1e17-4404-9445-91fdf7d77085",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 443,
+    "total_tokens": 684,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

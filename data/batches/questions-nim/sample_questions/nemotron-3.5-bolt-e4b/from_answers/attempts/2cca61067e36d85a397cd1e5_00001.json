@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_42",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "ede14a457aa5d8f88357b8e378cbf608b2488b17e23f57211adf5093f777fdcc",
+  "timestamp": "2026-11-27T05:35:28.765454+00:00",
+  "raw_response": {
+    "id": "chatcmpl-f8e65155-140a-4ac5-8c5d-9e0b82a390da",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com suspeita clínica de diverticulite aguda do cólon, qual exame de imagem é mais adequado para identificar e mensurar complicações dessa condição, como abcessos ou perfurações, em comparação com outros métodos diagnósticos disponíveis?\\nA) Colonoscopia, que poderá diagnosticar diverticulite aguda ou neoplasia maligna do cólon.\\nB) Tomografia por emissão de pósitrons acoplada à tomografia computadorizada (PET-TC), que poderá identificar recidiva da neoplasia maligna.\\nC) Tomografia computadorizada de abdome com contraste venoso, que poderá identificar e mensurar complicações da diverticulite aguda do cólon.\\nD) Radiografia de abdome em decúbito dorsal e posição ortostática e radiografia de tórax em incidência ântero-posterior, que poderão diagnosticar diverticulite aguda do cólon.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795757729,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 193,
+      "prompt_tokens": 368,
+      "total_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-f8e65155-140a-4ac5-8c5d-9e0b82a390da",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com suspeita clínica de diverticulite aguda do cólon, qual exame de imagem é mais adequado para identificar e mensurar complicações dessa condição, como abcessos ou perfurações, em comparação com outros métodos diagnósticos disponíveis?\\nA) Colonoscopia, que poderá diagnosticar diverticulite aguda ou neoplasia maligna do cólon.\\nB) Tomografia por emissão de pósitrons acoplada à tomografia computadorizada (PET-TC), que poderá identificar recidiva da neoplasia maligna.\\nC) Tomografia computadorizada de abdome com contraste venoso, que poderá identificar e mensurar complicações da diverticulite aguda do cólon.\\nD) Radiografia de abdome em decúbito dorsal e posição ortostática e radiografia de tórax em incidência ântero-posterior, que poderão diagnosticar diverticulite aguda do cólon.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 368,
+    "total_tokens": 561,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

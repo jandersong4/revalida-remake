@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:23.344676+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9c10b5027ba91a6a6649c836ec2a833731fe4537aeb35f15712c79f994a6f36d",
+  "elapsed_seconds": 4.278,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais claros de choque (hipotensão, taquicardia, extremidades frias, má perfusão, lactato elevado) associados a sepse (febre, confusão mental, hemoculturas). Na fase inicial do choque séptico, a prioridade absoluta é a ressuscitação volêmica com cristaloides intravenosos para restaurar a perfusão tecidual e a pressão arterial, antes de outras intervenções mais complexas. A anemia (Hb 8,5 g/dL) e a insuficiência renal aguda (creatinina 2,3 mg/dL) são complicações do choque/sepse, mas a estabilização hemodinâmica é a prioridade imediata. A terapia renal (A) é reservada para falência orgânica refratária; a transfusão (C) é indicada se a anemia for sintomática ou se houver instabilidade hemodinâmica grave, mas a ressuscitação volêmica precede; e o glicocorticoide (D) é usado em choque refratário ou suspeita de insuficiência adrenal, mas a ressuscitação volêmica é o primeiro passo padrão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais claros de choque (hipotensão, taquicardia, extremidades frias, má perfusão, lactato elevado) associados a sepse (febre, confusão mental, hemoculturas). Na fase inicial do choque séptico, a prioridade absoluta é a ressuscitação volêmica com cristaloides intravenosos para restaurar a perfusão tecidual e a pressão arterial, antes de outras intervenções mais complexas. A anemia (Hb 8,5 g/dL) e a insuficiência renal aguda (creatinina 2,3 mg/dL) são complicações do choque/sepse, mas a estabilização hemodinâmica é a prioridade imediata. A terapia renal (A) é reservada para falência orgânica refratária; a transfusão (C) é indicada se a anemia for sintomática ou se houver instabilidade hemodinâmica grave, mas a ressuscitação volêmica precede; e o glicocorticoide (D) é usado em choque refratário ou suspeita de insuficiência adrenal, mas a ressuscitação volêmica é o primeiro passo padrão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-aced05ea-0bad-4cc4-8224-811444fc9255",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 491,
+    "total_tokens": 749,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

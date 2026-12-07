@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:12.172356+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f859c28f36092bb4ab3ad3b9a5e5b255d4949548598f95d5ec2bfcf9de6f4330",
+  "elapsed_seconds": 2.956,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente encontra-se em estado terminal com neoplasia refratária e prognóstico reservado, e a família deseja focar no conforto. O manejo paliativo em fase terminal prioriza o controle sintomático (dor intensa refratária) e a qualidade de vida, e não a cura. A administração de opióides é o padrão-ouro para dor refratária. A orientação à família para não realizar ressuscitação cardiopulmonar (RCP) é um aspecto fundamental da diretiva antecipada de vontade (não ressuscitar/DNR), alinhado ao desejo de evitar procedimentos invasivos desnecessários em um contexto de morte iminente. As opções B, C e D são inadequadas: B (intubação/sedação invasiva) não é prioritária se o foco é conforto sem procedimentos invasivos desnecessários; C (novo ciclo de quimioterapia) é fútil e prolongaria sofrimento sem benefício esperado; D (nova cirurgia) é desproporcional e não trará benefício significativo em um quadro terminal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente encontra-se em estado terminal com neoplasia refratária e prognóstico reservado, e a família deseja focar no conforto. O manejo paliativo em fase terminal prioriza o controle sintomático (dor intensa refratária) e a qualidade de vida, e não a cura. A administração de opióides é o padrão-ouro para dor refratária. A orientação à família para não realizar ressuscitação cardiopulmonar (RCP) é um aspecto fundamental da diretiva antecipada de vontade (não ressuscitar/DNR), alinhado ao desejo de evitar procedimentos invasivos desnecessários em um contexto de morte iminente. As opções B, C e D são inadequadas: B (intubação/sedação invasiva) não é prioritária se o foco é conforto sem procedimentos invasivos desnecessários; C (novo ciclo de quimioterapia) é fútil e prolongaria sofrimento sem benefício esperado; D (nova cirurgia) é desproporcional e não trará benefício significativo em um quadro terminal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-17ae709d-0c61-4d0b-a7e7-9f9dde3213de",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 425,
+    "total_tokens": 665,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:37.577136+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "379753f0923f5d48999b486e506619ea8374a64f12268a479f70998f0f262673",
+  "elapsed_seconds": 2.71,
+  "text": "{\"answer\": \"A\", \"justification\": \"O recém-nascido apresenta sinais de depressão respiratória (respiração irregular) e bradicardia (FC = 80 bpm) após as manobras iniciais de reanimação (calor, aspiração, secagem, posicionamento). De acordo com os protocolos de reanimação neonatal (ex: NRP/AHA), quando a frequência cardíaca permanece abaixo de 100 bpm após 30 segundos de ventilação com pressão positiva (VPP) ou se a respiração permanece irregular, a próxima etapa crucial é a implementação da VPP com máscara facial, ajustando a pressão e a frequência de ventilação, antes de considerar massagem cardíaca ou intubação, a menos que a FC não responda à VPP adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O recém-nascido apresenta sinais de depressão respiratória (respiração irregular) e bradicardia (FC = 80 bpm) após as manobras iniciais de reanimação (calor, aspiração, secagem, posicionamento). De acordo com os protocolos de reanimação neonatal (ex: NRP/AHA), quando a frequência cardíaca permanece abaixo de 100 bpm após 30 segundos de ventilação com pressão positiva (VPP) ou se a respiração permanece irregular, a próxima etapa crucial é a implementação da VPP com máscara facial, ajustando a pressão e a frequência de ventilação, antes de considerar massagem cardíaca ou intubação, a menos que a FC não responda à VPP adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f62078ba-12e0-41af-81be-d79af8bc8b4b",
+  "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 374,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

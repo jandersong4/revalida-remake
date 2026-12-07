@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:31.008197+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "301301f2e7fded5f80c86363855d39fdfdfec71d4ba67932a2eb718f567d4878",
+  "elapsed_seconds": 3.341,
+  "text": "{\"answer\": \"D\", \"justification\": \"O recém-nascido está em apneia após os passos iniciais de reanimação (calor, posição, aspiração suave) realizados em até 30 segundos. A conduta subsequente para apneia persistente, mesmo após os esforços iniciais, é a ventilação com pressão positiva (VPP) por máscara, conforme os protocolos de reanimação neonatal (ex: NRP/AHA). A oferta de oxigênio inalatório (A) é insuficiente para iniciar a ventilação mecânica necessária. O estímulo tátil (C) já foi realizado nos passos iniciais e não é suficiente para reverter a apneia estabelecida. A entubação traqueal (B) é uma via avançada, reservada para falha da VPP por máscara ou necessidade de ventilação mais controlada, mas a VPP por máscara é o passo imediato e primário após os esforços iniciais em apneia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O recém-nascido está em apneia após os passos iniciais de reanimação (calor, posição, aspiração suave) realizados em até 30 segundos. A conduta subsequente para apneia persistente, mesmo após os esforços iniciais, é a ventilação com pressão positiva (VPP) por máscara, conforme os protocolos de reanimação neonatal (ex: NRP/AHA). A oferta de oxigênio inalatório (A) é insuficiente para iniciar a ventilação mecânica necessária. O estímulo tátil (C) já foi realizado nos passos iniciais e não é suficiente para reverter a apneia estabelecida. A entubação traqueal (B) é uma via avançada, reservada para falha da VPP por máscara ou necessidade de ventilação mais controlada, mas a VPP por máscara é o passo imediato e primário após os esforços iniciais em apneia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4107cf6f-bd10-4f37-af3d-e2ea9960b2be",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 326,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:07.706556+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "efa12c8ee4a0d8bcbb039e00bd81eba27d9ccdf32c02f1caa09ce3597d11eca0",
+  "elapsed_seconds": 2.439,
+  "text": "{\"answer\":\"C\",\"justification\":\"De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária em qualquer paciente traumatizado, independentemente da apresentação clínica inicial, é a avaliação e manutenção das vias aéreas com proteção da coluna cervical. Embora o paciente já esteja ventilando com máscara de oxigênio no pré-hospitalar, a chegada à sala de emergência exige uma reavaliação sistemática seguindo a sequência ABC (Avias, Sangramento, Circulação). A via aérea é a primeira prioridade porque a obstrução ou o comprometimento imediato pode levar à morte em minutos, precedendo qualquer lesão interna ou necessidade de imagem. As outras alternativas (tomografia, administração de fármacos ou imobilização cervical isolada) só são realizadas após garantir que a via aérea está patente e segura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária em qualquer paciente traumatizado, independentemente da apresentação clínica inicial, é a avaliação e manutenção das vias aéreas com proteção da coluna cervical. Embora o paciente já esteja ventilando com máscara de oxigênio no pré-hospitalar, a chegada à sala de emergência exige uma reavaliação sistemática seguindo a sequência ABC (Avias, Sangramento, Circulação). A via aérea é a primeira prioridade porque a obstrução ou o comprometimento imediato pode levar à morte em minutos, precedendo qualquer lesão interna ou necessidade de imagem. As outras alternativas (tomografia, administração de fármacos ou imobilização cervical isolada) só são realizadas após garantir que a via aérea está patente e segura.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-261523a8-93a2-43fc-8073-1fa1a07d204b",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 340,
+    "total_tokens": 530,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

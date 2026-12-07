@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:09:53.586267+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "32acce12b34afadef9f441799e6ba171116849cd2cf43873058c516cac743119",
+  "elapsed_seconds": 4.199,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente tem asma persistente (sintomas há 10 meses, piora com exercício, necessidade de medicação de resgate). Os parâmetros funcionais (VEF1 de 70% do previsto, VEF1/CVF = 0,8, e reversibilidade de 15% após broncodilatador) confirmam o diagnóstico de asma. O tratamento da asma persistente moderada a grave (sintomas noturnos frequentes, crises recorrentes) deve ser de controle contínuo, e não apenas de resgate. A terapia de primeira linha para controle em asma persistente é o Corticoide Inalatório (CI). A adição de antileucotrienos (como o Montelucaste) é uma opção adjuvante, especialmente útil em pacientes com sintomas noturnos ou exercício-induzidos, e pode ser usada em combinação com CI. A opção A (antileucotrieno via oral diariamente associado a corticoide inalatório durante as exacerbações) representa uma estratégia de controle adequado, embora o CI deva ser usado diariamente, e não apenas durante exacerbações. No entanto, comparada às outras opções: C é inadequada por não oferecer controle contínuo (apenas SABA para exacerbações); D é inadequada por usar corticoide oral (sistêmico) em crises, o que não é a terapia de manutenção padrão; e B é incorreta pois há uma opção terapêutica correta. A combinação de CI (implícito no manejo de exacerbações) com um agente de controle como o antileucotrieno é uma abordagem válida para otimizar o controle em asma persistente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente tem asma persistente (sintomas há 10 meses, piora com exercício, necessidade de medicação de resgate). Os parâmetros funcionais (VEF1 de 70% do previsto, VEF1/CVF = 0,8, e reversibilidade de 15% após broncodilatador) confirmam o diagnóstico de asma. O tratamento da asma persistente moderada a grave (sintomas noturnos frequentes, crises recorrentes) deve ser de controle contínuo, e não apenas de resgate. A terapia de primeira linha para controle em asma persistente é o Corticoide Inalatório (CI). A adição de antileucotrienos (como o Montelucaste) é uma opção adjuvante, especialmente útil em pacientes com sintomas noturnos ou exercício-induzidos, e pode ser usada em combinação com CI. A opção A (antileucotrieno via oral diariamente associado a corticoide inalatório durante as exacerbações) representa uma estratégia de controle adequado, embora o CI deva ser usado diariamente, e não apenas durante exacerbações. No entanto, comparada às outras opções: C é inadequada por não oferecer controle contínuo (apenas SABA para exacerbações); D é inadequada por usar corticoide oral (sistêmico) em crises, o que não é a terapia de manutenção padrão; e B é incorreta pois há uma opção terapêutica correta. A combinação de CI (implícito no manejo de exacerbações) com um agente de controle como o antileucotrieno é uma abordagem válida para otimizar o controle em asma persistente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-063101f5-10d0-4765-b8d7-67f921a36f22",
+  "usage": {
+    "completion_tokens": 373,
+    "prompt_tokens": 442,
+    "total_tokens": 815,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

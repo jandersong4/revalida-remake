@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:30:26.645578+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_94",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "edbfb85bf05d30bccfaa3875d378101c4f47e41fa425f575b44b2602b73af2f4",
+  "elapsed_seconds": 2.775,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a conduta adequada porque o paciente apresenta um quadro clínico típico de úlcera péptica (dor epigástrica queimação, piora após as refeições, plenitude pós-prandial). A endoscopia já confirmou a lesão (úlcera de 5 mm no antro pré-pilórico). O manejo inicial padrão para úlcera gástrica sem sinais de alarme de neoplasia imediata é o tratamento empírico com inibidor de secreção gástrica (PPI) por 6 a 8 semanas, associado à pesquisa de Helicobacter pylori. A biópsia serial (alternativa A) não é a primeira conduta para úlcera simples sem fatores de risco específicos de câncer. A alternativa B é incorreta pois o tratamento é clínico, não cirúrgico, a menos que haja complicações. A alternativa D é incorreta porque o tratamento de H. pylori não deve ser iniciado empiricamente sem a confirmação da presença da bactéria (geralmente via biópsia ou teste de ureia), e o tratamento padrão exige a associação de PPI com antibióticos após o diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a conduta adequada porque o paciente apresenta um quadro clínico típico de úlcera péptica (dor epigástrica queimação, piora após as refeições, plenitude pós-prandial). A endoscopia já confirmou a lesão (úlcera de 5 mm no antro pré-pilórico). O manejo inicial padrão para úlcera gástrica sem sinais de alarme de neoplasia imediata é o tratamento empírico com inibidor de secreção gástrica (PPI) por 6 a 8 semanas, associado à pesquisa de Helicobacter pylori. A biópsia serial (alternativa A) não é a primeira conduta para úlcera simples sem fatores de risco específicos de câncer. A alternativa B é incorreta pois o tratamento é clínico, não cirúrgico, a menos que haja complicações. A alternativa D é incorreta porque o tratamento de H. pylori não deve ser iniciado empiricamente sem a confirmação da presença da bactéria (geralmente via biópsia ou teste de ureia), e o tratamento padrão exige a associação de PPI com antibióticos após o diagnóstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3f6aebe3-da66-47be-aec6-17a8a409bbf7",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 405,
+    "total_tokens": 670,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

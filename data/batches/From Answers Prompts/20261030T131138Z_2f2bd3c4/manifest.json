@@ -1,0 +1,70 @@
+{
+  "run_id": "20261030T131138Z_2f2bd3c4",
+  "retry_of": "/home/janderson/Documentos/revalida-remake/data/batches/From Answers Prompts/20261030T130833Z_f3a17f84",
+  "created_at": "2026-10-30T13:11:38.791671+00:00",
+  "input_path": "/home/janderson/Documentos/revalida-remake/data/prontos/From Answers Prompts.xlsx",
+  "input_sha256": "138164f5d56a7b3cdbf8180212bd0b5c95e538c0a2e0e86ab535d620689c98a1",
+  "sheet_name": 0,
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "original question",
+    "Original Answer",
+    "prompt",
+    "New Question",
+    "correct_answer"
+  ],
+  "row_count": 85,
+  "selected_ids": [
+    "revalida_2025_59"
+  ],
+  "spec": "Spec 6.md",
+  "model": "gpt-4.1",
+  "temperature": 0,
+  "max_completion_tokens": null,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "new_question",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "openai_sdk_version": "2.6.0",
+  "jsonl_sha256": "9eaa964f4beb72b0268d17b87ab1f549da7965fa14624bf3e6fe56b8a8e83711",
+  "jsonl_bytes": 2111,
+  "request_count": 1,
+  "status": "completed",
+  "input_file_id": "file-Lx2WdoVgaKnQbYHV8NgK9p",
+  "batch_id": "batch_6ae499d9894081909baaeb91bcbe100e",
+  "output_file_id": "file-EVv7VrzGcPvU2wHm36Cxpi",
+  "error_file_id": null,
+  "request_counts": {
+    "completed": 1,
+    "failed": 0,
+    "total": 1
+  },
+  "downloaded_at": "2026-10-30T13:28:49.693399+00:00",
+  "output.jsonl_sha256": "6d9f345557050be00236a96c8772797b74052d61750a6d094cc214f7ce2298da",
+  "snapshot_sha256": "138164f5d56a7b3cdbf8180212bd0b5c95e538c0a2e0e86ab535d620689c98a1",
+  "output_path": "/home/janderson/Documentos/revalida-remake/data/prontos/From Answers Prompts.xlsx",
+  "output_sha256": "01b2d02926382ae5fde7d199dfbc47b611244f7d39265b61d22bf6d35b36686d",
+  "merged_at": "2026-10-30T13:28:49.788195+00:00",
+  "accepted_count": 0,
+  "failed_count": 1,
+  "manual_resolution_path": "/home/janderson/Documentos/revalida-remake/data/batches/From Answers Prompts/20261030T131138Z_2f2bd3c4/manual_resolution.json",
+  "post_manual_output_sha256": "3c71f995553d8f3abbd832aaef25af5e3e18b34bc04c91ae1e75736c0f6ef650",
+  "test_dataset_path": "/home/janderson/Documentos/revalida-remake/data/tests/2025/GPT-4.1_from_answers.xlsx",
+  "test_dataset_sha256": "38cc76c2b81082073afe99ca88e8d08def4c1ee2e2906c7d7f702057eda116c9"
+}

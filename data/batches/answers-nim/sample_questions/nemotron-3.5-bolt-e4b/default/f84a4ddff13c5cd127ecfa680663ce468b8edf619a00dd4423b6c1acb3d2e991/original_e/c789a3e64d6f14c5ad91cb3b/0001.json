@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:05.986565+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c591d0b784bbe85c8b998050a3853967af81bcce7b6c6a69c897b113c5d6b1d3",
+  "elapsed_seconds": 5.5,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta quadro de fraqueza progressiva em membros inferiores (força grau 3), tônus reduzido, reflexos abolidos (hiporreflexia/arreflexia) e alterações sensoriais (monofilamento alterado), associado a fatores de risco (DM2 e HAS de longa data). Este quadro é altamente sugestivo de neuropatia periférica avançada, possivelmente radiculopatia ou mielopatia associada a complicações do diabetes (neuropatia diabética). A fraqueza e os sinais neurológicos focais (perda de força e reflexos) em membros inferiores exigem a investigação da coluna vertebral (tóraco-lombar) para excluir compressões radiculares (estenose espinhal, hérnia de disco) ou mielopatias, que podem mimetizar ou coexistir com a neuropatia periférica. A Ressonância Magnética (RM) de coluna tóraco-lombar é o exame de imagem mais sensível para avaliar a medula espinhal, raízes nervosas e estruturas ósseas/discal nessas regiões. A radiografia (A) é menos detalhada para tecidos moles; a RM de encéfalo (B) não é indicada sem sinais neurológicos centrais; o biotesiômetro (D) avalia apenas a sensibilidade, não a causa estrutural da fraqueza e arreflexia; portanto, a RM de coluna (C) é o passo diagnóstico mais adequado para correlacionar os achados clínicos com uma etiologia estrutural.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro de fraqueza progressiva em membros inferiores (força grau 3), tônus reduzido, reflexos abolidos (hiporreflexia/arreflexia) e alterações sensoriais (monofilamento alterado), associado a fatores de risco (DM2 e HAS de longa data). Este quadro é altamente sugestivo de neuropatia periférica avançada, possivelmente radiculopatia ou mielopatia associada a complicações do diabetes (neuropatia diabética). A fraqueza e os sinais neurológicos focais (perda de força e reflexos) em membros inferiores exigem a investigação da coluna vertebral (tóraco-lombar) para excluir compressões radiculares (estenose espinhal, hérnia de disco) ou mielopatias, que podem mimetizar ou coexistir com a neuropatia periférica. A Ressonância Magnética (RM) de coluna tóraco-lombar é o exame de imagem mais sensível para avaliar a medula espinhal, raízes nervosas e estruturas ósseas/discal nessas regiões. A radiografia (A) é menos detalhada para tecidos moles; a RM de encéfalo (B) não é indicada sem sinais neurológicos centrais; o biotesiômetro (D) avalia apenas a sensibilidade, não a causa estrutural da fraqueza e arreflexia; portanto, a RM de coluna (C) é o passo diagnóstico mais adequado para correlacionar os achados clínicos com uma etiologia estrutural.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-428faf3f-28f0-466e-9af3-13ca3b2cdb89",
+  "usage": {
+    "completion_tokens": 340,
+    "prompt_tokens": 438,
+    "total_tokens": 778,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

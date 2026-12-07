@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:07.676008+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "804931361f950d6aa021cf411060d387182d3702e563524352496489ebc33b6f",
+  "elapsed_seconds": 1.411,
+  "text": "{\"answer\":\"C\",\"justification\":\"De acordo com as diretrizes atuais de manejo do câncer de próstata, quando o PSA está levemente elevado (entre 4 e 10 U/L) e a biópsia inicial é inconclusiva devido a material insuficiente, a conduta recomendada é a repetição do PSA em um prazo de 3 a 6 meses para avaliar a tendência do marcador. A biópsia de repetição geralmente é realizada apenas se houver aumento significativo do PSA ou se houver alterações no exame retal. Solicitar tomografia ou repetir a biópsia imediatamente não é a conduta padrão inicial para um caso assintomático com PSA na faixa de 4-10 U/L e biópsia inconclusiva. A opção de repetir em 12 meses pode atrasar o diagnóstico caso haja progressão da doença.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com as diretrizes atuais de manejo do câncer de próstata, quando o PSA está levemente elevado (entre 4 e 10 U/L) e a biópsia inicial é inconclusiva devido a material insuficiente, a conduta recomendada é a repetição do PSA em um prazo de 3 a 6 meses para avaliar a tendência do marcador. A biópsia de repetição geralmente é realizada apenas se houver aumento significativo do PSA ou se houver alterações no exame retal. Solicitar tomografia ou repetir a biópsia imediatamente não é a conduta padrão inicial para um caso assintomático com PSA na faixa de 4-10 U/L e biópsia inconclusiva. A opção de repetir em 12 meses pode atrasar o diagnóstico caso haja progressão da doença.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4f843ba3-071b-40ec-968f-20bf423b6375",
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 336,
+    "total_tokens": 533,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

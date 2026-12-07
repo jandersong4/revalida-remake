@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:51:39.352502+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "119192969ca3f6faa10e8af6a3e91b3fa28784483abb4dbe9d6adc888cead3bb",
+  "elapsed_seconds": 1.334,
+  "text": "{\"answer\":\"D\",\"justification\":\"A alternativa D é a correta porque segue as diretrizes atuais do suporte avançado de vida (SALV) em pediatria. O algoritmo inicial exige avaliar a responsividade, chamar por ajuda e, em seguida, palpar o pulso carotídeo e verificar a respiração simultaneamente. Caso o pulso carotídeo seja ausente ou não seja detectado em no máximo 10 segundos, deve-se iniciar imediatamente as compressões torácicas com a proporção de 30 compressões para 2 ventilações. As outras alternativas contêm incorreções: A e B sugerem proporções de 15:2 (próprias do suporte básico ou situações específicas) ou pulso radial (inadequado para SALV); C sugere pulso radial e proporção 15:2; e E não é necessário, pois a D está correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A alternativa D é a correta porque segue as diretrizes atuais do suporte avançado de vida (SALV) em pediatria. O algoritmo inicial exige avaliar a responsividade, chamar por ajuda e, em seguida, palpar o pulso carotídeo e verificar a respiração simultaneamente. Caso o pulso carotídeo seja ausente ou não seja detectado em no máximo 10 segundos, deve-se iniciar imediatamente as compressões torácicas com a proporção de 30 compressões para 2 ventilações. As outras alternativas contêm incorreções: A e B sugerem proporções de 15:2 (próprias do suporte básico ou situações específicas) ou pulso radial (inadequado para SALV); C sugere pulso radial e proporção 15:2; e E não é necessário, pois a D está correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8a220a73-88fb-4baa-9157-9df0479b2767",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 483,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:02.057506+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "dd90aa6e120337f0c141f864e44bef13aee097bea45be9a56eb0b03392405d7c",
+  "elapsed_seconds": 2.344,
+  "text": "{\"answer\": \"A\", \"justification\": \"A classificação Bethesda V (sugestivo de malignidade) em nódulos tireoidianos, especialmente com tamanho de 1,3 cm, indica um risco elevado de câncer. As diretrizes clínicas (como as da ATA - American Thyroid Association) recomendam que lesões Bethesda V, independentemente do tamanho, geralmente necessitem de acompanhamento mais invasivo, sendo a tireoidectomia (cirurgia) a conduta mais adequada para confirmação histopatológica e tratamento, em vez de apenas repetir a punção ou monitorar por ultrassom, que seriam mais indicados para Bethesda III ou IV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A classificação Bethesda V (sugestivo de malignidade) em nódulos tireoidianos, especialmente com tamanho de 1,3 cm, indica um risco elevado de câncer. As diretrizes clínicas (como as da ATA - American Thyroid Association) recomendam que lesões Bethesda V, independentemente do tamanho, geralmente necessitem de acompanhamento mais invasivo, sendo a tireoidectomia (cirurgia) a conduta mais adequada para confirmação histopatológica e tratamento, em vez de apenas repetir a punção ou monitorar por ultrassom, que seriam mais indicados para Bethesda III ou IV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-20579d1a-9a14-4157-89fa-b1978e7c35c3",
+  "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 335,
+    "total_tokens": 475,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

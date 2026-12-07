@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:43.186767+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1054da783a850a06ab83f45c0bcd66f7b1ea7989b6ac6ecab24de272d1f21ca6",
+  "elapsed_seconds": 4.266,
+  "text": "{\"answer\": \"E\", \"justification\": \"A paciente apresenta hipertensão arterial crônica (diagnóstico prévio) e uma pressão arterial de 150x95 mmHg em gestação de 20 semanas, sem proteinúria e sem sinais de gravidade. Este quadro é de hipertensão gestacional ou pré-existente controlável, mas não configura pré-eclâmpsia (que exige proteinúria ou sinais de gravidade). A conduta inicial não é a internação (A), nem o uso de captopril (B), pois inibidores da ECA (como captopril) são contraindicados na gestação. A hidralazina e nifedipina (C) são usadas para controle pressórico em casos mais graves ou instáveis, não sendo a primeira linha para 150x95 mmHg assintomática sem proteinúria. O sulfato de magnésio (D) é usado para prevenção/tratamento de convulsões (eclâmpsia), não para controle pressórico inicial. A conduta inicial correta é monitoramento rigoroso, orientação dietética (hipossódica) e ajuste terapêutico com anti-hipertensivos seguros na gestação (ex: metildopa, labetalol, nifedipina em doses controladas), sem necessidade de intervenção imediata agressiva como internação ou uso de medicamentos contraindicados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "A paciente apresenta hipertensão arterial crônica (diagnóstico prévio) e uma pressão arterial de 150x95 mmHg em gestação de 20 semanas, sem proteinúria e sem sinais de gravidade. Este quadro é de hipertensão gestacional ou pré-existente controlável, mas não configura pré-eclâmpsia (que exige proteinúria ou sinais de gravidade). A conduta inicial não é a internação (A), nem o uso de captopril (B), pois inibidores da ECA (como captopril) são contraindicados na gestação. A hidralazina e nifedipina (C) são usadas para controle pressórico em casos mais graves ou instáveis, não sendo a primeira linha para 150x95 mmHg assintomática sem proteinúria. O sulfato de magnésio (D) é usado para prevenção/tratamento de convulsões (eclâmpsia), não para controle pressórico inicial. A conduta inicial correta é monitoramento rigoroso, orientação dietética (hipossódica) e ajuste terapêutico com anti-hipertensivos seguros na gestação (ex: metildopa, labetalol, nifedipina em doses controladas), sem necessidade de intervenção imediata agressiva como internação ou uso de medicamentos contraindicados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-932200b2-d787-41d6-91bd-6fe0d504e4e5",
+  "usage": {
+    "completion_tokens": 299,
+    "prompt_tokens": 348,
+    "total_tokens": 647,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:08:09.898711+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_84",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "50abd48bfa443750596950b6909b6a3ecf9895517862b9c2f975a067c7d95ebc",
+  "elapsed_seconds": 4.92,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro de choque hipovolêmico (PA 80/50 mmHg, FC 120 bpm, palidez e sudorese) com suspeita de gravidez ectópica rompida. A ultrassonografia transvaginal mostra massa anexial com embrião sem batimentos cardíacos e líquido livre em Douglas, indicando hemoperitônio. Os níveis de beta-hCG (3.500 mUI/mL) estão em ascensão, o que, associado ao sangramento e ao achado de embrião na massa, confirma o diagnóstico de gravidez ectópica tubária rompida. Nesse cenário de instabilidade hemodinâmica e evidência de ruptura, a conduta de escolha é a laparotomia imediata para controle do sangramento e salpingectomia ou salpingostomia, pois a laparoscopia pode ser arriscada em caso de hemoperitônio massivo e a expectativa ou tratamento médico são contraindicados pela instabilidade e presença de embrião vivo (ainda que sem batimentos) em contexto de ruptura. Embora a laparoscopia seja frequentemente utilizada em gravidezes ectópicas estáveis, a presença de choque e líquido livre indica necessidade de abordagem cirúrgica aberta imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro de choque hipovolêmico (PA 80/50 mmHg, FC 120 bpm, palidez e sudorese) com suspeita de gravidez ectópica rompida. A ultrassonografia transvaginal mostra massa anexial com embrião sem batimentos cardíacos e líquido livre em Douglas, indicando hemoperitônio. Os níveis de beta-hCG (3.500 mUI/mL) estão em ascensão, o que, associado ao sangramento e ao achado de embrião na massa, confirma o diagnóstico de gravidez ectópica tubária rompida. Nesse cenário de instabilidade hemodinâmica e evidência de ruptura, a conduta de escolha é a laparotomia imediata para controle do sangramento e salpingectomia ou salpingostomia, pois a laparoscopia pode ser arriscada em caso de hemoperitônio massivo e a expectativa ou tratamento médico são contraindicados pela instabilidade e presença de embrião vivo (ainda que sem batimentos) em contexto de ruptura. Embora a laparoscopia seja frequentemente utilizada em gravidezes ectópicas estáveis, a presença de choque e líquido livre indica necessidade de abordagem cirúrgica aberta imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9561fc9c-4af2-401f-b924-8ed4186932a6",
+  "usage": {
+    "completion_tokens": 292,
+    "prompt_tokens": 565,
+    "total_tokens": 857,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

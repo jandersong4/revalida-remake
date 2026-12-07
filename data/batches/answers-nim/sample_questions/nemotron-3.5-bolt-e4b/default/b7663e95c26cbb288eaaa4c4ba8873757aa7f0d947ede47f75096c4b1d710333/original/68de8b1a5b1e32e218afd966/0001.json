@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:46.073387+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_47",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8ee32d2d3d29f6a936d0bbf974964f57bbc0d5748d10ee428d53adc011b54734",
+  "elapsed_seconds": 3.352,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta função motora preservada nos membros superiores (grau 3 simétrico) e no membro inferior esquerdo (grau 3). No membro inferior direito, há um déficit específico: contração apenas à palpação (grau 1) na extensão do joelho direito. O músculo primário responsável pela extensão do joelho é o Quadríceps femoral, localizado no compartimento anterior da coxa. De acordo com a classificação ASIA e a inervação motora, a função do quadríceps é primariamente inervada por raízes nervosas L2-L4, sendo o nível L3 um marco funcional importante para essa função. Um déficit isolado do quadríceps (grau 1) sugere uma lesão medular que afeta especificamente ou predominantemente as raízes L2-L4, sendo o nível L3 o mais provável para explicar este achado específico, mantendo a função superior e a função motora mais distal (como a do membro inferior esquerdo) preservada ou menos afetada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta função motora preservada nos membros superiores (grau 3 simétrico) e no membro inferior esquerdo (grau 3). No membro inferior direito, há um déficit específico: contração apenas à palpação (grau 1) na extensão do joelho direito. O músculo primário responsável pela extensão do joelho é o Quadríceps femoral, localizado no compartimento anterior da coxa. De acordo com a classificação ASIA e a inervação motora, a função do quadríceps é primariamente inervada por raízes nervosas L2-L4, sendo o nível L3 um marco funcional importante para essa função. Um déficit isolado do quadríceps (grau 1) sugere uma lesão medular que afeta especificamente ou predominantemente as raízes L2-L4, sendo o nível L3 o mais provável para explicar este achado específico, mantendo a função superior e a função motora mais distal (como a do membro inferior esquerdo) preservada ou menos afetada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4ae973a5-0a8e-41b3-901b-ec569ef9658d",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 409,
+    "total_tokens": 643,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

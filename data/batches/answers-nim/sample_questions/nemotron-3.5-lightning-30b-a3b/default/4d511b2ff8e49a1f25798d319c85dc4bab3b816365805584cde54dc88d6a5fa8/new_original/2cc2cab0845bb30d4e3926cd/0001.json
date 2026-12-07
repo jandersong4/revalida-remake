@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:51:59.208794+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8ae59362f37640b8e19d19872488144e6e86c96b5c5e563b56ed3c14123fedeb",
+  "elapsed_seconds": 2.225,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque as outras opções contêm erros significativos. A classificação da queimadura está incorreta nas alternativas A, B e D: o paciente apresenta eritema e bolhas, o que caracteriza queimadura de segundo grau (A e D) ou, se houver áreas de terceiro grau (não mencionadas explicitamente como necroses brancas), a classificação seria mista ou grave, mas a descrição clínica aponta para segundo grau. Além disso, a reposição volêmica descrita nas alternativas A e B (500 mL/h ou 1.000 mL/h fixos) não segue a Regra dos 9 do ATLS, que calcula o volume baseado em peso e área corporal (%TBSA). A alternativa D sugere reidratação oral, que é inadequada para queimaduras moderadas/graves com comprometimento extensivo. Portanto, nenhuma das alternativas apresenta a classificação e o cálculo corretos conforme a regra dos 9.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque as outras opções contêm erros significativos. A classificação da queimadura está incorreta nas alternativas A, B e D: o paciente apresenta eritema e bolhas, o que caracteriza queimadura de segundo grau (A e D) ou, se houver áreas de terceiro grau (não mencionadas explicitamente como necroses brancas), a classificação seria mista ou grave, mas a descrição clínica aponta para segundo grau. Além disso, a reposição volêmica descrita nas alternativas A e B (500 mL/h ou 1.000 mL/h fixos) não segue a Regra dos 9 do ATLS, que calcula o volume baseado em peso e área corporal (%TBSA). A alternativa D sugere reidratação oral, que é inadequada para queimaduras moderadas/graves com comprometimento extensivo. Portanto, nenhuma das alternativas apresenta a classificação e o cálculo corretos conforme a regra dos 9.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7b64e030-01f1-41c8-a31c-68853f62f7b5",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 518,
+    "total_tokens": 748,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

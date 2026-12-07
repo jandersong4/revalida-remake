@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:16:52.634978+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_38",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3316e90dadd893661261f0b8aff3f38a152b3d58a5ff715bccb01eaba1841001",
+  "elapsed_seconds": 3.52,
+  "text": "{\"answer\": \"D\", \"justification\": \"O protocolo de tratamento de mal epiléptico, após falha da primeira linha (benzodiazepínicos, como diazepam), geralmente segue uma sequência escalonada. A segunda linha inclui agentes como fenitoína (já iniciada), fosphenitoína, levetiracetam, valproato ou, em casos refratários, anestésicos (como propofol ou midazolam) ou barbitúricos. A questão pede a opção *seguinte* à hidantalização com fenitoína (50 mg/minuto) caso não haja reversão. As opções A, B e C apresentam drogas e riscos inadequados para a sequência imediata ou para o risco principal esperado: Tiopental (anestésico geral, não primeira escolha após falha de benzos), Midazolam (pode ser usado, mas o risco principal não é primariamente hipertensão intracraniana neste contexto agudo de mal epiléptico refratário), e Propofol (risco principal é instabilidade hemodinâmica, mas a sequência não é rigidamente definida apenas por essas opções). Em protocolos modernos, após falha de benzos e fenitoína, a escolha depende da resposta e da presença de comorbidades. Não há uma única resposta correta entre A, B e C que represente o próximo passo padrão e seu risco principal de forma mais precisa e segura do que a alternativa D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O protocolo de tratamento de mal epiléptico, após falha da primeira linha (benzodiazepínicos, como diazepam), geralmente segue uma sequência escalonada. A segunda linha inclui agentes como fenitoína (já iniciada), fosphenitoína, levetiracetam, valproato ou, em casos refratários, anestésicos (como propofol ou midazolam) ou barbitúricos. A questão pede a opção *seguinte* à hidantalização com fenitoína (50 mg/minuto) caso não haja reversão. As opções A, B e C apresentam drogas e riscos inadequados para a sequência imediata ou para o risco principal esperado: Tiopental (anestésico geral, não primeira escolha após falha de benzos), Midazolam (pode ser usado, mas o risco principal não é primariamente hipertensão intracraniana neste contexto agudo de mal epiléptico refratário), e Propofol (risco principal é instabilidade hemodinâmica, mas a sequência não é rigidamente definida apenas por essas opções). Em protocolos modernos, após falha de benzos e fenitoína, a escolha depende da resposta e da presença de comorbidades. Não há uma única resposta correta entre A, B e C que represente o próximo passo padrão e seu risco principal de forma mais precisa e segura do que a alternativa D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ff7f6e55-7710-4ef6-bc74-99b972438423",
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 472,
+    "total_tokens": 781,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

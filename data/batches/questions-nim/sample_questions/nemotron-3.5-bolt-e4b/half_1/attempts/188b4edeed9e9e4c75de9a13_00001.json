@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_66",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c90f001f5de01547f043bd7d065f51893211307c812f2f610820b4d8369cd99a",
+  "timestamp": "2026-11-27T13:54:14.560443+00:00",
+  "raw_response": {
+    "id": "chatcmpl-fdf37859-2ff5-4a83-969e-051606c94215",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 53 anos de idade comparece ao ambulatório de Clínica Médica onde faz acompanhamento regular de suas doenças crônicas não transmissíveis (DCNTs — hipertensão arterial sistêmica, diabetes mellitus e obesidade). Durante a consulta de seguimento, a paciente manifesta preocupação com um \\\"caroço\\\" que detectou há cerca de 1 mês em sua mama esquerda. Ela nega emagrecimento, dor local ou descarga mamilar. Além das medicações que faz uso em razão de suas DCNTs, a paciente vem em uso de terapia de reposição hormonal (TRH) desde que entrou na menopausa, há 12 anos. Considerando as diretrizes atuais de rastreamento e diagnóstico de câncer de mama em mulheres na pós-menopausa, qual das afirmativas abaixo está correta?\\nA) O histórico de menarca tardia, menopausa precoce e gestações múltiplas são fatores de risco reconhecidos.\\nB) Diferentemente da terapia de contracepção conjugada (estrógeno e progestágeno), a TRH não é fator de risco para a doença.\\nC) Na idade da paciente, a realização de ressonância magnética local não aumenta a especificidade das informações obtidas com a mamografia.\\nD) A chance de a paciente apresentar mutação hereditária no gene BRCA1 é alta, particularmente se seu tumor coexpressar receptores de estrogênio, progestágeno e HER2.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787655,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 315,
+      "prompt_tokens": 514,
+      "total_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-fdf37859-2ff5-4a83-969e-051606c94215",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 53 anos de idade comparece ao ambulatório de Clínica Médica onde faz acompanhamento regular de suas doenças crônicas não transmissíveis (DCNTs — hipertensão arterial sistêmica, diabetes mellitus e obesidade). Durante a consulta de seguimento, a paciente manifesta preocupação com um \\\"caroço\\\" que detectou há cerca de 1 mês em sua mama esquerda. Ela nega emagrecimento, dor local ou descarga mamilar. Além das medicações que faz uso em razão de suas DCNTs, a paciente vem em uso de terapia de reposição hormonal (TRH) desde que entrou na menopausa, há 12 anos. Considerando as diretrizes atuais de rastreamento e diagnóstico de câncer de mama em mulheres na pós-menopausa, qual das afirmativas abaixo está correta?\\nA) O histórico de menarca tardia, menopausa precoce e gestações múltiplas são fatores de risco reconhecidos.\\nB) Diferentemente da terapia de contracepção conjugada (estrógeno e progestágeno), a TRH não é fator de risco para a doença.\\nC) Na idade da paciente, a realização de ressonância magnética local não aumenta a especificidade das informações obtidas com a mamografia.\\nD) A chance de a paciente apresentar mutação hereditária no gene BRCA1 é alta, particularmente se seu tumor coexpressar receptores de estrogênio, progestágeno e HER2.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 514,
+    "total_tokens": 829,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

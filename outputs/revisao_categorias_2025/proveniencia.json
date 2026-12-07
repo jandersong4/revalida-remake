@@ -1,0 +1,24 @@
+{
+  "source": "data/2025.csv",
+  "source_sha256": "813b2e55a653787f1153df3e01b8ceb1ef253e10c0a72f01d5ca818d271895c6",
+  "output": "validacao_categorias_revalida_2025.xlsx",
+  "output_sha256": "38be2fb7f7e9be43db57cb674378c80ccd160b8222114c690769cde601c0da49",
+  "rows": 85,
+  "columns": [
+    "question ID",
+    "Questão",
+    "Categoria",
+    "Validação",
+    "Sugestão de correção"
+  ],
+  "construction": "questão e categoria preservadas da planilha anterior; apenas as 85 questões do experimento; validação e sugestão vazias",
+  "validation_options": [
+    "Correto",
+    "Errado"
+  ],
+  "previous_output_sha256": "2c0ab484b06de1b5e900a2a3350992555556d2e76a553f7be088ed1ced3478de",
+  "selection_reference": "data/results/2025/gpt-4.1/gpt-4.1_original.xlsx",
+  "selection_reference_sha256": "19dbdee7ac890ca11425390241505ac7e818816a5fbd5641fa7d9242083f7e4e",
+  "selection_rule": "question ID presente na versão original do experimento; ordem desse arquivo",
+  "excluded_from_review": 15
+}

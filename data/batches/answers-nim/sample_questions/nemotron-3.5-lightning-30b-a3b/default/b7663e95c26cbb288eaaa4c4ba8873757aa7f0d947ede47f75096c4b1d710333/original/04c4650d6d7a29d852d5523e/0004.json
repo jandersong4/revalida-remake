@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:30:05.926070+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5b8f91408c1f4db4a6d289a215dffc035d28bb00e81568f3f1e9c5746a00309a",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"A\",\"justification\":\"A paciente está na 32ª semana de gestação com sangramento vaginal e é Rh negativa, enquanto o marido é Rh positivo. O sangramento pode indicar uma fetomaterna hemorragia, expondo a gestante à sensibilização ao fator Rh. A conduta padrão é a administração da imunoglobulina anti-D para prevenir a imunização, mas antes é necessário descartar a presença de anticorpos irregulares já existentes (ex.: anti-D, anti-Kell, etc.), pois a administração de anti-D em presença de anticorpos irregulares já existentes pode mascarar o quadro ou não ser a conduta adequada. Portanto, a primeira conduta é solicitar a dosagem de anticorpos irregulares. Caso o resultado seja negativo, procede-se com a aplicação da imunoglobulina anti-D. As outras alternativas sugerem administração da imunoglobulina sem confirmação prévia ou acompanhamento semanal inadequado para a situação aguda de sangramento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente está na 32ª semana de gestação com sangramento vaginal e é Rh negativa, enquanto o marido é Rh positivo. O sangramento pode indicar uma fetomaterna hemorragia, expondo a gestante à sensibilização ao fator Rh. A conduta padrão é a administração da imunoglobulina anti-D para prevenir a imunização, mas antes é necessário descartar a presença de anticorpos irregulares já existentes (ex.: anti-D, anti-Kell, etc.), pois a administração de anti-D em presença de anticorpos irregulares já existentes pode mascarar o quadro ou não ser a conduta adequada. Portanto, a primeira conduta é solicitar a dosagem de anticorpos irregulares. Caso o resultado seja negativo, procede-se com a aplicação da imunoglobulina anti-D. As outras alternativas sugerem administração da imunoglobulina sem confirmação prévia ou acompanhamento semanal inadequado para a situação aguda de sangramento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-35cde47c-f8fa-4251-8951-7deacc66a120",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 415,
+    "total_tokens": 639,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

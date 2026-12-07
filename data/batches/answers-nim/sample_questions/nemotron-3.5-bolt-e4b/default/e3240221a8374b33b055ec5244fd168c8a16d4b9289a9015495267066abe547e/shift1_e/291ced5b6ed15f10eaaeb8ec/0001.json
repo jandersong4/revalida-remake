@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:46.982062+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ef5158fa26b863ee4fbbf878f41f780929e5cdb586460b7996f8daf832f96ad2",
+  "elapsed_seconds": 4.375,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente é pré-menopausa/perimenopausa (48 anos) com sintomas vasomotores intensos e útero/ovários preservados. A terapia hormonal (TH) é eficaz para sintomas vasomotores. Dado que ela não tem contraindicações e não há indicação clara de proteção endometrial (pois o útero está preservado, mas o foco principal é o alívio dos sintomas e prevenção de osteoporose), a terapia com estrogênio (como estradiol) por via transdérmica é preferível. A via transdérmica minimiza o risco de efeitos colaterais sistêmicos (como trombose e risco cardiovascular) associados à absorção oral de estrogênios, e é eficaz na prevenção da osteoporose. As opções A (raloxifeno isolado não trata sintomas vasomotores de forma tão eficaz quanto o estrogênio) e C (TH combinada oral aumenta o risco de câncer endometrial se o útero estiver presente e não houver indicação clara de proteção) estão incorretas. A opção D está incorreta pois ela não é histerectomizada. Portanto, a indicação de estradiol transdérmico é a mais segura e eficaz para o quadro apresentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é pré-menopausa/perimenopausa (48 anos) com sintomas vasomotores intensos e útero/ovários preservados. A terapia hormonal (TH) é eficaz para sintomas vasomotores. Dado que ela não tem contraindicações e não há indicação clara de proteção endometrial (pois o útero está preservado, mas o foco principal é o alívio dos sintomas e prevenção de osteoporose), a terapia com estrogênio (como estradiol) por via transdérmica é preferível. A via transdérmica minimiza o risco de efeitos colaterais sistêmicos (como trombose e risco cardiovascular) associados à absorção oral de estrogênios, e é eficaz na prevenção da osteoporose. As opções A (raloxifeno isolado não trata sintomas vasomotores de forma tão eficaz quanto o estrogênio) e C (TH combinada oral aumenta o risco de câncer endometrial se o útero estiver presente e não houver indicação clara de proteção) estão incorretas. A opção D está incorreta pois ela não é histerectomizada. Portanto, a indicação de estradiol transdérmico é a mais segura e eficaz para o quadro apresentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4a97de07-9488-4232-a440-072eec29e39b",
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 386,
+    "total_tokens": 661,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

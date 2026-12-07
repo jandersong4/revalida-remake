@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:59.110227+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9a569e242cd3370f919617eb229d24c2e850c1666407c7b701ecb635115fb444",
+  "elapsed_seconds": 3.036,
+  "text": "{\"answer\": \"A\", \"justification\": \"O empiema é uma infecção bacteriana do espaço pleural, caracterizada por líquido pleural purulento. Líquidos inflamatórios/infecciosos (exsudatos) tipicamente apresentam pH baixo (ácido), geralmente inferior a 7,2, devido à produção de ácido láctico pelas bactérias e leucócitos. As outras opções estão incorretas: B) LDH elevado (>2/3 do limite superior do soro ou >1000 UI/L) é esperado, mas o valor absoluto de 1000 UI não é um critério diagnóstico isolado. C) A glicose no líquido pleural em empiema é tipicamente baixa (geralmente < 60 mg/dL), não superior. D) Em empiema (exsudato), a proteína é alta, geralmente > 3 g/100 mL, não inferior.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O empiema é uma infecção bacteriana do espaço pleural, caracterizada por líquido pleural purulento. Líquidos inflamatórios/infecciosos (exsudatos) tipicamente apresentam pH baixo (ácido), geralmente inferior a 7,2, devido à produção de ácido láctico pelas bactérias e leucócitos. As outras opções estão incorretas: B) LDH elevado (>2/3 do limite superior do soro ou >1000 UI/L) é esperado, mas o valor absoluto de 1000 UI não é um critério diagnóstico isolado. C) A glicose no líquido pleural em empiema é tipicamente baixa (geralmente < 60 mg/dL), não superior. D) Em empiema (exsudato), a proteína é alta, geralmente > 3 g/100 mL, não inferior.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a3ef3ea8-fe1d-497d-91f7-a7df16debd87",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 452,
+    "total_tokens": 653,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

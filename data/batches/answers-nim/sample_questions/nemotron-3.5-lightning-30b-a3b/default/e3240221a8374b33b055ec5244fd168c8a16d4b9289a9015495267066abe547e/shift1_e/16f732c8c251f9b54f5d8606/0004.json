@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:35.406288+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_97",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "19a6a574131de9506ffbe247e7155352be17532a8b8ed0e2cc5e54b98837705d",
+  "elapsed_seconds": 1.32,
+  "text": "{\"answer\":\"A\",\"justification\":\"A ferida descrita é profunda, acometendo pele, tecido subcutâneo e musculatura. O reparo de feridas profundas requer camadas distintas: a musculatura e o tecido subcutâneo devem ser suturados com fios absorvíveis para evitar a necessidade de remoção e promover uma cicatrização ótima. A pele, por sua vez, pode ser fechada com fio não absorvível ou subcuticular, mas a alternativa A utiliza fio não absorvível 3-0 cutâneo, que é padrão para fechamento de pele em feridas de extensão moderada como esta. As outras alternativas são incorretas pois utilizam fios absorvíveis para a pele (B) ou fios não absorvíveis para musculatura e subcutâneo (C e D), o que não é a conduta padrão para esse tipo de ferida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A ferida descrita é profunda, acometendo pele, tecido subcutâneo e musculatura. O reparo de feridas profundas requer camadas distintas: a musculatura e o tecido subcutâneo devem ser suturados com fios absorvíveis para evitar a necessidade de remoção e promover uma cicatrização ótima. A pele, por sua vez, pode ser fechada com fio não absorvível ou subcuticular, mas a alternativa A utiliza fio não absorvível 3-0 cutâneo, que é padrão para fechamento de pele em feridas de extensão moderada como esta. As outras alternativas são incorretas pois utilizam fios absorvíveis para a pele (B) ou fios não absorvíveis para musculatura e subcutâneo (C e D), o que não é a conduta padrão para esse tipo de ferida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-838f1824-c26b-473a-9c82-0c93d1a2dc3f",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 507,
+    "total_tokens": 711,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

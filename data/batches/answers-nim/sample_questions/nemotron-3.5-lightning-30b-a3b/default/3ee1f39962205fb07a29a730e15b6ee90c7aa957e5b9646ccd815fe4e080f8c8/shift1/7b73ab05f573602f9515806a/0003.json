@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:07:46.015758+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2a53bd3061bb772c50313a0551f31577d36e227b87a96edcfa771c65e7c66bc0",
+  "elapsed_seconds": 34.328,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta pneumonia com derrame pleural significativo (2 cm) e quadro clínico de piora após 3 dias de tratamento ambulatorial com amoxicilina+clavulanato. A punção pleural mostra exsudato purulento com predominância de neutrófilos, pH ácido (7,3) e glicose baixa (60 mg/dL), características de derrame pleural infeccioso (empíema). A presença de derrame pleural com espessura > 1 cm e líquido purulento indica necessidade de drenagem torácica, pois o tratamento antibiótico isolado costuma ser insuficiente para resolução, podendo evoluir para complicações como fibrose pleural. A conduta mais adequada é a referência para assistência hospitalar com drenagem de tórax.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta pneumonia com derrame pleural significativo (2 cm) e quadro clínico de piora após 3 dias de tratamento ambulatorial com amoxicilina+clavulanato. A punção pleural mostra exsudato purulento com predominância de neutrófilos, pH ácido (7,3) e glicose baixa (60 mg/dL), características de derrame pleural infeccioso (empíema). A presença de derrame pleural com espessura > 1 cm e líquido purulento indica necessidade de drenagem torácica, pois o tratamento antibiótico isolado costuma ser insuficiente para resolução, podendo evoluir para complicações como fibrose pleural. A conduta mais adequada é a referência para assistência hospitalar com drenagem de tórax.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bfc90006-f9e5-4e20-92c5-2508c118c495",
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 590,
+    "total_tokens": 776,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

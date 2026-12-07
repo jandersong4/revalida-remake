@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:16.060177+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "439432d51598ee2a250bb650332206d1471bec514fa38154e743095768eddd45",
+  "elapsed_seconds": 3.709,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (dor em hipocôndrio direito, náuseas/vômitos) e os achados ultrassonográficos (vesícula distendida, paredes espessadas e cálculos) são altamente sugestivos de colelitíase sintomática evoluindo para colecistite aguda. A ausência de febre, icterícia e, crucialmente, a ausência de dilatação das vias biliares (intra ou extra-hepáticas) no ultrassom, excluem a colangite aguda (que implica obstrução biliar com infecção ascendente). A colecistite aguda, neste estágio inicial e sem sinais de sepse ou perfuração (sem irritação peritoneal), é primariamente tratada com hidratação, analgesia e antibioticoterapia venosa. A colecistectomia é o tratamento definitivo, mas não é uma emergência imediata se o paciente estiver estável e sem sinais de complicação grave (como sepse ou perfuração), permitindo manejo conservador inicial (opção A) antes da cirurgia eletiva ou de urgência controlada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (dor em hipocôndrio direito, náuseas/vômitos) e os achados ultrassonográficos (vesícula distendida, paredes espessadas e cálculos) são altamente sugestivos de colelitíase sintomática evoluindo para colecistite aguda. A ausência de febre, icterícia e, crucialmente, a ausência de dilatação das vias biliares (intra ou extra-hepáticas) no ultrassom, excluem a colangite aguda (que implica obstrução biliar com infecção ascendente). A colecistite aguda, neste estágio inicial e sem sinais de sepse ou perfuração (sem irritação peritoneal), é primariamente tratada com hidratação, analgesia e antibioticoterapia venosa. A colecistectomia é o tratamento definitivo, mas não é uma emergência imediata se o paciente estiver estável e sem sinais de complicação grave (como sepse ou perfuração), permitindo manejo conservador inicial (opção A) antes da cirurgia eletiva ou de urgência controlada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-791af9d5-c5ff-45f6-8426-185ba2b46da7",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 354,
+    "total_tokens": 598,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

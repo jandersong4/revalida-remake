@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:56.042091+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "82566ce7d961a67b8bc08479cabd5763e0582531b33713e0ed5dcf6578fa2175",
+  "elapsed_seconds": 2.641,
+  "text": "{\"answer\": \"B\", \"justification\": \"O diagnóstico de tuberculose pulmonar em paciente com HIV requer o início imediato do tratamento antituberculose, conforme protocolos clínicos (como o do Ministério da Saúde), pois o atraso no tratamento pode levar à progressão da doença e à disseminação. A avaliação de resistência do HIV aos antirretrovirais (ARVs) é importante, mas não deve atrasar o início do tratamento da tuberculose. A carga viral detectável e a adesão irregular são fatores de risco, mas a prioridade imediata é iniciar a terapia antituberculose. A quantificação de CD4 (opção D) é importante para monitorar a imunossupressão, mas não substitui a necessidade de iniciar o tratamento da TB e a avaliação de resistência do HIV deve ser feita concomitantemente, não antes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O diagnóstico de tuberculose pulmonar em paciente com HIV requer o início imediato do tratamento antituberculose, conforme protocolos clínicos (como o do Ministério da Saúde), pois o atraso no tratamento pode levar à progressão da doença e à disseminação. A avaliação de resistência do HIV aos antirretrovirais (ARVs) é importante, mas não deve atrasar o início do tratamento da tuberculose. A carga viral detectável e a adesão irregular são fatores de risco, mas a prioridade imediata é iniciar a terapia antituberculose. A quantificação de CD4 (opção D) é importante para monitorar a imunossupressão, mas não substitui a necessidade de iniciar o tratamento da TB e a avaliação de resistência do HIV deve ser feita concomitantemente, não antes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5265926f-f2c5-4d48-a662-3c987c572ab9",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 373,
+    "total_tokens": 549,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

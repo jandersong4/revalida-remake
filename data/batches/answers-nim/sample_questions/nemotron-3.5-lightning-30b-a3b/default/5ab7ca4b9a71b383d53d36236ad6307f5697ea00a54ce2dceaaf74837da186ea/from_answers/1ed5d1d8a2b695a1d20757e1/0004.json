@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:01:01.861555+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_36",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a10d49883498391cb306126391e92f50f2b1fbc1c93fcdfea13b2803496a6d05",
+  "elapsed_seconds": 1.419,
+  "text": "{\"answer\":\"C\",\"justification\":\"O diagnóstico mais provável é deficiência de G6PD (glicose-6-fosfato desidrogenase). A presença de corpúsculos de Heinz no esfregaço de sangue periférico, associada a anemia aguda após uso de medicamentos (como as sulfas), é o marcador clássico desta deficiência enzimática. A anemia normocítica com aumento de reticulócitos indica uma anemia hemolítica. O esplenomegalia pode estar presente devido à destruição de hemácias. As sulfas são um gatilho conhecido para crises hemolíticas em indivíduos com deficiência de G6PD, pois inibem a via da pentose fosfato, necessária para a proteção das hemácias contra estresse oxidativo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O diagnóstico mais provável é deficiência de G6PD (glicose-6-fosfato desidrogenase). A presença de corpúsculos de Heinz no esfregaço de sangue periférico, associada a anemia aguda após uso de medicamentos (como as sulfas), é o marcador clássico desta deficiência enzimática. A anemia normocítica com aumento de reticulócitos indica uma anemia hemolítica. O esplenomegalia pode estar presente devido à destruição de hemácias. As sulfas são um gatilho conhecido para crises hemolíticas em indivíduos com deficiência de G6PD, pois inibem a via da pentose fosfato, necessária para a proteção das hemácias contra estresse oxidativo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b54e88a6-eff9-48ad-97f7-4dfb14ac934c",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 283,
+    "total_tokens": 458,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

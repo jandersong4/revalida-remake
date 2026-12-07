@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:30.581894+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_21",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "807a94fa0cff554c258326ea5cdbd58f3192b9a6643c3d4d656ebddb2be93c36",
+  "elapsed_seconds": 2.376,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta dor lombar intensa e súbita após trauma (levantar peso), limitação de mobilidade e histórico de osteoporose e quedas. A osteoporose é um fator de risco majoritário para fraturas por compressão vertebral. A dor intensa e a história de fragilidade óssea tornam a fratura vertebral (secundária à osteoporose) a hipótese mais provável. A tomografia computadorizada (TC) é o exame de imagem de escolha para confirmar fraturas vertebrais, especialmente em pacientes osteoporóticos, devido à sua excelente visualização óssea.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta dor lombar intensa e súbita após trauma (levantar peso), limitação de mobilidade e histórico de osteoporose e quedas. A osteoporose é um fator de risco majoritário para fraturas por compressão vertebral. A dor intensa e a história de fragilidade óssea tornam a fratura vertebral (secundária à osteoporose) a hipótese mais provável. A tomografia computadorizada (TC) é o exame de imagem de escolha para confirmar fraturas vertebrais, especialmente em pacientes osteoporóticos, devido à sua excelente visualização óssea.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-247891e7-e409-452d-8bb6-2fec0344002b",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 372,
+    "total_tokens": 511,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

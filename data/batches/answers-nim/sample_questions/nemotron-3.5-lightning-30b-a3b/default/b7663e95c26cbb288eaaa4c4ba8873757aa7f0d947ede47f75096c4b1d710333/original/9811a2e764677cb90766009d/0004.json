@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:25:40.912332+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "bf24a76560a8988005243b3ed4699f8dd252e8b3d8ac0cc8cdae1bc79de9275e",
+  "elapsed_seconds": 2.017,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta estabilidade hemodinâmica (PA 100x60 mmHg, FC 88 bpm) e sinais de lucidez e cooperação. O achado de líquido livre no abdome com hematoma subcapsular e lacerações hepáticas sugere lesão traumática hepática. No manejo atual de lesões hepáticas traumáticas hemodinamicamente estáveis, a conduta padrão é o tratamento não-operatório, com monitorização em Unidade de Terapia Intensiva, controle hematológico serial e suporte hemodinâmico. A cirurgia (laparotomia) é reservada para pacientes instáveis ou com sangramento incontrolável. Portanto, a internação em UTI com monitorização e hematócrito seriado é a conduta mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta estabilidade hemodinâmica (PA 100x60 mmHg, FC 88 bpm) e sinais de lucidez e cooperação. O achado de líquido livre no abdome com hematoma subcapsular e lacerações hepáticas sugere lesão traumática hepática. No manejo atual de lesões hepáticas traumáticas hemodinamicamente estáveis, a conduta padrão é o tratamento não-operatório, com monitorização em Unidade de Terapia Intensiva, controle hematológico serial e suporte hemodinâmico. A cirurgia (laparotomia) é reservada para pacientes instáveis ou com sangramento incontrolável. Portanto, a internação em UTI com monitorização e hematócrito seriado é a conduta mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-de97d723-c4e9-4f56-b6f1-cf5e3a102ca6",
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 472,
+    "total_tokens": 655,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

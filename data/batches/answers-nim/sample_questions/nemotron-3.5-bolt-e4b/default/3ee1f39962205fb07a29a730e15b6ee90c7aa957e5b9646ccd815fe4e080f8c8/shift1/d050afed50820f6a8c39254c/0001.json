@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:14.862821+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_67",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "67427dcd2b509eedd2b9227d892f1af6ecaccba2ffba788759051fa5ff21fb95",
+  "elapsed_seconds": 3.264,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (dor em hipocôndrio direito, tipo cólica, pós-prandial após refeições gordurosas, sem sinais de alarme como febre, vômitos ou icterícia) é altamente sugestivo de colelitíase sintomática (cólica biliar). No entanto, o diagnóstico definitivo requer imagem. A ultrassonografia abdominal é o exame de escolha para avaliar a presença de cálculos biliares. Não há sinais de urgência (como colecistite aguda, pancreatite ou obstrução grave), portanto, o encaminhamento imediato ao pronto-socorro (A) é desnecessário. A conduta inicial deve ser diagnóstica (USG eletiva) seguida de reavaliação clínica, e não apenas sintomática (C) ou com antibióticos (D), pois a causa é provavelmente obstrutiva/litíase, não infecciosa aguda. A opção B equilibra a necessidade diagnóstica com a ausência de urgência imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (dor em hipocôndrio direito, tipo cólica, pós-prandial após refeições gordurosas, sem sinais de alarme como febre, vômitos ou icterícia) é altamente sugestivo de colelitíase sintomática (cólica biliar). No entanto, o diagnóstico definitivo requer imagem. A ultrassonografia abdominal é o exame de escolha para avaliar a presença de cálculos biliares. Não há sinais de urgência (como colecistite aguda, pancreatite ou obstrução grave), portanto, o encaminhamento imediato ao pronto-socorro (A) é desnecessário. A conduta inicial deve ser diagnóstica (USG eletiva) seguida de reavaliação clínica, e não apenas sintomática (C) ou com antibióticos (D), pois a causa é provavelmente obstrutiva/litíase, não infecciosa aguda. A opção B equilibra a necessidade diagnóstica com a ausência de urgência imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-387522bc-d78b-4433-b889-c26e98349021",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 356,
+    "total_tokens": 583,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

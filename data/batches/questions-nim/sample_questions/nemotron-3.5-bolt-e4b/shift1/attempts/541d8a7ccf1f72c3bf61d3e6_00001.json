@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_36",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "c3d32d24166e6fbdd212181a9e6914c84049f20b11d159c1db131f4cf4f26596",
+  "timestamp": "2026-11-27T04:21:12.049565+00:00",
+  "raw_response": {
+    "id": "chatcmpl-99e32c6b-d2eb-473e-8133-f13b5986a516",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 52 anos apresenta queixas de fadiga persistente, alterações de humor e intolerância ao frio, com histórico de ganho de peso gradual e pele seca. Os exames laboratoriais iniciais revelam TSH elevado e T4 livre em nível baixo. Qual o diagnóstico mais provável para este quadro clínico-laboratorial?\\nA) Fibromialgia\\nB) Hipotireoidismo subclínico\\nC) Transtorno psicossomático\\nD) Transtorno depressivo maior\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753272,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 576,
+      "total_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-99e32c6b-d2eb-473e-8133-f13b5986a516",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 52 anos apresenta queixas de fadiga persistente, alterações de humor e intolerância ao frio, com histórico de ganho de peso gradual e pele seca. Os exames laboratoriais iniciais revelam TSH elevado e T4 livre em nível baixo. Qual o diagnóstico mais provável para este quadro clínico-laboratorial?\\nA) Fibromialgia\\nB) Hipotireoidismo subclínico\\nC) Transtorno psicossomático\\nD) Transtorno depressivo maior\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 576,
+    "total_tokens": 691,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

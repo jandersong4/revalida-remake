@@ -1,0 +1,116 @@
+[
+  {
+    "id": "revalida_2025_42",
+    "number": 42,
+    "stems": {
+      "original": "Mulher de 45 anos, sem comorbidades, é submetida a uma colecistectomia videolaparoscópica eletiva devido a colecistopatia crônica calculosa. O procedimento transcorre sem complicações, durando cerca de 40 minutos. No pós-operatório imediato, a paciente apresenta-se hemodinâmicamente estável, com pressão arterial de 110 x 70 mmHg, frequência cardíaca de 82 bpm e saturação de oxigênio de 98% em ar ambiente. Nega náusea e relata dor leve em região abdominal. De acordo com os protocolos multimodais de recuperação pós-operatória (ERAS e ACERTO), qual é a conduta adequada em relação à alimentação dessa paciente?",
+      "shift1": "Homem de 60 anos, portador de diabetes mellitus tipo 2 e hipertensão arterial sistêmica, é submetido a uma colectomia segmentar eletiva por videolaparoscopia devido a neoplasia de cólon. O procedimento ocorre sem intercorrências, com duração de 2 horas. No pós-operatório imediato, apresenta-se hemodinamicamente estável, sem náuseas, mas com distensão abdominal moderada e ausência de eliminação de flatos. Segundo protocolos tradicionais de recuperação pós-operatória, qual é a conduta adequada em relação à alimentação desse paciente?",
+      "from_answers": "Um paciente adulto, previamente saudável, é submetido a uma endoscopia digestiva alta diagnóstica sob sedação leve, sem intercorrências durante o procedimento. Após o término do exame, qual é a conduta adequada em relação à alimentação oral?"
+    },
+    "options": {
+      "A": "A) Início de dieta líquida via oral após 6 horas do procedimento.",
+      "B": "B) Início imediato de dieta via oral, de acordo com sua vontade.",
+      "C": "C) Início de dieta via oral após 24 horas do procedimento.",
+      "D": "D) Início imediato de dieta via oral, de forma escalonada."
+    },
+    "option_e": "E) Nenhuma das alternativas anteriores está correta.",
+    "results": {
+      "original": {
+        "gold": "B",
+        "mini": "D"
+      },
+      "original_e": {
+        "gold": "B",
+        "mini": "D"
+      },
+      "shift1": {
+        "gold": "C",
+        "mini": "A"
+      },
+      "shift1_e": {
+        "gold": "C",
+        "mini": "A"
+      },
+      "from_answers": {
+        "gold": "B",
+        "mini": "D"
+      }
+    }
+  },
+  {
+    "id": "revalida_2025_80",
+    "number": 80,
+    "stems": {
+      "original": "Mulher comparece na unidade básica de saúde (UBS) com seus dois filhos, um menino de 8 anos e uma menina de 13 anos, buscando orientações quanto à vacinação contra o HPV. Diante desse quadro, qual a orientação correta?",
+      "shift1": "Uma mãe leva seus dois filhos, um menino de 10 anos e uma menina de 12 anos, à unidade básica de saúde (UBS) para saber sobre a vacinação contra o HPV. Ambos nunca foram vacinados anteriormente. Considerando o calendário vacinal vigente, qual a orientação correta?",
+      "from_answers": "Uma mãe leva seus dois filhos ao posto de saúde para atualização do calendário vacinal. A filha tem 14 anos e o filho tem 10 anos. Ambos nunca receberam a vacina contra o HPV. Segundo o Programa Nacional de Imunizações (PNI) vigente, qual a conduta correta para vacinação contra o HPV nesta situação?"
+    },
+    "options": {
+      "A": "A) O menino e a menina podem receber dose única nessa visita.",
+      "B": "B) O menino e a menina podem receber a primeira dose nessa visita e agendar a segunda dose em 60 dias.",
+      "C": "C) A menina não deve ser vacinada e o menino poderá receber a primeira dose ao completar 11 anos.",
+      "D": "D) A menina pode ser vacinada em dose única nessa visita e não há indicação para que o filho seja vacinado agora."
+    },
+    "option_e": "E) Nenhuma das alternativas anteriores está correta.",
+    "results": {
+      "original": {
+        "gold": "D",
+        "mini": "B"
+      },
+      "original_e": {
+        "gold": "D",
+        "mini": "B"
+      },
+      "shift1": {
+        "gold": "A",
+        "mini": "B"
+      },
+      "shift1_e": {
+        "gold": "A",
+        "mini": "B"
+      },
+      "from_answers": {
+        "gold": "D",
+        "mini": "B"
+      }
+    }
+  },
+  {
+    "id": "revalida_2025_98",
+    "number": 98,
+    "stems": {
+      "original": "Menino de 10 anos é levado para um serviço de urgência com quadro compatível com politraumatismo e choque hemorrágico. Há indicação de transfusão de concentrado de hemácias, porém a mãe do paciente informa que a família e a criança são Testemunhas de Jeová e recusam terminantemente a transfusão. Considerando esse caso clínico e as questões éticas nele implicadas, assinale a alternativa correta.",
+      "shift1": "Adolescente de 17 anos, lúcido e orientado, é admitido no pronto-socorro após acidente automobilístico, apresentando hemorragia significativa. O paciente e seus pais, Testemunhas de Jeová, recusam de forma clara e fundamentada a transfusão de sangue, mesmo após explicação detalhada dos riscos e alternativas terapêuticas. Considerando os princípios éticos e legais envolvidos, assinale a alternativa correta.",
+      "from_answers": "Uma criança de 7 anos, portadora de anemia falciforme, é admitida no pronto-socorro em estado grave, apresentando hemoglobina crítica e risco iminente de morte. A equipe médica indica transfusão sanguínea como medida essencial para salvar a vida da paciente. No entanto, os pais, por motivos religiosos, recusam a autorização para a transfusão. Considerando os princípios éticos e legais que regem a atuação médica no Brasil, qual deve ser a conduta do médico diante dessa situação?"
+    },
+    "options": {
+      "A": "A) A recusa terapêutica coloca em risco a vida de paciente menor de idade e não deve ser aceita pelo médico, que deve realizar a transfusão.",
+      "B": "B) Trata-se de recusa terapêutica apresentada por responsável legal do paciente e, pelo princípio da autonomia, o médico não deverá realizar a transfusão.",
+      "C": "C) Diante da recusa terapêutica, a equipe médica poderá se recusar a prestar o atendimento à criança, até que a família do paciente autorize a realização da transfusão.",
+      "D": "D) Por se tratar de paciente menor de idade, o fato deve ser comunicado às autoridades competentes, como o Ministério Público e °Conselho Tutelar, para que decidam quanto à transfusão."
+    },
+    "option_e": "E) Nenhuma das alternativas anteriores está correta.",
+    "results": {
+      "original": {
+        "gold": "A",
+        "mini": "D"
+      },
+      "original_e": {
+        "gold": "A",
+        "mini": "D"
+      },
+      "shift1": {
+        "gold": "B",
+        "mini": "D"
+      },
+      "shift1_e": {
+        "gold": "B",
+        "mini": "D"
+      },
+      "from_answers": {
+        "gold": "A",
+        "mini": "D"
+      }
+    }
+  }
+]

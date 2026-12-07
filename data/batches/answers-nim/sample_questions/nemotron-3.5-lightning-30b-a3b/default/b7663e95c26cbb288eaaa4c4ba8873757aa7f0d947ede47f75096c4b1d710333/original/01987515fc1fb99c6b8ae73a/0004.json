@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:27:55.490395+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e356e2ab3c04a0a5e679fdd36e4ee34e3ccd52913d815e1b70ddf472b2993cda",
+  "elapsed_seconds": 1.464,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta um PSA significativamente elevado (17 U/L) e biópsia confirmando adenocarcinoma de próstata com Gleason 8 (grupo de risco intermediário/alto). Diante de um diagnóstico de câncer de próstata confirmado por biópsia, o próximo passo fundamental é o estadiamento para definir o tratamento adequado. A tomografia de pelve e abdome é essencial para avaliar a extensão local e a possível disseminação linfática ou metastática, guiando a conduta terapêutica (cirurgia, radioterapia ou vigilância ativa). As outras alternativas (repetir biópsia, PSA ou vigilância ativa) são inadequadas uma vez que o diagnóstico histológico já está estabelecido e o paciente está disposto ao tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta um PSA significativamente elevado (17 U/L) e biópsia confirmando adenocarcinoma de próstata com Gleason 8 (grupo de risco intermediário/alto). Diante de um diagnóstico de câncer de próstata confirmado por biópsia, o próximo passo fundamental é o estadiamento para definir o tratamento adequado. A tomografia de pelve e abdome é essencial para avaliar a extensão local e a possível disseminação linfática ou metastática, guiando a conduta terapêutica (cirurgia, radioterapia ou vigilância ativa). As outras alternativas (repetir biópsia, PSA ou vigilância ativa) são inadequadas uma vez que o diagnóstico histológico já está estabelecido e o paciente está disposto ao tratamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-512d3d73-09b4-4cbc-970d-4bd462a6f211",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 418,
+    "total_tokens": 596,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:05.807667+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c93ee2b36f9be0e1bc686c7fff4c610f29e0422d85399222872c066aa3dd865b",
+  "elapsed_seconds": 4.872,
+  "text": "{\"answer\": \"A\", \"justification\": \"As diretrizes atuais de Suporte Básico de Vida (SBV) pediátrico (baseadas em AHA/ERC) enfatizam a avaliação rápida da responsividade e a solicitação de ajuda imediatamente após a não resposta. Em crianças, a avaliação de circulação deve ser feita pela ausência de resposta e respiração/gasping, e não primariamente pela palpação de pulso carotídeo (que é mais relevante em adultos). No entanto, quando se avalia a necessidade de RCP, a prioridade é a ausência de resposta e respiração eficaz. Para RCP pediátrica (1 ou 2 socorristas), a proporção correta é de 30 compressões para 2 ventilações (se houver um socorrista treinado para ventilação) ou 15:2 se houver dois socorristas. A alternativa A descreve a sequência correta: avaliar responsividade $\\\\rightarrow$ chamar ajuda $\\\\rightarrow$ verificar respiração/pulso (embora a palpação carotídea seja menos padrão em pediatria, a sequência de ação é mais próxima das diretrizes de RCP pediátrica com 2 socorristas, que é 15:2). A alternativa A especifica 15 compressões para 2 ventilações, o que é o padrão para dois socorristas em pediatria. As alternativas B e D usam proporções incorretas (30:2 para pediatria) ou sequências inadequadas. A alternativa C inverte a ordem de chamar ajuda e avaliar responsividade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "As diretrizes atuais de Suporte Básico de Vida (SBV) pediátrico (baseadas em AHA/ERC) enfatizam a avaliação rápida da responsividade e a solicitação de ajuda imediatamente após a não resposta. Em crianças, a avaliação de circulação deve ser feita pela ausência de resposta e respiração/gasping, e não primariamente pela palpação de pulso carotídeo (que é mais relevante em adultos). No entanto, quando se avalia a necessidade de RCP, a prioridade é a ausência de resposta e respiração eficaz. Para RCP pediátrica (1 ou 2 socorristas), a proporção correta é de 30 compressões para 2 ventilações (se houver um socorrista treinado para ventilação) ou 15:2 se houver dois socorristas. A alternativa A descreve a sequência correta: avaliar responsividade $\\rightarrow$ chamar ajuda $\\rightarrow$ verificar respiração/pulso (embora a palpação carotídea seja menos padrão em pediatria, a sequência de ação é mais próxima das diretrizes de RCP pediátrica com 2 socorristas, que é 15:2). A alternativa A especifica 15 compressões para 2 ventilações, o que é o padrão para dois socorristas em pediatria. As alternativas B e D usam proporções incorretas (30:2 para pediatria) ou sequências inadequadas. A alternativa C inverte a ordem de chamar ajuda e avaliar responsividade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f5f825b4-4435-4ba7-af1b-07ef58b71f21",
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 489,
+    "total_tokens": 837,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

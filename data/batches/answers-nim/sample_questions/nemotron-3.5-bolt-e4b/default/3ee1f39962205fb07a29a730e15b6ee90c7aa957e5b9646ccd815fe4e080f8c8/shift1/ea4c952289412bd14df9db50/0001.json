@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:05.245050+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4b2635e349f397cb6067a790dbbc2da7238ee2219cb644f45b41626cf32aa7ec",
+  "elapsed_seconds": 3.119,
+  "text": "{\"answer\": \"B\", \"justification\": \"Diante de um nódulo cervical de crescimento rápido, associado a sintomas sugestivos de malignidade (rouquidão progressiva e disfagia), a primeira etapa diagnóstica não invasiva e essencial é a ultrassonografia de tireoide. Este exame permite caracterizar o nódulo (tamanho, ecotextura, presença de microcalcificações, margens irregulares) e avaliar a presença e características dos linfonodos cervicais. A ultrassonografia guiará a necessidade e a indicação da Punção Aspirativa por Agulha Fina (PAAF). A cintilografia (A) é menos útil em nódulos suspeitos de malignidade, pois não diferencia maligno de benigno. Encaminhar diretamente para cirurgia (C) sem caracterização e biópsia é prematuro. A PAAF (D) é indicada *após* a caracterização ultrassonográfica, seguindo protocolos de risco (ex: TIRADS), e não como primeira conduta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Diante de um nódulo cervical de crescimento rápido, associado a sintomas sugestivos de malignidade (rouquidão progressiva e disfagia), a primeira etapa diagnóstica não invasiva e essencial é a ultrassonografia de tireoide. Este exame permite caracterizar o nódulo (tamanho, ecotextura, presença de microcalcificações, margens irregulares) e avaliar a presença e características dos linfonodos cervicais. A ultrassonografia guiará a necessidade e a indicação da Punção Aspirativa por Agulha Fina (PAAF). A cintilografia (A) é menos útil em nódulos suspeitos de malignidade, pois não diferencia maligno de benigno. Encaminhar diretamente para cirurgia (C) sem caracterização e biópsia é prematuro. A PAAF (D) é indicada *após* a caracterização ultrassonográfica, seguindo protocolos de risco (ex: TIRADS), e não como primeira conduta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0e0fd98e-c5aa-463b-a643-760d096307e9",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 297,
+    "total_tokens": 521,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

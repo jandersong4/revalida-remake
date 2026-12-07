@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:10:16.553368+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5d6c0734f1cb874c5a1cdee4dd81fa58371b55a6485da487686abd601abdd9e8",
+  "elapsed_seconds": 19.137,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro clínico de bronquite aguda com sinais de infecção bacteriana secundária (febre, secreção nasal espessa, tosse produtiva). O exame físico revela crepitações grosseiras e frêmito toracovocal com maciez na base do hemitórax direito, sugerindo possível envolvimento pulmonar (pneumonia lobar ou broncopneumonia), mas o paciente está hemodinamicamente estável com saturação de 96%. De acordo com as diretrizes atuais para pneumonia comunitária em crianças saudáveis, o tratamento empírico de primeira escolha é a amoxicilina, devido à sua eficácia contra os patógenos mais comuns (como Streptococcus pneumoniae) e ao perfil de segurança. As macrolides (azitromicina e claritromicina) são geralmente reservadas para pacientes alérgicos à penicilina ou em casos de infecção atípica, e a ceftriaxona é indicada para casos mais graves ou que necessitam de administração parenteral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro clínico de bronquite aguda com sinais de infecção bacteriana secundária (febre, secreção nasal espessa, tosse produtiva). O exame físico revela crepitações grosseiras e frêmito toracovocal com maciez na base do hemitórax direito, sugerindo possível envolvimento pulmonar (pneumonia lobar ou broncopneumonia), mas o paciente está hemodinamicamente estável com saturação de 96%. De acordo com as diretrizes atuais para pneumonia comunitária em crianças saudáveis, o tratamento empírico de primeira escolha é a amoxicilina, devido à sua eficácia contra os patógenos mais comuns (como Streptococcus pneumoniae) e ao perfil de segurança. As macrolides (azitromicina e claritromicina) são geralmente reservadas para pacientes alérgicos à penicilina ou em casos de infecção atípica, e a ceftriaxona é indicada para casos mais graves ou que necessitam de administração parenteral.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-92b960d7-5c10-4048-954c-3c2bff9d9d9e",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 360,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:07.808888+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_79",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4dd86cce769db1274e5b115691e3623afd81dc8ed0a7f7db0c901366f6b10323",
+  "elapsed_seconds": 7.514,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta hipertensão arterial (150x100 mmHg) em gestação (12 semanas), mas sem sinais de pré-eclâmpsia (proteinúria negativa, sem queixas). O uso de captopril (inibidor da ECA) é contraindicado na gestação devido ao risco de toxicidade fetal (insuficiência renal, oligodrâmnio). A conduta inicial correta é suspender o captopril, orientar dieta hipossódica e iniciar um anti-hipertensivo seguro na gestação, como a metildopa, monitorando a pressão (curva pressórica pode ser feita posteriormente se necessário, mas o tratamento inicial é medicamentoso seguro). A opção C aborda a correção medicamentosa inadequada (captopril) e o tratamento adequado (metildopa) junto com medidas não farmacológicas (dieta hipossódica). A opção A é excessiva (internação e hidralazina IV não são necessárias para PA controlável ambulatorialmente). A opção B é incorreta por manter o captopril. A opção D omite o tratamento medicamentoso necessário para controle pressórico adequado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta hipertensão arterial (150x100 mmHg) em gestação (12 semanas), mas sem sinais de pré-eclâmpsia (proteinúria negativa, sem queixas). O uso de captopril (inibidor da ECA) é contraindicado na gestação devido ao risco de toxicidade fetal (insuficiência renal, oligodrâmnio). A conduta inicial correta é suspender o captopril, orientar dieta hipossódica e iniciar um anti-hipertensivo seguro na gestação, como a metildopa, monitorando a pressão (curva pressórica pode ser feita posteriormente se necessário, mas o tratamento inicial é medicamentoso seguro). A opção C aborda a correção medicamentosa inadequada (captopril) e o tratamento adequado (metildopa) junto com medidas não farmacológicas (dieta hipossódica). A opção A é excessiva (internação e hidralazina IV não são necessárias para PA controlável ambulatorialmente). A opção B é incorreta por manter o captopril. A opção D omite o tratamento medicamentoso necessário para controle pressórico adequado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-facd8b83-72b1-41b3-9a01-920f2cf9fb48",
+  "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 371,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

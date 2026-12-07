@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:19.329169+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e3afba559413ed704c561fbc4a0a387152ae9440e1e4330cb0f08888f5917620",
+  "elapsed_seconds": 3.952,
+  "text": "{\"answer\": \"C\", \"justification\": \"Os valores de glicemia de jejum (140 mg/dL) e hemoglobina glicada (7,2%) em uma gestante são sugestivos de diabetes, mas não confirmam automaticamente o Diabetes Mellitus Gestacional (DMG) ou Diabetes Pré-existente. O diagnóstico de DMG é tipicamente feito por testes de tolerância à glicose (TTGO) realizados em momentos específicos da gestação (geralmente após 24-28 semanas). No entanto, quando os exames iniciais (jejum e HbA1c) já apresentam valores patológicos (jejum $\\\\ge 92$ mg/dL ou HbA1c $\\\\ge 6,5\\\\%$), o protocolo clínico recomenda a confirmação diagnóstica imediata com TTGO (geralmente 75g) para estratificar o risco e definir a conduta, em vez de esperar a semana de rastreio padrão (26 semanas). A alternativa C propõe a investigação imediata, que é a conduta mais segura e precoce diante de marcadores de hiperglicemia já presentes, permitindo o manejo adequado desde o início, e não apenas no rastreio tardio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Os valores de glicemia de jejum (140 mg/dL) e hemoglobina glicada (7,2%) em uma gestante são sugestivos de diabetes, mas não confirmam automaticamente o Diabetes Mellitus Gestacional (DMG) ou Diabetes Pré-existente. O diagnóstico de DMG é tipicamente feito por testes de tolerância à glicose (TTGO) realizados em momentos específicos da gestação (geralmente após 24-28 semanas). No entanto, quando os exames iniciais (jejum e HbA1c) já apresentam valores patológicos (jejum $\\ge 92$ mg/dL ou HbA1c $\\ge 6,5\\%$), o protocolo clínico recomenda a confirmação diagnóstica imediata com TTGO (geralmente 75g) para estratificar o risco e definir a conduta, em vez de esperar a semana de rastreio padrão (26 semanas). A alternativa C propõe a investigação imediata, que é a conduta mais segura e precoce diante de marcadores de hiperglicemia já presentes, permitindo o manejo adequado desde o início, e não apenas no rastreio tardio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-00a2d7ea-0485-4ea4-bc83-5787320dd6ca",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 434,
+    "total_tokens": 699,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:11:10.973347+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_62",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ce9799eb0f17bd73dc9f02f77eac05e4427993d3683e163efd5467abd5d9128a",
+  "elapsed_seconds": 2.368,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro clínico sugestivo de linfogranuloma venéreo (LGV), uma infecção sexualmente transmissível causada por sorotipos linfopatógenos de *Chlamydia trachomatis*. Os principais elementos que levam a esse diagnóstico são: 1) O paciente é homoafetivo com atividade sexual ativa e passiva, fator de risco para ISTs; 2) Apresenta linfadenomegalia inguinal dolorosa (bubo), característica clássica do LGV, que geralmente é única e não flutuante; 3) Os sintomas sistêmicos (febre, calafrios, cefaleia, mal-estar, mialgias) são comuns na fase inicial; 4) A descarga anal mucopurulenta e o tenesmo retal indicam envolvimento retal; 5) A ausência de lesões ulcerativas genitais ou anais é comum no LGV, diferentemente da sífilis ou herpes. O exame complementar mais indicado para confirmação é a pesquisa por teste de amplificação de ácidos nucleicos (como PCR) no material da lesão inguinal, que é o método de referência para o diagnóstico etiológico do LGV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro clínico sugestivo de linfogranuloma venéreo (LGV), uma infecção sexualmente transmissível causada por sorotipos linfopatógenos de *Chlamydia trachomatis*. Os principais elementos que levam a esse diagnóstico são: 1) O paciente é homoafetivo com atividade sexual ativa e passiva, fator de risco para ISTs; 2) Apresenta linfadenomegalia inguinal dolorosa (bubo), característica clássica do LGV, que geralmente é única e não flutuante; 3) Os sintomas sistêmicos (febre, calafrios, cefaleia, mal-estar, mialgias) são comuns na fase inicial; 4) A descarga anal mucopurulenta e o tenesmo retal indicam envolvimento retal; 5) A ausência de lesões ulcerativas genitais ou anais é comum no LGV, diferentemente da sífilis ou herpes. O exame complementar mais indicado para confirmação é a pesquisa por teste de amplificação de ácidos nucleicos (como PCR) no material da lesão inguinal, que é o método de referência para o diagnóstico etiológico do LGV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-84f2fd41-8975-453c-928c-679de2636336",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 541,
+    "total_tokens": 823,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:25.702174+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_85",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3cad7d4728663c0fb596bda10e77ff00d517b45e04ca5857599b8b2936905b51",
+  "elapsed_seconds": 2.942,
+  "text": "{\"answer\": \"A\", \"justification\": \"O modelo inicial, onde todas as vagas são preenchidas e urgências são encaixadas, é um modelo tradicional/rígido. A mudança proposta (reservar 40% para urgência e 60% para pré-agendamento) configura uma estratégia de 'carve-out' (separação de um bloco de vagas para um tipo específico de demanda, neste caso, urgências), visando estruturar o cuidado. O desafio inerente a essa mudança, especialmente se o dimensionamento de 40% for impreciso em relação à demanda real de urgência, é o risco de desperdício de vagas (subutilização) ou, inversamente, sobrecarga no bloco de urgência. As outras opções estão incorretas: B inverte a transição (não é de carve-out para acesso aberto); C usa o termo 'acesso avançado' incorretamente para descrever a mudança proposta; D mistura conceitos e não reflete o principal desafio da alocação de blocos fixos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O modelo inicial, onde todas as vagas são preenchidas e urgências são encaixadas, é um modelo tradicional/rígido. A mudança proposta (reservar 40% para urgência e 60% para pré-agendamento) configura uma estratégia de 'carve-out' (separação de um bloco de vagas para um tipo específico de demanda, neste caso, urgências), visando estruturar o cuidado. O desafio inerente a essa mudança, especialmente se o dimensionamento de 40% for impreciso em relação à demanda real de urgência, é o risco de desperdício de vagas (subutilização) ou, inversamente, sobrecarga no bloco de urgência. As outras opções estão incorretas: B inverte a transição (não é de carve-out para acesso aberto); C usa o termo 'acesso avançado' incorretamente para descrever a mudança proposta; D mistura conceitos e não reflete o principal desafio da alocação de blocos fixos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c544788e-10d0-4216-9f95-506ea5c557c2",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 552,
+    "total_tokens": 780,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

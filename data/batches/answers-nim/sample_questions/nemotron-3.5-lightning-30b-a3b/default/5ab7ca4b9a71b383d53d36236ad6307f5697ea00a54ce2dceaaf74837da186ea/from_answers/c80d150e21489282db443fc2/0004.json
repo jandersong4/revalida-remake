@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:25.144182+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a7599d094b09000e439d5d9ac5742997c0dc006f52564b4231649bb8e777ac25",
+  "elapsed_seconds": 1.443,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta lesão craniana leve, caracterizada por trauma direto (queda de bicicleta), uso de capacete, ausência de perda de consciência, orientação e escala de Glasgow 15. De acordo com as diretrizes de manejo de traumatismo craniano, este cenário classifica-se como traumatismo leve. A conduta recomendada para traumatismos cranianos leves é a avaliação clínica seriada para monitorização de sinais de piora e a solicitação de tomografia computadorizada de crânio apenas se houver fatores de risco (como idade > 65 anos, história de vômito, dor de cabeça persistente, etc.), que não estão presentes neste caso. Portanto, a alternativa mais adequada é a que indica traumatismo leve com solicitação de tomografia e avaliação seriada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta lesão craniana leve, caracterizada por trauma direto (queda de bicicleta), uso de capacete, ausência de perda de consciência, orientação e escala de Glasgow 15. De acordo com as diretrizes de manejo de traumatismo craniano, este cenário classifica-se como traumatismo leve. A conduta recomendada para traumatismos cranianos leves é a avaliação clínica seriada para monitorização de sinais de piora e a solicitação de tomografia computadorizada de crânio apenas se houver fatores de risco (como idade > 65 anos, história de vômito, dor de cabeça persistente, etc.), que não estão presentes neste caso. Portanto, a alternativa mais adequada é a que indica traumatismo leve com solicitação de tomografia e avaliação seriada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-156ac1af-5885-4d5d-bea3-24de835af573",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 389,
+    "total_tokens": 578,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

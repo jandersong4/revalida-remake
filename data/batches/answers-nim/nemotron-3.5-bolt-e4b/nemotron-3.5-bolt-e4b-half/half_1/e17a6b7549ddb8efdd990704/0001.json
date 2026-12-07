@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:13:56.037173+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "90a3294261cf472c73cfec362ead05238ea768d712a08c37d1d3b0fd51664d0d",
+  "elapsed_seconds": 3.168,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um beta-hCG de 10.000 mIU/mL (indicando gestação inicial), sangramento vaginal leve e um saco gestacional intrauterino confirmado por ultrassonografia, sem sinais de descolamento ovular. A presença de sangramento em gestação inicial, sem dor, instabilidade hemodinâmica e com confirmação intrauterina, é classicamente classificada como Ameaça de Aborto. O manejo inicial para ameaça de aborto, quando estável e com gestação intrauterina confirmada, é o repouso relativo e acompanhamento clínico/ultrassonográfico, e não intervenções cirúrgicas imediatas (laparotomia ou curetagem) ou apenas acompanhamento sem manejo sintomático/orientativo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um beta-hCG de 10.000 mIU/mL (indicando gestação inicial), sangramento vaginal leve e um saco gestacional intrauterino confirmado por ultrassonografia, sem sinais de descolamento ovular. A presença de sangramento em gestação inicial, sem dor, instabilidade hemodinâmica e com confirmação intrauterina, é classicamente classificada como Ameaça de Aborto. O manejo inicial para ameaça de aborto, quando estável e com gestação intrauterina confirmada, é o repouso relativo e acompanhamento clínico/ultrassonográfico, e não intervenções cirúrgicas imediatas (laparotomia ou curetagem) ou apenas acompanhamento sem manejo sintomático/orientativo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5bc10960-b9e1-4d87-869f-4aa6096fe233",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 348,
+    "total_tokens": 526,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

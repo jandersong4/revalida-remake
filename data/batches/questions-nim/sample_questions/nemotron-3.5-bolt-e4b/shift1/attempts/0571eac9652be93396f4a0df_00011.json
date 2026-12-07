@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_15",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 11,
+  "attempt_in_pass": 11,
+  "max_tokens": 1200,
+  "prompt_sha256": "2bf01a3468ca5c251b7e2af525c71a9308d10ea33aed9bc8fe59601ca090291f",
+  "timestamp": "2026-11-27T04:30:58.894960+00:00",
+  "raw_response": {
+    "id": "chatcmpl-f1a0bba9-ecc9-470f-9c0f-e7a49edf069d",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma criança de 2 anos, com quadro evoluído de infecção respiratória superior para pneumonia comunitária, sem sinais de gravidade imediata e teste de COVID-19 negativo, qual antibiótico é a escolha terapêutica mais adequada para iniciar o tratamento ambulatorial ou em pronto atendimento, considerando a etiologia mais provável em pediatria? \\nA) amoxicilina\\nB) azitromicina\\nC) claritromicina\\nD) ceftrixona\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753859,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 428,
+      "total_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 416
+      }
+    }
+  },
+  "response_id": "chatcmpl-f1a0bba9-ecc9-470f-9c0f-e7a49edf069d",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma criança de 2 anos, com quadro evoluído de infecção respiratória superior para pneumonia comunitária, sem sinais de gravidade imediata e teste de COVID-19 negativo, qual antibiótico é a escolha terapêutica mais adequada para iniciar o tratamento ambulatorial ou em pronto atendimento, considerando a etiologia mais provável em pediatria? \\nA) amoxicilina\\nB) azitromicina\\nC) claritromicina\\nD) ceftrixona\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 428,
+    "total_tokens": 538,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 416
+    }
+  }
+}

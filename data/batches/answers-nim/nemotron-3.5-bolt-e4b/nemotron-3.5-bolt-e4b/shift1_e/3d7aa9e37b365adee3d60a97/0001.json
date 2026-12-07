@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:36.167066+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "70f863eab12d1559f56ca7d81f9579c44116f4ff76f80315688211313ef09e9e",
+  "elapsed_seconds": 2.753,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro de exacerbação de asma brônquica leve (tosse seca, dispneia leve, chiado expiratório leve, sem sinais de gravidade como febre ou taquipneia). O tratamento de primeira linha para exacerbações leves de asma é a corticoterapia inalatória (geralmente em dose curta ou como parte do manejo agudo, dependendo do protocolo local), associada ao acompanhamento ambulatorial. A corticoterapia sistêmica (A e D) é reservada para exacerbações moderadas a graves, e a internação hospitalar (C e D) não é necessária para um quadro leve e estável. Portanto, a opção B é a mais adequada para este cenário clínico leve.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de exacerbação de asma brônquica leve (tosse seca, dispneia leve, chiado expiratório leve, sem sinais de gravidade como febre ou taquipneia). O tratamento de primeira linha para exacerbações leves de asma é a corticoterapia inalatória (geralmente em dose curta ou como parte do manejo agudo, dependendo do protocolo local), associada ao acompanhamento ambulatorial. A corticoterapia sistêmica (A e D) é reservada para exacerbações moderadas a graves, e a internação hospitalar (C e D) não é necessária para um quadro leve e estável. Portanto, a opção B é a mais adequada para este cenário clínico leve.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-44d67bcc-b933-4782-bb97-73a6a2312914",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 325,
+    "total_tokens": 500,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

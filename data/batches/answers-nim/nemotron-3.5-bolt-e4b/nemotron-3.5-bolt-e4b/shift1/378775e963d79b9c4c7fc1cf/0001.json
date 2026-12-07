@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:56.524612+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e0b1804e9b4a952499a5fd32eda4bd927c3a0d05649cd2c1b3e53acb4b8f1d13",
+  "elapsed_seconds": 2.673,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dispneia progressiva, dor torácica) associado aos achados de imagem (volumoso derrame pleural à esquerda) indica um processo obstrutivo/compressivo pulmonar devido ao derrame. Em pacientes com neoplasia metastática, o derrame pleural é frequentemente sintomático e tratável. A toracocentese terapêutica é o procedimento de escolha para alívio imediato da dispneia e da dor causada pela compressão pulmonar, sendo menos invasiva que a intubação ou ventilação mecânica, e mais direcionada ao sintoma primário (compressão pleural). A morfina (B) trata a dor, mas não a causa da dispneia. A intubação/VNI (A e D) são indicadas se houver insuficiência respiratória iminente ou falência ventilatória, o que não é o caso, pois o paciente está consciente e orientado, e o tratamento primário deve ser a drenagem do líquido.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dispneia progressiva, dor torácica) associado aos achados de imagem (volumoso derrame pleural à esquerda) indica um processo obstrutivo/compressivo pulmonar devido ao derrame. Em pacientes com neoplasia metastática, o derrame pleural é frequentemente sintomático e tratável. A toracocentese terapêutica é o procedimento de escolha para alívio imediato da dispneia e da dor causada pela compressão pulmonar, sendo menos invasiva que a intubação ou ventilação mecânica, e mais direcionada ao sintoma primário (compressão pleural). A morfina (B) trata a dor, mas não a causa da dispneia. A intubação/VNI (A e D) são indicadas se houver insuficiência respiratória iminente ou falência ventilatória, o que não é o caso, pois o paciente está consciente e orientado, e o tratamento primário deve ser a drenagem do líquido.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4bcc01a0-076a-4ed1-a660-47944df0a162",
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 339,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

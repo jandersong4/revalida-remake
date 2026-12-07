@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:36.198577+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2bd4344b81ea432ae0329f4cf4027ae547710574b0d2dc5b576901ae279ce2fa",
+  "elapsed_seconds": 4.934,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro de cefaleia com histórico de enxaqueca (cefaleia hemicraniana, náuseas, escotomas visuais) controlada com propranolol, mas com uma mudança significativa no padrão nos últimos 3 meses: aumento da frequência (diária), piora da intensidade, dor matinal e mudança para um padrão holocraniano. Essa progressão, especialmente a mudança para cefaleia diária e a piora clínica, levanta uma 'bandeira vermelha' (red flag) que exige exclusão de causas secundárias graves, como lesões estruturais, tumores ou outras patologias intracranianas. A ressonância magnética (RM) de encéfalo é o exame de imagem de escolha para investigar essas alterações antes de modificar o tratamento de forma agressiva ou invasiva (como punção lombar). Reiniciar o propranolol (B) ou iniciar tricíclicos (D) sem investigar a causa da piora pode mascarar uma patologia grave. A punção lombar (A) é indicada para suspeita de meningite ou outras condições do líquor, e não é o primeiro passo diante de uma piora progressiva sem sinais meníngeos claros. Portanto, a investigação por imagem (RM) é a conduta mais segura e adequada inicialmente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro de cefaleia com histórico de enxaqueca (cefaleia hemicraniana, náuseas, escotomas visuais) controlada com propranolol, mas com uma mudança significativa no padrão nos últimos 3 meses: aumento da frequência (diária), piora da intensidade, dor matinal e mudança para um padrão holocraniano. Essa progressão, especialmente a mudança para cefaleia diária e a piora clínica, levanta uma 'bandeira vermelha' (red flag) que exige exclusão de causas secundárias graves, como lesões estruturais, tumores ou outras patologias intracranianas. A ressonância magnética (RM) de encéfalo é o exame de imagem de escolha para investigar essas alterações antes de modificar o tratamento de forma agressiva ou invasiva (como punção lombar). Reiniciar o propranolol (B) ou iniciar tricíclicos (D) sem investigar a causa da piora pode mascarar uma patologia grave. A punção lombar (A) é indicada para suspeita de meningite ou outras condições do líquor, e não é o primeiro passo diante de uma piora progressiva sem sinais meníngeos claros. Portanto, a investigação por imagem (RM) é a conduta mais segura e adequada inicialmente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-af545d0c-8b21-4aae-b6dc-61cc818de29d",
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 396,
+    "total_tokens": 685,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

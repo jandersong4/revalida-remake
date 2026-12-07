@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:05.073740+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d6dfc298c6f0fc212021364131f47c5cf8a996f5b3fe56e809259ef84fb425e2",
+  "elapsed_seconds": 2.468,
+  "text": "{\"answer\": \"D\", \"justification\": \"Em pacientes com histórico familiar de câncer de mama em parente de primeiro grau (mãe) diagnosticado antes dos 50 anos, o rastreamento deve ser iniciado mais cedo do que a recomendação geral (geralmente 40 ou 50 anos). As diretrizes clínicas recomendam o início da mamografia (e/ou ultrassonografia, dependendo da idade e densidade mamária) a partir dos 30 ou 35 anos, em conjunto com o exame clínico anual, para detecção precoce. As opções A, B e C seguem protocolos para a população de risco médio ou baixo, ignorando o fator de risco hereditário significativo apresentado pela paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Em pacientes com histórico familiar de câncer de mama em parente de primeiro grau (mãe) diagnosticado antes dos 50 anos, o rastreamento deve ser iniciado mais cedo do que a recomendação geral (geralmente 40 ou 50 anos). As diretrizes clínicas recomendam o início da mamografia (e/ou ultrassonografia, dependendo da idade e densidade mamária) a partir dos 30 ou 35 anos, em conjunto com o exame clínico anual, para detecção precoce. As opções A, B e C seguem protocolos para a população de risco médio ou baixo, ignorando o fator de risco hereditário significativo apresentado pela paciente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9cc0a094-5f29-4a94-8f35-4e9b05f9a65b",
+  "usage": {
+    "completion_tokens": 157,
+    "prompt_tokens": 402,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:39.089394+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "26f2be6144efda0b0708a01c82b920ce17540f5492cd11a598e0dfb51be24c62",
+  "elapsed_seconds": 5.771,
+  "text": "{\"answer\": \"C\", \"justification\": \"A histerectomia total abdominal por doença benigna é classificada como cirurgia limpa ou limpa-contaminada, dependendo da literatura, mas geralmente se enquadra em limpa ou limpa-contaminada (não suja). A classificação 'limpa-contaminada' é mais apropriada para procedimentos que não envolvem trato gastrointestinal ou vias respiratórias, mas que podem ter um risco ligeiramente maior que cirurgias limpas (ex: cirurgia de tecidos não contaminados, mas com risco moderado). A profilaxia antibiótica padrão para cirurgias limpas/limpa-contaminadas é a administração de um antibiótico (como cefazolina) em dose única (geralmente 1g IV) administrado no perioperatório, idealmente uma hora antes do corte cirúrgico, mas a opção C sugere administração durante o ato cirúrgico, o que é aceitável se for a única opção que combina a classificação correta com a dose padrão. No entanto, comparando as opções, a classificação 'Limpa-contaminada' (C e D) é mais correta que 'Contaminada' (A e B). Entre C e D, a dose de 1G é a mais comum para profilaxia em cirurgias limpas/limpa-contaminadas. A opção C combina a classificação correta (Limpa-contaminada) com a dose padrão (1G), embora o momento ideal seja pré-operatório, a opção C é a mais clinicamente plausível entre as apresentadas, pois as opções A e B classificam incorretamente a cirurgia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A histerectomia total abdominal por doença benigna é classificada como cirurgia limpa ou limpa-contaminada, dependendo da literatura, mas geralmente se enquadra em limpa ou limpa-contaminada (não suja). A classificação 'limpa-contaminada' é mais apropriada para procedimentos que não envolvem trato gastrointestinal ou vias respiratórias, mas que podem ter um risco ligeiramente maior que cirurgias limpas (ex: cirurgia de tecidos não contaminados, mas com risco moderado). A profilaxia antibiótica padrão para cirurgias limpas/limpa-contaminadas é a administração de um antibiótico (como cefazolina) em dose única (geralmente 1g IV) administrado no perioperatório, idealmente uma hora antes do corte cirúrgico, mas a opção C sugere administração durante o ato cirúrgico, o que é aceitável se for a única opção que combina a classificação correta com a dose padrão. No entanto, comparando as opções, a classificação 'Limpa-contaminada' (C e D) é mais correta que 'Contaminada' (A e B). Entre C e D, a dose de 1G é a mais comum para profilaxia em cirurgias limpas/limpa-contaminadas. A opção C combina a classificação correta (Limpa-contaminada) com a dose padrão (1G), embora o momento ideal seja pré-operatório, a opção C é a mais clinicamente plausível entre as apresentadas, pois as opções A e B classificam incorretamente a cirurgia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-852221a9-488d-47fe-85cc-8fae84277304",
+  "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 468,
+    "total_tokens": 830,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

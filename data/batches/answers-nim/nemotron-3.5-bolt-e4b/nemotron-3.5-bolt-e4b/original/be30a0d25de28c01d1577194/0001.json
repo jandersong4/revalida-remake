@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:03.249487+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "35f14f83f4ad459c6cd8974b7809d230d99ad8dd983880ef1e732086b8dd247e",
+  "elapsed_seconds": 3.113,
+  "text": "{\"answer\": \"C\", \"justification\": \"O Teste Rápido Molecular (TRM) para tuberculose é uma ferramenta diagnóstica moderna e altamente sensível/específica, capaz de detectar *M. tuberculosis* e, crucialmente, identificar resistência à rifampicina (um marcador de resistência multidroga ou MDR-TB) em tempo rápido. Um resultado positivo no TRM é suficiente para iniciar o manejo clínico e o encaminhamento imediato ao ambulatório de referência, pois o diagnóstico de TB e a resistência são estabelecidos. A baciloscopia (esfregaço) é um método mais lento e menos sensível que o TRM, não sendo mais o padrão inicial para triagem e diagnóstico de resistência. O encaminhamento deve ser mantido. No entanto, para confirmar o diagnóstico em um centro especializado e definir o esquema terapêutico completo, é essencial complementar o TRM com cultura e teste de sensibilidade (DST) em laboratório de referência, pois o TRM não substitui totalmente a confirmação laboratorial completa, especialmente em casos de resistência, embora o tratamento não deva ser atrasado. A alternativa C reflete a conduta atual: o TRM é suficiente para o encaminhamento imediato, mas a confirmação laboratorial completa (cultura/DST) deve ser solicitada em paralelo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O Teste Rápido Molecular (TRM) para tuberculose é uma ferramenta diagnóstica moderna e altamente sensível/específica, capaz de detectar *M. tuberculosis* e, crucialmente, identificar resistência à rifampicina (um marcador de resistência multidroga ou MDR-TB) em tempo rápido. Um resultado positivo no TRM é suficiente para iniciar o manejo clínico e o encaminhamento imediato ao ambulatório de referência, pois o diagnóstico de TB e a resistência são estabelecidos. A baciloscopia (esfregaço) é um método mais lento e menos sensível que o TRM, não sendo mais o padrão inicial para triagem e diagnóstico de resistência. O encaminhamento deve ser mantido. No entanto, para confirmar o diagnóstico em um centro especializado e definir o esquema terapêutico completo, é essencial complementar o TRM com cultura e teste de sensibilidade (DST) em laboratório de referência, pois o TRM não substitui totalmente a confirmação laboratorial completa, especialmente em casos de resistência, embora o tratamento não deva ser atrasado. A alternativa C reflete a conduta atual: o TRM é suficiente para o encaminhamento imediato, mas a confirmação laboratorial completa (cultura/DST) deve ser solicitada em paralelo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-83c92938-1d77-486c-b13e-fe53269fbaaa",
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 439,
+    "total_tokens": 714,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

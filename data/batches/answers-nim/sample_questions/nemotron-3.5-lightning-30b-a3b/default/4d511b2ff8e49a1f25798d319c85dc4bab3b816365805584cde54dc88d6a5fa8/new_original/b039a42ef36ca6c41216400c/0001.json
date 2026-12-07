@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:01:35.688101+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_97",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "53eb9aeb53c4e3b5cba05d39d90562871957d49084bc8da53b3359e35c0a2bf4",
+  "elapsed_seconds": 1.718,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta sinais de instabilidade hemodinâmica leve (taquicardia e hipotensão), mas ainda dentro de um quadro que pode ser inicial de choque hipovolêmico pós-parto. A alternativa C é a mais adequada porque reconhece a necessidade de monitorização frequente para detectar progressão do sangramento, sem indicar imediatamente UTI como alternativa definitiva sem tentar medidas de estabilização e controle do sangramento primeiro. As demais alternativas são inadequadas: A ignora a gravidade dos sinais; B classifica os sinais como estáveis, o que está incorreto dada a taquicardia e a pressão baixa; D foca em dano cerebral sem evidência clínica para tal diagnóstico imediato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais de instabilidade hemodinâmica leve (taquicardia e hipotensão), mas ainda dentro de um quadro que pode ser inicial de choque hipovolêmico pós-parto. A alternativa C é a mais adequada porque reconhece a necessidade de monitorização frequente para detectar progressão do sangramento, sem indicar imediatamente UTI como alternativa definitiva sem tentar medidas de estabilização e controle do sangramento primeiro. As demais alternativas são inadequadas: A ignora a gravidade dos sinais; B classifica os sinais como estáveis, o que está incorreto dada a taquicardia e a pressão baixa; D foca em dano cerebral sem evidência clínica para tal diagnóstico imediato.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4fc2a878-5365-4f60-96db-3d9971687e41",
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 377,
+    "total_tokens": 541,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

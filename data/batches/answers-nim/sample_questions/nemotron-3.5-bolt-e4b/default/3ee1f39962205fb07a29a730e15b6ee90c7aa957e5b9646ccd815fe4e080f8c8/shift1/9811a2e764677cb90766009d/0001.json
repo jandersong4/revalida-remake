@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:11.998918+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "73dd1b9d0749866936a5eace79f85995781d4cf80a62c127bbe3cd5170bdd7a8",
+  "elapsed_seconds": 3.74,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente está hemodinamicamente estável (PA 110x70 mmHg, FC 92 bpm) e sem sinais de irritação peritoneal após 24 horas de observação, apesar das lesões hepáticas (hematoma subcapsular de 30% e laceração de 4 cm). Lesões hepáticas estáveis, sem sinais de instabilidade hemodinâmica ou progressão da lesão, geralmente são manejadas de forma conservadora inicialmente. A internação em UTI com monitorização hemodinâmica e acompanhamento laboratorial (hematócrito seriado) é o padrão para monitorar a evolução do sangramento. A reavaliação por imagem (TC de abdome) a cada 48 horas é crucial para confirmar a estabilidade e a resolução/estabilização das lesões, evitando intervenções cirúrgicas desnecessárias (A e B) em um quadro estável. A opção C é incompleta, pois não prevê a reavaliação por imagem, essencial para decidir o manejo definitivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente está hemodinamicamente estável (PA 110x70 mmHg, FC 92 bpm) e sem sinais de irritação peritoneal após 24 horas de observação, apesar das lesões hepáticas (hematoma subcapsular de 30% e laceração de 4 cm). Lesões hepáticas estáveis, sem sinais de instabilidade hemodinâmica ou progressão da lesão, geralmente são manejadas de forma conservadora inicialmente. A internação em UTI com monitorização hemodinâmica e acompanhamento laboratorial (hematócrito seriado) é o padrão para monitorar a evolução do sangramento. A reavaliação por imagem (TC de abdome) a cada 48 horas é crucial para confirmar a estabilidade e a resolução/estabilização das lesões, evitando intervenções cirúrgicas desnecessárias (A e B) em um quadro estável. A opção C é incompleta, pois não prevê a reavaliação por imagem, essencial para decidir o manejo definitivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-023ccd7b-618c-4560-b3ea-6c49945539c8",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 420,
+    "total_tokens": 650,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

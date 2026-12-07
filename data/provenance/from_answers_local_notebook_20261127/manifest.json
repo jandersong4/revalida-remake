@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-27",
+  "version": "from_answers",
+  "status": "uploaded_not_executed_on_gpu",
+  "notebook_drive_id": "1t_Iuy-JkU6fvrSgDnCkIMO-uIxCskHfj",
+  "input_drive_id": "1wuCew0KFGOlO1Pun41exsiVyxni25NGf",
+  "drive_project_id": "1HQ8H0BNQLG0aLvvzjx0LbyJpcXSdxl3q",
+  "input_parent_id": "1c8ZlE_eWhHlJqnZ3Gie3tFJnRYReHCmd",
+  "validation": {
+    "command": ".venv-rasch/bin/python -m unittest tests.test_local_from_answers -v",
+    "tests": 10,
+    "result": "passed",
+    "code_cells": "compiled",
+    "data": "simulated outputs only"
+  },
+  "remote_verification": "Metadata readback matched MIME, size and parent for both files; connector did not return requested checksum.",
+  "clinical_review": "pending",
+  "checkpoint": "not selected",
+  "model_calls": 0,
+  "source_policy": "Input workbook unchanged; first five fields only; prior GPT-4.1 generations ignored",
+  "references": [
+    "https://docs.vllm.ai/en/stable/features/structured_outputs/",
+    "https://docs.vllm.ai/en/stable/api/vllm/index.html"
+  ],
+  "files": {
+    "Build From Answers Local.ipynb": {
+      "sha256": "42eb61ecee0d91e128de5aedf0680f3df1dbcbb8de2136a6f88bfb0bf825e5fb",
+      "bytes": 35024
+    },
+    "src/local_from_answers.py": {
+      "sha256": "153c118e90a97518f02596471c1fc1d68edb388fa81934f2f7820141ea2d5ee1",
+      "bytes": 17578
+    },
+    "scripts/build_from_answers_local_notebook.py": {
+      "sha256": "8b943abedff6a688db1b788c69a3c49abffc29e398f808114d36f253827df7fe",
+      "bytes": 9447
+    },
+    "tests/test_local_from_answers.py": {
+      "sha256": "18f849d1c82c776d64fafbc7a4c240352f5c1f77f10a9b2a977f29f58f7d482c",
+      "bytes": 12420
+    },
+    "Specs/Build From Answers Local.md": {
+      "sha256": "fe36f33f26379df5897b2ef8c3dc5f6b42fce99bd6bf6b342e1b1cfc23c024ff",
+      "bytes": 25519
+    },
+    "data/prontos/sample_questions/From Answers Prompts.xlsx": {
+      "sha256": "fa9bcbf40911ce1ea26f2073325a9a3c6ebbc722013fc759953938a28494f856",
+      "bytes": 250583
+    }
+  }
+}

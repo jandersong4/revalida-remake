@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:00.969145+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a322396744474e1b4813bede4c771bc4933ebd156794af7b4acd0cde84284738",
+  "elapsed_seconds": 5.388,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta quadro clínico altamente sugestivo de endometrite pós-cesariana (febre alta, calafrios, dor intensa no abdome inferior, loquiação fétida, útero doloroso e aumentado no nível da cicatriz, leucocitose). Embora a cicatriz seja limpa e a USG não mostre conteúdo anormal, o quadro clínico é grave. A instabilidade hemodinâmica leve (PA 100x60 mmHg, FC 120 bpm) e a infecção sistêmica (febre 39°C, leucocitose) exigem internação e antibioticoterapia intravenosa imediata. A clindamicina é um antibiótico de escolha para infecções obstétricas, frequentemente associada a um agente como a gentamicina (ou outro antibiótico de amplo espectro, dependendo do protocolo local) em ambiente hospitalar. A amamentação deve ser mantida, pois não há contraindicação estabelecida para infecções uterinas não complicadas, e a suspensão pode prejudicar a lactação e a mãe. As opções A e B são inadequadas por não preverem internação e terapia IV. A opção C sugere curetagem de urgência, o que não é indicado sem evidência ecográfica de material retenido ou sinais de sepse grave que justifiquem intervenção imediata, e a terapia combinada com gentamicina IV é mais adequada que a oral neste quadro de instabilidade/infecção sistêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta quadro clínico altamente sugestivo de endometrite pós-cesariana (febre alta, calafrios, dor intensa no abdome inferior, loquiação fétida, útero doloroso e aumentado no nível da cicatriz, leucocitose). Embora a cicatriz seja limpa e a USG não mostre conteúdo anormal, o quadro clínico é grave. A instabilidade hemodinâmica leve (PA 100x60 mmHg, FC 120 bpm) e a infecção sistêmica (febre 39°C, leucocitose) exigem internação e antibioticoterapia intravenosa imediata. A clindamicina é um antibiótico de escolha para infecções obstétricas, frequentemente associada a um agente como a gentamicina (ou outro antibiótico de amplo espectro, dependendo do protocolo local) em ambiente hospitalar. A amamentação deve ser mantida, pois não há contraindicação estabelecida para infecções uterinas não complicadas, e a suspensão pode prejudicar a lactação e a mãe. As opções A e B são inadequadas por não preverem internação e terapia IV. A opção C sugere curetagem de urgência, o que não é indicado sem evidência ecográfica de material retenido ou sinais de sepse grave que justifiquem intervenção imediata, e a terapia combinada com gentamicina IV é mais adequada que a oral neste quadro de instabilidade/infecção sistêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bbb166c8-8aa4-416e-a547-867684628c31",
+  "usage": {
+    "completion_tokens": 331,
+    "prompt_tokens": 489,
+    "total_tokens": 820,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

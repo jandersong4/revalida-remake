@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:50.394056+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9a7d8c47dcc5ac287e50bdbf6f40ef7ed884626e2edd87274d7d002f9727027b",
+  "elapsed_seconds": 8.787,
+  "text": "{\"answer\": \"C\", \"justification\": \"A glicemia de jejum de 132 mg/dL em gestantes é um valor elevado, mas não é diagnóstico de Diabetes Mellitus Gestacional (DMG) ou Diabetes Mellitus prévio. O rastreio padrão para DMG é realizado tipicamente entre 24 e 28 semanas, utilizando a Teste de Tolerância à Glicose Oral (TTGO) com 75g. No entanto, quando há sinais de hiperglicemia precoce (como glicemia de jejum $\\\\ge 126$ mg/dL ou glicemia 2h após carga $\\\\ge 200$ mg/dL, dependendo do protocolo), o diagnóstico deve ser feito mais cedo. O valor de 132 mg/dL em jejum, embora acima do limite usual de normalidade (<95 mg/dL), requer confirmação imediata com TTGO de 75g para classificar a condição (DMG ou DM prévio) e definir a conduta. A opção C propõe a investigação imediata, o que é mais adequado do que esperar as 26 semanas (opção D), pois a hiperglicemia precoce exige manejo precoce. As opções A e B são prematuras, pois o diagnóstico ainda não foi estabelecido apenas com a glicemia de jejum.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A glicemia de jejum de 132 mg/dL em gestantes é um valor elevado, mas não é diagnóstico de Diabetes Mellitus Gestacional (DMG) ou Diabetes Mellitus prévio. O rastreio padrão para DMG é realizado tipicamente entre 24 e 28 semanas, utilizando a Teste de Tolerância à Glicose Oral (TTGO) com 75g. No entanto, quando há sinais de hiperglicemia precoce (como glicemia de jejum $\\ge 126$ mg/dL ou glicemia 2h após carga $\\ge 200$ mg/dL, dependendo do protocolo), o diagnóstico deve ser feito mais cedo. O valor de 132 mg/dL em jejum, embora acima do limite usual de normalidade (<95 mg/dL), requer confirmação imediata com TTGO de 75g para classificar a condição (DMG ou DM prévio) e definir a conduta. A opção C propõe a investigação imediata, o que é mais adequado do que esperar as 26 semanas (opção D), pois a hiperglicemia precoce exige manejo precoce. As opções A e B são prematuras, pois o diagnóstico ainda não foi estabelecido apenas com a glicemia de jejum.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3df0f1e4-9328-4d76-8644-95325987fe03",
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 438,
+    "total_tokens": 729,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

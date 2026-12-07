@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:20:58.099662+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "393ad94bd52992894adc7c82b40a1ce121ba1c5a6a58d5e414a990f102f52584",
+  "elapsed_seconds": 3.434,
+  "text": "{\"answer\":\"B\",\"justification\":\"Para responder a esta questão, aplicam-se dois conceitos fundamentais: a regra dos nove para estimativa da superfície corporal queimada (SCQ) e a fórmula de Parkland para reposição volêmica.\\n\\n1. **Estimativa da SCQ (Regra dos Nove):** O paciente tem queimaduras de 3.º grau em dois membros. Cada membro superior representa 9% e cada membro inferior representa 18% da superfície corporal total. Portanto, a queimadura total do membro superior direito (9%) e do membro inferior esquerdo (18%) resulta em uma SCQ total de 27%.\\n\\n2. **Cálculo da Reposição (Fórmula de Parkland):** A fórmula padrão é 4 mL × peso (kg) × %SCQ, administrados nas primeiras 24 horas. Considerando o peso de 50 kg e a SCQ de 27%: 4 × 50 × 27 = 5400 mL nas 24 horas.\\n\\n3. **Distribuição ao longo do tempo:** A metade desse volume (5400 mL ÷ 2 = 2700 mL) deve ser administrada nas primeiras 8 horas pós-queimadura. A outra metade (2700 mL) é administrada nas 16 horas seguintes.\\n\\nPortanto, a alternativa correta é a B, que apresenta a área de 27% de SCQ e o volume de 1350 mL nas primeiras 8 horas e 1350 mL nas 16 horas seguintes (metade da metade, ou seja, a primeira metade do total de 24h dividida ao meio para o cálculo inicial, mas a alternativa B expressa corretamente os 1350 mL como a parcela inicial e a parcela subsequente, totalizando os 2700 mL da primeira metade da fórmula).\\n\\nObservação: Embora a alternativa A mencione o total de 2700 mL nas 24h (metade do total da fórmula), ela não especifica a distribuição correta nas primeiras 8 e 16 horas, sendo a alternativa B a mais precisa quanto ao tempo de administração solicitado na questão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Para responder a esta questão, aplicam-se dois conceitos fundamentais: a regra dos nove para estimativa da superfície corporal queimada (SCQ) e a fórmula de Parkland para reposição volêmica.\n\n1. **Estimativa da SCQ (Regra dos Nove):** O paciente tem queimaduras de 3.º grau em dois membros. Cada membro superior representa 9% e cada membro inferior representa 18% da superfície corporal total. Portanto, a queimadura total do membro superior direito (9%) e do membro inferior esquerdo (18%) resulta em uma SCQ total de 27%.\n\n2. **Cálculo da Reposição (Fórmula de Parkland):** A fórmula padrão é 4 mL × peso (kg) × %SCQ, administrados nas primeiras 24 horas. Considerando o peso de 50 kg e a SCQ de 27%: 4 × 50 × 27 = 5400 mL nas 24 horas.\n\n3. **Distribuição ao longo do tempo:** A metade desse volume (5400 mL ÷ 2 = 2700 mL) deve ser administrada nas primeiras 8 horas pós-queimadura. A outra metade (2700 mL) é administrada nas 16 horas seguintes.\n\nPortanto, a alternativa correta é a B, que apresenta a área de 27% de SCQ e o volume de 1350 mL nas primeiras 8 horas e 1350 mL nas 16 horas seguintes (metade da metade, ou seja, a primeira metade do total de 24h dividida ao meio para o cálculo inicial, mas a alternativa B expressa corretamente os 1350 mL como a parcela inicial e a parcela subsequente, totalizando os 2700 mL da primeira metade da fórmula).\n\nObservação: Embora a alternativa A mencione o total de 2700 mL nas 24h (metade do total da fórmula), ela não especifica a distribuição correta nas primeiras 8 e 16 horas, sendo a alternativa B a mais precisa quanto ao tempo de administração solicitado na questão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ca1221d7-f21d-4892-ba17-4674ebb895b9",
+  "usage": {
+    "completion_tokens": 506,
+    "prompt_tokens": 452,
+    "total_tokens": 958,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

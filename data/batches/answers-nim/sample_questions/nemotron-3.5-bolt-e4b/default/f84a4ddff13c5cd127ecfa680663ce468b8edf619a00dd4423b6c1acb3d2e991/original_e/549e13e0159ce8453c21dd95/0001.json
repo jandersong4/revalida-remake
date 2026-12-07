@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:55.510531+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_2",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a004fae9a07c6ba062331f0e306949378da6752b65aa052c806c584968278feb",
+  "elapsed_seconds": 3.636,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico apresentado (recém-nascido, queda, hipoatividade, hematoma subgaleal, hemorragia retiniana bilateral e hemorragia subaracnóidea em TC) é altamente sugestivo de Síndrome de Shaken Baby (bebê sacudido). Embora a história inicial mencione uma queda, a presença de achados graves e múltiplos (hemorragia retiniana bilateral e hemorragia subaracnóidea) em um bebê muito jovem, associados a sinais neurológicos (hipoatividade), levanta forte suspeita de trauma não acidental (maus-tratos), sendo a Síndrome de Shaken Baby a principal hipótese diagnóstica a ser investigada prioritariamente, em detrimento de um TCE simples decorrente de queda acidental, que raramente causa hemorragia retiniana bilateral e subaracnóidea tão proeminente sem outros sinais de trauma mais severo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico apresentado (recém-nascido, queda, hipoatividade, hematoma subgaleal, hemorragia retiniana bilateral e hemorragia subaracnóidea em TC) é altamente sugestivo de Síndrome de Shaken Baby (bebê sacudido). Embora a história inicial mencione uma queda, a presença de achados graves e múltiplos (hemorragia retiniana bilateral e hemorragia subaracnóidea) em um bebê muito jovem, associados a sinais neurológicos (hipoatividade), levanta forte suspeita de trauma não acidental (maus-tratos), sendo a Síndrome de Shaken Baby a principal hipótese diagnóstica a ser investigada prioritariamente, em detrimento de um TCE simples decorrente de queda acidental, que raramente causa hemorragia retiniana bilateral e subaracnóidea tão proeminente sem outros sinais de trauma mais severo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a59bd51b-da35-4b1f-8790-2d4c7daac9de",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 354,
+    "total_tokens": 565,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

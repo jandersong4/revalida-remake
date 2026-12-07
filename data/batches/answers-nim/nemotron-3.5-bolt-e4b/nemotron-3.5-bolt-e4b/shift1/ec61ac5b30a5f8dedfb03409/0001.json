@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:29.383413+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_50",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d65b8a9827959285e7dd8be04964275ff388707cdfa55063b468d6d708f93eed",
+  "elapsed_seconds": 5.12,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (dor abdominal crônica, diarreia intermitente, emagrecimento, prurido em MMII, hepatoesplenomegalia e eosinofilia) é altamente sugestivo de parasitoses intestinais, como a esquistossomose (causada por *Schistosoma mansoni*), que é endêmica no Brasil. O método Kato-Katz é sensível para ovos de helmintos, mas pode ser negativo em infecções em fases iniciais ou com baixa carga parasitária. Dado o quadro clínico forte e o resultado negativo do Kato-Katz, é prudente solicitar um método alternativo, como a sedimentação espontânea (Hoffman), que pode ser mais sensível para a detecção de ovos, antes de fechar o diagnóstico ou iniciar tratamentos específicos (como praziquantel, que seria indicado se a esquistossomose fosse confirmada). As alternativas A e C tratam o paciente com base em um resultado positivo, o que não ocorreu. A alternativa B (ELISA) é mais útil para diagnóstico serológico, mas a confirmação parasitológica (ovos nas fezes) é o padrão ouro para muitas parasitoses intestinais, sendo a sedimentação um passo lógico após um Kato-Katz negativo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (dor abdominal crônica, diarreia intermitente, emagrecimento, prurido em MMII, hepatoesplenomegalia e eosinofilia) é altamente sugestivo de parasitoses intestinais, como a esquistossomose (causada por *Schistosoma mansoni*), que é endêmica no Brasil. O método Kato-Katz é sensível para ovos de helmintos, mas pode ser negativo em infecções em fases iniciais ou com baixa carga parasitária. Dado o quadro clínico forte e o resultado negativo do Kato-Katz, é prudente solicitar um método alternativo, como a sedimentação espontânea (Hoffman), que pode ser mais sensível para a detecção de ovos, antes de fechar o diagnóstico ou iniciar tratamentos específicos (como praziquantel, que seria indicado se a esquistossomose fosse confirmada). As alternativas A e C tratam o paciente com base em um resultado positivo, o que não ocorreu. A alternativa B (ELISA) é mais útil para diagnóstico serológico, mas a confirmação parasitológica (ovos nas fezes) é o padrão ouro para muitas parasitoses intestinais, sendo a sedimentação um passo lógico após um Kato-Katz negativo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2e84b7c5-a713-4b27-aa86-974db77b3ef6",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 386,
+    "total_tokens": 662,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

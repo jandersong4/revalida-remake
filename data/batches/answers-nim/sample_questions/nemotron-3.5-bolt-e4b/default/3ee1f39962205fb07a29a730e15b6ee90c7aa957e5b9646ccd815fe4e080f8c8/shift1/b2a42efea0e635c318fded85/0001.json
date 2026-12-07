@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:41.459889+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_85",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "32a27c73e30f07cfb10fde1f58fa7047af123cedfb30831beb342c0c3b1b484b",
+  "elapsed_seconds": 5.012,
+  "text": "{\"answer\": \"B\", \"justification\": \"O sistema inicial, que reservava vagas para agudos e crônicos, é um exemplo de modelo segmentado ou 'carve-out' (separação de fluxos). O novo sistema, onde todas as vagas são abertas diariamente sem distinção, é característico de um modelo de 'acesso aberto' ou livre agendamento. O desafio inerente ao acesso aberto, quando não há triagem ou priorização, é justamente o risco de longos tempos de espera para casos mais urgentes/crônicos e o aumento da taxa de faltas (no-show), pois o paciente pode agendar sem real necessidade imediata, ou a demanda pode ser mal distribuída.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O sistema inicial, que reservava vagas para agudos e crônicos, é um exemplo de modelo segmentado ou 'carve-out' (separação de fluxos). O novo sistema, onde todas as vagas são abertas diariamente sem distinção, é característico de um modelo de 'acesso aberto' ou livre agendamento. O desafio inerente ao acesso aberto, quando não há triagem ou priorização, é justamente o risco de longos tempos de espera para casos mais urgentes/crônicos e o aumento da taxa de faltas (no-show), pois o paciente pode agendar sem real necessidade imediata, ou a demanda pode ser mal distribuída.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-87e755f9-33e1-4476-bb5f-a1014566be76",
+  "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 427,
+    "total_tokens": 581,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

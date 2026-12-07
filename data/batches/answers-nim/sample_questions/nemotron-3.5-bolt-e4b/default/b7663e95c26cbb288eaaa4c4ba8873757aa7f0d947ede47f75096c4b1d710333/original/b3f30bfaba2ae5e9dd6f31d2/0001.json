@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:57.803186+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "93b8b94ebb247463af9e46aeed7b18c994c6ab5eac250296a50d1f862f961a0f",
+  "elapsed_seconds": 4.172,
+  "text": "{\"answer\": \"C\", \"justification\": \"Conforme o Calendário Nacional de Vacinação do Programa Nacional de Imunização (PNI) brasileiro, para um lactente de 6 meses, as vacinas recomendadas (além da Influenza, que é sazonal e pode ser administrada em qualquer idade, mas não define o esquema básico) incluem: Pentavalente (DTP+Hib+Hep B) aos 2, 4 e 6 meses; VIP (ou VOP, dependendo do esquema vigente, mas a Pentavalente já cobre DTP e Hib); Pneumocócica 10 (PCV10) aos 2, 4 e 6 meses; e Rotavírus (VOR) aos 2 e 4 meses. Como o paciente tem 6 meses, ele deve receber as doses de reforço/complementares de Pentavalente, PCV10 e Rotavírus (se ainda não completou o esquema de 2 e 4 meses). A alternativa C engloba as vacinas essenciais para essa idade (Pentavalente, Pneumocócica 10 e Rotavírus), cobrindo o esquema básico do PNI para os 6 meses, enquanto as outras alternativas omitem vacinas cruciais ou incluem combinações incorretas para a idade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Conforme o Calendário Nacional de Vacinação do Programa Nacional de Imunização (PNI) brasileiro, para um lactente de 6 meses, as vacinas recomendadas (além da Influenza, que é sazonal e pode ser administrada em qualquer idade, mas não define o esquema básico) incluem: Pentavalente (DTP+Hib+Hep B) aos 2, 4 e 6 meses; VIP (ou VOP, dependendo do esquema vigente, mas a Pentavalente já cobre DTP e Hib); Pneumocócica 10 (PCV10) aos 2, 4 e 6 meses; e Rotavírus (VOR) aos 2 e 4 meses. Como o paciente tem 6 meses, ele deve receber as doses de reforço/complementares de Pentavalente, PCV10 e Rotavírus (se ainda não completou o esquema de 2 e 4 meses). A alternativa C engloba as vacinas essenciais para essa idade (Pentavalente, Pneumocócica 10 e Rotavírus), cobrindo o esquema básico do PNI para os 6 meses, enquanto as outras alternativas omitem vacinas cruciais ou incluem combinações incorretas para a idade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-885e4e77-1b9d-4078-aca1-01d6aa480da5",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 358,
+    "total_tokens": 637,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

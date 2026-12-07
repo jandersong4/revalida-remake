@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:11:08.497179+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "23beafdd832a64461c3e11f90a714742960e84951d83503f15e7abfdd8dd174e",
+  "elapsed_seconds": 1.534,
+  "text": "{\"answer\":\"C\",\"justification\":\"A tomografia computadorizada de abdome com contraste venoso é o exame de escolha para avaliar a dor abdominal em pacientes com história de diverticulose, especialmente quando há sinais de infecção (febre, leucocitose). Ela permite identificar e mensurar complicações da diverticulite aguda, como abscessos ou perfuração, e ajuda a diferenciar uma crise inflamatória de uma recidiva de neoplasia, que, embora seja uma preocupação do paciente, não é o diagnóstico mais provável diante do quadro agudo de febre e sinais inflamatórios localizados. A colonoscopia (A) é contraindicada no período agudo devido ao risco de perfuração. A PET-TC (B) não é o exame inicial para dor aguda inflamatória. A radiografia simples (D) tem baixa sensibilidade para complicações da diverticulite aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A tomografia computadorizada de abdome com contraste venoso é o exame de escolha para avaliar a dor abdominal em pacientes com história de diverticulose, especialmente quando há sinais de infecção (febre, leucocitose). Ela permite identificar e mensurar complicações da diverticulite aguda, como abscessos ou perfuração, e ajuda a diferenciar uma crise inflamatória de uma recidiva de neoplasia, que, embora seja uma preocupação do paciente, não é o diagnóstico mais provável diante do quadro agudo de febre e sinais inflamatórios localizados. A colonoscopia (A) é contraindicada no período agudo devido ao risco de perfuração. A PET-TC (B) não é o exame inicial para dor aguda inflamatória. A radiografia simples (D) tem baixa sensibilidade para complicações da diverticulite aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c5d1232b-b5c9-4fb9-ab6d-673364b5cf77",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 590,
+    "total_tokens": 793,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

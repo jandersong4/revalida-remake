@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:58.865217+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0616cf76627146c29902505eb2b4a30fd3f5001dda3fb22e9bf63eacab49fc3c",
+  "elapsed_seconds": 3.368,
+  "text": "{\"answer\": \"A\", \"justification\": \"O cenário clínico descreve um paciente pediátrico com neoplasia de SNC em fase avançada, sem mais possibilidades terapêuticas curativas ou de controle significativo (aumento do tumor após tratamento). Nesses casos, o foco da assistência muda do tratamento curativo para o cuidado paliativo, visando o conforto e a qualidade de vida. A conduta ética e humanizada envolve o controle sintomático (dor com opióides) e o diálogo transparente com a família para definir os objetivos do cuidado, incluindo a não realização de manobras fúteis (como RCP), respeitando a autonomia e os desejos do paciente/família. As opções B, C e D são inadequadas: B (sedação/intubação) pode ser desnecessária se o foco for conforto e não apenas suporte ventilatório; C (novo ciclo de quimio) é clinicamente improvável de ser eficaz dado o prognóstico; D (nova cirurgia) é contraindicada, pois o tumor está progressivo e a cirurgia não trará benefício terapêutico significativo, apenas sofrimento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O cenário clínico descreve um paciente pediátrico com neoplasia de SNC em fase avançada, sem mais possibilidades terapêuticas curativas ou de controle significativo (aumento do tumor após tratamento). Nesses casos, o foco da assistência muda do tratamento curativo para o cuidado paliativo, visando o conforto e a qualidade de vida. A conduta ética e humanizada envolve o controle sintomático (dor com opióides) e o diálogo transparente com a família para definir os objetivos do cuidado, incluindo a não realização de manobras fúteis (como RCP), respeitando a autonomia e os desejos do paciente/família. As opções B, C e D são inadequadas: B (sedação/intubação) pode ser desnecessária se o foco for conforto e não apenas suporte ventilatório; C (novo ciclo de quimio) é clinicamente improvável de ser eficaz dado o prognóstico; D (nova cirurgia) é contraindicada, pois o tumor está progressivo e a cirurgia não trará benefício terapêutico significativo, apenas sofrimento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4e1eaba9-a47d-4a78-8b23-c53771880eab",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 416,
+    "total_tokens": 656,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:15:09.399832+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_69",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1f2ac9ae86a28aaae8089ecac8d5f2665757d5e743ffffcda23f8e5ff3f26099",
+  "elapsed_seconds": 3.1,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente está com 10 semanas de gestação, o que é muito precoce para o rastreamento de Diabetes Gestacional (DG). O rastreamento padrão (geralmente com TOTG de 75g ou 100g) é realizado tipicamente entre 24 e 28 semanas (ou 32-36 semanas, dependendo do protocolo adotado, como o da OMS ou ACOG). O exame de glicemia de jejum de 91 mg/dL está dentro dos limites normais fornecidos (limite de 92 mg/dL). Os protocolos de rastreamento (75g ou 100g) são aplicados em janelas gestacionais específicas, não no início da gestação. As alternativas A, C e D sugerem a realização do teste em janelas gestacionais incorretas para a paciente (10 semanas) ou utilizam critérios diagnósticos (número de valores alterados) que não se aplicam ao momento do rastreamento inicial. Portanto, a conduta correta é não realizar o rastreamento neste momento, tornando a alternativa B a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente está com 10 semanas de gestação, o que é muito precoce para o rastreamento de Diabetes Gestacional (DG). O rastreamento padrão (geralmente com TOTG de 75g ou 100g) é realizado tipicamente entre 24 e 28 semanas (ou 32-36 semanas, dependendo do protocolo adotado, como o da OMS ou ACOG). O exame de glicemia de jejum de 91 mg/dL está dentro dos limites normais fornecidos (limite de 92 mg/dL). Os protocolos de rastreamento (75g ou 100g) são aplicados em janelas gestacionais específicas, não no início da gestação. As alternativas A, C e D sugerem a realização do teste em janelas gestacionais incorretas para a paciente (10 semanas) ou utilizam critérios diagnósticos (número de valores alterados) que não se aplicam ao momento do rastreamento inicial. Portanto, a conduta correta é não realizar o rastreamento neste momento, tornando a alternativa B a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a45954d0-05f1-49b5-9053-f95a182ba8e6",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 423,
+    "total_tokens": 677,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

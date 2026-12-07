@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:50:40.577570+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_78",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b717794f35c1a9409799a824922993d515465ca7d9fa740c23d87b19ec1c721d",
+  "elapsed_seconds": 1.548,
+  "text": "{\"answer\":\"D\",\"justification\":\"A questão descreve um recém-nascido com síndrome de Down e sintomas de obstrução intestinal (distensão abdominal, irritabilidade, baixo ganho ponderal). O exame físico e o toque retal sugerem uma obstrução distal. O 'sinal do reto em ampulheta invertida' é um achado radiológico clássico da Hirschsprung disease (doença de Hirschsprung), caracterizado por dilatação do segmento reto proximal ao segmento colônico aganglionótico (distal), que não relaxa. A alternativa D descreve exatamente esse achio: 'calibre do reto maior que do segmento colônico à montante'. A alternativa A refere-se ao exame definitivo (biópsia), mas a questão pede o exame de imagem que sugere o diagnóstico mostrando esse sinal específico. A alternativa B descreve dilatação colônica (megacólon), típica de outras condições, mas não o padrão invertido descrito. A alternativa C é incompleta e não descreve o sinal característico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A questão descreve um recém-nascido com síndrome de Down e sintomas de obstrução intestinal (distensão abdominal, irritabilidade, baixo ganho ponderal). O exame físico e o toque retal sugerem uma obstrução distal. O 'sinal do reto em ampulheta invertida' é um achado radiológico clássico da Hirschsprung disease (doença de Hirschsprung), caracterizado por dilatação do segmento reto proximal ao segmento colônico aganglionótico (distal), que não relaxa. A alternativa D descreve exatamente esse achio: 'calibre do reto maior que do segmento colônico à montante'. A alternativa A refere-se ao exame definitivo (biópsia), mas a questão pede o exame de imagem que sugere o diagnóstico mostrando esse sinal específico. A alternativa B descreve dilatação colônica (megacólon), típica de outras condições, mas não o padrão invertido descrito. A alternativa C é incompleta e não descreve o sinal característico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a4eaa6d2-a228-4ebd-8496-e99d6bea58e8",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 416,
+    "total_tokens": 651,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

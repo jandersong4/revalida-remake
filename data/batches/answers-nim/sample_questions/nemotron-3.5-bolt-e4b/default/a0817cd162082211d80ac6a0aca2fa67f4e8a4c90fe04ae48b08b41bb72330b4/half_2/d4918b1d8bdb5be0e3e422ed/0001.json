@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:41:10.017647+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8cbcf35328b1fb3a484d17f00520f76f856f5c9d1abb380c916ce0cc209a4f81",
+  "elapsed_seconds": 3.348,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico do paciente (dor lombar intensa, irradiação para MMII, perda de função esfincteriana/dificuldade para urinar, e anestesia em região perineal bilateral) é altamente sugestivo de Síndrome da Cauda Equina (SCE). A presença de anestesia em região perineal (anestesia em sela) e disfunção esfincteriana (dificuldade para urinar) são sinais de alarme neurológico que indicam compressão grave das raízes nervosas lombares e sacrais. A RM confirma estenose foraminal e protrusão discal volumosa em L4-L5, que é a causa provável da compressão. A SCE é uma emergência neurocirúrgica que requer descompressão cirúrgica de urgência para prevenir danos neurológicos permanentes. O uso de analgésicos comuns é adjuvante, mas a prioridade é a descompressão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico do paciente (dor lombar intensa, irradiação para MMII, perda de função esfincteriana/dificuldade para urinar, e anestesia em região perineal bilateral) é altamente sugestivo de Síndrome da Cauda Equina (SCE). A presença de anestesia em região perineal (anestesia em sela) e disfunção esfincteriana (dificuldade para urinar) são sinais de alarme neurológico que indicam compressão grave das raízes nervosas lombares e sacrais. A RM confirma estenose foraminal e protrusão discal volumosa em L4-L5, que é a causa provável da compressão. A SCE é uma emergência neurocirúrgica que requer descompressão cirúrgica de urgência para prevenir danos neurológicos permanentes. O uso de analgésicos comuns é adjuvante, mas a prioridade é a descompressão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6f7da61a-2321-4306-be2e-d68b6b1dee76",
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 477,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

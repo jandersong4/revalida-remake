@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_98",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "493481aa682f8f1c1461343646737884bd2270d8727105555bd2d00bfb90f3da",
+  "timestamp": "2026-11-27T13:55:45.448618+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c40c1431-4549-4458-8200-91399bd1505e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em 2006, foi implantada a Política Nacional de Práticas Integrativas e Complementares (PNPIC) no SUS. Considerando os princípios e objetivos desta política no contexto do Sistema Único de Saúde (SUS), assinale a afirmativa correta:\\nA) o seu campo de atuação envolve sistemas médicos simplificados com a utilização de recursos terapêuticos simples.\\nB) estimula mecanismos naturais de tratamento de algumas doenças e recuperação da saúde com utilização de tecnologias frágeis e nem sempre seguras.\\nC) limita o acesso à tecnologia de ponta e aumenta o número de atendimentos nas unidades, contribuindo para ampliar a resolubilidade do sistema.\\nD) compartilha da visão ampliada do processo saúde-doença e a promoção global do cuidado humano, especialmente do autocuidado.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787746,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 172,
+      "prompt_tokens": 378,
+      "total_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c40c1431-4549-4458-8200-91399bd1505e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em 2006, foi implantada a Política Nacional de Práticas Integrativas e Complementares (PNPIC) no SUS. Considerando os princípios e objetivos desta política no contexto do Sistema Único de Saúde (SUS), assinale a afirmativa correta:\\nA) o seu campo de atuação envolve sistemas médicos simplificados com a utilização de recursos terapêuticos simples.\\nB) estimula mecanismos naturais de tratamento de algumas doenças e recuperação da saúde com utilização de tecnologias frágeis e nem sempre seguras.\\nC) limita o acesso à tecnologia de ponta e aumenta o número de atendimentos nas unidades, contribuindo para ampliar a resolubilidade do sistema.\\nD) compartilha da visão ampliada do processo saúde-doença e a promoção global do cuidado humano, especialmente do autocuidado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 378,
+    "total_tokens": 550,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

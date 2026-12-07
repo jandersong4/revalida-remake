@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:32.392467+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b92b47bf4afd96c6a93714c6036c8251e36f8bb9276acccaabe589051422943f",
+  "elapsed_seconds": 3.001,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta um quadro agudo de exacerbação de asma (dispneia intensa, uso de musculatura acessória, sibilância difusa, piora progressiva e falha em resposta ao salbutamol). Em uma crise aguda grave, a prioridade terapêutica é o alívio rápido dos sintomas e a redução da inflamação aguda. O tratamento de escolha imediato é a combinação de um beta-agonista de curta duração (SABA, como salbutamol) para broncodilatação rápida e um corticoide sistêmico (oral ou intravenoso) para controle da inflamação subjacente. As opções A e B descrevem tratamentos de manutenção (controle da doença), não o manejo agudo. A opção D inclui LABA (que não é indicado como terapia de resgate aguda) e brometo de ipratrópio, mas a combinação corticoide oral + SABA é o pilar do tratamento de exacerbação aguda grave, conforme diretrizes atuais (GINA/ATS).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta um quadro agudo de exacerbação de asma (dispneia intensa, uso de musculatura acessória, sibilância difusa, piora progressiva e falha em resposta ao salbutamol). Em uma crise aguda grave, a prioridade terapêutica é o alívio rápido dos sintomas e a redução da inflamação aguda. O tratamento de escolha imediato é a combinação de um beta-agonista de curta duração (SABA, como salbutamol) para broncodilatação rápida e um corticoide sistêmico (oral ou intravenoso) para controle da inflamação subjacente. As opções A e B descrevem tratamentos de manutenção (controle da doença), não o manejo agudo. A opção D inclui LABA (que não é indicado como terapia de resgate aguda) e brometo de ipratrópio, mas a combinação corticoide oral + SABA é o pilar do tratamento de exacerbação aguda grave, conforme diretrizes atuais (GINA/ATS).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-513def39-3f42-4f4a-a43f-60fe1f298f8e",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 414,
+    "total_tokens": 644,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

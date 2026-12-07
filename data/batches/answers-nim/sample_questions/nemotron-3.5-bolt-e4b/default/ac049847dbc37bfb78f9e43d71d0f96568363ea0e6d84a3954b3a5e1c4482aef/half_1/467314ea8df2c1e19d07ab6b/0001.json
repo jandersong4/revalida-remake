@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:31.630194+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_88",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c7990c70dc74b929b87958d95ec0df1d03e7e63d6c78d566103b596d827ed535",
+  "elapsed_seconds": 3.934,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (dor, abaulamento, arroxeamento, hiperemia, calor, edema e secreção purulenta 3 dias após a sutura) é altamente sugestivo de infecção local (celulite/erisipela) ou, possivelmente, seroma/abscesso incipiente, e não apenas de um problema de hemostasia. A presença de secreção purulenta indica infecção. A retirada de *todos* os pontos (A) pode comprometer a cicatrização se a ferida estiver estável, e adiar a retirada (B) é inadequado diante de sinais infecciosos. A opção C (revisão da hemostasia) é incorreta, pois o problema primário é infeccioso, não de sangramento. A alternativa D é a mais adequada: a retirada *seletiva* de pontos (especialmente aqueles sobre áreas de maior inflamação/secreção) permite a drenagem do material purulento, aliviando a pressão e a infecção local, e o agendamento de retorno garante o monitoramento da evolução e a reavaliação da necessidade de remoção dos demais pontos, tratando a infecção de forma local e controlada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (dor, abaulamento, arroxeamento, hiperemia, calor, edema e secreção purulenta 3 dias após a sutura) é altamente sugestivo de infecção local (celulite/erisipela) ou, possivelmente, seroma/abscesso incipiente, e não apenas de um problema de hemostasia. A presença de secreção purulenta indica infecção. A retirada de *todos* os pontos (A) pode comprometer a cicatrização se a ferida estiver estável, e adiar a retirada (B) é inadequado diante de sinais infecciosos. A opção C (revisão da hemostasia) é incorreta, pois o problema primário é infeccioso, não de sangramento. A alternativa D é a mais adequada: a retirada *seletiva* de pontos (especialmente aqueles sobre áreas de maior inflamação/secreção) permite a drenagem do material purulento, aliviando a pressão e a infecção local, e o agendamento de retorno garante o monitoramento da evolução e a reavaliação da necessidade de remoção dos demais pontos, tratando a infecção de forma local e controlada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4ad92d70-52a3-44a4-b83f-518c4de0afe0",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 343,
+    "total_tokens": 615,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

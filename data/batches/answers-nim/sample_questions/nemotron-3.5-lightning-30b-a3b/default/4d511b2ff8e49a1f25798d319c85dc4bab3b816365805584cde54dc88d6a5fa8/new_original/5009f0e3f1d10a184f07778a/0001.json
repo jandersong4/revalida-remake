@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:50:22.442438+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_55",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "bbc03708addb70d99b87f2315fc9f0f339d21d2a49e190050f96e8a649af2a66",
+  "elapsed_seconds": 2.465,
+  "text": "{\"answer\":\"C\",\"justification\":\"A questão descreve um paciente assintomático sem fatores de risco (idade > 50, mas sem sintomas, anemia, perda de peso ou histórico familiar). Segundo as diretrizes do Ministério da Saúde e do Instituto Nacional de Câncer (INCA), o rastreamento de câncer colorretal no Brasil é recomendado principalmente para indivíduos com idade entre 50 e 75 anos, mas a colonoscopia é o exame de escolha para aqueles com sintomas ou fatores de risco elevados. Em pacientes assintomáticos sem histórico familiar, a conduta inicial padrão é a realização do teste de sangue oculto em fezes (TOF) anualmente ou a cada dois anos, e não a colonoscopia como primeira linha de rastreio rotineira no SUS para esse perfil de paciente. Portanto, a conduta correta não está explicitamente listada entre as alternativas A, B ou D, tornando a alternativa C a mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A questão descreve um paciente assintomático sem fatores de risco (idade > 50, mas sem sintomas, anemia, perda de peso ou histórico familiar). Segundo as diretrizes do Ministério da Saúde e do Instituto Nacional de Câncer (INCA), o rastreamento de câncer colorretal no Brasil é recomendado principalmente para indivíduos com idade entre 50 e 75 anos, mas a colonoscopia é o exame de escolha para aqueles com sintomas ou fatores de risco elevados. Em pacientes assintomáticos sem histórico familiar, a conduta inicial padrão é a realização do teste de sangue oculto em fezes (TOF) anualmente ou a cada dois anos, e não a colonoscopia como primeira linha de rastreio rotineira no SUS para esse perfil de paciente. Portanto, a conduta correta não está explicitamente listada entre as alternativas A, B ou D, tornando a alternativa C a mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7d479ae3-c2e6-4242-afb7-58d7b0bec7cc",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 437,
+    "total_tokens": 658,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

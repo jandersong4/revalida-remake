@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:12:58.510099+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_36",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e5dec5b241c213e17b65dece79c241b5a037e336d68adef4249436b46460bd6c",
+  "elapsed_seconds": 2.896,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta risco alcoólico grave, evidenciado pelo escore de 22 no questionário AUDIT (onde 8-15 indica risco moderado e 16-19 risco severo; 20-40 indica dependência grave). O diagnóstico correto é dependência alcoólica (rastreamento positivo). O manejo inclui orientação sobre riscos (como dirigir embriagado) e tratamento farmacológico com naltrexona ou acamprosato, que são os fármacos de primeira linha para cessação ou redução do consumo em dependência alcoólica. A alternativa B é a única que associa corretamente o diagnóstico positivo e o tratamento farmacológico adequado. As outras alternativas são incorretas por classificarem o rastreamento como negativo (A e D) ou indicarem medicações inadequadas como dissulfiram e benzodiazepínicos como primeira linha para esse cenário de dependência crônica sem sinais de abstinência aguda (C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta risco alcoólico grave, evidenciado pelo escore de 22 no questionário AUDIT (onde 8-15 indica risco moderado e 16-19 risco severo; 20-40 indica dependência grave). O diagnóstico correto é dependência alcoólica (rastreamento positivo). O manejo inclui orientação sobre riscos (como dirigir embriagado) e tratamento farmacológico com naltrexona ou acamprosato, que são os fármacos de primeira linha para cessação ou redução do consumo em dependência alcoólica. A alternativa B é a única que associa corretamente o diagnóstico positivo e o tratamento farmacológico adequado. As outras alternativas são incorretas por classificarem o rastreamento como negativo (A e D) ou indicarem medicações inadequadas como dissulfiram e benzodiazepínicos como primeira linha para esse cenário de dependência crônica sem sinais de abstinência aguda (C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-67ca9d89-7840-4606-9854-0a260780a46b",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 486,
+    "total_tokens": 712,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

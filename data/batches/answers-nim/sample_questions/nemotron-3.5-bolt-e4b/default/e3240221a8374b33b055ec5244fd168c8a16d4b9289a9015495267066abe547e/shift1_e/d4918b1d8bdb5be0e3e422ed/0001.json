@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:06.637473+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "529fe78c40a46fd8e168ce60121d252f123d20893193e6c3be894cabee255971",
+  "elapsed_seconds": 4.368,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta dor lombar irradiada (ciatalgia) associada a hipoestesia em distribuição de nervo (L5/S1, dependendo da exata distribuição, mas compatível com radiculopatia leve/moderada) secundária a protrusão discal em L4-L5. Crucialmente, ele nega sinais de alarme neurológico grave (déficit motor significativo, anestesia em sela/perineal, disfunção esfincteriana), o que exclui a necessidade de descompressão cirúrgica de urgência (Alternativa A). O quadro é compatível com radiculopatia não complicada. O tratamento inicial padrão para radiculopatia não complicada é conservador, incluindo repouso relativo, fisioterapia e uso de anti-inflamatórios não esteroidais (AINEs) para controle da dor e inflamação. O uso de opioides (Alternativa B) não é a primeira linha, sendo reservado para falha do tratamento inicial. A sondagem vesical de demora (Alternativa C) é indicada apenas se houvesse suspeita de síndrome da cauda equina (alterações urinárias/anestesia em sela), o que não é o caso. Portanto, o tratamento conservador com anti-inflamatório (D) é o mais adequado neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta dor lombar irradiada (ciatalgia) associada a hipoestesia em distribuição de nervo (L5/S1, dependendo da exata distribuição, mas compatível com radiculopatia leve/moderada) secundária a protrusão discal em L4-L5. Crucialmente, ele nega sinais de alarme neurológico grave (déficit motor significativo, anestesia em sela/perineal, disfunção esfincteriana), o que exclui a necessidade de descompressão cirúrgica de urgência (Alternativa A). O quadro é compatível com radiculopatia não complicada. O tratamento inicial padrão para radiculopatia não complicada é conservador, incluindo repouso relativo, fisioterapia e uso de anti-inflamatórios não esteroidais (AINEs) para controle da dor e inflamação. O uso de opioides (Alternativa B) não é a primeira linha, sendo reservado para falha do tratamento inicial. A sondagem vesical de demora (Alternativa C) é indicada apenas se houvesse suspeita de síndrome da cauda equina (alterações urinárias/anestesia em sela), o que não é o caso. Portanto, o tratamento conservador com anti-inflamatório (D) é o mais adequado neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fd410b32-ee8f-43cb-816a-36340658ae93",
+  "usage": {
+    "completion_tokens": 299,
+    "prompt_tokens": 409,
+    "total_tokens": 708,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

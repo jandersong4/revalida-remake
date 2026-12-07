@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:51.932238+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e785590605b3433c44425403a6a16d5d3b3de7c15153b8275a115d026d32f794",
+  "elapsed_seconds": 3.017,
+  "text": "{\"answer\": \"D\", \"justification\": \"Diante de uma forte suspeita clínica de tuberculose pulmonar (tosse produtiva, febre vespertina, emagrecimento persistente por 3 meses), mesmo com baciloscopia e teste rápido molecular negativos, a conduta atual preconizada pelos protocolos (como o do Ministério da Saúde) é iniciar o tratamento empírico com o esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE) imediatamente, sem aguardar o resultado da cultura, pois o atraso no tratamento pode levar à progressão da doença e resistência. Paralelamente, a cultura de escarro e o teste de sensibilidade devem ser solicitados para confirmação laboratorial e definição do esquema terapêutico mais adequado, mas não devem atrasar o início do tratamento inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Diante de uma forte suspeita clínica de tuberculose pulmonar (tosse produtiva, febre vespertina, emagrecimento persistente por 3 meses), mesmo com baciloscopia e teste rápido molecular negativos, a conduta atual preconizada pelos protocolos (como o do Ministério da Saúde) é iniciar o tratamento empírico com o esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE) imediatamente, sem aguardar o resultado da cultura, pois o atraso no tratamento pode levar à progressão da doença e resistência. Paralelamente, a cultura de escarro e o teste de sensibilidade devem ser solicitados para confirmação laboratorial e definição do esquema terapêutico mais adequado, mas não devem atrasar o início do tratamento inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-386ae00c-dced-4ba4-8bb5-9f2d1c3e2104",
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 383,
+    "total_tokens": 566,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

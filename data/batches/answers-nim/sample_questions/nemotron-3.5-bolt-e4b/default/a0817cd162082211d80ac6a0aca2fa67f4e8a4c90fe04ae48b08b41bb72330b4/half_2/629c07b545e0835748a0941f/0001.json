@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:10.461841+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a7aa91ba815f4a644360dde2a93807bca7c71d27bb8c2ef20afd708a959a06e1",
+  "elapsed_seconds": 3.945,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta cianose central intensa e hipoxemia grave (SatO2 65%) que não responde significativamente ao oxigênio suplementar em ar ambiente. A TGA com CIA ampla causa má perfusão pulmonar e sistêmica devido à mistura de sangue desoxigenado. A prioridade imediata em um recém-nascido instável com hipoxemia refratária é otimizar a oxigenação. A administração de FiO2 entre 80% e 100% é a medida inicial de suporte ventilatório para tentar corrigir a hipoxemia antes de procedimentos invasivos ou cirúrgicos. A atriosseptostomia por balão (A) e a administração de prostaglandina (B) são intervenções que visam manter a comunicação ou promover fluxo pulmonar, mas a estabilização da oxigenação é prioritária. O encaminhamento cirúrgico (C) é o tratamento definitivo, mas não é a medida imediata de suporte à vida neste momento de instabilidade hipoxêmica grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta cianose central intensa e hipoxemia grave (SatO2 65%) que não responde significativamente ao oxigênio suplementar em ar ambiente. A TGA com CIA ampla causa má perfusão pulmonar e sistêmica devido à mistura de sangue desoxigenado. A prioridade imediata em um recém-nascido instável com hipoxemia refratária é otimizar a oxigenação. A administração de FiO2 entre 80% e 100% é a medida inicial de suporte ventilatório para tentar corrigir a hipoxemia antes de procedimentos invasivos ou cirúrgicos. A atriosseptostomia por balão (A) e a administração de prostaglandina (B) são intervenções que visam manter a comunicação ou promover fluxo pulmonar, mas a estabilização da oxigenação é prioritária. O encaminhamento cirúrgico (C) é o tratamento definitivo, mas não é a medida imediata de suporte à vida neste momento de instabilidade hipoxêmica grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-296434f1-e29f-4262-99ec-6a56a0b88729",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 329,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

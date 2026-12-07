@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:12.899070+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "995148f7dd5eb6a5a374e115172f09df914ec3ce139f4ec55be7b75040fa3416",
+  "elapsed_seconds": 1.619,
+  "text": "{\"answer\":\"A\",\"justification\":\"De acordo com as diretrizes do Ministério da Saúde para o rastreamento do câncer do colo do útero, a mulher de 34 anos com histórico de exame citopatológico normal há 3 anos e sem sintomas deve ser submetida ao exame (Papanicolau) imediatamente, pois o intervalo recomendado para mulheres nessa faixa etária com histórico de resultados normais é de 3 anos. Como o prontuário não registra exame recente, a conduta correta é repetir o exame citopatológico no momento da consulta para atualizar o registro e garantir o rastreamento adequado. As outras alternativas sugerem tempos de espera desnecessários ou encaminhamentos para colposcopia sem a devida investigação citológica inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com as diretrizes do Ministério da Saúde para o rastreamento do câncer do colo do útero, a mulher de 34 anos com histórico de exame citopatológico normal há 3 anos e sem sintomas deve ser submetida ao exame (Papanicolau) imediatamente, pois o intervalo recomendado para mulheres nessa faixa etária com histórico de resultados normais é de 3 anos. Como o prontuário não registra exame recente, a conduta correta é repetir o exame citopatológico no momento da consulta para atualizar o registro e garantir o rastreamento adequado. As outras alternativas sugerem tempos de espera desnecessários ou encaminhamentos para colposcopia sem a devida investigação citológica inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e71f01a7-9d58-4446-a75c-3f196b888775",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 439,
+    "total_tokens": 617,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

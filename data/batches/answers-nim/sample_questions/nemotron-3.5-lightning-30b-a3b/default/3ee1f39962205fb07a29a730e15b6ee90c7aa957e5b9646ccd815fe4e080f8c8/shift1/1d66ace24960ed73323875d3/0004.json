@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:41.872229+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d871f8680edc25f8f5e94c2d662be27354e507f0ebf312ca23b8271b3cc82a4d",
+  "elapsed_seconds": 1.307,
+  "text": "{\"answer\":\"A\",\"justification\":\"Os critérios de Ottawa para entorse de tornozelo estabelecem que uma radiografia é necessária se houver dor na região do maléolo lateral ou medial, e incapacidade de deambular quatro passos imediatamente após o trauma e na avaliação. Neste caso, o paciente apresenta dor à palpação do maléolo lateral e não consegue deambular mais do que quatro passos, atendendo aos critérios de indicação de radiografia para excluir fratura. Portanto, a conduta inicial correta é solicitar a radiografia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Os critérios de Ottawa para entorse de tornozelo estabelecem que uma radiografia é necessária se houver dor na região do maléolo lateral ou medial, e incapacidade de deambular quatro passos imediatamente após o trauma e na avaliação. Neste caso, o paciente apresenta dor à palpação do maléolo lateral e não consegue deambular mais do que quatro passos, atendendo aos critérios de indicação de radiografia para excluir fratura. Portanto, a conduta inicial correta é solicitar a radiografia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-09a59f15-0c31-41f0-bf16-2742ac672d60",
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 342,
+    "total_tokens": 470,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

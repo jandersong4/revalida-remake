@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:22.569460+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_29",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b55251a88550ffcf2de5a37c047a1a96be85ec8358643a7a42b95f544b757ef3",
+  "elapsed_seconds": 2.491,
+  "text": "{\"answer\": \"B\", \"justification\": \"A Escala de Barthel é especificamente desenhada para mensurar o grau de independência em Atividades Básicas da Vida Diária (ABVDs), como alimentação, higiene pessoal, locomoção e uso do sanitário, sendo o instrumento mais adequado para a situação descrita (avaliação de idoso acamado para ABVDs). A Escala de Zarit mede o *cuidado* prestado ao idoso (sobrecarga do cuidador). A Escala de Karnofsky avalia o nível de funcionalidade geral em relação à doença, não focando primariamente nas ABVDs. A Escala de Avaliação Multidimensional do Idoso é mais abrangente, incluindo aspectos cognitivos, sociais, etc., e não é focada apenas nas ABVDs. Portanto, a Escala de Barthel é a mais indicada para o objetivo proposto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A Escala de Barthel é especificamente desenhada para mensurar o grau de independência em Atividades Básicas da Vida Diária (ABVDs), como alimentação, higiene pessoal, locomoção e uso do sanitário, sendo o instrumento mais adequado para a situação descrita (avaliação de idoso acamado para ABVDs). A Escala de Zarit mede o *cuidado* prestado ao idoso (sobrecarga do cuidador). A Escala de Karnofsky avalia o nível de funcionalidade geral em relação à doença, não focando primariamente nas ABVDs. A Escala de Avaliação Multidimensional do Idoso é mais abrangente, incluindo aspectos cognitivos, sociais, etc., e não é focada apenas nas ABVDs. Portanto, a Escala de Barthel é a mais indicada para o objetivo proposto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-62d800ad-80e4-46a2-a521-70d32bd1f3b9",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 264,
+    "total_tokens": 455,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 160
+    }
+  }
+}

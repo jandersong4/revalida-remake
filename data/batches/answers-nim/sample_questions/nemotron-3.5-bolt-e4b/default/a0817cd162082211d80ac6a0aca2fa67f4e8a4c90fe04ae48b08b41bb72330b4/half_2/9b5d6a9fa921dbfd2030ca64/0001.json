@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:42:55.990686+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_22",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "29e315131de769e72dce010c428342cff04b1b63c117a84f9f2d7ac3a9ca66ad",
+  "elapsed_seconds": 3.879,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico descrito (nódulo indolor, arredondado, localizado na margem palpebral, sem sinais inflamatórios ou de infecção) é altamente sugestivo de calázio. O calázio é um cisto sebáceo crônico, geralmente indolor, que se forma devido à obstrução das glândulas de Meibômio. O hordéolo (B) é tipicamente doloroso e inflamatório (infeccioso). A canaliculite (C) é uma inflamação/infecção dos canais lacrimais, geralmente associada a secreção e não a um nódulo indolor na margem. A dacriocistite (D) é uma infecção do saco lacrimal, geralmente associada a dor, inchaço e secreção, e não a um nódulo isolado na margem palpebral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico descrito (nódulo indolor, arredondado, localizado na margem palpebral, sem sinais inflamatórios ou de infecção) é altamente sugestivo de calázio. O calázio é um cisto sebáceo crônico, geralmente indolor, que se forma devido à obstrução das glândulas de Meibômio. O hordéolo (B) é tipicamente doloroso e inflamatório (infeccioso). A canaliculite (C) é uma inflamação/infecção dos canais lacrimais, geralmente associada a secreção e não a um nódulo indolor na margem. A dacriocistite (D) é uma infecção do saco lacrimal, geralmente associada a dor, inchaço e secreção, e não a um nódulo isolado na margem palpebral.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8561d1e9-1923-4891-b6f1-1ccd436497ba",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 281,
+    "total_tokens": 482,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

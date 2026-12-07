@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:33.121151+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "883e0ac0a33eb8a59295383fd592300aba16aa7455d198959ed04c485948a0d6",
+  "elapsed_seconds": 4.603,
+  "text": "{\"answer\": \"D\", \"justification\": \"Em gestantes com hipotireoidismo, a meta terapêutica ideal para o TSH é geralmente < 2,5 mcU/L (ou < 3,0 mcU/L, dependendo das diretrizes, mas sempre abaixo do valor de referência não gestacional de 0,3 a 4,0 mcU/L). O TSH elevado (6,0 mcU/L) está associado a riscos obstétricos significativos, como parto prematuro, baixo peso ao nascer e distúrbios neurológicos fetais. O acompanhamento laboratorial primário deve ser o TSH, pois ele reflete a adequação do tratamento para a gestação. Embora o T4 livre também deva ser monitorado, o TSH é o marcador mais sensível e crucial para guiar o ajuste da dose e monitorar a prevenção de complicações como o parto prematuro. As outras opções estão incorretas porque: A) O risco de feto grande não é a principal preocupação com hipotireoidismo não controlado; B) O T3 livre não é o exame de rotina para monitorar o tratamento de hipotireoidismo; C) Não há evidência direta de que a correção do hipotireoidismo previna pré-eclâmpsia de forma primária, sendo o TSH o foco principal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Em gestantes com hipotireoidismo, a meta terapêutica ideal para o TSH é geralmente < 2,5 mcU/L (ou < 3,0 mcU/L, dependendo das diretrizes, mas sempre abaixo do valor de referência não gestacional de 0,3 a 4,0 mcU/L). O TSH elevado (6,0 mcU/L) está associado a riscos obstétricos significativos, como parto prematuro, baixo peso ao nascer e distúrbios neurológicos fetais. O acompanhamento laboratorial primário deve ser o TSH, pois ele reflete a adequação do tratamento para a gestação. Embora o T4 livre também deva ser monitorado, o TSH é o marcador mais sensível e crucial para guiar o ajuste da dose e monitorar a prevenção de complicações como o parto prematuro. As outras opções estão incorretas porque: A) O risco de feto grande não é a principal preocupação com hipotireoidismo não controlado; B) O T3 livre não é o exame de rotina para monitorar o tratamento de hipotireoidismo; C) Não há evidência direta de que a correção do hipotireoidismo previna pré-eclâmpsia de forma primária, sendo o TSH o foco principal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-829425f6-8a88-4063-9192-46c7bef9fb65",
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 379,
+    "total_tokens": 672,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

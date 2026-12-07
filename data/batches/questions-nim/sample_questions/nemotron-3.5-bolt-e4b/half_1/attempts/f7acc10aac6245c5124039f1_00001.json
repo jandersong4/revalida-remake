@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_65",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "9c26ac504ef308ea5307ebf443d9ffba28300eae525ef339fd732bb69b50441a",
+  "timestamp": "2026-11-27T13:49:10.487484+00:00",
+  "raw_response": {
+    "id": "chatcmpl-bc0d5629-cd30-4a5a-9ca9-e41b79ac3b6e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher com 63 anos de idade, professora da educação infantil, procura atendimento para realização de um check-up. Ela não tem nenhuma queixa e diz estar se sentindo bem. Apresenta hipertensão arterial sistêmica e dislipidemia controladas. No entanto, ela expressa receio de alterar sua rotina estabelecida, pois teme perder a estabilidade e o conforto que seus hábitos atuais proporcionam, apesar de reconhecer a necessidade de melhor saúde a longo prazo. Qual abordagem motivacional seria mais adequada neste cenário, segundo a Teoria da Mudança de Prochaska e DiClemente?\\nA) nos benefícios de uma mudança, buscando pressionar a paciente a iniciar um novo estilo de vida.\\nB) na resistência à mudança, confrontando e debatendo com a paciente sobre a importância de novos hábitos.\\nC) nas consequências dos fatores de risco atuais, explicando com detalhes os malefícios da não mudança de hábitos.\\nD) na ambivalência de emoções, abordando discrepâncias entre o comportamento atual e objetivos mais amplos da paciente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787351,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 385,
+      "total_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-bc0d5629-cd30-4a5a-9ca9-e41b79ac3b6e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher com 63 anos de idade, professora da educação infantil, procura atendimento para realização de um check-up. Ela não tem nenhuma queixa e diz estar se sentindo bem. Apresenta hipertensão arterial sistêmica e dislipidemia controladas. No entanto, ela expressa receio de alterar sua rotina estabelecida, pois teme perder a estabilidade e o conforto que seus hábitos atuais proporcionam, apesar de reconhecer a necessidade de melhor saúde a longo prazo. Qual abordagem motivacional seria mais adequada neste cenário, segundo a Teoria da Mudança de Prochaska e DiClemente?\\nA) nos benefícios de uma mudança, buscando pressionar a paciente a iniciar um novo estilo de vida.\\nB) na resistência à mudança, confrontando e debatendo com a paciente sobre a importância de novos hábitos.\\nC) nas consequências dos fatores de risco atuais, explicando com detalhes os malefícios da não mudança de hábitos.\\nD) na ambivalência de emoções, abordando discrepâncias entre o comportamento atual e objetivos mais amplos da paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 385,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

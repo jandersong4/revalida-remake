@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:29.770941+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "005a809ca6e1bb753f5ed1f96e8b01bf9d92169127a36adbbeeba360271f9cb3",
+  "elapsed_seconds": 4.748,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente sofreu choque elétrico, o que pode levar a lesões internas graves, como rabdomiólise (evidenciada pela urina escura, indicando mioglobinúria) e arritmias cardíacas (necessitando de monitorização eletrocardiográfica). A conduta inicial prioritária no PS é a estabilização hemodinâmica e a investigação das complicações sistêmicas. A sondagem vesical é necessária para coleta de urina e avaliação do débito, a pesquisa de mioglobina confirma a rabdomiólise, a analgesia é essencial para o manejo da dor, e a monitorização cardíaca é crucial devido ao risco de arritmias pós-choque. A internação hospitalar é mandatória para monitoramento e manejo dessas complicações. As outras opções são incompletas ou inadequadas: A ignora a rabdomiólise e a necessidade de monitorização cardíaca; C foca apenas em queimaduras (o choque elétrico causa lesões teciduais, mas a prioridade imediata não é apenas a avaliação cirúrgica de queimadura superficial, e a reposição oral é insuficiente em casos de choque/lesão sistêmica; D é incompleta, pois a investigação da rabdomiólise e a avaliação renal/urinária são cruciais antes de uma transferência definitiva, e a sondagem vesical é um passo diagnóstico inicial importante.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente sofreu choque elétrico, o que pode levar a lesões internas graves, como rabdomiólise (evidenciada pela urina escura, indicando mioglobinúria) e arritmias cardíacas (necessitando de monitorização eletrocardiográfica). A conduta inicial prioritária no PS é a estabilização hemodinâmica e a investigação das complicações sistêmicas. A sondagem vesical é necessária para coleta de urina e avaliação do débito, a pesquisa de mioglobina confirma a rabdomiólise, a analgesia é essencial para o manejo da dor, e a monitorização cardíaca é crucial devido ao risco de arritmias pós-choque. A internação hospitalar é mandatória para monitoramento e manejo dessas complicações. As outras opções são incompletas ou inadequadas: A ignora a rabdomiólise e a necessidade de monitorização cardíaca; C foca apenas em queimaduras (o choque elétrico causa lesões teciduais, mas a prioridade imediata não é apenas a avaliação cirúrgica de queimadura superficial, e a reposição oral é insuficiente em casos de choque/lesão sistêmica; D é incompleta, pois a investigação da rabdomiólise e a avaliação renal/urinária são cruciais antes de uma transferência definitiva, e a sondagem vesical é um passo diagnóstico inicial importante.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-46ce46dd-a3a4-4ef2-af11-9a99d69860bd",
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 430,
+    "total_tokens": 738,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

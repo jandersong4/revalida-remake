@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:22.967844+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f2d2c1378a40951580017d3f31340ac8ce15aa8a09bb17b8778c7a33febcecae",
+  "elapsed_seconds": 3.021,
+  "text": "{\"answer\": \"C\", \"justification\": \"Os sintomas (fadiga, ganho de peso, intolerância ao frio, constipação, pele seca, cabelos quebradiços, reflexos lentificados) e os resultados laboratoriais (TSH elevado = 12 UI/mL e T4 livre baixo = 0,7 ng/dL) são altamente sugestivos de hipotireoidismo primário. A história familiar de doenças autoimunes e o resultado positivo para IgG anticardiolipina (45 GPL, > 10 GPL) indicam a presença de Síndrome do Anticorpo Antifosfolipídio (SAAF). Não há evidências de Lúpus Eritematoso Sistêmico (FAN e anti-DNAds ausentes, C3 normal) ou de infecção sifilítica (VDRL negativo). Portanto, a melhor explicação diagnóstica é a coexistência de hipotireoidismo e SAAF.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Os sintomas (fadiga, ganho de peso, intolerância ao frio, constipação, pele seca, cabelos quebradiços, reflexos lentificados) e os resultados laboratoriais (TSH elevado = 12 UI/mL e T4 livre baixo = 0,7 ng/dL) são altamente sugestivos de hipotireoidismo primário. A história familiar de doenças autoimunes e o resultado positivo para IgG anticardiolipina (45 GPL, > 10 GPL) indicam a presença de Síndrome do Anticorpo Antifosfolipídio (SAAF). Não há evidências de Lúpus Eritematoso Sistêmico (FAN e anti-DNAds ausentes, C3 normal) ou de infecção sifilítica (VDRL negativo). Portanto, a melhor explicação diagnóstica é a coexistência de hipotireoidismo e SAAF.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d51b3e18-a23d-41ba-8441-0997ba04819d",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 574,
+    "total_tokens": 775,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 480
+    }
+  }
+}

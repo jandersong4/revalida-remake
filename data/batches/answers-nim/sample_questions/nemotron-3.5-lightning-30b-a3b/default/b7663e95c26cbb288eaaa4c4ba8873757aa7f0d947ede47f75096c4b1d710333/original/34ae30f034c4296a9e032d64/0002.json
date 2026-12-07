@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:53:20.681309+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3382cd4be88b69fe143522c08c59bc6bf95c399ad4fb131dde3822b4f41a0b68",
+  "elapsed_seconds": 2.091,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais de pneumotórax tensional: saturação de oxigênio severamente reduzida (70%), ausência de murmúrio vesicular no hemitórax esquerdo, hipertimpanismo e desvio da traqueia para o lado oposto. Esses achados indicam uma acumulação de ar sob pressão no espaço pleural, comprometendo a função respiratória e hemodinâmica. A punção no 5º espaço intercostal médio-axilar (ou 2º intercostal na linha clavicular média) é o procedimento de emergência imediato para decompressão do pneumotórax tensional, aliviando a pressão e permitindo a reexpansão pulmonar. A tomografia computadorizada (A) e a radiografia (D) são exames de imagem importantes, mas o paciente está em estado crítico e requer intervenção imediata. A intubação (B) pode ser necessária posteriormente, mas a causa raiz (pneumotórax tensional) deve ser tratada primeiro para evitar piora do quadro. Além disso, o Glasgow 13 indica alteração leve de consciência, provavelmente secundária à hipoxemia, que se resolveria com a correção da obstrução respiratória.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de pneumotórax tensional: saturação de oxigênio severamente reduzida (70%), ausência de murmúrio vesicular no hemitórax esquerdo, hipertimpanismo e desvio da traqueia para o lado oposto. Esses achados indicam uma acumulação de ar sob pressão no espaço pleural, comprometendo a função respiratória e hemodinâmica. A punção no 5º espaço intercostal médio-axilar (ou 2º intercostal na linha clavicular média) é o procedimento de emergência imediato para decompressão do pneumotórax tensional, aliviando a pressão e permitindo a reexpansão pulmonar. A tomografia computadorizada (A) e a radiografia (D) são exames de imagem importantes, mas o paciente está em estado crítico e requer intervenção imediata. A intubação (B) pode ser necessária posteriormente, mas a causa raiz (pneumotórax tensional) deve ser tratada primeiro para evitar piora do quadro. Além disso, o Glasgow 13 indica alteração leve de consciência, provavelmente secundária à hipoxemia, que se resolveria com a correção da obstrução respiratória.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c22859fd-e418-4a10-ac4e-5f2661b72c0c",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 375,
+    "total_tokens": 657,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

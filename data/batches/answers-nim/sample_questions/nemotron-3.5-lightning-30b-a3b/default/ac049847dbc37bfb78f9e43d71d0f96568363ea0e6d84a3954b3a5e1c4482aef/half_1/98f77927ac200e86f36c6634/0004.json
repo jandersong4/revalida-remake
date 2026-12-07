@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:10:47.627324+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7d2f822c62c5f82d088554b5afc7c8305c118ea03efc56f0f9913125b280c771",
+  "elapsed_seconds": 2.401,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta anemia megaloblástica (hemoglobina baixa, hemácias diminuídas, hemácito baixo e volume corpuscular médio elevado de 113 fL). A dosagem de vitamina B12 está significativamente reduzida, enquanto o ácido fólico está normal. A presença de parestesias, neuropatia periférica, glossite e o histórico de tireoidite de Hashimoto (doença autoimune) são altamente sugestivos de anemia perniciosa, que é uma causa comum de deficiência de vitamina B12 decorrente de imunomediada atrofia gástrica e falta de fator intrínseco. A anemia hemolítica autoimune (B) não se encaixa no perfil de anemia megaloblástica com macrocitose. A deficiência de ácido fólico (D) estaria presente se o ácido fólico também estivesse baixo. O hipotireoidismo (A) já foi descartado pela endocrinologista.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia megaloblástica (hemoglobina baixa, hemácias diminuídas, hemácito baixo e volume corpuscular médio elevado de 113 fL). A dosagem de vitamina B12 está significativamente reduzida, enquanto o ácido fólico está normal. A presença de parestesias, neuropatia periférica, glossite e o histórico de tireoidite de Hashimoto (doença autoimune) são altamente sugestivos de anemia perniciosa, que é uma causa comum de deficiência de vitamina B12 decorrente de imunomediada atrofia gástrica e falta de fator intrínseco. A anemia hemolítica autoimune (B) não se encaixa no perfil de anemia megaloblástica com macrocitose. A deficiência de ácido fólico (D) estaria presente se o ácido fólico também estivesse baixo. O hipotireoidismo (A) já foi descartado pela endocrinologista.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c955ba78-91ea-49fc-bc28-5fecbad43dfb",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 662,
+    "total_tokens": 884,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:55.123124+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5d54fd4a23ab34b38a05ce93cd789ad79e4d8ac0135620a6fc8ecd0059c06650",
+  "elapsed_seconds": 2.987,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (início súbito noturno, obstrução nasal, sono agitado, tiragem intercostal, batimento de asa de nariz, estridor inspiratório e tosse metálica, sem sibilância inicial) é altamente sugestivo de Laringotraqueobronquite (Croup), geralmente causada por Parainfluenza. A conduta inicial mais adequada para Croup moderado a grave é a nebulização com epinefrina (adrenalina) para reduzir o edema da laringe, associada a corticoides sistêmicos (como dexametasona) para efeito anti-inflamatório. O salbutamol (B) é usado para broncoespasmo (sibilância), que não é o sintoma predominante aqui. A claritromicina (A) é antibiótico e não indicado para etiologia viral. A prednisolona (D) é um corticoide, mas a epinefrina é o tratamento de primeira linha para o estridor agudo em Croup.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (início súbito noturno, obstrução nasal, sono agitado, tiragem intercostal, batimento de asa de nariz, estridor inspiratório e tosse metálica, sem sibilância inicial) é altamente sugestivo de Laringotraqueobronquite (Croup), geralmente causada por Parainfluenza. A conduta inicial mais adequada para Croup moderado a grave é a nebulização com epinefrina (adrenalina) para reduzir o edema da laringe, associada a corticoides sistêmicos (como dexametasona) para efeito anti-inflamatório. O salbutamol (B) é usado para broncoespasmo (sibilância), que não é o sintoma predominante aqui. A claritromicina (A) é antibiótico e não indicado para etiologia viral. A prednisolona (D) é um corticoide, mas a epinefrina é o tratamento de primeira linha para o estridor agudo em Croup.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f73341cd-4fa1-48b0-b006-ab086ae685b1",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 328,
+    "total_tokens": 557,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

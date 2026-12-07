@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:16:40.961884+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "652378610279c23409fe74eef75030475048c4c1059b7358fee7e3c27faaebe9",
+  "elapsed_seconds": 1.849,
+  "text": "{\"answer\": \"D\", \"justification\": \"A questão pede um agente anestésico local com o menor tempo de latência e outro com o maior tempo de ação, a serem administrados em associação. Em geral, a mepivacaína possui um tempo de ação mais prolongado em comparação com a cloroprocaína. Quanto ao tempo de latência (tempo para o efeito anestésico ser sentido), a cloroprocaína é conhecida por ter um tempo de latência mais rápido que a mepivacaína. Portanto, a combinação que atende aos critérios (menor latência = Cloroprocaína; maior tempo de ação = Mepivacaína) é a opção D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A questão pede um agente anestésico local com o menor tempo de latência e outro com o maior tempo de ação, a serem administrados em associação. Em geral, a mepivacaína possui um tempo de ação mais prolongado em comparação com a cloroprocaína. Quanto ao tempo de latência (tempo para o efeito anestésico ser sentido), a cloroprocaína é conhecida por ter um tempo de latência mais rápido que a mepivacaína. Portanto, a combinação que atende aos critérios (menor latência = Cloroprocaína; maior tempo de ação = Mepivacaína) é a opção D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-883f8d54-8571-4f31-bb60-a6077a46299a",
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 267,
+    "total_tokens": 416,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

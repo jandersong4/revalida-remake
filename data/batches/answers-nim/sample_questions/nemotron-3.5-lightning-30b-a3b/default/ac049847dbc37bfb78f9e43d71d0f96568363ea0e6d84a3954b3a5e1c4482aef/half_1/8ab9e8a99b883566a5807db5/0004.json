@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:04:47.417628+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_53",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "abfbf09ac69da0d9f235a402c273c0fa9cb8de278a6add019ef8c6d26bdb5413",
+  "elapsed_seconds": 2.166,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um recém-nascimento com sinais de sepse (febre, irritabilidade, recusa alimentar, vômitos) e suspeita de infecção urinária (piúria e bacteriúria) com alterações hemáticas sugestivas de infecção grave (leucocitose com desvio à esquerda). Em recém-nascidos e lactentes, infecções podem evoluir rapidamente para sepse e meningite. A conduta padrão para suspeita de infecção grave nestes pacientes é a internação hospitalar, início imediato de antibiótoterapia parenteral (intravenosa ou intramuscular) e coleta de culturas antes ou concomitantemente ao início do tratamento, visando identificar o agente etiológico. A urocultura é importante, mas o tratamento não deve ser aguardado pelo resultado, dada a gravidade clínica e a idade do paciente. A ultrassonografia e a cintigrafia com DMSA são exames de imagem importantes para avaliação de anomalias do trato urinário e sequelas, mas são condutas complementares que devem ser realizadas após o controle agudo da infecção ou em momento posterior ao alta, não sendo a conduta inicial prioritária. Portanto, a internação e o início imediato de antibiótico parenteral são as condutas mais adequadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um recém-nascimento com sinais de sepse (febre, irritabilidade, recusa alimentar, vômitos) e suspeita de infecção urinária (piúria e bacteriúria) com alterações hemáticas sugestivas de infecção grave (leucocitose com desvio à esquerda). Em recém-nascidos e lactentes, infecções podem evoluir rapidamente para sepse e meningite. A conduta padrão para suspeita de infecção grave nestes pacientes é a internação hospitalar, início imediato de antibiótoterapia parenteral (intravenosa ou intramuscular) e coleta de culturas antes ou concomitantemente ao início do tratamento, visando identificar o agente etiológico. A urocultura é importante, mas o tratamento não deve ser aguardado pelo resultado, dada a gravidade clínica e a idade do paciente. A ultrassonografia e a cintigrafia com DMSA são exames de imagem importantes para avaliação de anomalias do trato urinário e sequelas, mas são condutas complementares que devem ser realizadas após o controle agudo da infecção ou em momento posterior ao alta, não sendo a conduta inicial prioritária. Portanto, a internação e o início imediato de antibiótico parenteral são as condutas mais adequadas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-fd7df0e1-624a-4687-9d13-8eeb4b9e7848",
+  "usage": {
+    "completion_tokens": 310,
+    "prompt_tokens": 480,
+    "total_tokens": 790,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

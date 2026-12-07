@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:45.830538+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_99",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "17be2fe90515f4f25b48e46cef28961719da46931a34ede2c6c236c7cf95e832",
+  "elapsed_seconds": 4.464,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é pós-tratamento de câncer de mama (há 3 anos) e está em uso de tamoxifeno, um modulador seletivo de receptores de estrogênio (SERM), que pode afetar o ciclo menstrual e o endométrio. O achado ultrassonográfico de endométrio heterogêneo de 15 mm em uma paciente em terapia hormonal (tamoxifeno) e com sangramento menstrual aumentado (menorragia) é sugestivo de hiperplasia endometrial ou, mais preocupante, recorrência/lesão endometrial associada ao câncer de mama. Em pacientes com histórico de câncer de mama e sangramento uterino anormal, o padrão-ouro para avaliar a segurança e a natureza do endométrio é a avaliação histológica (biópsia ou histeroscopia/biópsia endometrial), especialmente quando o espessamento é significativo (≥ 10-12 mm, dependendo do contexto clínico). As outras opções são inadequadas: A) DIU hormonal não resolve a necessidade de diagnóstico histológico. B) Suspender o tamoxifeno sem avaliação histológica pode ser prematuro e desnecessário se a causa for benigna. D) Prescrever progestogênio em altas doses é um tratamento empírico que não substitui o diagnóstico histológico, especialmente em alto risco. Portanto, a investigação histológica é a conduta mais segura e adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é pós-tratamento de câncer de mama (há 3 anos) e está em uso de tamoxifeno, um modulador seletivo de receptores de estrogênio (SERM), que pode afetar o ciclo menstrual e o endométrio. O achado ultrassonográfico de endométrio heterogêneo de 15 mm em uma paciente em terapia hormonal (tamoxifeno) e com sangramento menstrual aumentado (menorragia) é sugestivo de hiperplasia endometrial ou, mais preocupante, recorrência/lesão endometrial associada ao câncer de mama. Em pacientes com histórico de câncer de mama e sangramento uterino anormal, o padrão-ouro para avaliar a segurança e a natureza do endométrio é a avaliação histológica (biópsia ou histeroscopia/biópsia endometrial), especialmente quando o espessamento é significativo (≥ 10-12 mm, dependendo do contexto clínico). As outras opções são inadequadas: A) DIU hormonal não resolve a necessidade de diagnóstico histológico. B) Suspender o tamoxifeno sem avaliação histológica pode ser prematuro e desnecessário se a causa for benigna. D) Prescrever progestogênio em altas doses é um tratamento empírico que não substitui o diagnóstico histológico, especialmente em alto risco. Portanto, a investigação histológica é a conduta mais segura e adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f4ac9b3c-3618-4d36-bb0c-c93db5a8a454",
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 397,
+    "total_tokens": 705,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

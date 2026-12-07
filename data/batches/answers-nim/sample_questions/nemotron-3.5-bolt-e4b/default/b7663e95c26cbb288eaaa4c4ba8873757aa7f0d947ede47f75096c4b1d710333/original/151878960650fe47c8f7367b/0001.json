@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:17.749324+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_38",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9e92cfe6e8c086bc558419c1e59f4215671229b539c58fbfd463e1a5533c3652",
+  "elapsed_seconds": 3.685,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico descrito (febre > 5 dias, conjuntivite não exsudativa, alterações orais como ressecamento/fissuras labiais e proeminência das papilas, linfonodomegalia cervical, edema/eritema palmar e plantar, e exantema polimórfico em tronco/períneo) é altamente sugestivo de Doença de Kawasaki. A complicação cardiovascular mais temida e relevante associada à Doença de Kawasaki é o aneurisma coronariano. As outras opções não se encaixam no quadro: Escarlatina geralmente tem exsudato faríngeo e língua em framboesa; Mononucleose não apresenta esse conjunto específico de sinais cutâneos e mucocutâneos; Sarampo tem exantema maculopapular clássico e sintomas prodrômicos mais definidos (tosse, coriza, conjuntivite); e Panencefalite esclerosante subaguda é uma doença neurodegenerativa crônica, não uma infecção aguda pediátrica com essas manifestações.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico descrito (febre > 5 dias, conjuntivite não exsudativa, alterações orais como ressecamento/fissuras labiais e proeminência das papilas, linfonodomegalia cervical, edema/eritema palmar e plantar, e exantema polimórfico em tronco/períneo) é altamente sugestivo de Doença de Kawasaki. A complicação cardiovascular mais temida e relevante associada à Doença de Kawasaki é o aneurisma coronariano. As outras opções não se encaixam no quadro: Escarlatina geralmente tem exsudato faríngeo e língua em framboesa; Mononucleose não apresenta esse conjunto específico de sinais cutâneos e mucocutâneos; Sarampo tem exantema maculopapular clássico e sintomas prodrômicos mais definidos (tosse, coriza, conjuntivite); e Panencefalite esclerosante subaguda é uma doença neurodegenerativa crônica, não uma infecção aguda pediátrica com essas manifestações.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c74a45c6-ccd6-4bcb-8975-75bbe829dd63",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 455,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

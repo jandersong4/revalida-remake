@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:03:28.819017+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "cdf0f4fc0044c42f943f9592cc50aab35aa873c7938d64089614c526b75ac3b4",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"C\",\"justification\":\"De acordo com o protocolo do Ministério da Saúde para dengue, o Grupo B de classificação de risco inclui pacientes com sinais de alarme (como dor abdominal severa, vômitos persistentes, sangramento mucoso, aumento do fígado, entre outros) ou que apresentem fatores de risco. Embora o paciente não tenha sinais de sangramento, ele apresenta dor abdominal leve e vômitos ocasionais, que são considerados sinais de alarme. Portanto, o paciente se enquadra no Grupo B. A conduta adequada para o Grupo B é solicitar o hemograma para monitoramento da contagem plaquetária e hemoconcentração, além de manter o paciente em observação até a obtenção e análise do resultado do exame, permitindo intervenção precoce caso houver progressão para forma grave. A internação imediata por 48 horas (opção D) não é a conduta padrão inicial para o Grupo B sem evidência de gravidade estabelecida, e as opções A e B incorretamente classificam o paciente no Grupo A.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com o protocolo do Ministério da Saúde para dengue, o Grupo B de classificação de risco inclui pacientes com sinais de alarme (como dor abdominal severa, vômitos persistentes, sangramento mucoso, aumento do fígado, entre outros) ou que apresentem fatores de risco. Embora o paciente não tenha sinais de sangramento, ele apresenta dor abdominal leve e vômitos ocasionais, que são considerados sinais de alarme. Portanto, o paciente se enquadra no Grupo B. A conduta adequada para o Grupo B é solicitar o hemograma para monitoramento da contagem plaquetária e hemoconcentração, além de manter o paciente em observação até a obtenção e análise do resultado do exame, permitindo intervenção precoce caso houver progressão para forma grave. A internação imediata por 48 horas (opção D) não é a conduta padrão inicial para o Grupo B sem evidência de gravidade estabelecida, e as opções A e B incorretamente classificam o paciente no Grupo A.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-90a0b760-9eb5-4481-8de7-c2909c05e1c4",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 396,
+    "total_tokens": 637,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

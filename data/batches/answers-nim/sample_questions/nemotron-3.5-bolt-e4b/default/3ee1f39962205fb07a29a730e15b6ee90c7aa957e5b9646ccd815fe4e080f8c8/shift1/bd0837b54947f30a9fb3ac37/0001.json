@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:13.742638+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_63",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fbf9bb4e92f8ed92a14e7cfee9b197a7e5c80725fb550b5213bdc1c2e86e33c1",
+  "elapsed_seconds": 4.492,
+  "text": "{\"answer\": \"D\", \"justification\": \"O teste da oximetria de pulso em recém-nascidos é geralmente recomendado após as primeiras 24 horas de vida, e não especificamente em 48 horas, mas a principal questão aqui é o período preconizado para a avaliação de saturação pós-ductal superior à pré-ductal. Em recém-nascidos a termo (39 semanas), a normalidade é esperada após a adaptação circulatória, mas a realização muito precoce (48h) pode não refletir o estado estável. No entanto, a literatura e protocolos clínicos geralmente recomendam a avaliação após um período de estabilização, e a opção D aponta para um período preconizado que não foi respeitado, tornando o teste potencialmente inválido ou não conclusivo naquele momento precoce, diferentemente da opção C que foca na idade gestacional (que é a termo, 39 semanas, o que não é o problema). A saturação pós-ductal superior à pré-ductal com diferença de 2% é clinicamente considerada normal, mas a validade do teste depende do momento adequado de realização, conforme protocolos estabelecidos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O teste da oximetria de pulso em recém-nascidos é geralmente recomendado após as primeiras 24 horas de vida, e não especificamente em 48 horas, mas a principal questão aqui é o período preconizado para a avaliação de saturação pós-ductal superior à pré-ductal. Em recém-nascidos a termo (39 semanas), a normalidade é esperada após a adaptação circulatória, mas a realização muito precoce (48h) pode não refletir o estado estável. No entanto, a literatura e protocolos clínicos geralmente recomendam a avaliação após um período de estabilização, e a opção D aponta para um período preconizado que não foi respeitado, tornando o teste potencialmente inválido ou não conclusivo naquele momento precoce, diferentemente da opção C que foca na idade gestacional (que é a termo, 39 semanas, o que não é o problema). A saturação pós-ductal superior à pré-ductal com diferença de 2% é clinicamente considerada normal, mas a validade do teste depende do momento adequado de realização, conforme protocolos estabelecidos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1468ef59-774e-4c2a-bf44-09cc2a511089",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 313,
+    "total_tokens": 567,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

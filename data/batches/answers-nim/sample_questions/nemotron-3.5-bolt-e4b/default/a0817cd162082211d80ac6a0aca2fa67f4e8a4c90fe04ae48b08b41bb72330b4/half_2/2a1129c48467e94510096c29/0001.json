@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:38.725627+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "33ce45d69aa74c15d383a5e22ef2042d41d1bf07ec07c68e16c3852341288b79",
+  "elapsed_seconds": 3.021,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta TSH elevado (5,3 mUI/L) e T4 livre dentro da normalidade (1,1 ng/dL). Esta combinação define o hipotireoidismo subclínico. O tratamento com levotiroxina em hipotireoidismo subclínico, na ausência de sintomas clínicos ou fatores de risco (como dislipidemia, neuropatia, ou desejo reprodutivo), não é rotineiramente indicado, pois os benefícios não superam os riscos de iatrogenia. O endocrinologista deve, portanto, orientar a paciente sobre o acompanhamento clínico e laboratorial periódico, sem iniciar a medicação neste momento, respeitando o receio da paciente e a ausência de indicação terapêutica clara para este estágio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta TSH elevado (5,3 mUI/L) e T4 livre dentro da normalidade (1,1 ng/dL). Esta combinação define o hipotireoidismo subclínico. O tratamento com levotiroxina em hipotireoidismo subclínico, na ausência de sintomas clínicos ou fatores de risco (como dislipidemia, neuropatia, ou desejo reprodutivo), não é rotineiramente indicado, pois os benefícios não superam os riscos de iatrogenia. O endocrinologista deve, portanto, orientar a paciente sobre o acompanhamento clínico e laboratorial periódico, sem iniciar a medicação neste momento, respeitando o receio da paciente e a ausência de indicação terapêutica clara para este estágio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-508a4266-4a80-4a75-852a-d4d7b1bdf3b0",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 640,
+    "total_tokens": 810,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

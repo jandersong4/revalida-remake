@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:37.127038+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "528aa508589c2d86b6c96f7824e5712948d0e1d5fadbbe63d51664a041613dc1",
+  "elapsed_seconds": 1.757,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com as diretrizes atuais de rastreamento do câncer do colo do útero (como as da Sociedade Americana de Colposcopia e Patologia - SCP), o manejo para ASC-US em uma mulher de 28 anos, sem fatores de risco adicionais e sem histórico prévio de alterações, é a repetição do exame citopatológico em 6 meses. Se a alteração persistir após esse período, a conduta seguinte é a realização da colposcopia. A opção A (repetir no momento da consulta) não é recomendada, pois não há ganho clínico imediato. A opção B sugere 12 meses, o que atrasa o diagnóstico caso haja progressão. A opção C (colposcopia imediata) é geralmente reservada para resultados de alto grau (LSIL ou HSIL) ou ASC-US com teste de HPV positivo, não sendo a conduta inicial padrão para este cenário específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes atuais de rastreamento do câncer do colo do útero (como as da Sociedade Americana de Colposcopia e Patologia - SCP), o manejo para ASC-US em uma mulher de 28 anos, sem fatores de risco adicionais e sem histórico prévio de alterações, é a repetição do exame citopatológico em 6 meses. Se a alteração persistir após esse período, a conduta seguinte é a realização da colposcopia. A opção A (repetir no momento da consulta) não é recomendada, pois não há ganho clínico imediato. A opção B sugere 12 meses, o que atrasa o diagnóstico caso haja progressão. A opção C (colposcopia imediata) é geralmente reservada para resultados de alto grau (LSIL ou HSIL) ou ASC-US com teste de HPV positivo, não sendo a conduta inicial padrão para este cenário específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7981061f-0640-4330-a1e7-2654e363c6cc",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 376,
+    "total_tokens": 600,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

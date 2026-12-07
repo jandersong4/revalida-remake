@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:28:15.695057+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0c1d3da493230dd774af48aede046673f662b1c81dafafb69313499870d452a8",
+  "elapsed_seconds": 1.676,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta uma carga viral alta (98.000 cópias/mL), o que indica que o tratamento antirretroviral em uso pode não estar controlando adequadamente a replicação viral, sugerindo possível resistência. Segundo as diretrizes de manejo de HIV/TB, é fundamental avaliar a resistência aos antirretrovirais antes de iniciar ou ajustar o tratamento, mas isso não deve atrasar o início do tratamento da tuberculose, que é urgente devido ao risco de progressão da doença e interações medicamentosas. A alternativa B equilibra corretamente a necessidade de investigação da resistência com a urgência do tratamento antituberculoso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta uma carga viral alta (98.000 cópias/mL), o que indica que o tratamento antirretroviral em uso pode não estar controlando adequadamente a replicação viral, sugerindo possível resistência. Segundo as diretrizes de manejo de HIV/TB, é fundamental avaliar a resistência aos antirretrovirais antes de iniciar ou ajustar o tratamento, mas isso não deve atrasar o início do tratamento da tuberculose, que é urgente devido ao risco de progressão da doença e interações medicamentosas. A alternativa B equilibra corretamente a necessidade de investigação da resistência com a urgência do tratamento antituberculoso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c1889488-237d-470b-854e-748f020596d5",
+  "usage": {
+    "completion_tokens": 156,
+    "prompt_tokens": 382,
+    "total_tokens": 538,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

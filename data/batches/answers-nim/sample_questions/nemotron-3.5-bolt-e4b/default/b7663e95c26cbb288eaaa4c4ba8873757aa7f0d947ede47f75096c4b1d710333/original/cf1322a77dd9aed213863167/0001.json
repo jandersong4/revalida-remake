@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:01.227794+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "318486309f4e82afa42cf0005ea2d5f2d91dd44b433986a933e8cb772fcb3eed",
+  "elapsed_seconds": 2.689,
+  "text": "{\"answer\": \"C\", \"justification\": \"A embolia aérea introduzida durante a inserção de um cateter venoso central (CVC) é uma emergência médica. A conduta inicial mais segura e imediata, antes de procedimentos invasivos complexos, é a aspiração do ar pelo próprio cateter, posicionando o paciente em Trendelenburg e em decúbito lateral esquerdo (posição que facilita o retorno venoso e a drenagem do ar). Procedimentos como toracotomia (B) ou aspiração endovascular complexa (A) são reservados para falha da aspiração simples ou em casos refratários, sendo excessivamente invasivos como primeira linha. A troca imediata do cateter (D) não resolve a embolia aérea já estabelecida no sistema venoso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A embolia aérea introduzida durante a inserção de um cateter venoso central (CVC) é uma emergência médica. A conduta inicial mais segura e imediata, antes de procedimentos invasivos complexos, é a aspiração do ar pelo próprio cateter, posicionando o paciente em Trendelenburg e em decúbito lateral esquerdo (posição que facilita o retorno venoso e a drenagem do ar). Procedimentos como toracotomia (B) ou aspiração endovascular complexa (A) são reservados para falha da aspiração simples ou em casos refratários, sendo excessivamente invasivos como primeira linha. A troca imediata do cateter (D) não resolve a embolia aérea já estabelecida no sistema venoso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a15f5f88-cb32-4a77-a5a9-49fa522eb8fb",
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 353,
+    "total_tokens": 525,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

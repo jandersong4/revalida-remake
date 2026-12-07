@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:04.907167+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f26eb6c757b82e4356db23ef0fdf125f2f61080d3878725a4c000d6e9cac18a4",
+  "elapsed_seconds": 3.008,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais de alarme para dengue (dor abdominal intensa, vômitos persistentes, letargia, hepatomegalia, pressão arterial limítrofe e Prova do Laço positiva com mais de 20 petéquias), o que o classifica como Dengue com Sinais de Alarme (Grupo B, segundo a classificação atual do Ministério da Saúde). O manejo do Grupo B exige solicitação de hemograma e observação clínica em ambiente de saúde (não apenas ambulatorial), mas não necessariamente internação imediata por 48 horas, a menos que haja sinais de choque. Portanto, a opção C, que sugere solicitar hemograma e manter em observação, é a mais adequada para o manejo inicial do Grupo B, enquanto as opções A (ambulatorial simples) e D (internação obrigatória por 48h) são inadequadas para este quadro de sinais de alarme.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de alarme para dengue (dor abdominal intensa, vômitos persistentes, letargia, hepatomegalia, pressão arterial limítrofe e Prova do Laço positiva com mais de 20 petéquias), o que o classifica como Dengue com Sinais de Alarme (Grupo B, segundo a classificação atual do Ministério da Saúde). O manejo do Grupo B exige solicitação de hemograma e observação clínica em ambiente de saúde (não apenas ambulatorial), mas não necessariamente internação imediata por 48 horas, a menos que haja sinais de choque. Portanto, a opção C, que sugere solicitar hemograma e manter em observação, é a mais adequada para o manejo inicial do Grupo B, enquanto as opções A (ambulatorial simples) e D (internação obrigatória por 48h) são inadequadas para este quadro de sinais de alarme.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ee5f99e0-7695-41fa-bc5d-c8184ede472f",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 361,
+    "total_tokens": 564,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

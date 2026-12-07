@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:21.550842+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "be9d1ca46de103b2befdcce7b5526419ca1c19caea531b9fd45ed21e39b927e3",
+  "elapsed_seconds": 3.031,
+  "text": "{\"answer\": \"D\", \"justification\": \"O protocolo de reanimação neonatal (RN) para RN com frequência cardíaca (FC) < 100 bpm, após manobras iniciais (posicionamento da cabeça e aspiração de vias aéreas), exige a aplicação de ventilação com pressão positiva (VPP) por máscara. A opção C (estímulo tátil) é uma manobra inicial, mas não é suficiente quando a FC está abaixo de 100 bpm. A opção A (oxigênio inalatório simples) é insuficiente para promover ventilação eficaz. A opção B (entubação) é reservada para falha da VPP ou instabilidade grave, não sendo o primeiro passo após a falha das manobras iniciais. A VPP é o tratamento de escolha neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O protocolo de reanimação neonatal (RN) para RN com frequência cardíaca (FC) < 100 bpm, após manobras iniciais (posicionamento da cabeça e aspiração de vias aéreas), exige a aplicação de ventilação com pressão positiva (VPP) por máscara. A opção C (estímulo tátil) é uma manobra inicial, mas não é suficiente quando a FC está abaixo de 100 bpm. A opção A (oxigênio inalatório simples) é insuficiente para promover ventilação eficaz. A opção B (entubação) é reservada para falha da VPP ou instabilidade grave, não sendo o primeiro passo após a falha das manobras iniciais. A VPP é o tratamento de escolha neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e46b4bdc-0e71-4776-a889-a9855aeaa434",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 289,
+    "total_tokens": 467,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

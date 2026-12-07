@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_33",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "f9d3056cac15394a7c5c321fc89c7ce9fd9bec6c4070ac9b576ba0662dfade58",
+  "timestamp": "2026-11-27T05:06:51.124206+00:00",
+  "raw_response": {
+    "id": "chatcmpl-39f4109e-7343-452e-9f89-e3577f94f4a9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 3 meses de idade é admitido no pronto-socorro com quadro clínico sugestivo de orquite infecciosa aguda, com dor escrotal intensa, febre e sinais de comprometimento testicular. Qual conduta terapêutica e de manejo é a mais adequada e urgente neste cenário pediátrico?\\nA) encaminhamento imediato para o centro de referência de cirurgia infantil mais próximo.\\nB) prescrição de antibiótico e de analgésico oral, com retorno ambulatorial para reavaliação.\\nC) prescrição de anti-inflamatório e de analgésico oral, com orientação de repouso absoluto.\\nD) solicitação de ultrassonografia de bolsa escrotal e de retorno ambulatorial para reavaliação.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756011,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 170,
+      "prompt_tokens": 330,
+      "total_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-39f4109e-7343-452e-9f89-e3577f94f4a9",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 3 meses de idade é admitido no pronto-socorro com quadro clínico sugestivo de orquite infecciosa aguda, com dor escrotal intensa, febre e sinais de comprometimento testicular. Qual conduta terapêutica e de manejo é a mais adequada e urgente neste cenário pediátrico?\\nA) encaminhamento imediato para o centro de referência de cirurgia infantil mais próximo.\\nB) prescrição de antibiótico e de analgésico oral, com retorno ambulatorial para reavaliação.\\nC) prescrição de anti-inflamatório e de analgésico oral, com orientação de repouso absoluto.\\nD) solicitação de ultrassonografia de bolsa escrotal e de retorno ambulatorial para reavaliação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 330,
+    "total_tokens": 500,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

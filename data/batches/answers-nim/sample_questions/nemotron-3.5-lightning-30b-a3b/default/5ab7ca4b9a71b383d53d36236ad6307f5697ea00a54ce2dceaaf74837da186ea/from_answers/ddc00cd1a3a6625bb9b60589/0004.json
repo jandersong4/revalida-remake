@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:00:23.275269+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "6c847f83b25f4a2b0a431405454c28e633033a12b0ae418eb53c02b527b9b08b",
+  "elapsed_seconds": 2.082,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta glicemia de jejum de 130 mg/dL em dois exames, o que configura diabetes mellitus pré-gestacional ou diabetes na gestação precoce, conforme os critérios de diagnóstico da OMS (glicemia de jejum ≥ 126 mg/dL). Diferente do diabetes gestacional, que é diagnosticado geralmente entre 24 e 28 semanas com o teste de tolerância à glicose oral (TTGO), o diagnóstico precoce na primeira trimestre indica diabetes pré-existente ou diabetes na gestação precoce, exigindo investigação imediata e manejo especializado. Portanto, o TTGO com 75g deve ser solicitado imediatamente para confirmar o diagnóstico e encaminhar a paciente ao ambulatório especializado, evitando complicações materno-fetais decorrentes de um controle glicêmico inadequado desde o início da gestação. As alternativas A e B são incorretas porque classificam erroneamente o quadro como diabetes gestacional, que se refere à intolerância à glicose de início na gestação (geralmente no terceiro trimestre). A alternativa D está incorreta porque o diagnóstico não pode aguardar as 26 semanas, dada a glicemia de jejum alterada já na primeira consulta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta glicemia de jejum de 130 mg/dL em dois exames, o que configura diabetes mellitus pré-gestacional ou diabetes na gestação precoce, conforme os critérios de diagnóstico da OMS (glicemia de jejum ≥ 126 mg/dL). Diferente do diabetes gestacional, que é diagnosticado geralmente entre 24 e 28 semanas com o teste de tolerância à glicose oral (TTGO), o diagnóstico precoce na primeira trimestre indica diabetes pré-existente ou diabetes na gestação precoce, exigindo investigação imediata e manejo especializado. Portanto, o TTGO com 75g deve ser solicitado imediatamente para confirmar o diagnóstico e encaminhar a paciente ao ambulatório especializado, evitando complicações materno-fetais decorrentes de um controle glicêmico inadequado desde o início da gestação. As alternativas A e B são incorretas porque classificam erroneamente o quadro como diabetes gestacional, que se refere à intolerância à glicose de início na gestação (geralmente no terceiro trimestre). A alternativa D está incorreta porque o diagnóstico não pode aguardar as 26 semanas, dada a glicemia de jejum alterada já na primeira consulta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-00098d25-8f63-4a13-a5e3-08b228e4d1a7",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 394,
+    "total_tokens": 690,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

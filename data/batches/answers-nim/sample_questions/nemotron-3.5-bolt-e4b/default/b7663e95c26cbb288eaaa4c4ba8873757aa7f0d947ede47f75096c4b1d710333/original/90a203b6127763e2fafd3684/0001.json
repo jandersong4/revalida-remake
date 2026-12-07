@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:00.247498+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8fe3d93c076be06a1e7b89e259e8bb3bdf7d29382a7e98eb44828c16d14ef42a",
+  "elapsed_seconds": 3.173,
+  "text": "{\"answer\": \"B\", \"justification\": \"O teste rápido (TR) para sífilis é geralmente um teste não treponêmico (como VDRL ou RPR) ou um teste combinado. Um resultado reagente em um paciente assintomático, especialmente em um contexto de exposição (companheiro diagnosticado), exige a confirmação diagnóstica com um teste treponêmico (como FTA-ABS ou TP-PA). O tratamento da sífilis deve ser baseado no estágio da doença (primária, secundária, latente ou terciária), o que só pode ser determinado após a confirmação laboratorial e, idealmente, a avaliação clínica. Portanto, a conduta correta é solicitar o teste treponêmico e aguardar o resultado antes de iniciar qualquer esquema terapêutico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O teste rápido (TR) para sífilis é geralmente um teste não treponêmico (como VDRL ou RPR) ou um teste combinado. Um resultado reagente em um paciente assintomático, especialmente em um contexto de exposição (companheiro diagnosticado), exige a confirmação diagnóstica com um teste treponêmico (como FTA-ABS ou TP-PA). O tratamento da sífilis deve ser baseado no estágio da doença (primária, secundária, latente ou terciária), o que só pode ser determinado após a confirmação laboratorial e, idealmente, a avaliação clínica. Portanto, a conduta correta é solicitar o teste treponêmico e aguardar o resultado antes de iniciar qualquer esquema terapêutico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4002932e-2d64-4962-8e0b-6496edc448b7",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 323,
+    "total_tokens": 493,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:00:19.752035+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "21188f46e627cff2c392590c05ba7429848c1f9dc238173d704cc21a06f00cd8",
+  "elapsed_seconds": 1.892,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro estável (sinais vitais estáveis) e lesão hepática traumática de baixo grau (hematoma subcapsular pequeno sem sangramento ativo). Segundo as diretrizes atuais de manejo de trauma, o tratamento não-operatório é a conduta padrão para lesões hepáticas estáveis, focando na monitorização clínica e laboratorial para detectar possíveis evoluções para instabilidade hemodinâmica. A laparotomia (opções A e B) é indicada para pacientes instáveis ou com lesões graves que não respondem ao tratamento conservador. A tomografia de controle a cada 48 horas (opção D) não é rotineiramente recomendada para lesões estáveis de baixo grau, pois não altera a conduta inicial e aumenta custos e exposição à radiação desnecessária. A internação com monitorização hemodinâmica e hematócrito seriado (opção C) é a conduta mais adequada para permitir a observação da evolução clínica e laboratorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro estável (sinais vitais estáveis) e lesão hepática traumática de baixo grau (hematoma subcapsular pequeno sem sangramento ativo). Segundo as diretrizes atuais de manejo de trauma, o tratamento não-operatório é a conduta padrão para lesões hepáticas estáveis, focando na monitorização clínica e laboratorial para detectar possíveis evoluções para instabilidade hemodinâmica. A laparotomia (opções A e B) é indicada para pacientes instáveis ou com lesões graves que não respondem ao tratamento conservador. A tomografia de controle a cada 48 horas (opção D) não é rotineiramente recomendada para lesões estáveis de baixo grau, pois não altera a conduta inicial e aumenta custos e exposição à radiação desnecessária. A internação com monitorização hemodinâmica e hematócrito seriado (opção C) é a conduta mais adequada para permitir a observação da evolução clínica e laboratorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9d8c6527-e2e7-40ef-a5ef-5923ed58ee0c",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 359,
+    "total_tokens": 593,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

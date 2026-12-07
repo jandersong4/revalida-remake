@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:15.779929+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8d0a5b7442bace9f493931d593dce3356064f641f5d18ae08784820c7e4ca0e4",
+  "elapsed_seconds": 3.014,
+  "text": "{\"answer\": \"C\", \"justification\": \"O enunciado descreve um cenário onde, além do aumento de casos de diarreia, a equipe de saúde observou que as famílias relatam 'dificuldade de acesso aos serviços de saúde, com consultas e acompanhamentos irregulares, além de baixa adesão às orientações'. O desfecho desfavorável (necessidade de internação) está diretamente associado a essa dificuldade de acesso e acompanhamento, o que impede a detecção precoce, manejo adequado e prevenção de agravamento. As alternativas A e D focam apenas na etiologia/transmissão (que são importantes, mas não o fator *associado ao desfecho desfavorável* relatado), e a alternativa B sugere que a educação em saúde é *suficiente*, o que é incorreto em saúde pública, pois a barreira de acesso é um fator estrutural mais crítico para a gravidade do quadro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O enunciado descreve um cenário onde, além do aumento de casos de diarreia, a equipe de saúde observou que as famílias relatam 'dificuldade de acesso aos serviços de saúde, com consultas e acompanhamentos irregulares, além de baixa adesão às orientações'. O desfecho desfavorável (necessidade de internação) está diretamente associado a essa dificuldade de acesso e acompanhamento, o que impede a detecção precoce, manejo adequado e prevenção de agravamento. As alternativas A e D focam apenas na etiologia/transmissão (que são importantes, mas não o fator *associado ao desfecho desfavorável* relatado), e a alternativa B sugere que a educação em saúde é *suficiente*, o que é incorreto em saúde pública, pois a barreira de acesso é um fator estrutural mais crítico para a gravidade do quadro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-75ad4182-9dea-4f54-80ad-2111e3233f1f",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 569,
+    "total_tokens": 768,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

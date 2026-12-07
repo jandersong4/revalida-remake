@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:09:26.205890+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_59",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a681ea630a095a0fba9be69c5be6d7b0960b4118e8c54b89376e9d7f26c7b8f5",
+  "elapsed_seconds": 3.444,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente possui histórico familiar de câncer de mama em parente de primeiro grau (mãe) diagnosticado antes dos 50 anos, o que a classifica como portadora de fator de risco significativo. Conforme diretrizes de rastreamento para mulheres com histórico familiar de câncer de mama em parente de primeiro grau de início precoce, o rastreamento com mamografia deve ser iniciado precocemente, geralmente a partir dos 30-35 anos ou 10 anos antes da idade do diagnóstico da mãe, o que neste caso justifica o início aos 35 anos. O acompanhamento clínico sozinho (alternativas A e C) ou o início apenas aos 40 ou 50 anos (alternativas B e C) não atendem ao protocolo de vigilância intensificada recomendado para esse perfil de risco familiar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente possui histórico familiar de câncer de mama em parente de primeiro grau (mãe) diagnosticado antes dos 50 anos, o que a classifica como portadora de fator de risco significativo. Conforme diretrizes de rastreamento para mulheres com histórico familiar de câncer de mama em parente de primeiro grau de início precoce, o rastreamento com mamografia deve ser iniciado precocemente, geralmente a partir dos 30-35 anos ou 10 anos antes da idade do diagnóstico da mãe, o que neste caso justifica o início aos 35 anos. O acompanhamento clínico sozinho (alternativas A e C) ou o início apenas aos 40 ou 50 anos (alternativas B e C) não atendem ao protocolo de vigilância intensificada recomendado para esse perfil de risco familiar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-431a25dd-2eb6-4ec5-be07-87ef9b5fea12",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 447,
+    "total_tokens": 641,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

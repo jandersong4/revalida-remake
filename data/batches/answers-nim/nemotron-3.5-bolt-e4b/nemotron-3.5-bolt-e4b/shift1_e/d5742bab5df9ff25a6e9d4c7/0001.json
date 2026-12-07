@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:20.494202+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1890cc5cef763c1858660d8fcf92f8ad2535bb964dc80974ae58b5f9b6d03a2a",
+  "elapsed_seconds": 3.37,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (vômitos em jato logo após mamadas, distensão abdominal, ausência de eliminação de mecônio nas primeiras 48 horas) associado à radiografia (grande distensão gástrica com ausência de gás no restante do TGI) é altamente sugestivo de atresia gástrica. A atresia gástrica é uma obstrução proximal ao duodeno, resultando em acúmulo de conteúdo gástrico (vômitos em jato) sem passagem para o intestino. Atresia esofágica causa dificuldade de deglutição e regurgitação, mas o padrão radiológico e a apresentação inicial são diferentes. Atresia intestinal (jejuno/íleo) geralmente apresenta obstrução mais distal, com mais gás no intestino proximal e mecônio ausente, mas a predominância de distensão gástrica isolada aponta para o estômago.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (vômitos em jato logo após mamadas, distensão abdominal, ausência de eliminação de mecônio nas primeiras 48 horas) associado à radiografia (grande distensão gástrica com ausência de gás no restante do TGI) é altamente sugestivo de atresia gástrica. A atresia gástrica é uma obstrução proximal ao duodeno, resultando em acúmulo de conteúdo gástrico (vômitos em jato) sem passagem para o intestino. Atresia esofágica causa dificuldade de deglutição e regurgitação, mas o padrão radiológico e a apresentação inicial são diferentes. Atresia intestinal (jejuno/íleo) geralmente apresenta obstrução mais distal, com mais gás no intestino proximal e mecônio ausente, mas a predominância de distensão gástrica isolada aponta para o estômago.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5ad3dc99-ebdf-48c4-8694-d89c98f6a153",
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 310,
+    "total_tokens": 515,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:32.073718+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_65",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1a9efe70a190b0ee3c1983ea7d5e5fbb80d21936e3549ef5402ac8cad7af28c6",
+  "elapsed_seconds": 3.535,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico descrito (infecção respiratória alta autolimitada seguida por fraqueza progressiva simétrica ascendente em membros inferiores e superiores, arreflexia generalizada e ausência de alterações sensoriais proeminentes) é altamente sugestivo de Síndrome de Guillain-Barré (SGB). A SGB é classicamente uma polineuropatia desmielinizante aguda, frequentemente desencadeada por infecções prévias (como infecções respiratórias). As outras opções são menos prováveis: Poliomielite é uma doença viral que causa paralisia flácida, mas geralmente não apresenta o padrão de arreflexia e a história de infecção prévia seguida de fraqueza ascendente típica da SGB. Intoxicações por mercúrio e organofosforados tipicamente causam sintomas neurológicos e/ou muscolares mais específicos (ex: ataxia, neuropatia sensitivo-motora, ou colinérgicos/miastenia), e não o padrão clássico de polineuropatia desmielinizante aguda com arreflexia. A SGB é o diagnóstico principal neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descrito (infecção respiratória alta autolimitada seguida por fraqueza progressiva simétrica ascendente em membros inferiores e superiores, arreflexia generalizada e ausência de alterações sensoriais proeminentes) é altamente sugestivo de Síndrome de Guillain-Barré (SGB). A SGB é classicamente uma polineuropatia desmielinizante aguda, frequentemente desencadeada por infecções prévias (como infecções respiratórias). As outras opções são menos prováveis: Poliomielite é uma doença viral que causa paralisia flácida, mas geralmente não apresenta o padrão de arreflexia e a história de infecção prévia seguida de fraqueza ascendente típica da SGB. Intoxicações por mercúrio e organofosforados tipicamente causam sintomas neurológicos e/ou muscolares mais específicos (ex: ataxia, neuropatia sensitivo-motora, ou colinérgicos/miastenia), e não o padrão clássico de polineuropatia desmielinizante aguda com arreflexia. A SGB é o diagnóstico principal neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7a9ba4c3-7a1e-4b44-85b0-9b0d69426571",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 349,
+    "total_tokens": 607,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

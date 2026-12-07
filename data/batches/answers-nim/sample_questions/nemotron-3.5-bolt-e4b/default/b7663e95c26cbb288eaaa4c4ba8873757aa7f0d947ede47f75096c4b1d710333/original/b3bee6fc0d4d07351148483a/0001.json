@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:18.963862+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3fd489326d9b0f9e08d6c5a66c01d97ab0c3e7115217d0d9fee6b00f0d1b8ff5",
+  "elapsed_seconds": 3.944,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente sofreu choque elétrico, o que pode causar lesões internas graves, como rabdomiólise (evidenciada pela urina escura, indicativa de mioglobinúria) e arritmias cardíacas (necessitando de monitorização eletrocardiográfica). A conduta inicial prioritária em casos de choque elétrico com sinais de lesão muscular (dor, urina escura) é a monitorização cardíaca e a investigação da rabdomiólise (pesquisa de mioglobina na urina), além do suporte sintomático (analgesia). A sondagem vesical é importante para monitorar a diurese. A internação hospitalar é mandatória devido à gravidade potencial do quadro. As outras opções são incompletas ou inadequadas: A ignora a rabdomiólise e a monitorização cardíaca; C foca apenas em queimaduras (o choque elétrico causa lesões mais profundas que a simples avaliação de superfície corporal); D é incompleta, pois a investigação da rabdomiólise e a monitorização cardíaca são cruciais antes da transferência, e a reposição hídrica deve ser EV em casos de suspeita de rabdomiólise, não apenas como um passo prévio à transferência.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente sofreu choque elétrico, o que pode causar lesões internas graves, como rabdomiólise (evidenciada pela urina escura, indicativa de mioglobinúria) e arritmias cardíacas (necessitando de monitorização eletrocardiográfica). A conduta inicial prioritária em casos de choque elétrico com sinais de lesão muscular (dor, urina escura) é a monitorização cardíaca e a investigação da rabdomiólise (pesquisa de mioglobina na urina), além do suporte sintomático (analgesia). A sondagem vesical é importante para monitorar a diurese. A internação hospitalar é mandatória devido à gravidade potencial do quadro. As outras opções são incompletas ou inadequadas: A ignora a rabdomiólise e a monitorização cardíaca; C foca apenas em queimaduras (o choque elétrico causa lesões mais profundas que a simples avaliação de superfície corporal); D é incompleta, pois a investigação da rabdomiólise e a monitorização cardíaca são cruciais antes da transferência, e a reposição hídrica deve ser EV em casos de suspeita de rabdomiólise, não apenas como um passo prévio à transferência.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-57ab5b47-545a-4b16-947f-84ebd0cefd22",
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 414,
+    "total_tokens": 694,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

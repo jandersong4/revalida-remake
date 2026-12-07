@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:21.828056+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f00c310d1d8c991bf16c5dfa5d5605e4292db777ab6d80ac02d6489da3389c7c",
+  "elapsed_seconds": 6.407,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sintomas clássicos de hiperglicemia (poliúria, polidipsia, perda ponderal) e achados laboratoriais sugestivos de diabetes (glicemia de jejum $\\\\ge 126 \\\\text{ mg/dL}$ no primeiro trimestre, e HbA1c de 7,5\\\\%). O diagnóstico não é apenas Diabetes Mellitus Gestacional (DMG), mas sim Diabetes Mellitus (DM) pré-gestacional ou DM diagnosticado durante a gestação, pois a glicemia de jejum já está elevada no primeiro trimestre, e a HbA1c de 7,5% indica controle glicêmico inadequado crônico. O IMC de 32 kg/m² a classifica como obesa, fator de risco. O DMG é tipicamente diagnosticado entre 24-28 semanas, mas o diagnóstico precoce é crucial. Com DM estabelecido (não apenas DMG), o acompanhamento deve ser feito em um nível de cuidado mais especializado, ou seja, pré-natal de alto risco, e não apenas na rotina da USF. A insulinoterapia (opção B) é uma conduta terapêutica, mas o primeiro passo é o manejo clínico e o encaminhamento adequado. A opção C abrange o diagnóstico correto (DM/DMG estabelecido) e a conduta mais apropriada (acompanhamento longitudinal na USF, mas com encaminhamento para alto risco), pois a USF deve coordenar, mas o manejo especializado é necessário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sintomas clássicos de hiperglicemia (poliúria, polidipsia, perda ponderal) e achados laboratoriais sugestivos de diabetes (glicemia de jejum $\\ge 126 \\text{ mg/dL}$ no primeiro trimestre, e HbA1c de 7,5\\%). O diagnóstico não é apenas Diabetes Mellitus Gestacional (DMG), mas sim Diabetes Mellitus (DM) pré-gestacional ou DM diagnosticado durante a gestação, pois a glicemia de jejum já está elevada no primeiro trimestre, e a HbA1c de 7,5% indica controle glicêmico inadequado crônico. O IMC de 32 kg/m² a classifica como obesa, fator de risco. O DMG é tipicamente diagnosticado entre 24-28 semanas, mas o diagnóstico precoce é crucial. Com DM estabelecido (não apenas DMG), o acompanhamento deve ser feito em um nível de cuidado mais especializado, ou seja, pré-natal de alto risco, e não apenas na rotina da USF. A insulinoterapia (opção B) é uma conduta terapêutica, mas o primeiro passo é o manejo clínico e o encaminhamento adequado. A opção C abrange o diagnóstico correto (DM/DMG estabelecido) e a conduta mais apropriada (acompanhamento longitudinal na USF, mas com encaminhamento para alto risco), pois a USF deve coordenar, mas o manejo especializado é necessário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e2224aa4-24bd-4eb5-8069-9622110a2392",
+  "usage": {
+    "completion_tokens": 327,
+    "prompt_tokens": 424,
+    "total_tokens": 751,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:23.671686+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4b35733fcc471743df0627949916227e50288abd7acb6f1cfac25d144e0f19f5",
+  "elapsed_seconds": 3.635,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico da paciente (mulher jovem, dor pélvica bilateral, febre baixa, corrimento vaginal amarelado, dispareunia, múltiplos parceiros sexuais e sinais de inflamação pélvica como hiperemia cervical e dor à mobilização do colo/anexos) é altamente sugestivo de Doença Inflamatória Pélvica (DIP). As outras opções são menos prováveis: Apendicite aguda geralmente não cursa com corrimento vaginal e sinais ginecológicos específicos; Gestação ectópica rota causa dor aguda intensa, instabilidade hemodinâmica e geralmente não tem o quadro infeccioso descrito; Aborto não é sugerido pelos sintomas primários.\\n\\nA DIP é uma infecção pélvica que, quando moderada a grave (como sugerido pela febre e dor anexial bilateral), requer tratamento antibiótico adequado. A conduta inicial correta para DIP moderada a grave é a antibioticoterapia, frequentemente parenteral em ambiente de pronto atendimento, para garantir a cobertura adequada e estabilizar a paciente antes de um seguimento ambulatorial, evitando complicações como sepse ou infertilidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico da paciente (mulher jovem, dor pélvica bilateral, febre baixa, corrimento vaginal amarelado, dispareunia, múltiplos parceiros sexuais e sinais de inflamação pélvica como hiperemia cervical e dor à mobilização do colo/anexos) é altamente sugestivo de Doença Inflamatória Pélvica (DIP). As outras opções são menos prováveis: Apendicite aguda geralmente não cursa com corrimento vaginal e sinais ginecológicos específicos; Gestação ectópica rota causa dor aguda intensa, instabilidade hemodinâmica e geralmente não tem o quadro infeccioso descrito; Aborto não é sugerido pelos sintomas primários.\n\nA DIP é uma infecção pélvica que, quando moderada a grave (como sugerido pela febre e dor anexial bilateral), requer tratamento antibiótico adequado. A conduta inicial correta para DIP moderada a grave é a antibioticoterapia, frequentemente parenteral em ambiente de pronto atendimento, para garantir a cobertura adequada e estabilizar a paciente antes de um seguimento ambulatorial, evitando complicações como sepse ou infertilidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-97e21981-d29f-4e53-8672-bcc416063ea4",
+  "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 428,
+    "total_tokens": 685,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

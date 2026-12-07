@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:19:17.919245+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e81b0e04438b7dfa9fa4c12d5acd3fd6ed5c8cf582e6a229b1ac012dbff57328",
+  "elapsed_seconds": 3.782,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro de consolidação lobar com pequeno derrame pleural, inicialmente tratado como pneumonia comunitária com amoxicilina+clavulanato. No terceiro dia, há melhora sintomática (febre e dispneia), mas persistem tosse, dor torácica e hiporexia. Os exames laboratoriais mostram perfil consistente com derrame exsudativo (pH 7,3, glicose pleural 60 mg/dL, LDH pleural 300 U/L, relação pleural/serum LDH <0,6), porém sem evidência de infecção bacteriana (Gram negativo, sem bacilos). Os soros pleural e sanguíneo apresentam glicose e proteínas dentro dos limites normais ou levemente alterados, descartando tuberculose ou processos neoplásicos graves. A melhora clínica parcial com manutenção de sintomas sugestivos de evolução favorável ao antibiótico atual, sem sinais de piora ou necessidade imediata de drenagem (derrame pequeno, hemodinâmica estável). A conduta mais adequada é manter o tratamento e reavaliar em 1 semana com novo exame de imagem para verificar a resolução da consolidação, sendo a repetição radiológica o passo seguinte lógico para avaliar a resposta ao tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro de consolidação lobar com pequeno derrame pleural, inicialmente tratado como pneumonia comunitária com amoxicilina+clavulanato. No terceiro dia, há melhora sintomática (febre e dispneia), mas persistem tosse, dor torácica e hiporexia. Os exames laboratoriais mostram perfil consistente com derrame exsudativo (pH 7,3, glicose pleural 60 mg/dL, LDH pleural 300 U/L, relação pleural/serum LDH <0,6), porém sem evidência de infecção bacteriana (Gram negativo, sem bacilos). Os soros pleural e sanguíneo apresentam glicose e proteínas dentro dos limites normais ou levemente alterados, descartando tuberculose ou processos neoplásicos graves. A melhora clínica parcial com manutenção de sintomas sugestivos de evolução favorável ao antibiótico atual, sem sinais de piora ou necessidade imediata de drenagem (derrame pequeno, hemodinâmica estável). A conduta mais adequada é manter o tratamento e reavaliar em 1 semana com novo exame de imagem para verificar a resolução da consolidação, sendo a repetição radiológica o passo seguinte lógico para avaliar a resposta ao tratamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-874b8301-d278-49c2-b809-e5ab67209da0",
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 719,
+    "total_tokens": 1019,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

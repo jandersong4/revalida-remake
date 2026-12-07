@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:38.513997+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_80",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0a19b1afffeed70854b9d5795e4f15ab81756106dbc5c8df3e0c095730e0a339",
+  "elapsed_seconds": 9.437,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico da criança (dispneia leve, sibilância, FR 24, FC 98, SatO2 94%, discreta tiragem) indica uma exacerbação de asma moderada, necessitando de tratamento imediato e ajuste terapêutico. \\n\\n1. **Oxigênio:** A saturação de 94% em ar ambiente justifica a suplementação de O2, visando manter a saturação em níveis seguros (geralmente 94-98% em pediatria, dependendo do protocolo, mas 94-98% é mais adequado que 93-95%).\\n2. **Broncodilatador:** Como houve melhora parcial após 2 puffs de salbutamol, mas ainda há sintomas, a dose inicial de ataque deve ser reavaliada. Em exacerbações moderadas, doses maiores (ex: 6 puffs) podem ser necessárias, repetidas a cada 20 minutos, conforme protocolo de crise. O uso de brometo de ipratrópio é adjuvante comum.\\n3. **Corticosteroide Sistêmico:** Prednisona (1-2 mg/kg) é indicada para controle da inflamação durante a crise, enquanto aguarda a decisão de internação.\\n4. **Tratamento de Manutenção:** A dose de manutenção (Beclometasona 200 mcg/dia) deve ser ajustada para 12/12h (dupla dose) para controle mais eficaz. Além disso, a introdução de um agonista beta-2 de longa duração (LABA) em associação com o corticoide inalatório é o padrão ouro para controle da asma persistente (nível de controle inadequado, como sugerido pelos episódios frequentes), e o corticoide oral deve ser mantido por 3 a 5 dias para resolver a inflamação aguda.\\n\\n*Análise das alternativas:* \\n* A: Saturação 93-95% é restritiva; dose de ataque e esquema de manutenção incorretos.\\n* B: Dose de ataque (2 puffs) pode ser insuficiente para uma exacerbação moderada; tempo de corticoide oral (3-5 dias) é correto, mas a dose de ataque é questionável.\\n* **C:** Apresenta a saturação adequada (94-98%), dose de ataque mais robusta (6 puffs), uso de ipratrópio e prednisona correta, e o esquema de manutenção mais completo e atualizado (aumento da dose de ICS + adição de LABA + corticoide oral por 3-5 dias).\\n* D: Manter a dose de manutenção sem ajuste e não incluir LABA é insuficiente para o controle da asma persistente.\\n\\nPortanto, a alternativa C reflete o manejo mais completo e atualizado para uma exacerbação moderada de asma em criança com controle inadequado prévio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico da criança (dispneia leve, sibilância, FR 24, FC 98, SatO2 94%, discreta tiragem) indica uma exacerbação de asma moderada, necessitando de tratamento imediato e ajuste terapêutico. \n\n1. **Oxigênio:** A saturação de 94% em ar ambiente justifica a suplementação de O2, visando manter a saturação em níveis seguros (geralmente 94-98% em pediatria, dependendo do protocolo, mas 94-98% é mais adequado que 93-95%).\n2. **Broncodilatador:** Como houve melhora parcial após 2 puffs de salbutamol, mas ainda há sintomas, a dose inicial de ataque deve ser reavaliada. Em exacerbações moderadas, doses maiores (ex: 6 puffs) podem ser necessárias, repetidas a cada 20 minutos, conforme protocolo de crise. O uso de brometo de ipratrópio é adjuvante comum.\n3. **Corticosteroide Sistêmico:** Prednisona (1-2 mg/kg) é indicada para controle da inflamação durante a crise, enquanto aguarda a decisão de internação.\n4. **Tratamento de Manutenção:** A dose de manutenção (Beclometasona 200 mcg/dia) deve ser ajustada para 12/12h (dupla dose) para controle mais eficaz. Além disso, a introdução de um agonista beta-2 de longa duração (LABA) em associação com o corticoide inalatório é o padrão ouro para controle da asma persistente (nível de controle inadequado, como sugerido pelos episódios frequentes), e o corticoide oral deve ser mantido por 3 a 5 dias para resolver a inflamação aguda.\n\n*Análise das alternativas:* \n* A: Saturação 93-95% é restritiva; dose de ataque e esquema de manutenção incorretos.\n* B: Dose de ataque (2 puffs) pode ser insuficiente para uma exacerbação moderada; tempo de corticoide oral (3-5 dias) é correto, mas a dose de ataque é questionável.\n* **C:** Apresenta a saturação adequada (94-98%), dose de ataque mais robusta (6 puffs), uso de ipratrópio e prednisona correta, e o esquema de manutenção mais completo e atualizado (aumento da dose de ICS + adição de LABA + corticoide oral por 3-5 dias).\n* D: Manter a dose de manutenção sem ajuste e não incluir LABA é insuficiente para o controle da asma persistente.\n\nPortanto, a alternativa C reflete o manejo mais completo e atualizado para uma exacerbação moderada de asma em criança com controle inadequado prévio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9ddd5be2-835d-4433-a372-3b5756bbb364",
+  "usage": {
+    "completion_tokens": 654,
+    "prompt_tokens": 865,
+    "total_tokens": 1519,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

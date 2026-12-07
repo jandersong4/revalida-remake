@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:17.219605+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5e6cd94a681413fb62ea41f3b12d751a828133e76bc1134f3b68e4198f77c77d",
+  "elapsed_seconds": 4.201,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em feridas incisas limpas e sem sinais de infecção, o princípio geral é o fechamento primário. Para feridas superficiais como esta (4 cm no antebraço, sem envolvimento profundo), o uso de materiais absorvíveis é preferível para camadas mais profundas (musculatura e subcutâneo), pois evita a necessidade de remoção secundária. O calibre do fio deve ser adequado ao plano de fechamento; 5-0 é um calibre comum para tecidos mais profundos em feridas de face/extremidades, e 4-0 é adequado para a pele em feridas de menor tensão. A opção B (absorvível 5-0 para musculatura, absorvível 5-0 para subcutâneo e absorvível 4-0 para pele) reflete uma técnica moderna e otimizada para cicatrização primária em tecidos de baixa tensão, diferentemente das opções A, C e D que utilizam fios não absorvíveis desnecessariamente em todas as camadas ou calibres inadequados para o contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em feridas incisas limpas e sem sinais de infecção, o princípio geral é o fechamento primário. Para feridas superficiais como esta (4 cm no antebraço, sem envolvimento profundo), o uso de materiais absorvíveis é preferível para camadas mais profundas (musculatura e subcutâneo), pois evita a necessidade de remoção secundária. O calibre do fio deve ser adequado ao plano de fechamento; 5-0 é um calibre comum para tecidos mais profundos em feridas de face/extremidades, e 4-0 é adequado para a pele em feridas de menor tensão. A opção B (absorvível 5-0 para musculatura, absorvível 5-0 para subcutâneo e absorvível 4-0 para pele) reflete uma técnica moderna e otimizada para cicatrização primária em tecidos de baixa tensão, diferentemente das opções A, C e D que utilizam fios não absorvíveis desnecessariamente em todas as camadas ou calibres inadequados para o contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9d5a85f6-8af4-49c4-9a06-f65d68fd295b",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 480,
+    "total_tokens": 718,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

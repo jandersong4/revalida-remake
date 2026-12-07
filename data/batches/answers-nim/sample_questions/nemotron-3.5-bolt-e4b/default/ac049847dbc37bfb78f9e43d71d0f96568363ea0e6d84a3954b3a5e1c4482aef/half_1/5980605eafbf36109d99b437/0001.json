@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:57.549860+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_61",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8fde927700d281ab864b3a35efbde4a2df9ddf1c542822e6fd5813281e9721b2",
+  "elapsed_seconds": 4.798,
+  "text": "{\"answer\": \"D\", \"justification\": \"O histórico neonatal inclui um estalido à manobra de Ortolani à direita e um ultrassom de quadril com classificação I pelo método de Graf. A classificação I no método de Graf é sugestiva de displasia do quadril (ou luxação/subluxação), o que justifica o encaminhamento ao ortopedista para confirmação diagnóstica e manejo adequado, apesar do desenvolvimento neuropsicomotor atual ser adequado. As outras opções são inadequadas: A) Não é suficiente devido ao achado de Ortolani e Graf I; B) Não há indicação primária de fisioterapia motora, pois o desenvolvimento neuropsicomotor está adequado; C) Não há evidência de anoxia perinatal grave (Apgar 6/9/10 e bom peso/comprimento); portanto, o foco deve ser a avaliação ortopédica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O histórico neonatal inclui um estalido à manobra de Ortolani à direita e um ultrassom de quadril com classificação I pelo método de Graf. A classificação I no método de Graf é sugestiva de displasia do quadril (ou luxação/subluxação), o que justifica o encaminhamento ao ortopedista para confirmação diagnóstica e manejo adequado, apesar do desenvolvimento neuropsicomotor atual ser adequado. As outras opções são inadequadas: A) Não é suficiente devido ao achado de Ortolani e Graf I; B) Não há indicação primária de fisioterapia motora, pois o desenvolvimento neuropsicomotor está adequado; C) Não há evidência de anoxia perinatal grave (Apgar 6/9/10 e bom peso/comprimento); portanto, o foco deve ser a avaliação ortopédica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1dfa6eed-5561-425a-bf94-ef1775ae35cf",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 442,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

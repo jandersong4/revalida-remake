@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_18",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "f46b699e78f6599506202c2741406b08a69f0ef80ca002344699817cc9c682d2",
+  "timestamp": "2026-11-27T13:51:59.639139+00:00",
+  "raw_response": {
+    "id": "chatcmpl-95017bf8-4bf4-4e3b-99a1-9bc26f7aeadc",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher de 30 anos de idade vem a consulta com o endocrinologista para acompanhamento de hipotireoidismo. Há 6 meses ela procurou o médico da Unidade Básica de Saúde próxima a sua residência devido à constipação (evacuava a cada 3 dias, com fezes ressecadas e com dor ao evacuar). A paciente era sedentária e apresentava erros alimentares evidentes, com baixa ingesta de água durante o dia e pouco consumo de frutas e verduras. O médico orientou ajustes na alimentação, ingesta hídrica e necessidade de atividade física regular, assim como dosagem de TSH e T4 livre. Os exames laboratoriais revelaram TSH em 2,5 mUI/L e T4 livre em 1,1 ng/dL, valores dentro da faixa de normalidade para a maioria dos laboratórios, mas com sintomas sugestivos de disfunção tireoidiana leve.\\nA) insistir com o uso da levotiroxina, pois trata-se de um caso de hipotireoidismo primário.\\nB) insistir com o uso da levotiroxina, pois trata-se de um caso de hipotireoidismo secundário.\\nC) orientar não usar a levotiroxina, pois trata-se de um caso de hipotireoidismo subclínico.\\nD) iniciar a levotiroxina apenas após realizar cintilografia, para confirmação do diagnóstico.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787520,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 311,
+      "prompt_tokens": 485,
+      "total_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-95017bf8-4bf4-4e3b-99a1-9bc26f7aeadc",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher de 30 anos de idade vem a consulta com o endocrinologista para acompanhamento de hipotireoidismo. Há 6 meses ela procurou o médico da Unidade Básica de Saúde próxima a sua residência devido à constipação (evacuava a cada 3 dias, com fezes ressecadas e com dor ao evacuar). A paciente era sedentária e apresentava erros alimentares evidentes, com baixa ingesta de água durante o dia e pouco consumo de frutas e verduras. O médico orientou ajustes na alimentação, ingesta hídrica e necessidade de atividade física regular, assim como dosagem de TSH e T4 livre. Os exames laboratoriais revelaram TSH em 2,5 mUI/L e T4 livre em 1,1 ng/dL, valores dentro da faixa de normalidade para a maioria dos laboratórios, mas com sintomas sugestivos de disfunção tireoidiana leve.\\nA) insistir com o uso da levotiroxina, pois trata-se de um caso de hipotireoidismo primário.\\nB) insistir com o uso da levotiroxina, pois trata-se de um caso de hipotireoidismo secundário.\\nC) orientar não usar a levotiroxina, pois trata-se de um caso de hipotireoidismo subclínico.\\nD) iniciar a levotiroxina apenas após realizar cintilografia, para confirmação do diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 485,
+    "total_tokens": 796,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

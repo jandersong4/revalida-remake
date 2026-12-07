@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:56.654936+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3f34ccb5c65534ac2d388da2e7859a698e15a23d077f2029baa4835edb58beb4",
+  "elapsed_seconds": 4.946,
+  "text": "{\"answer\": \"C\", \"justification\": \"Os exames laboratoriais (TSH = 5,3 mUI/L e T4 livre = 1,1 ng/dL) indicam um TSH elevado (acima de 4,5 mUI/mL) com T4 livre dentro da normalidade (0,7 a 1,8 ng/dL). Esta combinação define o hipotireoidismo subclínico. Embora o tratamento com levotiroxina seja frequentemente considerado em casos de hipotireoidismo subclínico, a decisão de iniciar o tratamento deve ser individualizada, considerando a presença ou ausência de sintomas (a paciente está assintomática) e outros fatores de risco. Não há indicação imediata de tratamento agressivo apenas com base nos exames subclínicos, especialmente quando a paciente está assintomática e receosa de efeitos adversos. As opções A e B estão incorretas porque o quadro é de hipotireoidismo subclínico, não primário (que geralmente cursa com TSH alto e T4 baixo) nem secundário (que envolveria falha hipofisária/hipotalâmica, com TSH baixo ou inapropriadamente normal). A opção D é desnecessária, pois o diagnóstico de hipotireoidismo subclínico é bioquímico e não requer cintilografia para confirmação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Os exames laboratoriais (TSH = 5,3 mUI/L e T4 livre = 1,1 ng/dL) indicam um TSH elevado (acima de 4,5 mUI/mL) com T4 livre dentro da normalidade (0,7 a 1,8 ng/dL). Esta combinação define o hipotireoidismo subclínico. Embora o tratamento com levotiroxina seja frequentemente considerado em casos de hipotireoidismo subclínico, a decisão de iniciar o tratamento deve ser individualizada, considerando a presença ou ausência de sintomas (a paciente está assintomática) e outros fatores de risco. Não há indicação imediata de tratamento agressivo apenas com base nos exames subclínicos, especialmente quando a paciente está assintomática e receosa de efeitos adversos. As opções A e B estão incorretas porque o quadro é de hipotireoidismo subclínico, não primário (que geralmente cursa com TSH alto e T4 baixo) nem secundário (que envolveria falha hipofisária/hipotalâmica, com TSH baixo ou inapropriadamente normal). A opção D é desnecessária, pois o diagnóstico de hipotireoidismo subclínico é bioquímico e não requer cintilografia para confirmação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-27b9bada-20f2-4744-b1c6-5da654e477db",
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 685,
+    "total_tokens": 974,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

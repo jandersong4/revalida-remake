@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:47:52.265157+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_40",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c332a3b28ec953557c8600afbc3e162c5af48e183c698f5e9d9b96ff72c65a1b",
+  "elapsed_seconds": 1.62,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso clínico descreve um paciente com exposição ocupacional prolongada (25 anos de trabalho na construção civil), dispneia progressiva, tosse seca e achados radiológicos característicos de opacidades reticulares e placas pleurais calcificadas. A tomografia de alta resolução confirma fibrose difusa intersticial sem nódulos ou cavitações. Esses hallazgos são clássicos para asbestose, uma doença pulmonar ocupacional causada pela inalação de fibras de amianto, amplamente utilizada na construção civil. A presença de placas pleurais calcificadas é um marcador patognomônico da asbestose. As outras opções são menos prováveis: a paracoccidioidomicose geralmente apresenta nódulos ou cavitações e sintomas subagudos; a intoxicação por chumbo não causa esse padrão fibrótico; e a DPOC está associada ao tabagismo e apresenta padrão obstrutivo, não o padrão restritivo/intersticial descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso clínico descreve um paciente com exposição ocupacional prolongada (25 anos de trabalho na construção civil), dispneia progressiva, tosse seca e achados radiológicos característicos de opacidades reticulares e placas pleurais calcificadas. A tomografia de alta resolução confirma fibrose difusa intersticial sem nódulos ou cavitações. Esses hallazgos são clássicos para asbestose, uma doença pulmonar ocupacional causada pela inalação de fibras de amianto, amplamente utilizada na construção civil. A presença de placas pleurais calcificadas é um marcador patognomônico da asbestose. As outras opções são menos prováveis: a paracoccidioidomicose geralmente apresenta nódulos ou cavitações e sintomas subagudos; a intoxicação por chumbo não causa esse padrão fibrótico; e a DPOC está associada ao tabagismo e apresenta padrão obstrutivo, não o padrão restritivo/intersticial descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-163637b5-59fe-45eb-85c8-ddb1be622b67",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 392,
+    "total_tokens": 621,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

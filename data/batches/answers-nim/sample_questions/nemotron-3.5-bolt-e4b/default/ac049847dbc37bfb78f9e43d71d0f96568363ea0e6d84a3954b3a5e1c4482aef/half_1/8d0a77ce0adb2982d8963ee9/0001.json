@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:52.638231+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_55",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1062d2774377b38ff2b235a4a4c21169e6808717e99e52214f6524e8ee098082",
+  "elapsed_seconds": 3.321,
+  "text": "{\"answer\": \"D\", \"justification\": \"A afirmativa D está correta porque, embora a pesquisa de DNA-HPV seja um método de diagnóstico eficaz, a coleta adequada (geralmente por profissional treinado) pode ser uma barreira em áreas remotas ou para pacientes com resistência à coleta. As afirmativas A, B e C estão incorretas: A vacina quadrivalente protege contra tipos de alto risco (6, 11, 16 e 18), e a indicação etária é geralmente mais restrita (ex: até 26 anos, dependendo do protocolo nacional/local), não até 45 anos. A vacina quadrivalente protege contra tipos oncogênicos (16 e 18), e sua eficácia é superior à bivalente na prevenção de lesões de alto grau. E, crucialmente, a vacinação não elimina a necessidade do Papanicolau, pois o exame rastreia lesões e alterações celulares, e a infecção por HPV não garante ausência de lesão, mesmo após vacinação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A afirmativa D está correta porque, embora a pesquisa de DNA-HPV seja um método de diagnóstico eficaz, a coleta adequada (geralmente por profissional treinado) pode ser uma barreira em áreas remotas ou para pacientes com resistência à coleta. As afirmativas A, B e C estão incorretas: A vacina quadrivalente protege contra tipos de alto risco (6, 11, 16 e 18), e a indicação etária é geralmente mais restrita (ex: até 26 anos, dependendo do protocolo nacional/local), não até 45 anos. A vacina quadrivalente protege contra tipos oncogênicos (16 e 18), e sua eficácia é superior à bivalente na prevenção de lesões de alto grau. E, crucialmente, a vacinação não elimina a necessidade do Papanicolau, pois o exame rastreia lesões e alterações celulares, e a infecção por HPV não garante ausência de lesão, mesmo após vacinação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a08f1591-6fb3-44bf-9bef-5d2e1711c8f8",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 362,
+    "total_tokens": 593,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

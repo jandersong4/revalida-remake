@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:34.947110+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4fefe0eda6aefe8d67d56a1f0f17ea922e70bd502e557655c18541e70ae12e52",
+  "elapsed_seconds": 4.226,
+  "text": "{\"answer\": \"A\", \"justification\": \"A alternativa A está correta, pois menarca tardia, menopausa precoce e gestações múltiplas são fatores de risco bem estabelecidos para câncer de mama. A alternativa B está incorreta; a Terapia de Reposição Hormonal (TRH) contendo estrogênio e progestágeno (conjugada) é um fator de risco conhecido para câncer de mama. A alternativa C está incorreta; em casos de nódulo suspeito em pós-menopausa, a ressonância magnética (RM) pode complementar a mamografia, especialmente se houver incerteza diagnóstica ou em mamas densas, aumentando a especificidade em certas situações. A alternativa D está incorreta; a chance de mutação BRCA1 não é alta apenas com base nos dados apresentados (idade, sem histórico familiar, sem fatores de risco clássicos). Além disso, a coexpressão de receptores (ER/PR) e HER2 não define a alta probabilidade de mutação BRCA1; o risco hereditário é avaliado por histórico familiar forte ou testes genéticos específicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A alternativa A está correta, pois menarca tardia, menopausa precoce e gestações múltiplas são fatores de risco bem estabelecidos para câncer de mama. A alternativa B está incorreta; a Terapia de Reposição Hormonal (TRH) contendo estrogênio e progestágeno (conjugada) é um fator de risco conhecido para câncer de mama. A alternativa C está incorreta; em casos de nódulo suspeito em pós-menopausa, a ressonância magnética (RM) pode complementar a mamografia, especialmente se houver incerteza diagnóstica ou em mamas densas, aumentando a especificidade em certas situações. A alternativa D está incorreta; a chance de mutação BRCA1 não é alta apenas com base nos dados apresentados (idade, sem histórico familiar, sem fatores de risco clássicos). Além disso, a coexpressão de receptores (ER/PR) e HER2 não define a alta probabilidade de mutação BRCA1; o risco hereditário é avaliado por histórico familiar forte ou testes genéticos específicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7a18d6a9-00d8-4cf8-95d5-6c80af4ae5ab",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 454,
+    "total_tokens": 695,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

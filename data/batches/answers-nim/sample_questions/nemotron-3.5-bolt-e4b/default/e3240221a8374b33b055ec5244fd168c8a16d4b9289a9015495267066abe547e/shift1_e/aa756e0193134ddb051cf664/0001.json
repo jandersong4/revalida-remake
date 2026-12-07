@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:56.794986+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c729c69358bcff181e9f7e46bd44a00bfbfbe73ecbdc1521e1c131949c6424d3",
+  "elapsed_seconds": 3.948,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente possui esclerose sistêmica (doença autoimune sistêmica) e apresenta sintomas respiratórios crônicos (dispneia progressiva aos esforços, tosse seca, fadiga) associados a achados no exame físico (crepitações bibasais) sem sinais de insuficiência cardíaca. A esclerose sistêmica é classicamente associada a manifestações pulmonares intersticiais (Doença Pulmonar Intersticial - DPI). A DPI é a principal complicação pulmonar em doenças reumatológicas sistêmicas. O exame de imagem de escolha inicial para caracterizar a DPI é a Tomografia Computadorizada de Tórax (TC de tórax), que permite identificar padrões intersticiais específicos (ex: padrão em vidro fosco, reticular). As outras opções são inadequadas: A (pleurite) não explica as crepitações bibasais típicas de fibrose/interstício; B (angina instável) é cardiovascular e não explica o quadro pulmonar; C (dismotilidade esofágica) é gastrointestinal; E é incorreta pois a alternativa D é a mais coerente com a fisiopatologia da esclerose sistêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente possui esclerose sistêmica (doença autoimune sistêmica) e apresenta sintomas respiratórios crônicos (dispneia progressiva aos esforços, tosse seca, fadiga) associados a achados no exame físico (crepitações bibasais) sem sinais de insuficiência cardíaca. A esclerose sistêmica é classicamente associada a manifestações pulmonares intersticiais (Doença Pulmonar Intersticial - DPI). A DPI é a principal complicação pulmonar em doenças reumatológicas sistêmicas. O exame de imagem de escolha inicial para caracterizar a DPI é a Tomografia Computadorizada de Tórax (TC de tórax), que permite identificar padrões intersticiais específicos (ex: padrão em vidro fosco, reticular). As outras opções são inadequadas: A (pleurite) não explica as crepitações bibasais típicas de fibrose/interstício; B (angina instável) é cardiovascular e não explica o quadro pulmonar; C (dismotilidade esofágica) é gastrointestinal; E é incorreta pois a alternativa D é a mais coerente com a fisiopatologia da esclerose sistêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-58870d4d-48aa-4828-875b-794b20310d7f",
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 328,
+    "total_tokens": 591,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

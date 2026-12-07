@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_82",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "7a5623af76a552840e5035ce7c4aa1ff40fa78e397d1e5f4fe143d3d979d7678",
+  "timestamp": "2026-11-27T04:18:10.411300+00:00",
+  "raw_response": {
+    "id": "chatcmpl-eacf0a53-4234-4095-be0a-463265c63bce",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 65 anos, com histórico de uso crônico de AINEs e tabagismo, apresenta hematêmese persistente após falha do tratamento endoscópico inicial (Forrest IIb), com instabilidade hemodinâmica progressiva e necessidade de reanimação transfusional. Qual a conduta terapêutica definitiva mais indicada neste cenário de sangramento digestivo alto refratário e grave?\\nA) cirúrgico, com gastrectomia total.\\nB) laparoscópico, com antrectomia e vagotomia.\\nC) clínico, com inibidor de bomba de prótons venoso.\\nD) endoscópico, com controle local do sangramento.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753090,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 153,
+      "prompt_tokens": 418,
+      "total_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-eacf0a53-4234-4095-be0a-463265c63bce",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 65 anos, com histórico de uso crônico de AINEs e tabagismo, apresenta hematêmese persistente após falha do tratamento endoscópico inicial (Forrest IIb), com instabilidade hemodinâmica progressiva e necessidade de reanimação transfusional. Qual a conduta terapêutica definitiva mais indicada neste cenário de sangramento digestivo alto refratário e grave?\\nA) cirúrgico, com gastrectomia total.\\nB) laparoscópico, com antrectomia e vagotomia.\\nC) clínico, com inibidor de bomba de prótons venoso.\\nD) endoscópico, com controle local do sangramento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 153,
+    "prompt_tokens": 418,
+    "total_tokens": 571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

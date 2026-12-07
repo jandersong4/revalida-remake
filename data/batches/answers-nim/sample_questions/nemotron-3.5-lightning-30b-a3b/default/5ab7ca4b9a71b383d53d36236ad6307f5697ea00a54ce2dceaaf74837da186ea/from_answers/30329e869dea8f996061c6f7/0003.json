@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:09:08.671641+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "404f643d343ae2c0ff4835352dff87523181bd4a625c9d26062b9071b863c6ff",
+  "elapsed_seconds": 0.844,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de estridor respiratório, que é um sintoma de obstrução da via aérea superior, frequentemente associado a queimaduras inalatórias (fumaça, calor). Nesses casos, a prioridade absoluta é garantir a permeabilidade da via aérea para prevenir asfixia e morte imediata. A intubação traqueal (ou traqueostomia emergencial) é a conduta inicial para proteger e manter a via aérea patente, superando outras medidas como resfriamento ou hidratação, que são secundárias neste cenário de emergência respiratória.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de estridor respiratório, que é um sintoma de obstrução da via aérea superior, frequentemente associado a queimaduras inalatórias (fumaça, calor). Nesses casos, a prioridade absoluta é garantir a permeabilidade da via aérea para prevenir asfixia e morte imediata. A intubação traqueal (ou traqueostomia emergencial) é a conduta inicial para proteger e manter a via aérea patente, superando outras medidas como resfriamento ou hidratação, que são secundárias neste cenário de emergência respiratória.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f328f226-0848-4804-bd74-a3eb786b4efd",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 292,
+    "total_tokens": 431,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:08:30.057967+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_89",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0094b13729013d35db0d312cd2a5e068fab7ebf02dda58d6e3c4199134209e33",
+  "elapsed_seconds": 7.267,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta trombofilia confirmada por exames laboratoriais. De acordo com as diretrizes da OMS e do Ministério da Saúde, a trombofilia conhecida é uma contraindicação absoluta ao uso de contraceptivos orais combinados (COC) devido ao alto risco de eventos tromboembólicos venosos. Portanto, não se deve utilizar esse método.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta trombofilia confirmada por exames laboratoriais. De acordo com as diretrizes da OMS e do Ministério da Saúde, a trombofilia conhecida é uma contraindicação absoluta ao uso de contraceptivos orais combinados (COC) devido ao alto risco de eventos tromboembólicos venosos. Portanto, não se deve utilizar esse método.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ff1aa406-2f46-44fc-a294-a103a37ba4aa",
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 472,
+    "total_tokens": 565,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

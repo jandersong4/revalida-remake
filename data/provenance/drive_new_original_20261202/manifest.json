@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-02",
+  "project_folder_id": "1HQ8H0BNQLG0aLvvzjx0LbyJpcXSdxl3q",
+  "xlsx_drive_id": "14haMRI-C5GnzICe2OfanJ-4-pzLRBgY7",
+  "notebook_drive_id": "1S0gYGoP5MPyHrjhUmsfhrwsZjyjq4fwe",
+  "before": {
+    "data/provenance/drive_new_original_20261202/before/drive_Answer Questions Local.ipynb": "482ef7180e88c0f34ad1c0ec96c3570f211796b03b09213ddba0135bd2b7940b",
+    "data/provenance/drive_new_original_20261202/before/export_/Answer Questions Local.ipynb": "9fdf57c16f751adffc2e1dddbd75d5b7cf5fea2baf7e8d4957f730415fd16a8c",
+    "data/provenance/drive_new_original_20261202/before/root_/Answer Questions Local.ipynb": "c183efb5d3ec6c8bdba44a4a0af9489d06fd1b1d903b5082cda275bff32980ee"
+  },
+  "after": {
+    "Answer Questions Local.ipynb": {
+      "sha256": "448232d5fdb23cea9953448bc957cdae5f267f47e9f8b90c5850b3e62c850067",
+      "md5": "a1bc61e5b70257d497934ec14f70f14d"
+    },
+    "data/drive/Answer Questions Local.ipynb": {
+      "sha256": "fc3f6de448cf7100c2b19a2764034f37c06d74ea8d6a8b07bfba8921f63daa03",
+      "md5": "d60a221d564f3db4197721e1eda7831e"
+    },
+    "data/Teacher Questions/new_original.xlsx": {
+      "sha256": "4d511b2ff8e49a1f25798d319c85dc4bab3b816365805584cde54dc88d6a5fa8",
+      "md5": "a9f949359e0857d7e5d44a5025dcf463"
+    }
+  },
+  "changes": [
+    "Upload do XLSX para a raiz do projeto no Drive, sem conversão.",
+    "Detecção opcional de new_original e validação da substituição e prompt no notebook portátil.",
+    "Ampliação do registro sem remover versões, com snapshot e bloqueio de resultados sem registro.",
+    "Correção do pré-carregamento na cópia do repositório para aceitar versões acrescentadas."
+  ],
+  "validation": {
+    "drive_new_original_tests": 3,
+    "root_resume_tests": 1,
+    "inference_functions_unchanged": true
+  },
+  "model_calls": 0,
+  "clinical_review": "pending_before_application"
+}

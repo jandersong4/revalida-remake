@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:26:49.740688+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "75a0fbd19510834978f2436c1faadedb082a97dbf2d62635dbaa313af70287f0",
+  "elapsed_seconds": 1.649,
+  "text": "{\"answer\":\"C\",\"justification\":\"A conduta adequada para suspeita de entorse de tornozelo, na ausência de sinais de fratura (ponto ósseo específico à palpação), segue o protocolo clínico que prioriza o manejo conservador. A imediata imobilização rígida (opção D) não é recomendada rotineiramente, pois o tratamento precoce com mobilização funcional e fisioterapia favorece a recuperação e previne rigidez. A aplicação de calor local (opção B) está contraindicada na fase aguda, devendo-se usar gelo. A solicitação de radiografia (opção A) seria indicada apenas se houvesse fatores de risco para fratura (como idade > 55 anos ou incapacidade de caminhar quatro passos imediatamente após o trauma), o que não se encaixa perfeitamente no perfil da jovem atleta que chegou deambulando. Portanto, a conduta mais adequada é iniciar fisioterapia motora precoce e solicitar a avaliação ortopédica para orientar o retorno às atividades.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A conduta adequada para suspeita de entorse de tornozelo, na ausência de sinais de fratura (ponto ósseo específico à palpação), segue o protocolo clínico que prioriza o manejo conservador. A imediata imobilização rígida (opção D) não é recomendada rotineiramente, pois o tratamento precoce com mobilização funcional e fisioterapia favorece a recuperação e previne rigidez. A aplicação de calor local (opção B) está contraindicada na fase aguda, devendo-se usar gelo. A solicitação de radiografia (opção A) seria indicada apenas se houvesse fatores de risco para fratura (como idade > 55 anos ou incapacidade de caminhar quatro passos imediatamente após o trauma), o que não se encaixa perfeitamente no perfil da jovem atleta que chegou deambulando. Portanto, a conduta mais adequada é iniciar fisioterapia motora precoce e solicitar a avaliação ortopédica para orientar o retorno às atividades.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-aaacd4d2-38e1-40fb-a2ee-e60621ee24a6",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 403,
+    "total_tokens": 645,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

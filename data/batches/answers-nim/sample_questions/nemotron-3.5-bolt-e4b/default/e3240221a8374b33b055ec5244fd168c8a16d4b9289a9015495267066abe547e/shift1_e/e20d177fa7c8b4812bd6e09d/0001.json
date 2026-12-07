@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:31.583394+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f402fc7a20676d5632fa9d27e259eec8819eb10ffbb075329cbf594c80d775dd",
+  "elapsed_seconds": 3.942,
+  "text": "{\"answer\": \"C\", \"justification\": \"A úlcera gástrica de 5 mm, sem sinais de complicação aguda (como perfuração evidente ou sangramento ativo) e em um paciente estável no pronto-socorro, geralmente é tratada clinicamente. O tratamento padrão envolve inibidores de bomba de prótons (IBP) por 6 a 8 semanas para promover a cicatrização. Após o tratamento, é crucial repetir a endoscopia para confirmar a cicatrização e realizar a pesquisa de Helicobacter pylori (se não foi feita previamente ou se o tratamento não foi guiado por teste). A alternativa A é excessiva (biópsias seriadas não são rotina para úlceras pequenas sem sinais de alarme); a alternativa B é inadequada, pois úlceras pequenas não requerem cirurgia imediata; a alternativa D é inadequada porque o tratamento de H. pylori deve ser guiado por testes (urease, cultura, ou teste respiratório), e não apenas empiricamente, embora a erradicação seja parte do tratamento da úlcera. A alternativa C representa o manejo mais seguro e baseado em evidências para úlceras não complicadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A úlcera gástrica de 5 mm, sem sinais de complicação aguda (como perfuração evidente ou sangramento ativo) e em um paciente estável no pronto-socorro, geralmente é tratada clinicamente. O tratamento padrão envolve inibidores de bomba de prótons (IBP) por 6 a 8 semanas para promover a cicatrização. Após o tratamento, é crucial repetir a endoscopia para confirmar a cicatrização e realizar a pesquisa de Helicobacter pylori (se não foi feita previamente ou se o tratamento não foi guiado por teste). A alternativa A é excessiva (biópsias seriadas não são rotina para úlceras pequenas sem sinais de alarme); a alternativa B é inadequada, pois úlceras pequenas não requerem cirurgia imediata; a alternativa D é inadequada porque o tratamento de H. pylori deve ser guiado por testes (urease, cultura, ou teste respiratório), e não apenas empiricamente, embora a erradicação seja parte do tratamento da úlcera. A alternativa C representa o manejo mais seguro e baseado em evidências para úlceras não complicadas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-05b03561-51dd-4b99-a5ce-c8e0c6632d95",
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 411,
+    "total_tokens": 667,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

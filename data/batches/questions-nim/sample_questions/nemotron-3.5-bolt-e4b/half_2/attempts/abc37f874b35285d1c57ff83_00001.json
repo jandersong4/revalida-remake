@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_79",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "6f4c1f065c5b8cdeadc1957bfd3244cbee8d5c3b7e58c9dea1088bf3835cfc68",
+  "timestamp": "2026-11-27T14:10:28.114133+00:00",
+  "raw_response": {
+    "id": "chatcmpl-05e4f8cc-1920-4689-b471-5bde5fd46bc2",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma gestação de alto risco, com diagnóstico prévio de descolamento prematuro de placenta (DPP) em fase estável, a equipe obstétrica está avaliando a conduta para o parto. Foi realizado o diagnóstico de descolamento prematuro de placenta e um dos médicos da equipe propôs a realização de amniotomia durante o toque vaginal, pois, ao exame físico, constatou-se que o colo é pérvio para 4 cm e é possível a palpação das membranas com facilidade, e que o bebê está em nível + 1 de plano de apresentação. Com relação à proposta da amniotomia, o médico estava\\nA) incorreto, pois a amniotomia se relaciona a um aumento de risco de embolia amniótica.\\nB) correto, pois a amniotomia se relaciona a um menor tempo de dequitação da placenta após o parto.\\nC) correto, pois a amniotomia se relaciona a redução do risco de coagulação intravascular disseminada.\\nD) incorreto, pois a amniotomia se relaciona a um risco aumentado de piora da zona de descolamento de placenta.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788628,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 243,
+      "prompt_tokens": 430,
+      "total_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-05e4f8cc-1920-4689-b471-5bde5fd46bc2",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma gestação de alto risco, com diagnóstico prévio de descolamento prematuro de placenta (DPP) em fase estável, a equipe obstétrica está avaliando a conduta para o parto. Foi realizado o diagnóstico de descolamento prematuro de placenta e um dos médicos da equipe propôs a realização de amniotomia durante o toque vaginal, pois, ao exame físico, constatou-se que o colo é pérvio para 4 cm e é possível a palpação das membranas com facilidade, e que o bebê está em nível + 1 de plano de apresentação. Com relação à proposta da amniotomia, o médico estava\\nA) incorreto, pois a amniotomia se relaciona a um aumento de risco de embolia amniótica.\\nB) correto, pois a amniotomia se relaciona a um menor tempo de dequitação da placenta após o parto.\\nC) correto, pois a amniotomia se relaciona a redução do risco de coagulação intravascular disseminada.\\nD) incorreto, pois a amniotomia se relaciona a um risco aumentado de piora da zona de descolamento de placenta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 430,
+    "total_tokens": 673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

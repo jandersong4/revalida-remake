@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:12.417547+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d511630b9f5082237171d7d847c7fe5e0e87c5eb39222c525a0371a7b57f8048",
+  "elapsed_seconds": 8.863,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresentou quadro sugestivo de pneumonia comunitária adquirida na comunidade (CAP) com derrame pleural. O tratamento inicial com amoxicilina + clavulanato foi iniciado. No terceiro dia, houve melhora clínica (febre, dispneia), mas persistência de sintomas (tosse, dor, hiporexia). A análise do líquido pleural é crucial: é amarelo-citrino, com predomínio neutrofílico (sugestivo de infecção bacteriana), pH 7,3, glicose 60 mg/dL, LHD 300 U/L e proteína 4 g/L. Estes achados são compatíveis com um derrame pleural inflamatório/infeccioso, mas não são francamente purulentos (pH > 7,2, glicose > 40 mg/dL, embora os valores estejam no limite inferior para ser classificado como exsudato purulento clássico, a presença de neutrofilia é chave). O Gram negativo não identificou bactérias. A glicose pleural (60 mg/dL) está abaixo do limite de 60 mg/dL para ser considerado um derrame purulento clássico, mas a análise não exclui infecção. Dado que o tratamento antibiótico inicial não resolveu completamente os sintomas e a etiologia bacteriana não foi confirmada pelo Gram, a investigação deve ser a busca por patógenos atípicos ou micobactérias (BAAR). A manutenção do antibiótico inicial, associada à coleta de BAAR em escarro, é o passo mais prudente antes de mudar a terapia (C) ou intervir cirurgicamente (A). A opção B é insuficiente por não investigar a etiologia persistente. A opção D permite a continuidade do tratamento empírico enquanto se investiga a causa persistente (BAAR), o que é padrão em CAP não resolvida, sem alterar a terapia imediatamente, a menos que haja sinais de falha terapêutica grave ou suspeita de patologia diferente (ex: tuberculose, que requer BAAR).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresentou quadro sugestivo de pneumonia comunitária adquirida na comunidade (CAP) com derrame pleural. O tratamento inicial com amoxicilina + clavulanato foi iniciado. No terceiro dia, houve melhora clínica (febre, dispneia), mas persistência de sintomas (tosse, dor, hiporexia). A análise do líquido pleural é crucial: é amarelo-citrino, com predomínio neutrofílico (sugestivo de infecção bacteriana), pH 7,3, glicose 60 mg/dL, LHD 300 U/L e proteína 4 g/L. Estes achados são compatíveis com um derrame pleural inflamatório/infeccioso, mas não são francamente purulentos (pH > 7,2, glicose > 40 mg/dL, embora os valores estejam no limite inferior para ser classificado como exsudato purulento clássico, a presença de neutrofilia é chave). O Gram negativo não identificou bactérias. A glicose pleural (60 mg/dL) está abaixo do limite de 60 mg/dL para ser considerado um derrame purulento clássico, mas a análise não exclui infecção. Dado que o tratamento antibiótico inicial não resolveu completamente os sintomas e a etiologia bacteriana não foi confirmada pelo Gram, a investigação deve ser a busca por patógenos atípicos ou micobactérias (BAAR). A manutenção do antibiótico inicial, associada à coleta de BAAR em escarro, é o passo mais prudente antes de mudar a terapia (C) ou intervir cirurgicamente (A). A opção B é insuficiente por não investigar a etiologia persistente. A opção D permite a continuidade do tratamento empírico enquanto se investiga a causa persistente (BAAR), o que é padrão em CAP não resolvida, sem alterar a terapia imediatamente, a menos que haja sinais de falha terapêutica grave ou suspeita de patologia diferente (ex: tuberculose, que requer BAAR).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3ed354fb-090d-4b5d-943c-3b5b5ced1c2f",
+  "usage": {
+    "completion_tokens": 449,
+    "prompt_tokens": 840,
+    "total_tokens": 1289,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

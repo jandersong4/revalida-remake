@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:50.425274+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "880c31b18c19566d632df89b7075da7a2f1b2e29726664f3df0c7f9efc4440fc",
+  "elapsed_seconds": 3.126,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente é menopausada há 3 anos, não possui útero (histerectomizada) e deseja tratamento para osteopenia/prevenção de osteoporose. A Terapia Hormonal (TH) em mulheres histerectomizadas, quando indicada para prevenção da osteoporose, deve ser feita com estrogênio (como estradiol) em doses adequadas, preferencialmente por via transdérmica, para maximizar a eficácia óssea e minimizar os riscos cardiovasculares e tromboembólicos associados à via oral. O raloxifeno (A) é um modulador seletivo do receptor de estrogênio (SERM) e pode ser usado, mas a TH transdérmica é frequentemente a primeira linha para osteoporose em pacientes sem contraindicações. A TH combinada oral (C) é contraindicada ou desnecessária, pois o útero está ausente, eliminando a necessidade de proteção endometrial. A opção D é incorreta, pois a TH é uma opção válida e eficaz para osteoporose em mulheres histerectomizadas, e o uso crônico de anti-inflamatórios não contraindica a TH, mas sim reforça a necessidade de manejo adequado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é menopausada há 3 anos, não possui útero (histerectomizada) e deseja tratamento para osteopenia/prevenção de osteoporose. A Terapia Hormonal (TH) em mulheres histerectomizadas, quando indicada para prevenção da osteoporose, deve ser feita com estrogênio (como estradiol) em doses adequadas, preferencialmente por via transdérmica, para maximizar a eficácia óssea e minimizar os riscos cardiovasculares e tromboembólicos associados à via oral. O raloxifeno (A) é um modulador seletivo do receptor de estrogênio (SERM) e pode ser usado, mas a TH transdérmica é frequentemente a primeira linha para osteoporose em pacientes sem contraindicações. A TH combinada oral (C) é contraindicada ou desnecessária, pois o útero está ausente, eliminando a necessidade de proteção endometrial. A opção D é incorreta, pois a TH é uma opção válida e eficaz para osteoporose em mulheres histerectomizadas, e o uso crônico de anti-inflamatórios não contraindica a TH, mas sim reforça a necessidade de manejo adequado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4897c926-109e-498f-9879-90490c881aef",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 328,
+    "total_tokens": 600,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

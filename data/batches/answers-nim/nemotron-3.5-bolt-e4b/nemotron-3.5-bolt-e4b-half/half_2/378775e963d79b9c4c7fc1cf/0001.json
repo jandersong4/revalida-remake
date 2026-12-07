@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:28.969075+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a3f6a574da26661172ac9a012a67388d3a06526067c65919b955ce943bb3333d",
+  "elapsed_seconds": 3.062,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está em cuidados paliativos exclusivos, com doença avançada (adenocarcinoma pulmonar metastático) e hipoxemia refratária, mas seu desejo expresso (diretiva antecipada de vontade) é de não receber medidas invasivas. Em cuidados paliativos, o foco é o alívio do sofrimento, e não a cura. A dispneia intensa e o desconforto respiratório devem ser manejados primariamente com controle sintomático, sendo a morfina (ou outros opioides) a terapia de escolha para alívio da dispneia refratária, conforme diretrizes de cuidados paliativos. As opções A e D (intubação/VM invasiva) violam a vontade expressa do paciente. A opção C (toracocentese) é um procedimento invasivo que deve ser ponderado frente à diretiva, mas o manejo sintomático da dispneia é a prioridade imediata e mais alinhada ao plano de cuidados paliativos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está em cuidados paliativos exclusivos, com doença avançada (adenocarcinoma pulmonar metastático) e hipoxemia refratária, mas seu desejo expresso (diretiva antecipada de vontade) é de não receber medidas invasivas. Em cuidados paliativos, o foco é o alívio do sofrimento, e não a cura. A dispneia intensa e o desconforto respiratório devem ser manejados primariamente com controle sintomático, sendo a morfina (ou outros opioides) a terapia de escolha para alívio da dispneia refratária, conforme diretrizes de cuidados paliativos. As opções A e D (intubação/VM invasiva) violam a vontade expressa do paciente. A opção C (toracocentese) é um procedimento invasivo que deve ser ponderado frente à diretiva, mas o manejo sintomático da dispneia é a prioridade imediata e mais alinhada ao plano de cuidados paliativos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b46aeabe-1323-4818-901b-62553dd1dfd5",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 397,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

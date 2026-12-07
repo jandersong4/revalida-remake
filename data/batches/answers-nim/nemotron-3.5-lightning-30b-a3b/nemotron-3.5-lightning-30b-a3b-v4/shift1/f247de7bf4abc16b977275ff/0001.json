@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:59.383848+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_71",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "21c51579a939fa586682a7457ce9c8fe7268a79869b244564017bb5038796c43",
+  "elapsed_seconds": 3.005,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro clássico de lombalgia mecânica (dor lombar crônica, piora ao final do dia, melhora com repouso, obesidade e sedentarismo). A radiografia mostra degeneração discal (redução do espaço intervertebral) sem sinais de inflamação sistêmica ou lesões ósseas agressivas. Não há sinais de artrite axial (como espondilite anquilosante) no exame físico. O manejo inicial da lombalgia mecânica inclui medidas não farmacológicas (orientação ergonomia, atividade física) e analgésicos/anti-inflamatórios não hormonais sob demanda, conforme diretrizes de prática clínica. As outras alternativas são inadequadas: A e B sugerem investigação para espondilite anquilosante (HLA-B27, sacroilíacas), inexistente neste caso; D indica uso de opioides como primeira linha, o que não é recomendado por diretrizes atuais devido aos riscos e pela existência de opções mais seguras.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clássico de lombalgia mecânica (dor lombar crônica, piora ao final do dia, melhora com repouso, obesidade e sedentarismo). A radiografia mostra degeneração discal (redução do espaço intervertebral) sem sinais de inflamação sistêmica ou lesões ósseas agressivas. Não há sinais de artrite axial (como espondilite anquilosante) no exame físico. O manejo inicial da lombalgia mecânica inclui medidas não farmacológicas (orientação ergonomia, atividade física) e analgésicos/anti-inflamatórios não hormonais sob demanda, conforme diretrizes de prática clínica. As outras alternativas são inadequadas: A e B sugerem investigação para espondilite anquilosante (HLA-B27, sacroilíacas), inexistente neste caso; D indica uso de opioides como primeira linha, o que não é recomendado por diretrizes atuais devido aos riscos e pela existência de opções mais seguras.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-98f5853f-3010-4734-bd7b-c7e99a51b1e8",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 434,
+    "total_tokens": 677,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

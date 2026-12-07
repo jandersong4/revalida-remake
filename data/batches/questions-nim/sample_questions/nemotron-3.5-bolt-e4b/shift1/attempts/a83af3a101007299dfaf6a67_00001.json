@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_39",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "087331ff375785c2915e030fec3833c951671edad33a22f329ecea1e2b2f1e48",
+  "timestamp": "2026-11-27T04:32:04.317793+00:00",
+  "raw_response": {
+    "id": "chatcmpl-044b6bc6-6111-4e9a-b3ec-9188988ebb6e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 65 anos, com histórico de cirurgia ortopédica recente (2 semanas) e uso de terapia de reposição hormonal, apresenta quadro agudo de dor unilateral em panturrilha, edema progressivo, e sinais de comprometimento hemodinâmico local. O exame físico revela dor à palpação, edema extenso e alteração do tempo de enchimento capilar. Qual a conduta mais urgente e prioritária neste cenário clínico?\\nA) Solicitar Eco-Doppler colorido venoso de membro inferior.\\nB) Indicar tratamento imediato em hospital terciário.\\nC) Prescrever repouso, analgésicos e heparina ou enoxaparina por via subcutânea.\\nD) Prescrever repouso, anti-inflamatório não hormonal e ácido acetil salicílico 100 mg ao dia.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753924,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 185,
+      "prompt_tokens": 478,
+      "total_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-044b6bc6-6111-4e9a-b3ec-9188988ebb6e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 65 anos, com histórico de cirurgia ortopédica recente (2 semanas) e uso de terapia de reposição hormonal, apresenta quadro agudo de dor unilateral em panturrilha, edema progressivo, e sinais de comprometimento hemodinâmico local. O exame físico revela dor à palpação, edema extenso e alteração do tempo de enchimento capilar. Qual a conduta mais urgente e prioritária neste cenário clínico?\\nA) Solicitar Eco-Doppler colorido venoso de membro inferior.\\nB) Indicar tratamento imediato em hospital terciário.\\nC) Prescrever repouso, analgésicos e heparina ou enoxaparina por via subcutânea.\\nD) Prescrever repouso, anti-inflamatório não hormonal e ácido acetil salicílico 100 mg ao dia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 478,
+    "total_tokens": 663,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

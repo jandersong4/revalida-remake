@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:59.520064+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "407104c918fbabded6cc01dc1bddf0d8752219a95d495888d6ed796cca3bfbf8",
+  "elapsed_seconds": 3.347,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta pneumonia adquirida na comunidade (PAC) em melhora parcial, sem sinais de gravidade (instabilidade hemodinâmica ou insuficiência respiratória), e o tratamento antibiótico (amoxicilina + clavulanato) foi iniciado há 3 dias. A conduta mais adequada neste momento é a manutenção do tratamento conforme prescrito e o acompanhamento clínico. A repetição do estudo radiológico em 1 semana é padrão para avaliar a resolução da consolidação pulmonar após o curso terapêutico inicial. As outras opções são inadequadas: A) Drenagem de tórax é reservada para complicações (ex: empiema, pneumotórax), ausentes no caso. C) Não há indicação de troca de antibiótico, pois o tratamento inicial é apropriado para PAC não complicada. D) A coleta de BAAR é indicada se houver suspeita de tuberculose, o que não é o quadro inicial (PAC bacteriana), e não é prioritário antes de avaliar a resposta ao tratamento antibiótico padrão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta pneumonia adquirida na comunidade (PAC) em melhora parcial, sem sinais de gravidade (instabilidade hemodinâmica ou insuficiência respiratória), e o tratamento antibiótico (amoxicilina + clavulanato) foi iniciado há 3 dias. A conduta mais adequada neste momento é a manutenção do tratamento conforme prescrito e o acompanhamento clínico. A repetição do estudo radiológico em 1 semana é padrão para avaliar a resolução da consolidação pulmonar após o curso terapêutico inicial. As outras opções são inadequadas: A) Drenagem de tórax é reservada para complicações (ex: empiema, pneumotórax), ausentes no caso. C) Não há indicação de troca de antibiótico, pois o tratamento inicial é apropriado para PAC não complicada. D) A coleta de BAAR é indicada se houver suspeita de tuberculose, o que não é o quadro inicial (PAC bacteriana), e não é prioritário antes de avaliar a resposta ao tratamento antibiótico padrão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-355827cb-bd23-416b-8525-7740e0b65378",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 400,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

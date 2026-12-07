@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_2",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "44a1a6bc8dba5f63fb7ec326039c1eb16c60ea0f790a817de127e4feb3e6b689",
+  "timestamp": "2026-11-27T13:51:07.411659+00:00",
+  "raw_response": {
+    "id": "chatcmpl-7e16f46b-d319-4b9e-9bef-eb9622ff488a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um recém-nascido com 20 dias de vida dá entrada em serviço médico de urgência com história referida de queda da cama após ter rolado para fora dela há 6 horas. Pais referem hipoatividade desde então. **No entanto, durante a anamnese detalhada, os pais demonstram comportamento defensivo, inconsistências no relato do evento e histórico familiar de violência doméstica, além de sinais sutis de lesões não compatíveis com a queda relatada.**\\nA) traumatismo cranioencefálico decorrente da queda da cama.\\nB) acidente vascular cerebral decorrente de malformação vascular.\\nC) síndrome de Shaken Baby (bebê sacudido) decorrente de maus-tratos.\\nD) tromboembolismo gorduroso resultante da queda.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787468,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 175,
+      "prompt_tokens": 357,
+      "total_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-7e16f46b-d319-4b9e-9bef-eb9622ff488a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um recém-nascido com 20 dias de vida dá entrada em serviço médico de urgência com história referida de queda da cama após ter rolado para fora dela há 6 horas. Pais referem hipoatividade desde então. **No entanto, durante a anamnese detalhada, os pais demonstram comportamento defensivo, inconsistências no relato do evento e histórico familiar de violência doméstica, além de sinais sutis de lesões não compatíveis com a queda relatada.**\\nA) traumatismo cranioencefálico decorrente da queda da cama.\\nB) acidente vascular cerebral decorrente de malformação vascular.\\nC) síndrome de Shaken Baby (bebê sacudido) decorrente de maus-tratos.\\nD) tromboembolismo gorduroso resultante da queda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 357,
+    "total_tokens": 532,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

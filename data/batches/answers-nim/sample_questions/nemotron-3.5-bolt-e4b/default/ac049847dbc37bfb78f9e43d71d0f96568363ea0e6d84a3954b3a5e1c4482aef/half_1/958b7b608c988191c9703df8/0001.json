@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:02.491814+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_34",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "63e4aa5f1175ea6e64a6ac1aa6da4fc2c2ac5a7f6f19078b304cf37adb3928dd",
+  "elapsed_seconds": 3.344,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente possui uma mutação homozigótica do gene da metilenotetrahidrofolato redutase (MTHFR). Embora essa mutação esteja associada a um risco aumentado de trombose em alguns contextos, a presença isolada da mutação, sem outros fatores de risco trombofílico (como histórico pessoal/familiar de trombose, outras trombofilias conhecidas) e com todos os exames laboratoriais (hemograma, coagulograma, função renal) normais, e estando assintomática, não justifica a profilaxia anticoagulante imediata (opções C e D). A solicitação de exames adicionais (opção B e D) é desnecessária neste momento, pois o risco não é clinicamente evidente. O manejo inicial, na ausência de fatores de risco estabelecidos ou manifestações clínicas, é o seguimento do pré-natal habitual (opção A), monitorando a gestação de perto, mas sem intervenção profilática agressiva.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente possui uma mutação homozigótica do gene da metilenotetrahidrofolato redutase (MTHFR). Embora essa mutação esteja associada a um risco aumentado de trombose em alguns contextos, a presença isolada da mutação, sem outros fatores de risco trombofílico (como histórico pessoal/familiar de trombose, outras trombofilias conhecidas) e com todos os exames laboratoriais (hemograma, coagulograma, função renal) normais, e estando assintomática, não justifica a profilaxia anticoagulante imediata (opções C e D). A solicitação de exames adicionais (opção B e D) é desnecessária neste momento, pois o risco não é clinicamente evidente. O manejo inicial, na ausência de fatores de risco estabelecidos ou manifestações clínicas, é o seguimento do pré-natal habitual (opção A), monitorando a gestação de perto, mas sem intervenção profilática agressiva.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cf084ce0-18d3-4e14-bb6f-e484411b285d",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 389,
+    "total_tokens": 611,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

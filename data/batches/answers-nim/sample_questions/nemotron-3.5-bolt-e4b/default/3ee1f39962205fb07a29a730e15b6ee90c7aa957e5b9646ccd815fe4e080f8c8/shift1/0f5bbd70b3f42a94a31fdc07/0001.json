@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:55.217122+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8e908e9ebbdd582155eb89e161d489c6357b1faf56846811f5b7ce77e7290888",
+  "elapsed_seconds": 6.212,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um fator de risco modificável (ex-tabagista) e, mais importante, um histórico de pólipo adenomatoso (embora o enunciado mencione 'pólipo hiperplásico', a presença de qualquer pólipo detectado em rastreamento, especialmente se for um pólipo que necessitou de remoção, eleva o risco acima do baixo, exigindo vigilância mais rigorosa). Diretrizes brasileiras (e internacionais) recomendam que pacientes com pólipos adenomatosos (ou mesmo hiperplásicos, dependendo da classificação e tamanho, mas a presença de lesão exige vigilância) sejam monitorados por colonoscopia em intervalos menores do que o rastreamento populacional (que é geralmente a cada 2 ou 5 anos, dependendo da modalidade). Para pólipos pequenos (como 0,4 cm), o acompanhamento usual é a colonoscopia em 3 a 5 anos, mas a presença de um evento de rastreamento recente (3 meses) e a necessidade de estratificação de risco o colocam em um grupo de risco que requer vigilância mais frequente do que o rastreamento populacional padrão. A opção B (risco moderado; colonoscopia anual) reflete uma vigilância mais intensiva após a detecção de lesão, embora o intervalo exato possa variar (3-5 anos é comum), a colonoscopia é a modalidade preferencial após pólipo, e o risco não é estritamente 'baixo' devido ao achado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um fator de risco modificável (ex-tabagista) e, mais importante, um histórico de pólipo adenomatoso (embora o enunciado mencione 'pólipo hiperplásico', a presença de qualquer pólipo detectado em rastreamento, especialmente se for um pólipo que necessitou de remoção, eleva o risco acima do baixo, exigindo vigilância mais rigorosa). Diretrizes brasileiras (e internacionais) recomendam que pacientes com pólipos adenomatosos (ou mesmo hiperplásicos, dependendo da classificação e tamanho, mas a presença de lesão exige vigilância) sejam monitorados por colonoscopia em intervalos menores do que o rastreamento populacional (que é geralmente a cada 2 ou 5 anos, dependendo da modalidade). Para pólipos pequenos (como 0,4 cm), o acompanhamento usual é a colonoscopia em 3 a 5 anos, mas a presença de um evento de rastreamento recente (3 meses) e a necessidade de estratificação de risco o colocam em um grupo de risco que requer vigilância mais frequente do que o rastreamento populacional padrão. A opção B (risco moderado; colonoscopia anual) reflete uma vigilância mais intensiva após a detecção de lesão, embora o intervalo exato possa variar (3-5 anos é comum), a colonoscopia é a modalidade preferencial após pólipo, e o risco não é estritamente 'baixo' devido ao achado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-912372e7-4cb1-4a83-80e9-9441d99aaf74",
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 333,
+    "total_tokens": 665,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

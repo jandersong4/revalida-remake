@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_79",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 6,
+  "attempt_in_pass": 6,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "7dd1cd28f5b1311c40482650b945df47527bfd24407107e9c89441489bc779b9",
+  "timestamp": "2026-11-27T14:44:05.002191+00:00",
+  "raw_response": {
+    "id": "chatcmpl-cae3ea41-210e-4569-b214-92cffe9e150a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 35 anos, com histórico de febre e artralgias intermitentes há 6 meses, apresenta quadro clínico atual de dispneia aos esforços e palpitações. PA = 120 x 70 mmHg; FC = 87 bpm. Ritmo cardíaco é irregular, em 2 tempos, com 1.ª bulha hiperfonética e presença de sopro diastólico (2+/6+) em ponta, melhor audível em semi-decúbito lateral esquerdo; um ruído protodiastólico curto, de alta frequência, é também auscultado no foco mitral, mas não se observa reforço do ruflar diastólico. Há anicardiosfigmia. Não é detectada turgência jugular a 45°. Estertores crepitantes finos são auscultados em bases. Não há congestão hepática, nem edema de MMII. Exames complementares iniciais (incluindo VHS) revelam-se normais, sendo a pesquisa de ASLO e swab de orofaringe negativos para infecção por Streptococcus pyogenes. Eletrocardiograma revela ritmo de fibrilação atrial, com QT normal. Diante dos dados relatados, a melhor explicação para o quadro da paciente é\\nA) insuficiência valvar aórtica.\\nB) estenose mitral reumática.\\nC) cardite reumática aguda.\\nD) endocardite infecciosa de septo interventricular.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790645,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 320,
+      "prompt_tokens": 512,
+      "total_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-cae3ea41-210e-4569-b214-92cffe9e150a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 35 anos, com histórico de febre e artralgias intermitentes há 6 meses, apresenta quadro clínico atual de dispneia aos esforços e palpitações. PA = 120 x 70 mmHg; FC = 87 bpm. Ritmo cardíaco é irregular, em 2 tempos, com 1.ª bulha hiperfonética e presença de sopro diastólico (2+/6+) em ponta, melhor audível em semi-decúbito lateral esquerdo; um ruído protodiastólico curto, de alta frequência, é também auscultado no foco mitral, mas não se observa reforço do ruflar diastólico. Há anicardiosfigmia. Não é detectada turgência jugular a 45°. Estertores crepitantes finos são auscultados em bases. Não há congestão hepática, nem edema de MMII. Exames complementares iniciais (incluindo VHS) revelam-se normais, sendo a pesquisa de ASLO e swab de orofaringe negativos para infecção por Streptococcus pyogenes. Eletrocardiograma revela ritmo de fibrilação atrial, com QT normal. Diante dos dados relatados, a melhor explicação para o quadro da paciente é\\nA) insuficiência valvar aórtica.\\nB) estenose mitral reumática.\\nC) cardite reumática aguda.\\nD) endocardite infecciosa de septo interventricular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 320,
+    "prompt_tokens": 512,
+    "total_tokens": 832,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

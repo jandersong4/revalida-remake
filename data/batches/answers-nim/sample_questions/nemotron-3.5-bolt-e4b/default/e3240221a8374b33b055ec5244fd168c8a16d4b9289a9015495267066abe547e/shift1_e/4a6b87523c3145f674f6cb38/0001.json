@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:11.750167+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "38d058d396d0690f62c1e6cda2f0f00062f84a60c085f483a6c5143cb846ac84",
+  "elapsed_seconds": 3.035,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta quadro compatível com sífilis primária (úlcera indolor que cicatrizou espontaneamente) e teste rápido positivo. O tratamento padrão ouro para sífilis em adultos, conforme diretrizes brasileiras e internacionais, é a penicilina benzatina. Para sífilis primária, secundária ou latente recente, a dose única de 2,4 milhões de unidades de penicilina benzatina é suficiente. O acompanhamento deve ser feito com VDRL (ou RPR) para controle de cura, monitorando a queda dos títulos. As opções B e A são incompletas, pois o tratamento deve ser iniciado com base no diagnóstico provável/confirmado por teste rápido, e não apenas por testes confirmatórios adicionais antes do tratamento. A opção D descreve um esquema de tratamento mais prolongado, inadequado para sífilis primária/recente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro compatível com sífilis primária (úlcera indolor que cicatrizou espontaneamente) e teste rápido positivo. O tratamento padrão ouro para sífilis em adultos, conforme diretrizes brasileiras e internacionais, é a penicilina benzatina. Para sífilis primária, secundária ou latente recente, a dose única de 2,4 milhões de unidades de penicilina benzatina é suficiente. O acompanhamento deve ser feito com VDRL (ou RPR) para controle de cura, monitorando a queda dos títulos. As opções B e A são incompletas, pois o tratamento deve ser iniciado com base no diagnóstico provável/confirmado por teste rápido, e não apenas por testes confirmatórios adicionais antes do tratamento. A opção D descreve um esquema de tratamento mais prolongado, inadequado para sífilis primária/recente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e67f3462-52fb-4215-93f6-49921d0743cb",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 374,
+    "total_tokens": 573,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

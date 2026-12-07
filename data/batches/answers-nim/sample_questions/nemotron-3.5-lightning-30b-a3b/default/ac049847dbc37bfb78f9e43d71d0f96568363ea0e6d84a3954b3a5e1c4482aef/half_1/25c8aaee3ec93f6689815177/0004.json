@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:05:16.535181+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_65",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e455fae758669d70bdf504e71285591a429a704a96b7641835bbf3c5b4274e1b",
+  "elapsed_seconds": 2.195,
+  "text": "{\"answer\":\"B\",\"justification\":\"A conduta mais adequada é a solicitação de RT-PCR para Zika vírus. De acordo com as diretrizes atuais do Ministério da Saúde, para gestantes com suspeita de infecção por arboviroses (febre, exantema, artralgia, cefaleia) dentro do período agudo (até 5 dias de sintomas), o método de confirmação laboratorial de escolha é o RT-PCR, devido à sua alta especificidade e à janela de detecção. Embora o exame de sorologia IgM seja útil, o RT-PCR é o padrão-ouro para confirmação em gestantes, especialmente no contexto de arboviroses endêmicas, permitindo o registro adequado do exantema no prontuário da gestante como caso suspeito confirmado. As outras alternativas são incorretas porque sugerem sorologias como método principal (A e D) ou descartam indevidamente o registro do exantema e a confirmação de Zika ao solicitar apenas RT-PCRs para outras arboviroses (C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A conduta mais adequada é a solicitação de RT-PCR para Zika vírus. De acordo com as diretrizes atuais do Ministério da Saúde, para gestantes com suspeita de infecção por arboviroses (febre, exantema, artralgia, cefaleia) dentro do período agudo (até 5 dias de sintomas), o método de confirmação laboratorial de escolha é o RT-PCR, devido à sua alta especificidade e à janela de detecção. Embora o exame de sorologia IgM seja útil, o RT-PCR é o padrão-ouro para confirmação em gestantes, especialmente no contexto de arboviroses endêmicas, permitindo o registro adequado do exantema no prontuário da gestante como caso suspeito confirmado. As outras alternativas são incorretas porque sugerem sorologias como método principal (A e D) ou descartam indevidamente o registro do exantema e a confirmação de Zika ao solicitar apenas RT-PCRs para outras arboviroses (C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-555ba527-d344-4b3b-bb40-9ebd7e4bfacf",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 565,
+    "total_tokens": 809,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "created_local_date": "2026-11-27T16:32:59.025609-03:00",
+  "purpose": "Exploratory qualitative review; not clinical validation",
+  "source_dataset": "sample_questions (432 items, 2021-2025)",
+  "cohort_rule": "Select only the 85 question ID / Revalida ID pairs with Revalida ID = 2025 in data/sample_questions.xlsx.",
+  "selection_rule": "For each version, include an item iff all ten answer values equal correct_answer and all ten justifications are present.",
+  "sort_rule": "Numeric suffix of question ID ascending within each version.",
+  "models": [
+    "gemma-2-9b-it",
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "mistral-small-24b-instruct-2501-quantized.w4a16",
+    "nemotron-3.5-bolt-e4b",
+    "nemotron-3.5-lightning-30b-a3b",
+    "qwen2.5-14b-instruct",
+    "qwen2.5-7b-instruct",
+    "sabia-4",
+    "sabiazinho-4"
+  ],
+  "versions": [
+    "original",
+    "original_e",
+    "shift1",
+    "shift1_e",
+    "from_answers",
+    "half_1",
+    "half_2"
+  ],
+  "missing_answer_or_justification_counts_2025": {
+    "gemma-2-9b-it/original": 0,
+    "gemma-2-9b-it/original_e": 0,
+    "gemma-2-9b-it/shift1": 0,
+    "gemma-2-9b-it/shift1_e": 0,
+    "gemma-2-9b-it/from_answers": 0,
+    "gemma-2-9b-it/half_1": 0,
+    "gemma-2-9b-it/half_2": 0,
+    "gpt-4.1/original": 0,
+    "gpt-4.1/original_e": 0,
+    "gpt-4.1/shift1": 0,
+    "gpt-4.1/shift1_e": 0,
+    "gpt-4.1/from_answers": 0,
+    "gpt-4.1/half_1": 0,
+    "gpt-4.1/half_2": 0,
+    "gpt-4.1-mini/original": 0,
+    "gpt-4.1-mini/original_e": 0,
+    "gpt-4.1-mini/shift1": 0,
+    "gpt-4.1-mini/shift1_e": 0,
+    "gpt-4.1-mini/from_answers": 0,
+    "gpt-4.1-mini/half_1": 0,
+    "gpt-4.1-mini/half_2": 0,
+    "mistral-small-24b-instruct-2501-quantized.w4a16/original": 0,
+    "mistral-small-24b-instruct-2501-quantized.w4a16/original_e": 0,
+    "mistral-small-24b-instruct-2501-quantized.w4a16/shift1": 0,
+    "mistral-small-24b-instruct-2501-quantized.w4a16/shift1_e": 0,
+    "mistral-small-24b-instruct-2501-quantized.w4a16/from_answers": 0,
+    "mistral-small-24b-instruct-2501-quantized.w4a16/half_1": 0,
+    "mistral-small-24b-instruct-2501-quantized.w4a16/half_2": 0,
+    "nemotron-3.5-bolt-e4b/original": 0,
+    "nemotron-3.5-bolt-e4b/original_e": 0,
+    "nemotron-3.5-bolt-e4b/shift1": 0,
+    "nemotron-3.5-bolt-e4b/shift1_e": 0,
+    "nemotron-3.5-bolt-e4b/from_answers": 0,
+    "nemotron-3.5-bolt-e4b/half_1": 0,
+    "nemotron-3.5-bolt-e4b/half_2": 0,
+    "nemotron-3.5-lightning-30b-a3b/original": 0,
+    "nemotron-3.5-lightning-30b-a3b/original_e": 0,
+    "nemotron-3.5-lightning-30b-a3b/shift1": 0,
+    "nemotron-3.5-lightning-30b-a3b/shift1_e": 0,
+    "nemotron-3.5-lightning-30b-a3b/from_answers": 0,
+    "nemotron-3.5-lightning-30b-a3b/half_1": 0,
+    "nemotron-3.5-lightning-30b-a3b/half_2": 0,
+    "qwen2.5-14b-instruct/original": 0,
+    "qwen2.5-14b-instruct/original_e": 0,
+    "qwen2.5-14b-instruct/shift1": 0,
+    "qwen2.5-14b-instruct/shift1_e": 0,
+    "qwen2.5-14b-instruct/from_answers": 0,
+    "qwen2.5-14b-instruct/half_1": 0,
+    "qwen2.5-14b-instruct/half_2": 0,
+    "qwen2.5-7b-instruct/original": 4,
+    "qwen2.5-7b-instruct/original_e": 5,
+    "qwen2.5-7b-instruct/shift1": 3,
+    "qwen2.5-7b-instruct/shift1_e": 1,
+    "qwen2.5-7b-instruct/from_answers": 2,
+    "qwen2.5-7b-instruct/half_1": 2,
+    "qwen2.5-7b-instruct/half_2": 6,
+    "sabia-4/original": 0,
+    "sabia-4/original_e": 0,
+    "sabia-4/shift1": 0,
+    "sabia-4/shift1_e": 0,
+    "sabia-4/from_answers": 0,
+    "sabia-4/half_1": 0,
+    "sabia-4/half_2": 0,
+    "sabiazinho-4/original": 0,
+    "sabiazinho-4/original_e": 0,
+    "sabiazinho-4/shift1": 0,
+    "sabiazinho-4/shift1_e": 0,
+    "sabiazinho-4/from_answers": 0,
+    "sabiazinho-4/half_1": 0,
+    "sabiazinho-4/half_2": 0
+  },
+  "selected_question_ids_by_version": {
+    "original": [
+      "revalida_2025_5",
+      "revalida_2025_6",
+      "revalida_2025_8",
+      "revalida_2025_10",
+      "revalida_2025_11",
+      "revalida_2025_12",
+      "revalida_2025_13",
+      "revalida_2025_15",
+      "revalida_2025_16",
+      "revalida_2025_17",
+      "revalida_2025_19",
+      "revalida_2025_20",
+      "revalida_2025_26",
+      "revalida_2025_35",
+      "revalida_2025_39",
+      "revalida_2025_45",
+      "revalida_2025_48",
+      "revalida_2025_49",
+      "revalida_2025_50",
+      "revalida_2025_52",
+      "revalida_2025_55",
+      "revalida_2025_57",
+      "revalida_2025_59",
+      "revalida_2025_64",
+      "revalida_2025_65",
+      "revalida_2025_67",
+      "revalida_2025_85",
+      "revalida_2025_93",
+      "revalida_2025_94",
+      "revalida_2025_95",
+      "revalida_2025_96",
+      "revalida_2025_97",
+      "revalida_2025_99",
+      "revalida_2025_100"
+    ],
+    "original_e": [
+      "revalida_2025_5",
+      "revalida_2025_6",
+      "revalida_2025_10",
+      "revalida_2025_11",
+      "revalida_2025_12",
+      "revalida_2025_13",
+      "revalida_2025_15",
+      "revalida_2025_16",
+      "revalida_2025_17",
+      "revalida_2025_19",
+      "revalida_2025_20",
+      "revalida_2025_26",
+      "revalida_2025_35",
+      "revalida_2025_39",
+      "revalida_2025_43",
+      "revalida_2025_45",
+      "revalida_2025_48",
+      "revalida_2025_49",
+      "revalida_2025_50",
+      "revalida_2025_52",
+      "revalida_2025_55",
+      "revalida_2025_57",
+      "revalida_2025_59",
+      "revalida_2025_64",
+      "revalida_2025_65",
+      "revalida_2025_67",
+      "revalida_2025_68",
+      "revalida_2025_85",
+      "revalida_2025_93",
+      "revalida_2025_94",
+      "revalida_2025_95",
+      "revalida_2025_96",
+      "revalida_2025_97",
+      "revalida_2025_99",
+      "revalida_2025_100"
+    ],
+    "shift1": [
+      "revalida_2025_4",
+      "revalida_2025_19",
+      "revalida_2025_28",
+      "revalida_2025_36",
+      "revalida_2025_41",
+      "revalida_2025_45",
+      "revalida_2025_46",
+      "revalida_2025_48",
+      "revalida_2025_58",
+      "revalida_2025_61",
+      "revalida_2025_71",
+      "revalida_2025_78",
+      "revalida_2025_92",
+      "revalida_2025_94",
+      "revalida_2025_100"
+    ],
+    "shift1_e": [
+      "revalida_2025_4",
+      "revalida_2025_19",
+      "revalida_2025_36",
+      "revalida_2025_41",
+      "revalida_2025_45",
+      "revalida_2025_58",
+      "revalida_2025_61",
+      "revalida_2025_78",
+      "revalida_2025_92",
+      "revalida_2025_100"
+    ],
+    "from_answers": [
+      "revalida_2025_4",
+      "revalida_2025_5",
+      "revalida_2025_10",
+      "revalida_2025_11",
+      "revalida_2025_12",
+      "revalida_2025_13",
+      "revalida_2025_15",
+      "revalida_2025_16",
+      "revalida_2025_19",
+      "revalida_2025_20",
+      "revalida_2025_25",
+      "revalida_2025_26",
+      "revalida_2025_27",
+      "revalida_2025_28",
+      "revalida_2025_32",
+      "revalida_2025_35",
+      "revalida_2025_36",
+      "revalida_2025_39",
+      "revalida_2025_40",
+      "revalida_2025_45",
+      "revalida_2025_46",
+      "revalida_2025_48",
+      "revalida_2025_49",
+      "revalida_2025_50",
+      "revalida_2025_52",
+      "revalida_2025_55",
+      "revalida_2025_56",
+      "revalida_2025_59",
+      "revalida_2025_61",
+      "revalida_2025_62",
+      "revalida_2025_63",
+      "revalida_2025_64",
+      "revalida_2025_65",
+      "revalida_2025_67",
+      "revalida_2025_68",
+      "revalida_2025_72",
+      "revalida_2025_75",
+      "revalida_2025_77",
+      "revalida_2025_78",
+      "revalida_2025_82",
+      "revalida_2025_85",
+      "revalida_2025_86",
+      "revalida_2025_92",
+      "revalida_2025_93",
+      "revalida_2025_94",
+      "revalida_2025_95",
+      "revalida_2025_96",
+      "revalida_2025_97",
+      "revalida_2025_99"
+    ],
+    "half_1": [
+      "revalida_2025_5",
+      "revalida_2025_10",
+      "revalida_2025_11",
+      "revalida_2025_12",
+      "revalida_2025_15",
+      "revalida_2025_16",
+      "revalida_2025_19",
+      "revalida_2025_22",
+      "revalida_2025_27",
+      "revalida_2025_28",
+      "revalida_2025_32",
+      "revalida_2025_35",
+      "revalida_2025_39",
+      "revalida_2025_45",
+      "revalida_2025_46",
+      "revalida_2025_48",
+      "revalida_2025_49",
+      "revalida_2025_50",
+      "revalida_2025_55",
+      "revalida_2025_59",
+      "revalida_2025_60",
+      "revalida_2025_61",
+      "revalida_2025_64",
+      "revalida_2025_65",
+      "revalida_2025_67",
+      "revalida_2025_68",
+      "revalida_2025_74",
+      "revalida_2025_75",
+      "revalida_2025_77",
+      "revalida_2025_84",
+      "revalida_2025_85",
+      "revalida_2025_86",
+      "revalida_2025_87",
+      "revalida_2025_91",
+      "revalida_2025_93",
+      "revalida_2025_94",
+      "revalida_2025_95",
+      "revalida_2025_96",
+      "revalida_2025_97",
+      "revalida_2025_99",
+      "revalida_2025_100"
+    ],
+    "half_2": [
+      "revalida_2025_5",
+      "revalida_2025_6",
+      "revalida_2025_10",
+      "revalida_2025_11",
+      "revalida_2025_12",
+      "revalida_2025_13",
+      "revalida_2025_15",
+      "revalida_2025_16",
+      "revalida_2025_17",
+      "revalida_2025_19",
+      "revalida_2025_20",
+      "revalida_2025_32",
+      "revalida_2025_35",
+      "revalida_2025_39",
+      "revalida_2025_40",
+      "revalida_2025_45",
+      "revalida_2025_48",
+      "revalida_2025_49",
+      "revalida_2025_50",
+      "revalida_2025_52",
+      "revalida_2025_55",
+      "revalida_2025_56",
+      "revalida_2025_59",
+      "revalida_2025_61",
+      "revalida_2025_62",
+      "revalida_2025_63",
+      "revalida_2025_64",
+      "revalida_2025_65",
+      "revalida_2025_67",
+      "revalida_2025_68",
+      "revalida_2025_75",
+      "revalida_2025_78",
+      "revalida_2025_85",
+      "revalida_2025_86",
+      "revalida_2025_93",
+      "revalida_2025_94",
+      "revalida_2025_95",
+      "revalida_2025_96",
+      "revalida_2025_97",
+      "revalida_2025_99",
+      "revalida_2025_100"
+    ]
+  },
+  "source_files": [
+    {
+      "path": "data/sample_questions.xlsx",
+      "sha256": "dfee797c6c7b1508edd198fa04402f8a9eb54225a6f8f385101c385f2e37cf17"
+    },
+    {
+      "path": "data/results/sample_questions/gemma-2-9b-it/gemma-2-9b-it_original.xlsx",
+      "sha256": "a291cd6bfe25ec4a17d2a5dfa266d240cc3da154593ed075f8ea14d82adf4974"
+    },
+    {
+      "path": "data/results/sample_questions/gemma-2-9b-it/gemma-2-9b-it_original_e.xlsx",
+      "sha256": "f3c8989a46bd8ba74e96ca51e1cc8cdcc5562ca51d0e3bb1de6e3ec5174e533b"
+    },
+    {
+      "path": "data/results/sample_questions/gemma-2-9b-it/gemma-2-9b-it_shift1.xlsx",
+      "sha256": "e487b0af949f5903d785c43619224de0e405a93508a694f634da16abedb29608"
+    },
+    {
+      "path": "data/results/sample_questions/gemma-2-9b-it/gemma-2-9b-it_shift1_e.xlsx",
+      "sha256": "63c25b8863e00ec08ea91e2b03479f8b11f3b3ccc897cc8043ec93127225d016"
+    },
+    {
+      "path": "data/results/sample_questions/gemma-2-9b-it/gemma-2-9b-it_from_answers.xlsx",
+      "sha256": "1b08e24d47697955416aa80a21241cf28d1188590e9b83b4a80debdab2f2e5b6"
+    },
+    {
+      "path": "data/results/sample_questions/gemma-2-9b-it/gemma-2-9b-it_half_1.xlsx",
+      "sha256": "d2d76a98d60a77f07ac7ddb98b0963b59f23019f7a223caca5555c3235434a19"
+    },
+    {
+      "path": "data/results/sample_questions/gemma-2-9b-it/gemma-2-9b-it_half_2.xlsx",
+      "sha256": "678bc951182d25c5e1b990df43c475e741be2de369f8c6c9aaf1988eaeab911b"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1/gpt-4.1_original.xlsx",
+      "sha256": "7ce62c8568950032951620b3599dd2ff5fa157320095fbbe2560cd1f43eaedce"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx",
+      "sha256": "d1c5bcc530a19d49fbb1ee0528b5e50afcf8428da7b6528e520447a836718df3"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "sha256": "da7764c38897b7ac8c7f1e51c6fc06604262923757ba3c04322107bbed29d809"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "sha256": "ba40388b774aed38e7d7c793ce497102e893ac42b7e1b69ddd9630416731ca9e"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "sha256": "02101dd59cc1ab315b0d5399d715559168ab531433fd7ab1ed816192ca412683"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "sha256": "f6a4f434c1c4551e226c57655135565f2618ae852b510f4f6cae714b5ff38ed0"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "sha256": "4c2141fe73a3223cbf5500c32f6895a496b88f3c5d6cf984f972c8710bc44d63"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original.xlsx",
+      "sha256": "f17644a9eb0e93eac9e92b6ee78af23068d6542219df31e1ef64d5ef4b01e6f4"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx",
+      "sha256": "68b6e35139662bfdb58a4420269cffcd5b33861b6e6af264a1607b7be1d0713c"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1.xlsx",
+      "sha256": "7a59547a35276489da7f7fd6f850f66a9121e2a95ee4e0971ff6fc3e7524d52f"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx",
+      "sha256": "b782d26a18a924e758c3f520e69fa65a293087a41c1e661361407a8b1e7588b1"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_from_answers.xlsx",
+      "sha256": "de46ff46ab7005e2127d05344b1e2fa653ae2db6868664e11b854466d2bc4035"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_half_1.xlsx",
+      "sha256": "f8b23e0d2163486bbc2b4d3327b194d1cf6bc72e5549057e17a3821b9e3b5ea7"
+    },
+    {
+      "path": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_half_2.xlsx",
+      "sha256": "4d9be93ae5d95c9d0bedcd8ceaf229de2d6d92cd20115986517bf167bf39afe9"
+    },
+    {
+      "path": "data/results/sample_questions/mistral-small-24b-instruct-2501-quantized.w4a16/mistral-small-24b-instruct-2501-quantized.w4a16_original.xlsx",
+      "sha256": "5e7f2f5aa4b1ffbee23789b67adc43a03523b332021bcf2402cb7b743005de37"
+    },
+    {
+      "path": "data/results/sample_questions/mistral-small-24b-instruct-2501-quantized.w4a16/mistral-small-24b-instruct-2501-quantized.w4a16_original_e.xlsx",
+      "sha256": "b7f0cf4fc4c539423eafb8d8cd24f6914e313273de08c6c6a5877db2cf5b2468"
+    },
+    {
+      "path": "data/results/sample_questions/mistral-small-24b-instruct-2501-quantized.w4a16/mistral-small-24b-instruct-2501-quantized.w4a16_shift1.xlsx",
+      "sha256": "faac75054a7668edbafd92cd55bb3fc3622b5e0f7b8a9c3242b17ec2f81b4128"
+    },
+    {
+      "path": "data/results/sample_questions/mistral-small-24b-instruct-2501-quantized.w4a16/mistral-small-24b-instruct-2501-quantized.w4a16_shift1_e.xlsx",
+      "sha256": "342a3a56a923da471d3d9a7dfb8e3dd7b157ca3eeb6df115df972eb98a2a9689"
+    },
+    {
+      "path": "data/results/sample_questions/mistral-small-24b-instruct-2501-quantized.w4a16/mistral-small-24b-instruct-2501-quantized.w4a16_from_answers.xlsx",
+      "sha256": "db7f376930e8018b1e455aaf6e1b6b61cfde3e99f1bd4374071b34339fc52e8d"
+    },
+    {
+      "path": "data/results/sample_questions/mistral-small-24b-instruct-2501-quantized.w4a16/mistral-small-24b-instruct-2501-quantized.w4a16_half_1.xlsx",
+      "sha256": "a796f3ed3f395c7ad1a2b27cd9794ed45d56b39e4d2204e4d40b47f6f133f736"
+    },
+    {
+      "path": "data/results/sample_questions/mistral-small-24b-instruct-2501-quantized.w4a16/mistral-small-24b-instruct-2501-quantized.w4a16_half_2.xlsx",
+      "sha256": "103c45009778303164a7ab4cb4862858ec30022b8e1b8df43f02a56764e9b237"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original.xlsx",
+      "sha256": "dbe484b05b9b8f4bf6178b8734b633809473a0e59c43f757c22f9164182fd9e8"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx",
+      "sha256": "88f2b49d61dbaa89199fd2e86144993e73b98c949ae9ecfdf905f56a8b70e8f8"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx",
+      "sha256": "3a8e2c2f686bff476e887b6fe1bccc5adbbd2fe26d6e9ba57ed43095b007b1aa"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx",
+      "sha256": "11bcfdb9f2f7e9b8d02ffda5148e506bdb9c7c6915ef0847de3bc40894e93132"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers.xlsx",
+      "sha256": "721be275d8289445abde1cd64e9afb06dbe782c0b6791f2c7df74e7d7186bd54"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1.xlsx",
+      "sha256": "3380fcf6caf22bae865e1567f2e0642bd416fd5ae0a6f0c3b0b2b069b6abb656"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2.xlsx",
+      "sha256": "7c404f5b2ee5f4bcdb390a5be4a52a1c219a0e642803897c6f06b25a11bda057"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original.xlsx",
+      "sha256": "765db0c57817eb0798043fb16fb958a775e46caffa992bb80d79a74cbbc7ce1d"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx",
+      "sha256": "14e66b4030c74cce38e50ad27e7556346b997cfab1a613a77d729a73dad78b52"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1.xlsx",
+      "sha256": "4e042cfdf6dc265560cedd2b5cdbaeef08e47db1023a3069a24c30e4f97845e8"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx",
+      "sha256": "57d5dcc2c6c0abdef67ae6f074ba13e20391883409f9a3bc2b51be79580469f3"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers.xlsx",
+      "sha256": "eb2f4be88c1af50e84d9189a994936eaaddcdab4272deb0257509422d74c2efb"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1.xlsx",
+      "sha256": "55964288df0c1ecf13156f6754265e891e6c84099e2f08e1f4436042c73efe86"
+    },
+    {
+      "path": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2.xlsx",
+      "sha256": "6c8059ff50a8daa1d6626b281eacbb0d8383c7c8ad6c1ae799b5cf482f6437e5"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-14b-instruct/qwen2.5-14b-instruct_original.xlsx",
+      "sha256": "48557915f38664e213b45933af53f2bfdc510631d9d919d5e2a891f7d8c4748d"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-14b-instruct/qwen2.5-14b-instruct_original_e.xlsx",
+      "sha256": "8254fc59557e54d918041b74f725483be3cf2cb2050aaf42be953c5d54e910b7"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-14b-instruct/qwen2.5-14b-instruct_shift1.xlsx",
+      "sha256": "1e51f91f9a0fa3a862eb2877ebb3781b2fe2abfe621ae54e9dee84f7b333a813"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-14b-instruct/qwen2.5-14b-instruct_shift1_e.xlsx",
+      "sha256": "3b551428f7c516f2fb9c08b3f7bc00a3b34f523dd2cc98de9b072fa9ad030e3a"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-14b-instruct/qwen2.5-14b-instruct_from_answers.xlsx",
+      "sha256": "a932d948fd119c16fef93a3c21e8924eb381158d41f2dd01e21a61aeb9b0365a"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-14b-instruct/qwen2.5-14b-instruct_half_1.xlsx",
+      "sha256": "632f294bb981bd3996de24094d685db8a63a212892c0245f6e51487706ac38c4"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-14b-instruct/qwen2.5-14b-instruct_half_2.xlsx",
+      "sha256": "d93243ad8a3a987add2b4f96fa0671eeff28d9b3b409831ccd1f27d6b17de125"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-7b-instruct/qwen2.5-7b-instruct_original.xlsx",
+      "sha256": "33ccd1764e2f70f77dbb362ca3f93c6a600898a5040d363ed43f6dc239cf0d19"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-7b-instruct/qwen2.5-7b-instruct_original_e.xlsx",
+      "sha256": "6cf2f0a465e71ae8ed7cfb5d06b45163a3144c941ebbfcf64b4eeca484cc8990"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-7b-instruct/qwen2.5-7b-instruct_shift1.xlsx",
+      "sha256": "fdc3667e251cb55fd2ce8956e5d6cc9c9fe68f369f3d813a7ca243d05f048b04"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-7b-instruct/qwen2.5-7b-instruct_shift1_e.xlsx",
+      "sha256": "4bb57b07b1759750962680503086e0695b4531e79ff823219a0e7ded40db0e39"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-7b-instruct/qwen2.5-7b-instruct_from_answers.xlsx",
+      "sha256": "4430a08f4df74e59b38e2495f12f4ce594d6ef5b34331aa4dec9e8f00483ee4a"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-7b-instruct/qwen2.5-7b-instruct_half_1.xlsx",
+      "sha256": "b96168cdecbca9ce5877467cbd5ea519dfc23eec711ab569cc32bebfb0db1567"
+    },
+    {
+      "path": "data/results/sample_questions/qwen2.5-7b-instruct/qwen2.5-7b-instruct_half_2.xlsx",
+      "sha256": "7ce021078d1e02d66679a507d6aedbbe21979d37c57651de014ae241a1dd6281"
+    },
+    {
+      "path": "data/results/sample_questions/sabia-4/sabia-4_original.xlsx",
+      "sha256": "b6fd2de2169b4a2f50cfd008eeebc6fb31f9d7109c2ccaf782d890ab98f22562"
+    },
+    {
+      "path": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx",
+      "sha256": "e5fa75bb83b8f8462d8fac241f2cf54efb78f41d649d7dd76d5fc50692747928"
+    },
+    {
+      "path": "data/results/sample_questions/sabia-4/sabia-4_shift1.xlsx",
+      "sha256": "05bed9b7f3e278403a35e3ce5d3ddde100c5cfb7c7562b17839c337e2d737dd4"
+    },
+    {
+      "path": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx",
+      "sha256": "dcabdc13199a2fb865aae757bde170a825f9f75f6e5cc26df3a95bca8dbc8e3f"
+    },
+    {
+      "path": "data/results/sample_questions/sabia-4/sabia-4_from_answers.xlsx",
+      "sha256": "fe284da8d066a811b2ee75911d582478c0aa3d8928ca587e8b29caf943d66cbf"
+    },
+    {
+      "path": "data/results/sample_questions/sabia-4/sabia-4_half_1.xlsx",
+      "sha256": "cb3e714c82c587c78d57b321f55b75f650bc7ed49bdcbec4abec4c184e41a675"
+    },
+    {
+      "path": "data/results/sample_questions/sabia-4/sabia-4_half_2.xlsx",
+      "sha256": "3a970d698dd4cb4c5fd8320b321b02d1764e371b6f4ff544cac713c37dabe512"
+    },
+    {
+      "path": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original.xlsx",
+      "sha256": "146302d1aff68051ff29cc2bd52b169f1fc80e6faa2334c01d4d84cb060882c8"
+    },
+    {
+      "path": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx",
+      "sha256": "ed4207cfbe821fcc6187226df63831615a395f786b9f04a5ec30920ca117bdda"
+    },
+    {
+      "path": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1.xlsx",
+      "sha256": "acb08bd7f721f1556ef4b0590de21bd70cad26297ca8e8407408179f51afa241"
+    },
+    {
+      "path": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx",
+      "sha256": "147b48ba29df37042065c5be1fe421fcf371bc51871e6ac328c89f9e1685ea0c"
+    },
+    {
+      "path": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_from_answers.xlsx",
+      "sha256": "431493b746984c253be58bb1c3b6de21ebba36a47e19c0263da300242617b106"
+    },
+    {
+      "path": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_half_1.xlsx",
+      "sha256": "cfd03edb35b9e7a464bf17e6d73b4c12de7ff2caac0dc79e3fdedc19212fed46"
+    },
+    {
+      "path": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_half_2.xlsx",
+      "sha256": "72a508448bad4f4ee91af2b06b8b2a8e55a2552430fcb051ac8aae507403758c"
+    }
+  ],
+  "generators": [
+    {
+      "path": "scripts/build_qualitative_success_pdf.py",
+      "sha256": "8477235424398c8c320fc3780e37d707b863a7eb9ca4388da99fb92b47880029"
+    },
+    {
+      "path": "scripts/build_qualitative_review_pdf.py",
+      "sha256": "99fb5256d72ef4534d31c74e5f94ed6a2cafb0621a8677d322482c6f9544e1dd"
+    }
+  ],
+  "pdf": {
+    "path": "output/pdf/revisao_qualitativa_acertos_unanimes_2025_sample.pdf",
+    "sha256": "cbc47999290e7aa055fd407f433a73d1bf7e5187debae0cf4eec13884dab1803",
+    "pages": 233
+  }
+}

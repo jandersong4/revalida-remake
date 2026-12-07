@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:21.272006+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_98",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "503b2b70deb51ead335685be9cd47a6651dea318c38892f721a2bec357d5bbd8",
+  "elapsed_seconds": 3.028,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está em período pós-operatório recente (3 semanas) de gastrectomia vertical e apresenta dor abdominal periumbilical, distensão e abaulamento discreto na região da incisão cirúrgica, sem sinais sistêmicos graves (febre/peritonite). Este quadro é altamente sugestivo de complicação local da cirurgia, como uma hérnia incisional. A radiografia de abdome (ou, idealmente, uma ultrassonografia focada na incisão ou tomografia computadorizada) é o exame inicial mais adequado para avaliar a presença de hérnia ou outras complicações locais da parede abdominal. As outras opções são menos prováveis: Colelitíase não se relaciona diretamente com a incisão; Síndrome de Dumping ocorre mais tardiamente e tem sintomas específicos (hipoglicemia, diarreia); Dilatação esofágica/esofagite não são complicações primárias esperadas 3 semanas após gastrectomia, e a apresentação clínica aponta para um problema da parede abdominal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está em período pós-operatório recente (3 semanas) de gastrectomia vertical e apresenta dor abdominal periumbilical, distensão e abaulamento discreto na região da incisão cirúrgica, sem sinais sistêmicos graves (febre/peritonite). Este quadro é altamente sugestivo de complicação local da cirurgia, como uma hérnia incisional. A radiografia de abdome (ou, idealmente, uma ultrassonografia focada na incisão ou tomografia computadorizada) é o exame inicial mais adequado para avaliar a presença de hérnia ou outras complicações locais da parede abdominal. As outras opções são menos prováveis: Colelitíase não se relaciona diretamente com a incisão; Síndrome de Dumping ocorre mais tardiamente e tem sintomas específicos (hipoglicemia, diarreia); Dilatação esofágica/esofagite não são complicações primárias esperadas 3 semanas após gastrectomia, e a apresentação clínica aponta para um problema da parede abdominal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fa012987-5f6e-4824-ae06-081997615679",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 362,
+    "total_tokens": 587,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

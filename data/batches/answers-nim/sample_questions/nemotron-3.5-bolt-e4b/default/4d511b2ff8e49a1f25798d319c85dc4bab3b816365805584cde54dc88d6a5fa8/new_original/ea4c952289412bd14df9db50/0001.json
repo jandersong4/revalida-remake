@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:17:18.441324+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "557186ec46b39e16d6da0c727fcc0647fef38648fdbe266c35d04030bfdd8e6a",
+  "elapsed_seconds": 2.522,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta tireotoxicose (aumento de volume cervical, nódulo palpável de 3cm) e fatores de risco (história familiar de câncer de tireoide). O manejo inicial de um nódulo tireoidiano sintomático ou suspeito, especialmente com histórico familiar, deve incluir a avaliação da malignidade. A Punção Aspirativa por Agulha Fina (PAAF) é o método padrão-ouro para caracterizar nódulos tireoidianos e determinar a necessidade de intervenção cirúrgica. A cintilografia de tireoide (A) é útil para avaliar a funcionalidade do nódulo (quente vs. frio), mas não substitui a PAAF em nódulos suspeitos ou de tamanho significativo. Encaminhar diretamente para cirurgia (C) sem a caracterização histopatológica é inadequado. Portanto, a PAAF é a conduta diagnóstica mais adequada neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta tireotoxicose (aumento de volume cervical, nódulo palpável de 3cm) e fatores de risco (história familiar de câncer de tireoide). O manejo inicial de um nódulo tireoidiano sintomático ou suspeito, especialmente com histórico familiar, deve incluir a avaliação da malignidade. A Punção Aspirativa por Agulha Fina (PAAF) é o método padrão-ouro para caracterizar nódulos tireoidianos e determinar a necessidade de intervenção cirúrgica. A cintilografia de tireoide (A) é útil para avaliar a funcionalidade do nódulo (quente vs. frio), mas não substitui a PAAF em nódulos suspeitos ou de tamanho significativo. Encaminhar diretamente para cirurgia (C) sem a caracterização histopatológica é inadequado. Portanto, a PAAF é a conduta diagnóstica mais adequada neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-163ba83e-ffa4-475f-9f34-7cba65cb881e",
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 339,
+    "total_tokens": 547,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:11:40.936799+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1e999c50c3ef82fba7ebdd3a24770062e4087b7c9af98605f6bc2fca083d32e8",
+  "elapsed_seconds": 1.767,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de choque hemorrágico (taquicardia, hipotensão e instabilidade hemodinâmica persistente apesar de cristaloides) com suspeita de fratura pélvica aberta ou lesão vascular, dada a mecânica de trauma (aterro contra parede) e dor no hipogástrio. A estabilização pélvica com cinta ou lençol é a conduta inicial padrão para controlar o sangramento retroperitoneal associado a fraturas pélvicas, reduzindo o fluxo sanguíneo e estabilizando o paciente antes de intervenções definitivas ou transfusão de hemocomponentes. A radiografia (A) é importante, mas a estabilização vem primeiro. A cirurgia (C) não é a conduta inicial sem tentativa de controle não cirúrgico. As cristaloides sozinhas (D) são insuficientes diante de hemorragia ativa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de choque hemorrágico (taquicardia, hipotensão e instabilidade hemodinâmica persistente apesar de cristaloides) com suspeita de fratura pélvica aberta ou lesão vascular, dada a mecânica de trauma (aterro contra parede) e dor no hipogástrio. A estabilização pélvica com cinta ou lençol é a conduta inicial padrão para controlar o sangramento retroperitoneal associado a fraturas pélvicas, reduzindo o fluxo sanguíneo e estabilizando o paciente antes de intervenções definitivas ou transfusão de hemocomponentes. A radiografia (A) é importante, mas a estabilização vem primeiro. A cirurgia (C) não é a conduta inicial sem tentativa de controle não cirúrgico. As cristaloides sozinhas (D) são insuficientes diante de hemorragia ativa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a53afe4e-2998-4107-98be-c4fabcf85b6d",
+  "usage": {
+    "completion_tokens": 212,
+    "prompt_tokens": 450,
+    "total_tokens": 662,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

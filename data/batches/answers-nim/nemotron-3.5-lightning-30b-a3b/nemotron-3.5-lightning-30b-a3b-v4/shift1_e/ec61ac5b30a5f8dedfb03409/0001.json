@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:07:34.876202+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_50",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "901e475984a5040f0175b70d391b899e67888443e5f5f1e9db72157adc87eb84",
+  "elapsed_seconds": 3.59,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro clínico sugestivo de esquistossomose (dor abdominal crônica, diarreia, emagrecimento, prurido, hepatosplenomegalia e eosinofilia). O exame Kato-Katz tem baixa sensibilidade para a detecção de ovos de Schistosoma nas fases agudas ou em carga parasitaria baixa. A conduta correta diante de um resultado negativo suspeito ou inconclusivo em paciente com alta suspeita clínica é solicitar o método de Hoffman (sedimentação espontânea de fezes), que é mais sensível para a detecção de ovos. Portanto, a alternativa D descreve a conduta correta para o caso de resultado negativo, e não para um resultado positivo. A alternativa C é a conduta adequada caso o diagnóstico seja confirmado (positivo em método mais sensível ou sorologia), indicando tratamento com praziquantel e notificação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clínico sugestivo de esquistossomose (dor abdominal crônica, diarreia, emagrecimento, prurido, hepatosplenomegalia e eosinofilia). O exame Kato-Katz tem baixa sensibilidade para a detecção de ovos de Schistosoma nas fases agudas ou em carga parasitaria baixa. A conduta correta diante de um resultado negativo suspeito ou inconclusivo em paciente com alta suspeita clínica é solicitar o método de Hoffman (sedimentação espontânea de fezes), que é mais sensível para a detecção de ovos. Portanto, a alternativa D descreve a conduta correta para o caso de resultado negativo, e não para um resultado positivo. A alternativa C é a conduta adequada caso o diagnóstico seja confirmado (positivo em método mais sensível ou sorologia), indicando tratamento com praziquantel e notificação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a3a4975f-a2f6-40f8-a412-320dbff8b549",
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 427,
+    "total_tokens": 642,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:17:21.513516+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6b6c8c6fd042a6617f3276f0c30f2fc12d981421d8b84b2935ead0d12b7d7379",
+  "elapsed_seconds": 3.927,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta Cetoacidose Diabética (CAD), evidenciada por hiperglicemia (350 mg/dL), acidose metabólica (pH 7,20, Bicarbonato 10 mEq/L), cetonúria e hálito cetônico. O tratamento inicial (reposição hídrica e insulina) foi iniciado, mas a complicação subsequente é a redução do nível de consciência associada à bradicardia. A hipocalemia é uma complicação comum e grave no tratamento da CAD com insulina e fluidos, pois a insulina promove o deslocamento de potássio para o interior das células. A bradicardia e a alteração do nível de consciência podem ser sinais de hipocalemia grave. Portanto, a reposição de potássio (40 mEq/L em solução intravenosa) é crucial e deve ser monitorada rigorosamente, sendo a intervenção mais adequada para corrigir essa complicação eletrolítica antes de outras medidas, a menos que o potássio sérico já esteja normal ou alto. Bicarbonato (A) é usado em acidose grave (pH < 6,9) e não é a primeira linha. Glicose (B) é administrada se a glicemia cair abaixo de 250-300 mg/dL durante o tratamento, não como tratamento primário para a complicação descrita. A alternativa D aborda a correção eletrolítica essencial para prevenir arritmias e manter a função neurológica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta Cetoacidose Diabética (CAD), evidenciada por hiperglicemia (350 mg/dL), acidose metabólica (pH 7,20, Bicarbonato 10 mEq/L), cetonúria e hálito cetônico. O tratamento inicial (reposição hídrica e insulina) foi iniciado, mas a complicação subsequente é a redução do nível de consciência associada à bradicardia. A hipocalemia é uma complicação comum e grave no tratamento da CAD com insulina e fluidos, pois a insulina promove o deslocamento de potássio para o interior das células. A bradicardia e a alteração do nível de consciência podem ser sinais de hipocalemia grave. Portanto, a reposição de potássio (40 mEq/L em solução intravenosa) é crucial e deve ser monitorada rigorosamente, sendo a intervenção mais adequada para corrigir essa complicação eletrolítica antes de outras medidas, a menos que o potássio sérico já esteja normal ou alto. Bicarbonato (A) é usado em acidose grave (pH < 6,9) e não é a primeira linha. Glicose (B) é administrada se a glicemia cair abaixo de 250-300 mg/dL durante o tratamento, não como tratamento primário para a complicação descrita. A alternativa D aborda a correção eletrolítica essencial para prevenir arritmias e manter a função neurológica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1ef448ec-6262-457f-b5de-7293ae079b72",
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 526,
+    "total_tokens": 855,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

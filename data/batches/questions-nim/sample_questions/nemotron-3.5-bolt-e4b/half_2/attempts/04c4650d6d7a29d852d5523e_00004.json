@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_81",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 4,
+  "attempt_in_pass": 4,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c35fb59382fba1d64a1ce9255b9689257476525bbcfe475dbd146f25e3ad7e29",
+  "timestamp": "2026-11-27T14:44:18.496310+00:00",
+  "raw_response": {
+    "id": "chatcmpl-dc2a9c91-7221-48e8-8dfd-5c86c63badcc",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente gestante, com tipo sanguíneo O negativo, é primigesta e não possui histórico de transfusões ou gestações anteriores. Exames laboratoriais normais. Tipo sanguíneo O negativo e do marido A positivo. Não apresentou cartão pré-natal e não tinha nenhum exame em sua posse. Diante da situação apresentada, a conduta a ser adotada é\\nA) solicitar a dosagem de anticorpos irregulares e, caso negativa, aplicar a imunoglobulina anti-D.\\nB) aplicar a imunoglobulina anti-D e acompanhar com exames semanais a elevação dos anticorpos irregulares.\\nC) realizar a imunização com imunoglobulina anti-D e encaminhar para o pré-natal para dosar os anticorpos irregulares.\\nD) aplicar a imunoglobulina anti-D semanalmente até completar 34 semanas, caso os anticorpos irregulares sejam positivos.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790658,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 195,
+      "prompt_tokens": 397,
+      "total_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-dc2a9c91-7221-48e8-8dfd-5c86c63badcc",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente gestante, com tipo sanguíneo O negativo, é primigesta e não possui histórico de transfusões ou gestações anteriores. Exames laboratoriais normais. Tipo sanguíneo O negativo e do marido A positivo. Não apresentou cartão pré-natal e não tinha nenhum exame em sua posse. Diante da situação apresentada, a conduta a ser adotada é\\nA) solicitar a dosagem de anticorpos irregulares e, caso negativa, aplicar a imunoglobulina anti-D.\\nB) aplicar a imunoglobulina anti-D e acompanhar com exames semanais a elevação dos anticorpos irregulares.\\nC) realizar a imunização com imunoglobulina anti-D e encaminhar para o pré-natal para dosar os anticorpos irregulares.\\nD) aplicar a imunoglobulina anti-D semanalmente até completar 34 semanas, caso os anticorpos irregulares sejam positivos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 397,
+    "total_tokens": 592,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

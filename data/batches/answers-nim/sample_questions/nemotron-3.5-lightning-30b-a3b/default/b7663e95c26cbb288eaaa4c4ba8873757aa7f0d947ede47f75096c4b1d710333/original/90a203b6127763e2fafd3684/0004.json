@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:27:26.200589+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_76",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8fe3d93c076be06a1e7b89e259e8bb3bdf7d29382a7e98eb44828c16d14ef42a",
+  "elapsed_seconds": 2.321,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve uma mulher assintomática com teste rápido (TR) positivo para sífilis. O TR é um teste de rastreamento não treponêmico (detecta anticorpos anti-lipoproteína). Em casos de teste rápido positivo, a conduta padrão é confirmar o resultado com um teste treponêmico (como FTA-ABS ou TP-PA). No entanto, a questão foca na conduta terapêutica. Como a paciente é assintomática e o TR é positivo, ela deve ser tratada para sífilis latente (provavelmente latente recente, dada a recente exposição ao companheiro diagnosticado). O esquema para sífilis latente (benzetacil ou penicilina G benzatina) é o adequado. A alternativa C indica o tratamento com esquema de sífilis latente tardia, que, embora o termo 'tardia' possa sugerir duração maior, é a opção que se aproxima da conduta correta de tratar uma sífilis latente assintomática confirmada, diferentemente das outras opções que sugerem esquemas incorretos (primária) ou pular o tratamento/confirmação inadequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve uma mulher assintomática com teste rápido (TR) positivo para sífilis. O TR é um teste de rastreamento não treponêmico (detecta anticorpos anti-lipoproteína). Em casos de teste rápido positivo, a conduta padrão é confirmar o resultado com um teste treponêmico (como FTA-ABS ou TP-PA). No entanto, a questão foca na conduta terapêutica. Como a paciente é assintomática e o TR é positivo, ela deve ser tratada para sífilis latente (provavelmente latente recente, dada a recente exposição ao companheiro diagnosticado). O esquema para sífilis latente (benzetacil ou penicilina G benzatina) é o adequado. A alternativa C indica o tratamento com esquema de sífilis latente tardia, que, embora o termo 'tardia' possa sugerir duração maior, é a opção que se aproxima da conduta correta de tratar uma sífilis latente assintomática confirmada, diferentemente das outras opções que sugerem esquemas incorretos (primária) ou pular o tratamento/confirmação inadequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a6ff91e6-83fb-494f-9cc0-1bbdd921a8ca",
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 336,
+    "total_tokens": 605,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

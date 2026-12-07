@@ -1,0 +1,51 @@
+{
+  "question ID": "revalida_2022_50",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 3,
+  "attempt_in_pass": 3,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "4d4196bed4cfa31c4e157aa455af6028146835f9b1f87b17a9da6e847edb24bb",
+  "timestamp": "2026-11-27T14:16:09.894591+00:00",
+  "error": {
+    "type": "RateLimitError",
+    "message": "Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}",
+    "status_code": 429
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:18:24.992757+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f4c8240d1dbedd30dfdc3e5156d8e784d124bececed7d44951d0fded897096b0",
+  "elapsed_seconds": 3.347,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais de toxicidade por sulfato de magnésio (mal-estar, tonturas, sonolência, reflexo patelar ausente) e sinais de depleção volêmica (diurese de 70 mL em 4 horas). A toxicidade por magnésio é caracterizada por depressão neuromuscular (reflexos diminuídos/ausentes) e depressão respiratória/cardíaca, não apenas por hipertensão. O tratamento da toxicidade por magnésio é a suspensão imediata da infusão e a administração de glicose (para antagonizar o efeito do magnésio no SNC) e, se necessário, cálcio intravenoso. A dose de infusão não deve ser aumentada (A). A adição de cristaloides e furosemida (C) é inadequada, pois a depleção volêmica deve ser corrigida com cristaloides, mas a prioridade é reverter a toxicidade. A hidralazina (D) é um anti-hipertensivo, mas a PA já está em 140x90 mmHg (melhora após o tratamento com sulfato de magnésio) e o foco imediato é a toxicidade, não a hipertensão. Portanto, nenhuma das opções A, C ou D é o manejo correto para a intoxicação por sulfato de magnésio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais de toxicidade por sulfato de magnésio (mal-estar, tonturas, sonolência, reflexo patelar ausente) e sinais de depleção volêmica (diurese de 70 mL em 4 horas). A toxicidade por magnésio é caracterizada por depressão neuromuscular (reflexos diminuídos/ausentes) e depressão respiratória/cardíaca, não apenas por hipertensão. O tratamento da toxicidade por magnésio é a suspensão imediata da infusão e a administração de glicose (para antagonizar o efeito do magnésio no SNC) e, se necessário, cálcio intravenoso. A dose de infusão não deve ser aumentada (A). A adição de cristaloides e furosemida (C) é inadequada, pois a depleção volêmica deve ser corrigida com cristaloides, mas a prioridade é reverter a toxicidade. A hidralazina (D) é um anti-hipertensivo, mas a PA já está em 140x90 mmHg (melhora após o tratamento com sulfato de magnésio) e o foco imediato é a toxicidade, não a hipertensão. Portanto, nenhuma das opções A, C ou D é o manejo correto para a intoxicação por sulfato de magnésio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f59c3c3a-d59e-4916-b947-0d388810fa34",
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 424,
+    "total_tokens": 717,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

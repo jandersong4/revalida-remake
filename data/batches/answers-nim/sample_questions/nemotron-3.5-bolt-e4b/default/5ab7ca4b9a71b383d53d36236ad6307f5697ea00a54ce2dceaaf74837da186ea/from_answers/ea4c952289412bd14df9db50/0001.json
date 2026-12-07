@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:40.086747+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d3dc89bf55a51806e8eb65aedaf8e3c93fb85f64869ed9dbb03f302019844d0b",
+  "elapsed_seconds": 3.533,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em um paciente com bócio difuso e função tireoidiana normal, a ultrassonografia de tireoide é o exame de imagem de primeira linha e mais adequado para caracterizar o bócio (tamanho, ecotextura, presença de nódulos suspeitos) e guiar condutas futuras. A cintilografia é mais útil para avaliar a captação de iodo (hiper/hipofunção), o que já foi descartado pelos exames laboratoriais normais. A punção aspirativa por agulha fina (PAAF) é reservada para nódulos suspeitos identificados na ultrassonografia, e não para um bócio difuso sem nódulos evidentes. O encaminhamento cirúrgico é prematuro sem caracterização adequada do bócio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em um paciente com bócio difuso e função tireoidiana normal, a ultrassonografia de tireoide é o exame de imagem de primeira linha e mais adequado para caracterizar o bócio (tamanho, ecotextura, presença de nódulos suspeitos) e guiar condutas futuras. A cintilografia é mais útil para avaliar a captação de iodo (hiper/hipofunção), o que já foi descartado pelos exames laboratoriais normais. A punção aspirativa por agulha fina (PAAF) é reservada para nódulos suspeitos identificados na ultrassonografia, e não para um bócio difuso sem nódulos evidentes. O encaminhamento cirúrgico é prematuro sem caracterização adequada do bócio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-165f5658-c4ac-4eae-bd20-c72da2da2431",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 269,
+    "total_tokens": 447,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

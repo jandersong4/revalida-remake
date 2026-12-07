@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:29:52.386072+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "27258cfda83ecd858e28df58372e0b344cb6c146169daabb7c828f47154a875c",
+  "elapsed_seconds": 2.25,
+  "text": "{\"answer\": \"A\", \"justification\": \"O pH (7,10) está baixo, indicando acidemia. A PaCO2 (60 mmHg) está alta (normal ~35-45 mmHg), indicando acidose respiratória. O HCO3- (18 mEq/L) está baixo (normal ~22-28 mEq/L), indicando acidose metabólica. Como ambos os componentes (respiratório e metabólico) estão alterados na direção ácida, a principal alteração é uma acidose mista (respiratória e metabólica). Não há compensação evidente, pois ambos os distúrbios estão presentes simultaneamente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O pH (7,10) está baixo, indicando acidemia. A PaCO2 (60 mmHg) está alta (normal ~35-45 mmHg), indicando acidose respiratória. O HCO3- (18 mEq/L) está baixo (normal ~22-28 mEq/L), indicando acidose metabólica. Como ambos os componentes (respiratório e metabólico) estão alterados na direção ácida, a principal alteração é uma acidose mista (respiratória e metabólica). Não há compensação evidente, pois ambos os distúrbios estão presentes simultaneamente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-164152c2-dde9-47d5-9be2-2800ea2b015c",
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 299,
+    "total_tokens": 446,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

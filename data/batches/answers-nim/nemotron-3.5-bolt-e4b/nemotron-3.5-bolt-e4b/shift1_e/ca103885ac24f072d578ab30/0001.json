@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:45.483097+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "55c9f43d0d02c2711434c3d07f6b85b8e1416352d0208e5f0fe96d17a03bff86",
+  "elapsed_seconds": 3.177,
+  "text": "{\"answer\": \"E\", \"justification\": \"O paciente apresenta carcinoma epidermoide invasivo do esôfago, uma neoplasia maligna. A conduta inicial para um câncer esofágico sintomático (disfagia progressiva, perda ponderal, hematêmese) não é a dilatação endoscópica (D), nem a fundoplicatura (C), pois o tratamento primário é multimodal (cirurgia, quimiorradioterapia ou quimioterapia, dependendo do estágio). A esofagectomia (A) pode ser necessária, mas a indicação cirúrgica depende da estadiamento (TNM) e da capacidade do paciente, e não é a 'conduta inicial' sem avaliação completa. A toxina botulínica (B) é um tratamento paliativo para disfagia não maligna ou em estágios muito avançados, mas não é o tratamento inicial para um carcinoma invasivo. Portanto, a conduta inicial mais apropriada é a avaliação oncológica completa (estadiamento, biópsia confirmada, avaliação de comorbidades) para definir o melhor plano terapêutico (cirurgia, quimiorradioterapia ou paliativo), o que não está representado por nenhuma das opções A, B, C ou D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente apresenta carcinoma epidermoide invasivo do esôfago, uma neoplasia maligna. A conduta inicial para um câncer esofágico sintomático (disfagia progressiva, perda ponderal, hematêmese) não é a dilatação endoscópica (D), nem a fundoplicatura (C), pois o tratamento primário é multimodal (cirurgia, quimiorradioterapia ou quimioterapia, dependendo do estágio). A esofagectomia (A) pode ser necessária, mas a indicação cirúrgica depende da estadiamento (TNM) e da capacidade do paciente, e não é a 'conduta inicial' sem avaliação completa. A toxina botulínica (B) é um tratamento paliativo para disfagia não maligna ou em estágios muito avançados, mas não é o tratamento inicial para um carcinoma invasivo. Portanto, a conduta inicial mais apropriada é a avaliação oncológica completa (estadiamento, biópsia confirmada, avaliação de comorbidades) para definir o melhor plano terapêutico (cirurgia, quimiorradioterapia ou paliativo), o que não está representado por nenhuma das opções A, B, C ou D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-99f82715-9fd9-4f3b-bd69-b932fe46c514",
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 357,
+    "total_tokens": 626,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

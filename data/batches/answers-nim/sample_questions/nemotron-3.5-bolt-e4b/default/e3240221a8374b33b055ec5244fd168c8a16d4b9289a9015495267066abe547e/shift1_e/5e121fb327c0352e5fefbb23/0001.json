@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:36.216062+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_68",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8fd152ac5edd63a957cbaadc3ff26336299b1555a386f1a9264cda8ff732e67d",
+  "elapsed_seconds": 4.089,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (febre alta, dor lombar, prostração, dor à palpação do flanco direito) em criança sugere pielonefrite aguda. O exame de urina tipo I mostra leucocitúria intensa, mas a urocultura é negativa (baixa probabilidade de infecção bacteriana clássica). Para confirmar uma infecção do trato urinário (ITU) em crianças, especialmente em casos suspeitos de pielonefrite, o padrão-ouro é a coleta por cateterismo vesical, que garante a amostra de jato médio/vesical sem contaminação. O critério laboratorial de confirmação de ITU é geralmente $\\\\ge 10^5$ UFC/mL (ou $\\\\ge 10^3$ UFC/mL em amostras de cateterismo, dependendo do protocolo, mas o critério mais robusto para confirmação é um número significativo em amostra não contaminada). A alternativa B especifica mais de 1.000 UFC/mL em coleta por cateterismo vesical, representando a confirmação mais fidedigna da infecção, superando a imprecisão das coletas não vesicais (jato médio/clean catch) que são mais suscetíveis à contaminação, o que explica a urocultura negativa inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (febre alta, dor lombar, prostração, dor à palpação do flanco direito) em criança sugere pielonefrite aguda. O exame de urina tipo I mostra leucocitúria intensa, mas a urocultura é negativa (baixa probabilidade de infecção bacteriana clássica). Para confirmar uma infecção do trato urinário (ITU) em crianças, especialmente em casos suspeitos de pielonefrite, o padrão-ouro é a coleta por cateterismo vesical, que garante a amostra de jato médio/vesical sem contaminação. O critério laboratorial de confirmação de ITU é geralmente $\\ge 10^5$ UFC/mL (ou $\\ge 10^3$ UFC/mL em amostras de cateterismo, dependendo do protocolo, mas o critério mais robusto para confirmação é um número significativo em amostra não contaminada). A alternativa B especifica mais de 1.000 UFC/mL em coleta por cateterismo vesical, representando a confirmação mais fidedigna da infecção, superando a imprecisão das coletas não vesicais (jato médio/clean catch) que são mais suscetíveis à contaminação, o que explica a urocultura negativa inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ef9cc5af-ea18-4cba-a2f8-b8cfbafc45ae",
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 338,
+    "total_tokens": 629,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

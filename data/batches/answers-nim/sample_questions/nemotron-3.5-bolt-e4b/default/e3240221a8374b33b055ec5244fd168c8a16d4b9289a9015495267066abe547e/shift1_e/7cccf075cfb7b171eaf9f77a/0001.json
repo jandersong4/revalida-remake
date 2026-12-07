@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:25.975425+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "dc1f03f76e8ce230059d0c55cc5e8333542ce6ead36f5f8892e6f11400ae1cb0",
+  "elapsed_seconds": 5.482,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sintomas clássicos de hiperglicemia (poliúria, polidipsia, perda ponderal) e achados laboratoriais sugestivos de diabetes (glicemia de jejum $\\\\ge 126 \\\\text{ mg/dL}$ no primeiro trimestre, e HbA1c de $7,5\\\\%$, que está acima do alvo gestacional, geralmente $<6,0\\\\%$). O diagnóstico é Diabetes Mellitus (DM) pré-gestacional ou DM gestacional diagnosticado precocemente, e não apenas DM gestacional (que é tipicamente diagnosticado entre 24 e 28 semanas, embora o diagnóstico precoce seja possível). O IMC de $32 \\\\text{ kg/m}^2$ indica obesidade, fator de risco. O manejo do DM na gestação, especialmente quando diagnosticado precocemente ou com HbA1c elevada, exige acompanhamento especializado. Embora o tratamento inicial possa incluir dieta e exercícios, a presença de HbA1c elevada ($7,5\\\\%$) e a necessidade de confirmação diagnóstica completa (incluindo OGTT) em um contexto de risco elevado (obesidade, sintomas) justificam o encaminhamento para pré-natal de alto risco, que coordenará o manejo especializado, e não apenas a manutenção na rotina de risco habitual (Alternativa A) ou o início imediato de insulinoterapia sem avaliação completa (Alternativa B). A Alternativa D é incorreta porque o pré-natal não deve ser suspenso, mas sim reclassificado para alto risco. Portanto, o diagnóstico é de DM (ou DM gestacional com características de DM pré-gestacional) e a conduta correta é o acompanhamento longitudinal na USF com encaminhamento para pré-natal de alto risco para manejo especializado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sintomas clássicos de hiperglicemia (poliúria, polidipsia, perda ponderal) e achados laboratoriais sugestivos de diabetes (glicemia de jejum $\\ge 126 \\text{ mg/dL}$ no primeiro trimestre, e HbA1c de $7,5\\%$, que está acima do alvo gestacional, geralmente $<6,0\\%$). O diagnóstico é Diabetes Mellitus (DM) pré-gestacional ou DM gestacional diagnosticado precocemente, e não apenas DM gestacional (que é tipicamente diagnosticado entre 24 e 28 semanas, embora o diagnóstico precoce seja possível). O IMC de $32 \\text{ kg/m}^2$ indica obesidade, fator de risco. O manejo do DM na gestação, especialmente quando diagnosticado precocemente ou com HbA1c elevada, exige acompanhamento especializado. Embora o tratamento inicial possa incluir dieta e exercícios, a presença de HbA1c elevada ($7,5\\%$) e a necessidade de confirmação diagnóstica completa (incluindo OGTT) em um contexto de risco elevado (obesidade, sintomas) justificam o encaminhamento para pré-natal de alto risco, que coordenará o manejo especializado, e não apenas a manutenção na rotina de risco habitual (Alternativa A) ou o início imediato de insulinoterapia sem avaliação completa (Alternativa B). A Alternativa D é incorreta porque o pré-natal não deve ser suspenso, mas sim reclassificado para alto risco. Portanto, o diagnóstico é de DM (ou DM gestacional com características de DM pré-gestacional) e a conduta correta é o acompanhamento longitudinal na USF com encaminhamento para pré-natal de alto risco para manejo especializado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f7aac623-f6a9-47ac-8b53-d1fde91479e8",
+  "usage": {
+    "completion_tokens": 389,
+    "prompt_tokens": 440,
+    "total_tokens": 829,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

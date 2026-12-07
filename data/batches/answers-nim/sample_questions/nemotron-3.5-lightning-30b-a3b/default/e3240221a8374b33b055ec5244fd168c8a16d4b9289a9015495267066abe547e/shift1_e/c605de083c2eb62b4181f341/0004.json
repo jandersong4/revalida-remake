@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:36.882816+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_79",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c6898a3a7513c971a6ac40f158c51009d8249b4c13b8db7b74ce185f414c7cd6",
+  "elapsed_seconds": 2.413,
+  "text": "{\"answer\":\"C\",\"justification\":\"O quadro clínico do paciente é clássico para cardite reumática aguda. A presença de febre alta, artralgia migratória (articulações grandes), sopro cardíaco novo (indicando cardite cardíaca) e eritema marginado (eritema marginado de Aschoff) são manifestações clínicas maiores segundo o critério de Jones. Além disso, a elevação de VHS e PCR, leucocitose e pesquisa de ASLO positiva confirmam o processo inflamatório e a antecedente infecção por estreptococo do grupo A. A ausência de insuficiência cardíaca congestiva não descarta o diagnóstico, pois a cardite reumática pode apresentar-se em fases iniciais sem insuficiência hemodinâmica evidente. As outras alternativas são menos prováveis: insuficiência valvar aórtica e estenose mitral reumática são consequências crônicas; endocardite infecciosa não se encaixa no padrão clínico agudo com artralgia migratória e eritema marginado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico do paciente é clássico para cardite reumática aguda. A presença de febre alta, artralgia migratória (articulações grandes), sopro cardíaco novo (indicando cardite cardíaca) e eritema marginado (eritema marginado de Aschoff) são manifestações clínicas maiores segundo o critério de Jones. Além disso, a elevação de VHS e PCR, leucocitose e pesquisa de ASLO positiva confirmam o processo inflamatório e a antecedente infecção por estreptococo do grupo A. A ausência de insuficiência cardíaca congestiva não descarta o diagnóstico, pois a cardite reumática pode apresentar-se em fases iniciais sem insuficiência hemodinâmica evidente. As outras alternativas são menos prováveis: insuficiência valvar aórtica e estenose mitral reumática são consequências crônicas; endocardite infecciosa não se encaixa no padrão clínico agudo com artralgia migratória e eritema marginado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6ff9f882-6eb9-4597-8580-195cbd5b51e8",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 371,
+    "total_tokens": 614,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

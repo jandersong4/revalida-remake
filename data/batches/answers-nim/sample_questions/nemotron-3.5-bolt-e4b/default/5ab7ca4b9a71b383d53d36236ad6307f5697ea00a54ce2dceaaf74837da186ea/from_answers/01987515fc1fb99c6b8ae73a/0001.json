@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:14.057748+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e8147d8553410059538e315dda6f02d5c32988c3f96e9d590da12c25805f3218",
+  "elapsed_seconds": 2.818,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta hematúria macroscópica indolor e uma lesão sólida na bexiga identificada por ultrassonografia. Embora o PSA e o toque retal estejam normais, a presença de uma lesão sólida vesical requer uma melhor caracterização anatômica e estadiamento. A tomografia computadorizada de pelve e abdome (ou, idealmente, uma cistoscopia com biópsia, que não é uma opção listada) é o próximo passo crucial para avaliar a extensão da lesão, diferenciar malignidade de outras patologias (como inflamação ou cálculos complexos) e planejar a conduta definitiva. As opções B, C e D focam excessivamente na próstata (PSA/toque), que está normal, e não abordam a lesão primária identificada na bexiga.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta hematúria macroscópica indolor e uma lesão sólida na bexiga identificada por ultrassonografia. Embora o PSA e o toque retal estejam normais, a presença de uma lesão sólida vesical requer uma melhor caracterização anatômica e estadiamento. A tomografia computadorizada de pelve e abdome (ou, idealmente, uma cistoscopia com biópsia, que não é uma opção listada) é o próximo passo crucial para avaliar a extensão da lesão, diferenciar malignidade de outras patologias (como inflamação ou cálculos complexos) e planejar a conduta definitiva. As opções B, C e D focam excessivamente na próstata (PSA/toque), que está normal, e não abordam a lesão primária identificada na bexiga.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-555e2a28-437c-4a9c-8c9a-f59b095db108",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 304,
+    "total_tokens": 494,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

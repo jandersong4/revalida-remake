@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:50:50.160817+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "48e0bc4ceb54dc0c0c5a99dbebe7d668f3f34314cc59b5294b8796bbd17c3585",
+  "elapsed_seconds": 1.303,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta cianose progressiva em recém-nascido, com saturação baixa (50%) que não melhora com oxigênio suplementar, além de sopro cardíaco e precórdio hiperdinâmico. O quadro clínico é altamente sugestivo de cardiopatia congênita cianótica dependente de canal arterial (como a transposição das grandes artérias ou tetralogia de Fallot). O canal arterial é um vaso fetal que normalmente se fecha após o nascimento. Na dependência de canal arterial, o fechamento prematuro leva à cianose. A administração de prostaglandina E1 (alprostadil) serve para manter o canal arterial patente, garantindo o fluxo de sangue e melhorando a saturação arterial até que a cirurgia corretiva seja realizada. Portanto, o manejo inicial é a administração de prostaglandina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta cianose progressiva em recém-nascido, com saturação baixa (50%) que não melhora com oxigênio suplementar, além de sopro cardíaco e precórdio hiperdinâmico. O quadro clínico é altamente sugestivo de cardiopatia congênita cianótica dependente de canal arterial (como a transposição das grandes artérias ou tetralogia de Fallot). O canal arterial é um vaso fetal que normalmente se fecha após o nascimento. Na dependência de canal arterial, o fechamento prematuro leva à cianose. A administração de prostaglandina E1 (alprostadil) serve para manter o canal arterial patente, garantindo o fluxo de sangue e melhorando a saturação arterial até que a cirurgia corretiva seja realizada. Portanto, o manejo inicial é a administração de prostaglandina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-af770418-8be4-4155-bf82-ae195f5b3f1e",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 367,
+    "total_tokens": 568,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

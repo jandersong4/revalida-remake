@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:35:13.248773+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d3925868f086f87265441d0a5ac560fb0becb9ba9add12169b287e8b3fd953bf",
+  "elapsed_seconds": 1.675,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta glicemia de jejum de 132 mg/dL, o que está acima do limite de 92 mg/dL considerado alterado para o diagnóstico de diabetes gestacional segundo os critérios da OMS/ADIAP. Como o exame foi realizado na 13ª semana de gestação (primeiro trimestre), esse valor pode indicar diabetes mellitus pré-existente (tipo 2 ou gestacional precoce) e não apenas diabetes gestacional típico, que geralmente se manifesta no segundo ou terceiro trimestre. Portanto, a conduta adequada é solicitar o teste de tolerância à glicose oral (TTGO) de 75g imediatamente para diferenciar diabetes pré-existente de diabetes gestacional e iniciar o manejo adequado o mais cedo possível, encaminhando-a ao ambulatório especializado se o diagnóstico for confirmado. A realização do teste apenas em 26 semanas (opção D) seria tardia para o manejo inicial, e as opções A e B incorretamente classificam o diagnóstico sem a realização do teste de tolerância à glicose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta glicemia de jejum de 132 mg/dL, o que está acima do limite de 92 mg/dL considerado alterado para o diagnóstico de diabetes gestacional segundo os critérios da OMS/ADIAP. Como o exame foi realizado na 13ª semana de gestação (primeiro trimestre), esse valor pode indicar diabetes mellitus pré-existente (tipo 2 ou gestacional precoce) e não apenas diabetes gestacional típico, que geralmente se manifesta no segundo ou terceiro trimestre. Portanto, a conduta adequada é solicitar o teste de tolerância à glicose oral (TTGO) de 75g imediatamente para diferenciar diabetes pré-existente de diabetes gestacional e iniciar o manejo adequado o mais cedo possível, encaminhando-a ao ambulatório especializado se o diagnóstico for confirmado. A realização do teste apenas em 26 semanas (opção D) seria tardia para o manejo inicial, e as opções A e B incorretamente classificam o diagnóstico sem a realização do teste de tolerância à glicose.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ad7478cd-3d8f-4e70-ab93-29af9e8bcbae",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 480,
+    "total_tokens": 731,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

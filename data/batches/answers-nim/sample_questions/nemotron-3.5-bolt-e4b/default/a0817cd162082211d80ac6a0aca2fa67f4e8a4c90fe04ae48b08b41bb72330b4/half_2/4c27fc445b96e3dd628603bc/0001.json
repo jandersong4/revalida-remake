@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:25.822336+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f505d424e2f2358a68743333a59b39bd6182ded2806f484547650655a2945858",
+  "elapsed_seconds": 4.247,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta amenorreia primária, desenvolvimento puberal (Tanner M4) e ausência de útero em ultrassonografia, com cariótipo 46XX. Este quadro é altamente sugestivo de Síndrome de Mayer-Rokitansky-Küster-Hauser (MRKH), uma anomalia congênita caracterizada pela ausência ou hipoplasia do útero e/ou vagina, mas com ovários e gônadas funcionais. O desenvolvimento puberal presente (Tanner M4) indica que a produção de estrogênio é adequada, o que é mantido pelos ovários. Portanto, a ausência de ovários (B) não é esperada; os ovários estão presentes e funcionais. As opções A (mamas normodesenvolvidas) e D (hipertrofia clitoridiana) são incompatíveis com o Tanner M4. A opção C (gônadas em fita) é característica de outras síndromes (como a insensibilidade a andrógenos ou algumas formas de disgenesia gonadal), e não da MRKH, onde as gônadas são ovários normais em número e função, embora o útero esteja ausente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta amenorreia primária, desenvolvimento puberal (Tanner M4) e ausência de útero em ultrassonografia, com cariótipo 46XX. Este quadro é altamente sugestivo de Síndrome de Mayer-Rokitansky-Küster-Hauser (MRKH), uma anomalia congênita caracterizada pela ausência ou hipoplasia do útero e/ou vagina, mas com ovários e gônadas funcionais. O desenvolvimento puberal presente (Tanner M4) indica que a produção de estrogênio é adequada, o que é mantido pelos ovários. Portanto, a ausência de ovários (B) não é esperada; os ovários estão presentes e funcionais. As opções A (mamas normodesenvolvidas) e D (hipertrofia clitoridiana) são incompatíveis com o Tanner M4. A opção C (gônadas em fita) é característica de outras síndromes (como a insensibilidade a andrógenos ou algumas formas de disgenesia gonadal), e não da MRKH, onde as gônadas são ovários normais em número e função, embora o útero esteja ausente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fafbc2ca-b078-4bcf-b386-93a563430ac4",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 275,
+    "total_tokens": 542,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

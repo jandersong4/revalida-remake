@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:42.700845+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0c43d2d53560b6187191efc8a8e32e22bc4164276e47af097a93f2a6cc6a904d",
+  "elapsed_seconds": 3.545,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta quadro sugestivo de tuberculose pulmonar (tosse produtiva > 2 meses, perda de peso, sudorese noturna) e o teste rápido molecular (TRM) foi positivo para TB, sendo negativa a resistência à rifampicina. De acordo com os protocolos do Ministério da Saúde (e diretrizes atuais), o diagnóstico de TB pulmonar é clinicamente e molecularmente estabelecido com o TRM positivo. O tratamento deve ser iniciado imediatamente, seguindo o esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE), pois a resistência à rifampicina foi descartada. A coleta de cultura de escarro deve ser mantida para confirmação laboratorial e monitoramento, mas não deve atrasar o início do tratamento. Portanto, a conduta correta é iniciar o tratamento imediatamente e reavaliar o caso com os resultados da cultura e do teste de sensibilidade, se houver necessidade de ajuste de esquema, mas não aguardar os resultados para iniciar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro sugestivo de tuberculose pulmonar (tosse produtiva > 2 meses, perda de peso, sudorese noturna) e o teste rápido molecular (TRM) foi positivo para TB, sendo negativa a resistência à rifampicina. De acordo com os protocolos do Ministério da Saúde (e diretrizes atuais), o diagnóstico de TB pulmonar é clinicamente e molecularmente estabelecido com o TRM positivo. O tratamento deve ser iniciado imediatamente, seguindo o esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE), pois a resistência à rifampicina foi descartada. A coleta de cultura de escarro deve ser mantida para confirmação laboratorial e monitoramento, mas não deve atrasar o início do tratamento. Portanto, a conduta correta é iniciar o tratamento imediatamente e reavaliar o caso com os resultados da cultura e do teste de sensibilidade, se houver necessidade de ajuste de esquema, mas não aguardar os resultados para iniciar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f8108163-4a6d-485e-b4af-180015331928",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 487,
+    "total_tokens": 714,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

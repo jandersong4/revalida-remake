@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:09:11.130418+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9f027c7c442cd3abd6c68b07ec6591524be4b1c69508ba73ca36358a6976af27",
+  "elapsed_seconds": 1.684,
+  "text": "{\"answer\":\"A\",\"justification\":\"De acordo com o algoritmo de reanimação neonatal (NRP - Neonatal Resuscitation Program), o primeiro passo após o parto é a secagem e o posicionamento da via aérea. Se o recém-nascido permanecer apneico e com frequência cardíaca abaixo de 100 bpm após essas medidas iniciais, a conduta correta é iniciar imediatamente a ventilação com pressão positiva usando máscara facial. A ventilação adequada costuma resultar em aumento da frequência cardíaca. A intubação ou massagem cardíaca só são indicadas se a frequência cardíaca permanecer abaixo de 60 bpm após 30 segundos de ventilação eficaz. A aspiração traqueal não é a primeira conduta, pois a via aérea deve ser mantida aberta e a aspiração é realizada apenas se houver secreções visíveis.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com o algoritmo de reanimação neonatal (NRP - Neonatal Resuscitation Program), o primeiro passo após o parto é a secagem e o posicionamento da via aérea. Se o recém-nascido permanecer apneico e com frequência cardíaca abaixo de 100 bpm após essas medidas iniciais, a conduta correta é iniciar imediatamente a ventilação com pressão positiva usando máscara facial. A ventilação adequada costuma resultar em aumento da frequência cardíaca. A intubação ou massagem cardíaca só são indicadas se a frequência cardíaca permanecer abaixo de 60 bpm após 30 segundos de ventilação eficaz. A aspiração traqueal não é a primeira conduta, pois a via aérea deve ser mantida aberta e a aspiração é realizada apenas se houver secreções visíveis.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f4a00de2-9859-4d69-9b4f-22b87014c54b",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 279,
+    "total_tokens": 480,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

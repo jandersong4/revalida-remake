@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:07:01.921536+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_63",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fbf9bb4e92f8ed92a14e7cfee9b197a7e5c80725fb550b5213bdc1c2e86e33c1",
+  "elapsed_seconds": 0.777,
+  "text": "{\"answer\":\"B\",\"justification\":\"A saturação pós-ductal superior à pré-ductal é um achado fisiológico esperado em recém-nascidos saudáveis devido à transição circulatoriana após o nascimento. A diferença de 2% encontrada não indica patologia e o teste foi realizado dentro do período recomendado (até 24-48 horas de vida), sendo portanto o resultado considerado normal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A saturação pós-ductal superior à pré-ductal é um achado fisiológico esperado em recém-nascidos saudáveis devido à transição circulatoriana após o nascimento. A diferença de 2% encontrada não indica patologia e o teste foi realizado dentro do período recomendado (até 24-48 horas de vida), sendo portanto o resultado considerado normal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5a03f7c3-0e17-46ef-8365-90d3a8339212",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 325,
+    "total_tokens": 417,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

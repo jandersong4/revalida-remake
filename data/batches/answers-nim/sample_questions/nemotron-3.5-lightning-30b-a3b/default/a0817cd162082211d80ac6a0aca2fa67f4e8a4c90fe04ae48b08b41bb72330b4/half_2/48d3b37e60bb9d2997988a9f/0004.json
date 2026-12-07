@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:13:03.426461+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_40",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7998cae0d96389a15a12b0e6bf328221a2f0203877f7a850386402d943d9a9c3",
+  "elapsed_seconds": 2.811,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso clínico descreve um paciente com história de exposição ocupacional prolongada a poeiras minerais (telhas e materiais de isolamento), associada a sintomas de dispneia progressiva, tosse seca e dor pleurítica. O exame físico revela baqueteamento digital e crepitações finas bibasais. A radiografia de tórax mostra placas pleurais calcificadas bilaterais, e a tomografia de alta resolução confirma fibrose difusa de parênquima pulmonar sem nódulos ou cavitações. Esses achados são característicos da asbestose, uma doença pulmonar ocupacional crônica causada pela inalação de fibras de amianto, que se manifesta com fibrose intersticial e placas pleurais calcificadas. As outras opções são menos prováveis: paracoccidioidomicose é uma infecção fúngica que geralmente apresenta nódulos ou cavitações; intoxicação por chumbo não causa esse padrão fibrótico específico; e DPOC está associada ao tabagismo e apresenta padrão obstrutivo, não fibrose difusa com placas pleurais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso clínico descreve um paciente com história de exposição ocupacional prolongada a poeiras minerais (telhas e materiais de isolamento), associada a sintomas de dispneia progressiva, tosse seca e dor pleurítica. O exame físico revela baqueteamento digital e crepitações finas bibasais. A radiografia de tórax mostra placas pleurais calcificadas bilaterais, e a tomografia de alta resolução confirma fibrose difusa de parênquima pulmonar sem nódulos ou cavitações. Esses achados são característicos da asbestose, uma doença pulmonar ocupacional crônica causada pela inalação de fibras de amianto, que se manifesta com fibrose intersticial e placas pleurais calcificadas. As outras opções são menos prováveis: paracoccidioidomicose é uma infecção fúngica que geralmente apresenta nódulos ou cavitações; intoxicação por chumbo não causa esse padrão fibrótico específico; e DPOC está associada ao tabagismo e apresenta padrão obstrutivo, não fibrose difusa com placas pleurais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-59429888-eaec-4c56-9135-d919fe78815b",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 403,
+    "total_tokens": 661,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:06:19.065763+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "168eb04bce5d688968fd4320768c747cf36401d79c16f0f8f4ac2bd67e7f9086",
+  "elapsed_seconds": 3.615,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais de pneumotórax tensivo: saturação de oxigênio baixa (70%), ausência de murmúrio vesicular no hemitorácico esquerdo, hipertimpanismo e desvio da traqueia para o lado contralateral. Esses achados indicam colapso pulmonar com acumulo de ar sob pressão, comprometendo a função respiratória e hemodinâmica. A conduta imediata e definitiva no manejo de pneumotórax tensivo é a decompressão urgente com punção no 2º espaço intercostal na linha clavicular média, ou no 5º espaço intercostal no axilo-medial (como alternativa no exame), para liberar o ar e permitir a reexpansão pulmonar. A tomografia (A) e a radiografia (D) são exames de imagem importantes, mas o paciente está instável e requer procedimento terapêutico imediato. A intubação (B) pode piorar o quadro ao aumentar a pressão intratorácica. Portanto, a punção (C) é a conduta mais apropriada para estabilização inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de pneumotórax tensivo: saturação de oxigênio baixa (70%), ausência de murmúrio vesicular no hemitorácico esquerdo, hipertimpanismo e desvio da traqueia para o lado contralateral. Esses achados indicam colapso pulmonar com acumulo de ar sob pressão, comprometendo a função respiratória e hemodinâmica. A conduta imediata e definitiva no manejo de pneumotórax tensivo é a decompressão urgente com punção no 2º espaço intercostal na linha clavicular média, ou no 5º espaço intercostal no axilo-medial (como alternativa no exame), para liberar o ar e permitir a reexpansão pulmonar. A tomografia (A) e a radiografia (D) são exames de imagem importantes, mas o paciente está instável e requer procedimento terapêutico imediato. A intubação (B) pode piorar o quadro ao aumentar a pressão intratorácica. Portanto, a punção (C) é a conduta mais apropriada para estabilização inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8bf166c6-ac1c-4e96-8e65-e77bb832334f",
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 391,
+    "total_tokens": 647,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

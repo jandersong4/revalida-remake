@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:58.058474+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d766821547a6e008ec99d90690d21696e44ebfacb79109f7b3c7eb21ad85a371",
+  "elapsed_seconds": 3.003,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (febre baixa, tosse seca, mal-estar há 10 dias) em criança, associado ao histórico de contato próximo com familiar bacilífero há 3 semanas, e achados radiológicos (infiltrado alveolar em lobo médio direito e linfadenomegalia hilar ipsilateral, sem cavitações) é altamente sugestivo de infecção primária por Mycobacterium tuberculosis. A infecção primária ocorre após a inalação do bacilo e geralmente se manifesta com linfadenopatia hilar e infiltrados pulmonares, sem a formação de cavitações típicas da doença pós-primária. A tuberculose pulmonar latente (B) não apresenta manifestações clínicas ou radiológicas ativas. A tuberculose extrapulmonar (A) envolveria outros órgãos, e a pós-primária (C) tipicamente cursa com doença cavitária e maior sintomatologia, o que não é o caso aqui.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (febre baixa, tosse seca, mal-estar há 10 dias) em criança, associado ao histórico de contato próximo com familiar bacilífero há 3 semanas, e achados radiológicos (infiltrado alveolar em lobo médio direito e linfadenomegalia hilar ipsilateral, sem cavitações) é altamente sugestivo de infecção primária por Mycobacterium tuberculosis. A infecção primária ocorre após a inalação do bacilo e geralmente se manifesta com linfadenopatia hilar e infiltrados pulmonares, sem a formação de cavitações típicas da doença pós-primária. A tuberculose pulmonar latente (B) não apresenta manifestações clínicas ou radiológicas ativas. A tuberculose extrapulmonar (A) envolveria outros órgãos, e a pós-primária (C) tipicamente cursa com doença cavitária e maior sintomatologia, o que não é o caso aqui.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7fa851dc-03e1-46ac-937d-2bbc79bd79b5",
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 342,
+    "total_tokens": 555,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

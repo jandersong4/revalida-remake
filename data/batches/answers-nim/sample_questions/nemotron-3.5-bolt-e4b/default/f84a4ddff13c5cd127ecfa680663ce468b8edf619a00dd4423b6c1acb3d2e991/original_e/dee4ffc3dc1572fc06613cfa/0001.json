@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:56.459293+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "37f794ede03bc2fea46e9f686064a14371cc48fd0d9b2beeb0455b572eb0f9a0",
+  "elapsed_seconds": 4.372,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, lesões crostosas/pustulosas nasais, artrite/artralgia em joelho com sinais inflamatórios locais - edema, calor, dor) em uma criança sugere fortemente uma vasculite sistêmica, como a Granulomatose com Poliangiite (GPA) ou, mais provavelmente dado o contexto pediátrico e a apresentação, uma vasculite associada a infecções ou doenças inflamatórias sistêmicas. A claudicação e a dor intensa no joelho direito com sinais inflamatórios locais exigem avaliação da articulação. A ultrassonografia articular pode avaliar sinovite e derrame, e a punção articular (artrocentese) é essencial para análise do líquido sinovial (diferenciar infecção, cristal, inflamação) e direcionar o diagnóstico. Embora exames de sangue (Hemograma, PCR/VHS) sejam importantes (opção D), eles são complementares. As opções A e B são menos específicas para o quadro agudo articular. A opção C foca nos procedimentos diagnósticos mais direcionados para a manifestação articular aguda, que é o foco da queixa recente e da dor intensa, permitindo a diferenciação entre artrite infecciosa, inflamatória ou reacional.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, lesões crostosas/pustulosas nasais, artrite/artralgia em joelho com sinais inflamatórios locais - edema, calor, dor) em uma criança sugere fortemente uma vasculite sistêmica, como a Granulomatose com Poliangiite (GPA) ou, mais provavelmente dado o contexto pediátrico e a apresentação, uma vasculite associada a infecções ou doenças inflamatórias sistêmicas. A claudicação e a dor intensa no joelho direito com sinais inflamatórios locais exigem avaliação da articulação. A ultrassonografia articular pode avaliar sinovite e derrame, e a punção articular (artrocentese) é essencial para análise do líquido sinovial (diferenciar infecção, cristal, inflamação) e direcionar o diagnóstico. Embora exames de sangue (Hemograma, PCR/VHS) sejam importantes (opção D), eles são complementares. As opções A e B são menos específicas para o quadro agudo articular. A opção C foca nos procedimentos diagnósticos mais direcionados para a manifestação articular aguda, que é o foco da queixa recente e da dor intensa, permitindo a diferenciação entre artrite infecciosa, inflamatória ou reacional.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-acbe9639-429a-48cc-977e-6a2f54f04a4a",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 481,
+    "total_tokens": 762,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

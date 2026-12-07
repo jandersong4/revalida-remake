@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_34",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "b419a76a64fcc1bec8bc0de5170706e0fa3f14b6660d7f9e2939f9f804da4697",
+  "timestamp": "2026-11-27T05:06:53.443352+00:00",
+  "raw_response": {
+    "id": "chatcmpl-68058dd9-8505-498f-9c2b-a593c5415b79",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma paciente com resultado de citologia cervical (Papanicolau) que apresenta alterações de baixo grau (ex: ASC-US ou LSIL) sem sinais clínicos de lesão avançada, qual conduta de seguimento é a mais adequada de acordo com os protocolos clínicos vigentes para evitar sobretratamento e monitorar a regressão da alteração?\\nA) indicar que a paciente repita o exame citológico em 6 meses.\\nB) indicar que a paciente realize biópsia dirigida pelo teste de Schiller.\\nC) encaminhar a paciente para acompanhamento em serviço terciário.\\nD) encaminhar a paciente para realização de conização do colo uterino.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756013,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 144,
+      "prompt_tokens": 297,
+      "total_tokens": 441,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-68058dd9-8505-498f-9c2b-a593c5415b79",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma paciente com resultado de citologia cervical (Papanicolau) que apresenta alterações de baixo grau (ex: ASC-US ou LSIL) sem sinais clínicos de lesão avançada, qual conduta de seguimento é a mais adequada de acordo com os protocolos clínicos vigentes para evitar sobretratamento e monitorar a regressão da alteração?\\nA) indicar que a paciente repita o exame citológico em 6 meses.\\nB) indicar que a paciente realize biópsia dirigida pelo teste de Schiller.\\nC) encaminhar a paciente para acompanhamento em serviço terciário.\\nD) encaminhar a paciente para realização de conização do colo uterino.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 144,
+    "prompt_tokens": 297,
+    "total_tokens": 441,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

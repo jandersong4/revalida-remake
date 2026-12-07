@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:47:54.431002+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_44",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "52d08bc2a3d436d4e710ee7564b9af732fdc0820c5b9983b38207d14f5b9768d",
+  "elapsed_seconds": 3.485,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente é Rh negativo (O-) e apresenta Coombs indireto positivo, indicando sensibilização ou aloimunização prévia. Em gestações com fator Rh incompatível, o risco principal é a doença hemolítica do feto (DHF). A conduta padrão não é a administração imediata de imunoglobulina anti-Rh (que é indicada *após* eventos de risco, como parto ou procedimentos invasivos, e não rotineiramente apenas pelo Coombs positivo em gestação estável), nem a inviabilidade (A) ou apenas repetir exames sem plano terapêutico (C). O manejo correto é o encaminhamento ao pré-natal de alto risco para monitoramento rigoroso da aloimunização (exames seriados de Coombs e hemograma fetal) e, conforme protocolo, a profilaxia com imunoglobulina anti-Rh (RhoGAM) em momentos oportunos (geralmente após 28 semanas ou em eventos de risco), e não imediatamente apenas pelo Coombs positivo em gestação estável. Portanto, o monitoramento especializado (D) é a conduta mais adequada neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente é Rh negativo (O-) e apresenta Coombs indireto positivo, indicando sensibilização ou aloimunização prévia. Em gestações com fator Rh incompatível, o risco principal é a doença hemolítica do feto (DHF). A conduta padrão não é a administração imediata de imunoglobulina anti-Rh (que é indicada *após* eventos de risco, como parto ou procedimentos invasivos, e não rotineiramente apenas pelo Coombs positivo em gestação estável), nem a inviabilidade (A) ou apenas repetir exames sem plano terapêutico (C). O manejo correto é o encaminhamento ao pré-natal de alto risco para monitoramento rigoroso da aloimunização (exames seriados de Coombs e hemograma fetal) e, conforme protocolo, a profilaxia com imunoglobulina anti-Rh (RhoGAM) em momentos oportunos (geralmente após 28 semanas ou em eventos de risco), e não imediatamente apenas pelo Coombs positivo em gestação estável. Portanto, o monitoramento especializado (D) é a conduta mais adequada neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-650da8a7-fe03-4ca5-aeab-53c974d19427",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 317,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

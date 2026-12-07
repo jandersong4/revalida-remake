@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:31.464926+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "578b4f61237cf09fb337f60c861f265c4aacdd479085ec07f6f0b8e073fb8a92",
+  "elapsed_seconds": 5.714,
+  "text": "{\"answer\":\"B\",\"justification\":\"A classificação do traumatismo craniano segue as diretrizes do protocolo de Glasgow. A escala de Glasgow (GCS) utilizada para classificar a gravidade do traumatismo baseia-se na abertura ocular, resposta verbal e resposta motora. Neste caso, o paciente apresenta abertura ocular ao chamado (pontuação 3), fala palavras inapropriadas (pontuação 4) e localiza a dor com os membros superiores (pontuação 5), totalizando uma GCS de 12. Segundo a classificação padrão, uma GCS entre 9 e 12 indica traumatismo craniano moderado. Portanto, a alternativa correta é a que classifica o caso como traumatismo moderado e solicita tomografia de crânio e avaliação clínica seriada, que corresponde à opção B.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A classificação do traumatismo craniano segue as diretrizes do protocolo de Glasgow. A escala de Glasgow (GCS) utilizada para classificar a gravidade do traumatismo baseia-se na abertura ocular, resposta verbal e resposta motora. Neste caso, o paciente apresenta abertura ocular ao chamado (pontuação 3), fala palavras inapropriadas (pontuação 4) e localiza a dor com os membros superiores (pontuação 5), totalizando uma GCS de 12. Segundo a classificação padrão, uma GCS entre 9 e 12 indica traumatismo craniano moderado. Portanto, a alternativa correta é a que classifica o caso como traumatismo moderado e solicita tomografia de crânio e avaliação clínica seriada, que corresponde à opção B.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4621e8de-8433-4353-bcd8-0dfc3e407d2c",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 396,
+    "total_tokens": 574,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

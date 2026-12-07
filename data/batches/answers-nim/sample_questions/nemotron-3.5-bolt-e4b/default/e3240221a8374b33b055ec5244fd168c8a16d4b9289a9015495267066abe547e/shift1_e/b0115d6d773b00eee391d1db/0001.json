@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:33.923492+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "76359a63b60c985403301da9d61fb709dd51698c953ce004bf615e91e4bcafbf",
+  "elapsed_seconds": 4.52,
+  "text": "{\"answer\": \"E\", \"justification\": \"O paciente evoluiu com parada cardiorrespiratória (PCR) em ritmo não chocável (provavelmente assistolia ou atividade elétrica sem pulso - AESP). A primeira dose de epinefrina foi administrada. O monitor cardíaco revelou fibrilação atrial com alta resposta ventricular, mas *sem pulso palpável*. Em PCR, a prioridade é a RCP de alta qualidade e a administração de drogas conforme o protocolo ACLS/AHA. A fibrilação atrial, mesmo com alta resposta ventricular, não é o foco primário enquanto o paciente está em PCR não chocável. A cardioversão elétrica (A) é indicada para ritmos chocáveis (FV/TV sem pulso) ou em PCR com ritmo organizado, mas não é a conduta imediata em PCR não chocável. Toracocentese (B) e esternotomia (D) são procedimentos invasivos de salvamento, não a conduta inicial padrão para PCR. A amiodarona (C) não é a droga de escolha inicial em PCR não chocável; a epinefrina é a droga de primeira linha. Portanto, a conduta correta é continuar a RCP de alta qualidade, verificar causas reversíveis (5 Hs e 5 Ts) e seguir o protocolo de drogas (epinefrina a cada 3-5 minutos), e não realizar nenhuma das opções listadas como a conduta *indicada* neste momento específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente evoluiu com parada cardiorrespiratória (PCR) em ritmo não chocável (provavelmente assistolia ou atividade elétrica sem pulso - AESP). A primeira dose de epinefrina foi administrada. O monitor cardíaco revelou fibrilação atrial com alta resposta ventricular, mas *sem pulso palpável*. Em PCR, a prioridade é a RCP de alta qualidade e a administração de drogas conforme o protocolo ACLS/AHA. A fibrilação atrial, mesmo com alta resposta ventricular, não é o foco primário enquanto o paciente está em PCR não chocável. A cardioversão elétrica (A) é indicada para ritmos chocáveis (FV/TV sem pulso) ou em PCR com ritmo organizado, mas não é a conduta imediata em PCR não chocável. Toracocentese (B) e esternotomia (D) são procedimentos invasivos de salvamento, não a conduta inicial padrão para PCR. A amiodarona (C) não é a droga de escolha inicial em PCR não chocável; a epinefrina é a droga de primeira linha. Portanto, a conduta correta é continuar a RCP de alta qualidade, verificar causas reversíveis (5 Hs e 5 Ts) e seguir o protocolo de drogas (epinefrina a cada 3-5 minutos), e não realizar nenhuma das opções listadas como a conduta *indicada* neste momento específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-83875671-4226-4aa1-ae6b-4fe78be93156",
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 353,
+    "total_tokens": 662,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

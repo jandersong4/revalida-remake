@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:16.878750+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_39",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f22949140604a18ca90c6039ec6d65a9388bbc0819b91219c89342946cf78886",
+  "elapsed_seconds": 3.066,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (prurido intenso e ardência vaginal, especialmente pré-menstrual) associado aos achados laboratoriais (corrimento branco, grumoso, aderido à parede vaginal, pH vaginal abaixo de 4,5, abundância de lactobacilos e ausência de hifas/tricomonas) é altamente sugestivo de Candidíase vulvovaginal. A candidíase é caracterizada por um pH vaginal normal ou ácido (abaixo de 4,5), ao contrário da vaginose bacteriana (pH > 4,5) e da tricomoníase (pH > 4,5). O tratamento de escolha para candidíase é com antifúngicos tópicos (miconazol creme vaginal) ou sistêmicos (fluconazol oral). As outras opções estão incorretas: A (Vaginose citolítica) não é um diagnóstico padrão; B (Tricomoníase) apresenta pH elevado e presença de tricomonas; D (Vaginose bacteriana) apresenta pH elevado e odor fétido, o que não é o caso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (prurido intenso e ardência vaginal, especialmente pré-menstrual) associado aos achados laboratoriais (corrimento branco, grumoso, aderido à parede vaginal, pH vaginal abaixo de 4,5, abundância de lactobacilos e ausência de hifas/tricomonas) é altamente sugestivo de Candidíase vulvovaginal. A candidíase é caracterizada por um pH vaginal normal ou ácido (abaixo de 4,5), ao contrário da vaginose bacteriana (pH > 4,5) e da tricomoníase (pH > 4,5). O tratamento de escolha para candidíase é com antifúngicos tópicos (miconazol creme vaginal) ou sistêmicos (fluconazol oral). As outras opções estão incorretas: A (Vaginose citolítica) não é um diagnóstico padrão; B (Tricomoníase) apresenta pH elevado e presença de tricomonas; D (Vaginose bacteriana) apresenta pH elevado e odor fétido, o que não é o caso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0c9ee4ad-e697-4aa6-b035-420ef3e881c4",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 392,
+    "total_tokens": 634,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:28:30.207825+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_13",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a085c4d6e23ada8f9a9e673db3cd33617c7b9b8a5d327f36c0c85ea26bbbb714",
+  "elapsed_seconds": 2.853,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro de hipertensão arterial severa (PA 240/160 mmHg) com sintomas neurológicos (confusão mental, amaurose, cefaleia) sugestivos de encefalopatia hipertensiva. O tratamento da urgência hipertensiva com comprometimento end-organ deve ser realizado de forma controlada, visando a redução gradual da pressão arterial. As drogas nicardipina e labetalol são exemplos clássicos de agentes anti-hipertensivos intravenosos usados neste cenário, pois permitem um controle contínuo e gradual da PA, evitando complicações como isquemia cerebral por queda abrupta da pressão. A alternativa A está incorreta porque a normalização em até 2 horas é agressiva e pode causar lesão isquêmica; a alternativa B está incorreta pois não há menção a tumor adrenal no caso; a alternativa D está incorreta pois o exame de imagem (RM) mostra lesões occipitais consistentes com isquemia posterior (provavelmente por embolia ou vasospasmo), não trombose da artéria basilar, e a anticoagulação não é o tratamento de primeira linha para encefalopatia hipertensiva aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro de hipertensão arterial severa (PA 240/160 mmHg) com sintomas neurológicos (confusão mental, amaurose, cefaleia) sugestivos de encefalopatia hipertensiva. O tratamento da urgência hipertensiva com comprometimento end-organ deve ser realizado de forma controlada, visando a redução gradual da pressão arterial. As drogas nicardipina e labetalol são exemplos clássicos de agentes anti-hipertensivos intravenosos usados neste cenário, pois permitem um controle contínuo e gradual da PA, evitando complicações como isquemia cerebral por queda abrupta da pressão. A alternativa A está incorreta porque a normalização em até 2 horas é agressiva e pode causar lesão isquêmica; a alternativa B está incorreta pois não há menção a tumor adrenal no caso; a alternativa D está incorreta pois o exame de imagem (RM) mostra lesões occipitais consistentes com isquemia posterior (provavelmente por embolia ou vasospasmo), não trombose da artéria basilar, e a anticoagulação não é o tratamento de primeira linha para encefalopatia hipertensiva aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-fa822cd3-7ad1-49ce-9e88-0a84f3293765",
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 706,
+    "total_tokens": 979,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

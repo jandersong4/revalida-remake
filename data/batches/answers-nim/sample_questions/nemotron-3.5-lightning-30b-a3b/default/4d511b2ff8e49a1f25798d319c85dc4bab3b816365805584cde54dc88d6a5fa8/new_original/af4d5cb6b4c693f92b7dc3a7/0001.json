@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:00:35.983298+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_56",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0fb43935f63797b7c9828a9e0f21a9f31409276b16063fe55afacf7b23a8415f",
+  "elapsed_seconds": 2.086,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro de megacólon tóxico ou obstrução mecânica grave do cólon, evidenciado pela história de obstipação prolongada, abdome globoso, hipertimpância, sinais de irritação peritoneal e dilatação do ceco (>12 cm) no exame de imagem. A dilatação do ceco acima de 12 cm é um achado de risco para perfuração e requer drenagem urgente. A sonda nasogástrica é a conduta inicial para descompressão do trato gastrointestinal superior, alívio dos sintomas e preparação para eventuais intervenções, sendo a alternativa correta entre as oferecidas. A observação e o clister estão contraindicados neste cenário de obstrução/mega cólon devido ao risco de perfuração.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro de megacólon tóxico ou obstrução mecânica grave do cólon, evidenciado pela história de obstipação prolongada, abdome globoso, hipertimpância, sinais de irritação peritoneal e dilatação do ceco (>12 cm) no exame de imagem. A dilatação do ceco acima de 12 cm é um achado de risco para perfuração e requer drenagem urgente. A sonda nasogástrica é a conduta inicial para descompressão do trato gastrointestinal superior, alívio dos sintomas e preparação para eventuais intervenções, sendo a alternativa correta entre as oferecidas. A observação e o clister estão contraindicados neste cenário de obstrução/mega cólon devido ao risco de perfuração.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-21e9cb39-4d5d-48b3-bf0c-7d243e8fd57f",
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 387,
+    "total_tokens": 572,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

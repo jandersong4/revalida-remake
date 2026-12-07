@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:13.353377+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8240ca70fc74bb3f69a37feb8d8cc04b809f5887433f6529338d6c62524e8add",
+  "elapsed_seconds": 3.271,
+  "text": "{\"answer\": \"B\", \"justification\": \"O calendário vacinal brasileiro para lactentes, conforme o Programa Nacional de Imunização (PNI), prevê a administração da Pentavalente (DTP+Hib+Hep B) e da Pneumocócica 10-valente em idades específicas (geralmente aos 2, 4 e 6 meses). Como o lactente tem 6 meses e faltou a Pneumocócica 10-valente, esta deve ser administrada. A Pentavalente também deve ser completada conforme o esquema. O Rotavírus é administrado em idades anteriores (2 e 4 meses) e a VIP é administrada em esquemas específicos, mas a prioridade imediata, dado o registro incompleto até os 5 meses e a ausência da Pneumocócica 10, é completar as vacinas do esquema básico faltantes, sendo a Pentavalente e a Pneumocócica 10 as mais pertinentes para atualização neste momento, assumindo que as outras doses já foram aplicadas conforme o calendário padrão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O calendário vacinal brasileiro para lactentes, conforme o Programa Nacional de Imunização (PNI), prevê a administração da Pentavalente (DTP+Hib+Hep B) e da Pneumocócica 10-valente em idades específicas (geralmente aos 2, 4 e 6 meses). Como o lactente tem 6 meses e faltou a Pneumocócica 10-valente, esta deve ser administrada. A Pentavalente também deve ser completada conforme o esquema. O Rotavírus é administrado em idades anteriores (2 e 4 meses) e a VIP é administrada em esquemas específicos, mas a prioridade imediata, dado o registro incompleto até os 5 meses e a ausência da Pneumocócica 10, é completar as vacinas do esquema básico faltantes, sendo a Pentavalente e a Pneumocócica 10 as mais pertinentes para atualização neste momento, assumindo que as outras doses já foram aplicadas conforme o calendário padrão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bfce89a8-0a5c-4b6b-97ca-04a3117b41e7",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 384,
+    "total_tokens": 615,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

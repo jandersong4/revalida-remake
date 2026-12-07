@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:27:31.525685+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_79",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4dd86cce769db1274e5b115691e3623afd81dc8ed0a7f7db0c901366f6b10323",
+  "elapsed_seconds": 2.645,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta hipertensão arterial crônica com início antes da gestação (12 semanas) e uso irregular de captopril, que é contraindicado na gestação devido ao risco de toxicidade fetal (síndrome do crânio espinhoso, oligohidramnios). A pressão arterial de 150x100 mmHg com proteinúria negativa e quadro compatível com 12 semanas de gestação caracteriza hipertensão crônica na gestação. A metildopa é o fármaco de primeira linha para tratamento da hipertensão na gestação, sendo segura para o feto. A hidralazina endovenosa (A) é indicada para emergência hipertensiva com sinais de comprometimento orgânico, o que não ocorre aqui. O uso regular de captopril (B) é contraindicado. A dieta hipossódica sozinha (D) não é suficiente para controle da hipertensão crônica estabelecida. Portanto, a conduta adequada é iniciar metildopa via oral associada a orientação dietética.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta hipertensão arterial crônica com início antes da gestação (12 semanas) e uso irregular de captopril, que é contraindicado na gestação devido ao risco de toxicidade fetal (síndrome do crânio espinhoso, oligohidramnios). A pressão arterial de 150x100 mmHg com proteinúria negativa e quadro compatível com 12 semanas de gestação caracteriza hipertensão crônica na gestação. A metildopa é o fármaco de primeira linha para tratamento da hipertensão na gestação, sendo segura para o feto. A hidralazina endovenosa (A) é indicada para emergência hipertensiva com sinais de comprometimento orgânico, o que não ocorre aqui. O uso regular de captopril (B) é contraindicado. A dieta hipossódica sozinha (D) não é suficiente para controle da hipertensão crônica estabelecida. Portanto, a conduta adequada é iniciar metildopa via oral associada a orientação dietética.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bb540304-953e-45db-8633-c09de356f251",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 382,
+    "total_tokens": 626,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

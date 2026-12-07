@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:41:09.179116+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_8",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8425ebf1d36c0eac9f789af88844fb518c0b6481ed7d4afee26218f12d2b0fdb",
+  "elapsed_seconds": 2.088,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um recém-nascido com icterícia intensa (25,6 mg/dL) predominantemente indireta, que não responde às causas comuns (hemólise, incompatibilidade, infecção) e apresenta macroglossia e hérnia umbilical. Esses sinais clínicos (macroglossia e hérnia umbilical) são característicos da Síndrome de Crigler-Najjar tipo I, uma doença genética rara de conjugação da bilirrubina devido à deficiência da enzima UDP-glucuronosiltransferase. Embora a opção C classifique erroneamente a síndrome como 'doença hemolítica' (o que é impreciso, pois não há hemólise), ela é a única que associa corretamente o quadro clínico (macroglossia e hérnia umbilical) ao diagnóstico (teste do pezinho/genético) e à conduta (exsanguíneo transfusão), necessária em níveis de bilirrubina tão altos e resistentes à fototerapia. As outras opções são inconsistentes: A associa alfatalassemia (hemólise) sem os sinais físicos; B associa hipotireoidismo (policitemia), mas a policitemia não causa icterícia intensa de 25,6 mg/dL; D associa estenose pilórica, que causa vômito e desidratação, não icterícia isolada com esses sinais físicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um recém-nascido com icterícia intensa (25,6 mg/dL) predominantemente indireta, que não responde às causas comuns (hemólise, incompatibilidade, infecção) e apresenta macroglossia e hérnia umbilical. Esses sinais clínicos (macroglossia e hérnia umbilical) são característicos da Síndrome de Crigler-Najjar tipo I, uma doença genética rara de conjugação da bilirrubina devido à deficiência da enzima UDP-glucuronosiltransferase. Embora a opção C classifique erroneamente a síndrome como 'doença hemolítica' (o que é impreciso, pois não há hemólise), ela é a única que associa corretamente o quadro clínico (macroglossia e hérnia umbilical) ao diagnóstico (teste do pezinho/genético) e à conduta (exsanguíneo transfusão), necessária em níveis de bilirrubina tão altos e resistentes à fototerapia. As outras opções são inconsistentes: A associa alfatalassemia (hemólise) sem os sinais físicos; B associa hipotireoidismo (policitemia), mas a policitemia não causa icterícia intensa de 25,6 mg/dL; D associa estenose pilórica, que causa vômito e desidratação, não icterícia isolada com esses sinais físicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b284bb00-0df7-4eb8-a7f2-6814bd5a1d3b",
+  "usage": {
+    "completion_tokens": 326,
+    "prompt_tokens": 433,
+    "total_tokens": 759,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

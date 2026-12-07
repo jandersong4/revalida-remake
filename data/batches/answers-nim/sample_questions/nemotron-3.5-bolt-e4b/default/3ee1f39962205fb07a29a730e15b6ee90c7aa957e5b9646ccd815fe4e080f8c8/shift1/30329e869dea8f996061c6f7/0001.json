@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:44.126867+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c1de2746effdeddae5fdf425d7ced3b951926f24a8fa7da1fdc4532037eefcab",
+  "elapsed_seconds": 2.196,
+  "text": "{\"answer\": \"A\", \"justification\": \"A prioridade inicial no atendimento de queimaduras, mesmo superficiais, é interromper o processo lesivo e aliviar a dor. Retirar roupas e adereços que possam estar aderidos ou causar mais lesão é crucial. O resfriamento imediato com água fria (não gelada) é o tratamento primário para interromper a progressão da queimadura térmica. A alternativa B é incorreta pois não há sinais de comprometimento de via aérea. A alternativa C é secundária ao resfriamento inicial. A alternativa D (acesso venoso) é importante, mas o resfriamento e a remoção de agentes causadores da lesão (roupas) são a prioridade imediata antes da estabilização hemodinâmica/analgesia, dado que a paciente está estável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A prioridade inicial no atendimento de queimaduras, mesmo superficiais, é interromper o processo lesivo e aliviar a dor. Retirar roupas e adereços que possam estar aderidos ou causar mais lesão é crucial. O resfriamento imediato com água fria (não gelada) é o tratamento primário para interromper a progressão da queimadura térmica. A alternativa B é incorreta pois não há sinais de comprometimento de via aérea. A alternativa C é secundária ao resfriamento inicial. A alternativa D (acesso venoso) é importante, mas o resfriamento e a remoção de agentes causadores da lesão (roupas) são a prioridade imediata antes da estabilização hemodinâmica/analgesia, dado que a paciente está estável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e6f7063f-ce0d-4c67-ac4c-232fa3a06cf0",
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 312,
+    "total_tokens": 491,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

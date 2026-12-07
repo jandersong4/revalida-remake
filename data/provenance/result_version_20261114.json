@@ -1,0 +1,369 @@
+{
+  "migration": "add_result_version_column",
+  "timestamp_utc": "2026-11-14T20:52:21.417Z",
+  "rule": "Version is the canonical exam version suffix in the XLSX filename, repeated on all 85 rows.",
+  "files": [
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_from_answers.xlsx",
+      "version": "from_answers",
+      "rows": 85,
+      "old_sha256": "bbe3bcad076b15c29baf3471dcc969918a8f5da1372b98a6fc0618d08d06e992",
+      "new_sha256": "a11e5f38a97515022694730af6aad93b785867e48055813c93063792db35aa91",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_from_answers.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_1.xlsx",
+      "version": "half_1",
+      "rows": 85,
+      "old_sha256": "a4457947750377d80adc0921b64beba2e379b4ed81c81727790e5042092059ec",
+      "new_sha256": "9542367069147a32495fc29f7da2a3062faab2f99fa757e2f4ea50ddec224201",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_1.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_2.xlsx",
+      "version": "half_2",
+      "rows": 85,
+      "old_sha256": "c604f978e2da96c2bf1fef3267c077ed56faa89d8ce81807ef63516c8b0173a0",
+      "new_sha256": "00a41701f7d58587a681bbe43335a67e050a2d840cfeaf0b654187cd58ad3434",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_2.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx",
+      "version": "original_e",
+      "rows": 85,
+      "old_sha256": "59bae735e8f6c0bb4bfce103776d208746c864cfe7e8711a6f3fd23585fc1a01",
+      "new_sha256": "a8f590e71620ab6899dd02de2bf6ce2e3af2640114ce6ea1b96b076460c4d353",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original.xlsx",
+      "version": "original",
+      "rows": 85,
+      "old_sha256": "b149b6cf807d438c34e6c147efe4ed8d8805bf2045f1696e1bb5a8018e98941f",
+      "new_sha256": "5b3a8881732431f060e45eefe98135d0b581f8d9a2c4c85e160ba8297b5b7882",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx",
+      "version": "shift1_e",
+      "rows": 85,
+      "old_sha256": "30a97d45d0bc53d1882c9bed98e396ff88964a7d670f3ea6446eefeb3ab42677",
+      "new_sha256": "04277fb45623c8ebcbd77a1f75ac0d2bb3881743113c2292dbe1a0361177563f",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1.xlsx",
+      "version": "shift1",
+      "rows": 85,
+      "old_sha256": "91da2fccd02fbf1f8862296394bd3c0db1296a4c729f1b767e47915e5b8adf4d",
+      "new_sha256": "588a5eeb93269f6c9292d380ce06a6f02404e21909e04c27fc8b7008725ed888",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "version": "from_answers",
+      "rows": 85,
+      "old_sha256": "861e7a696694e81a82bb93f94fda0303b791b4a691f9799858e8bfbcefc1ae25",
+      "new_sha256": "60b8400811363175efe8b23bf87d0eb032faa67582cfd24ee292c055c7971b7f",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1/gpt-4.1_from_answers.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "version": "half_1",
+      "rows": 85,
+      "old_sha256": "dcbdfc2dcf5f2672f3ce7c51514e0f70692436672035172a1d54757ae8d76517",
+      "new_sha256": "28d293ddac7f12f157b100defa8669afe4fca75096da805d40102cba47369b4a",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1/gpt-4.1_half_1.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "version": "half_2",
+      "rows": 85,
+      "old_sha256": "3b1d54032c9be84c692b8b91e22d02b3271cf96637e4e6818a91598359b749cd",
+      "new_sha256": "d58679eb5e6753980f0dc56bb39486ad0e11cb4942cc9cc2ab95b4ce2486c559",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1/gpt-4.1_half_2.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_original_e.xlsx",
+      "version": "original_e",
+      "rows": 85,
+      "old_sha256": "ccb4959be17346b5fdbd867b5a1721714e3a3c11f3933c8ae15f320a0256309c",
+      "new_sha256": "60932d8d4571cfaab66b7de6c80a779d2c6c32e7f7dc3cfd9bf147ff4a0dd3f9",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_original.xlsx",
+      "version": "original",
+      "rows": 85,
+      "old_sha256": "e483c13813963cc2eaa05ae8f11b3336fe8fe20a2bf0eb446beed3832ee05ab9",
+      "new_sha256": "5c89990b6c94789667bfe7bda4090bffa3c9fc870363014ebba9784b20f8d872",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1/gpt-4.1_original.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "version": "shift1_e",
+      "rows": 85,
+      "old_sha256": "4c46819006fbb856fc8253b4555bba02fb5858576d691a762d6ec3fe3cc3c984",
+      "new_sha256": "afa0b79540655d43359625a2206405df4e0c8ab426a8ad8659a5fb23ee5c114c",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "version": "shift1",
+      "rows": 85,
+      "old_sha256": "57336aff3913389219e949a3989b24bb2adf95541cf9b56ae4e18a29849c0eaf",
+      "new_sha256": "7dd058ab5fedbf7a244d232d944c3b6c60d207a2d915e40defa5b15c8426a879",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/gpt-4.1/gpt-4.1_shift1.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers.xlsx",
+      "version": "from_answers",
+      "rows": 85,
+      "old_sha256": "bc0cb88ccaa4f6229fadfec7b5531ed05f79843aa195b856f49c5a4a17fe6b39",
+      "new_sha256": "5d34030d588bdaead34dda013315ac806fde186cc7d28e9a796f21a55138e707",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1.xlsx",
+      "version": "half_1",
+      "rows": 85,
+      "old_sha256": "b3495d3863aa5d100fda4a900e44343ebcd34156b905da84b327198c928558d6",
+      "new_sha256": "4b95feb0eef2ea6072d983f7571a6863296cc6aa7ee4d016c242ae07eef83d03",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2.xlsx",
+      "version": "half_2",
+      "rows": 85,
+      "old_sha256": "a11e51f4a49cd8cfdebc84f596fb00b75edb6f6888d7befad78ba723cddf0561",
+      "new_sha256": "5eecd259b4871e054bcf0812a512438e07d6cdd0842fe64d33690623b21e7571",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx",
+      "version": "original_e",
+      "rows": 85,
+      "old_sha256": "8237e8ffcd2d68f9c41773800689213e8934ec32ed096a0eaea0401ce72f5f7d",
+      "new_sha256": "38ed9d56b71d96e7e7e56e82d213eb98fc344f3333ad8e71eb7a5bf1dbb20882",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original.xlsx",
+      "version": "original",
+      "rows": 85,
+      "old_sha256": "afa73b1e2b9db1401e0a1cc366a508529ce86877e479f4972480a27ae3a5af01",
+      "new_sha256": "bf9ed5682fee9627d869b2662c2be12190c97ea98da6204aeef30fe89498b925",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx",
+      "version": "shift1_e",
+      "rows": 85,
+      "old_sha256": "045a4248980a416c168e4cf05a078a1d40231f5a84e0c647831d5f9db87bfeaf",
+      "new_sha256": "81a7a1138f4c8a07fc220824a88d09f810da2c4781c2142e072577e492a5c71b",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx",
+      "version": "shift1",
+      "rows": 85,
+      "old_sha256": "000792291c723f4fc9a0252f2382f69fcf7d2f1a8962b4b03d2871a04a745f6b",
+      "new_sha256": "66f7a898a5460e78e6a048609f628eb14285d4012911ed2cd17f2c201e518cef",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers.xlsx",
+      "version": "from_answers",
+      "rows": 85,
+      "old_sha256": "298de1b40fd0f0be0036fef7c1e4748a7abed8c11b4056d22a5d9fe7b3511e3d",
+      "new_sha256": "827e3bbb42f2ce1718683491e2c156088acdd889b0359ff2482f72d0d3a9e9d5",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1.xlsx",
+      "version": "half_1",
+      "rows": 85,
+      "old_sha256": "b04088f447e24c50994ecec633b31c3bec3b75bf1119201148d531b430b5cf42",
+      "new_sha256": "3fef5e68eb72cc0888a58af3c0b806a7ef32a9b325ca1a54131bfafa92d30e62",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2.xlsx",
+      "version": "half_2",
+      "rows": 85,
+      "old_sha256": "b890efdfdf93a5be1dbd630034ca3ffa316108472223fb52c35a3c7a273c83f1",
+      "new_sha256": "51e2dcbf5e0706334194cbd8dc00ce8560082c23445d2b65ab8b0c9bd61ba639",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx",
+      "version": "original_e",
+      "rows": 85,
+      "old_sha256": "4f88bb43b12594dbf942ca97aa588e851f52f9006ec11da9fbd63407f482791f",
+      "new_sha256": "c3af8eaaf1323cb22f9846adbdda40ca39318c7796d69764b95ef2d5441bd495",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original.xlsx",
+      "version": "original",
+      "rows": 85,
+      "old_sha256": "e1a972980a817fbd37d0cefe9a36d4f90934bb24d100d068bb31277fd023fba6",
+      "new_sha256": "88fb3140ecfc77cd56d169d70850fac5c8d5d0bd906b9b89c63ebf2ad4d2da65",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx",
+      "version": "shift1_e",
+      "rows": 85,
+      "old_sha256": "6a491f21633a7de73ba1195570c9f550e72bd4a858638edd259b12551dd9c22d",
+      "new_sha256": "498f77e8b67d19c882f842a15afb1d2178bfaf51150ab5903c85af5c34c2a90f",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1.xlsx",
+      "version": "shift1",
+      "rows": 85,
+      "old_sha256": "1fdc5b4da027964780f7f7c955e86c6ebc84c4d2f1760c4f01afb5f7be8bd712",
+      "new_sha256": "c07d07318d2e2e81b514624a6ffe07847556021c0e0d20d994a0b1de4b4fdc33",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_from_answers.xlsx",
+      "version": "from_answers",
+      "rows": 85,
+      "old_sha256": "fb42e44826cf19143cc92a49163df939ed4669e85582a8fb0cf4181562cbbadf",
+      "new_sha256": "8d0a1215471b32eaa73289e0167fca5ce6e0c238a33252b015f8f485681617b4",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabia-4/sabia-4_from_answers.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_half_1.xlsx",
+      "version": "half_1",
+      "rows": 85,
+      "old_sha256": "7419653a8031891776a067edce3610f25f3ce68f8a325d58494bfac201d7abae",
+      "new_sha256": "6c5b5fce82a6a74507dc8ca3216fea71857378899350dd17e13576bfa5ab391a",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabia-4/sabia-4_half_1.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_half_2.xlsx",
+      "version": "half_2",
+      "rows": 85,
+      "old_sha256": "0b86fcc36f09466c01d36f06a486d65e105269398247bd71adb0325efbb86d36",
+      "new_sha256": "cb04119733cc2bb008ce285b1e5d173124426a76e7cc7dd4649c9b60ac488778",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabia-4/sabia-4_half_2.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_original_e.xlsx",
+      "version": "original_e",
+      "rows": 85,
+      "old_sha256": "afab8e12b9c45bbfc9e95c5677fed878b73134656303102730a2c2b562f3033f",
+      "new_sha256": "e0c5f6a49e8d08001bf93a1bbb966ac886be20f119202dfdbd8fcd2ef078b6a6",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_original.xlsx",
+      "version": "original",
+      "rows": 85,
+      "old_sha256": "de9cd090b2f6ce0280d09b3d766839bb42bb479102a2f9fdef80509afbc48912",
+      "new_sha256": "fc09f84ad4f045386011dde05057b67e3174926c824d28ff411fdac49322744d",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabia-4/sabia-4_original.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_shift1_e.xlsx",
+      "version": "shift1_e",
+      "rows": 85,
+      "old_sha256": "a142595c336583af156bdf2a5ae5d00c2a6758012077bc842d4899d553da0530",
+      "new_sha256": "9b8bd4ad9ceb216d9e6048418bd45d772c2d7be79a2f2c9037b18c09bf803264",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_shift1.xlsx",
+      "version": "shift1",
+      "rows": 85,
+      "old_sha256": "363dfda53dd54db6a830f5fd360242f282232ac2cd64b7e2fe5f963bd64f8efa",
+      "new_sha256": "1a32b4bc019be8341ce00d9bf7ac8bfcd0921601a10876a4c86f06b2f956ab2c",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabia-4/sabia-4_shift1.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_from_answers.xlsx",
+      "version": "from_answers",
+      "rows": 85,
+      "old_sha256": "53eebd80a1e4f2cec3dd90d7fb5359b19859e16a82710e647fac245d6426864f",
+      "new_sha256": "eec7d6d6fe17214c60d784fd8f7374f2be13ac4224ddad213d4dc691d1cc63c4",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabiazinho-4/sabiazinho-4_from_answers.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_half_1.xlsx",
+      "version": "half_1",
+      "rows": 85,
+      "old_sha256": "e0aeb552086744306f27e7121e23f89d66f4f2e363f2a48cb8776574e21b157a",
+      "new_sha256": "a6f19bb6322f9a058205c408de092365a94bd221469a04d023659624917939f0",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabiazinho-4/sabiazinho-4_half_1.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_half_2.xlsx",
+      "version": "half_2",
+      "rows": 85,
+      "old_sha256": "bf01fcbabdd91e510b266e3b7d542e9c40b3a72b100dd083378f2e60185243de",
+      "new_sha256": "552280f5071e0fe89b117c9845810afefd7b38a4a48758851d21901a17e17dc2",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabiazinho-4/sabiazinho-4_half_2.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_original_e.xlsx",
+      "version": "original_e",
+      "rows": 85,
+      "old_sha256": "87980e216baa608f5fe65c27efc1098c03d095db03c74affdccbe1d8350ca7b5",
+      "new_sha256": "ded076405144a9e8243a4715e92699a1a2633d4ffaf5f65d279fdf692e718f9f",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_original.xlsx",
+      "version": "original",
+      "rows": 85,
+      "old_sha256": "f688ade63e0751fe15b811fff0e4e7005443c250232d2fdc5d23476d8d15494a",
+      "new_sha256": "4f6dea7da4219b4b77f6a4954b0fff6c4ab3418d0076444c29141e8728933ab5",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabiazinho-4/sabiazinho-4_original.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1_e.xlsx",
+      "version": "shift1_e",
+      "rows": 85,
+      "old_sha256": "f3b3196a6d9c8eaa8160664866c82922d11e3969d76dd3572b4527ba0a9ee95b",
+      "new_sha256": "f94ecc7e9b602bc7525a0ce5c99727d17b0eea69f8e998f117fb3ed3416164d1",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1.xlsx",
+      "version": "shift1",
+      "rows": 85,
+      "old_sha256": "6160768798ac69444e73d72b608f4a619a3e9589af096035d3b4ba6d345d5f58",
+      "new_sha256": "a83f2b3da25fac9caebe0950375851c33c886a6214db23678549c8ceda1764bd",
+      "archive_path": "data/provenance/result_version_20261114/originals/data/results/2025/sabiazinho-4/sabiazinho-4_shift1.xlsx"
+    }
+  ],
+  "verification": {
+    "workbooks_checked": 42,
+    "rows_per_workbook": 85,
+    "preserved": "The eight prior columns, their cell values, styles, sheet order and names match the archived copies.",
+    "preexisting_nim_attempt_differences": [
+      {
+        "model": "nemotron-3.5-bolt-e4b",
+        "version": "half_2",
+        "column": "justification",
+        "rows": 2
+      },
+      {
+        "model": "nemotron-3.5-bolt-e4b",
+        "version": "original",
+        "column": "justification",
+        "rows": 1
+      },
+      {
+        "model": "nemotron-3.5-bolt-e4b",
+        "version": "original_e",
+        "column": "justification",
+        "rows": 1
+      }
+    ],
+    "display": "Column widths H=16 and I=18 make the justification header and Version values visible; prior cell styles are unchanged."
+  }
+}

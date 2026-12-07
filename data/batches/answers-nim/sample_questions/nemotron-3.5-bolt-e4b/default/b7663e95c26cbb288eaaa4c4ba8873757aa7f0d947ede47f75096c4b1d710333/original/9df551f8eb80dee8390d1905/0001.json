@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:53.754226+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c0066700c99383ef983334ab715b9896fc92c2d8f028fa7d0dba60b32643e2fc",
+  "elapsed_seconds": 2.889,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico sugere uma infecção/inflamação grave na região da coxa, possivelmente uma celulite/erisipela complicada ou, mais preocupante, uma osteomielite ou artrite séptica da articulação coxo-femoral, dada a dor intensa, eritema, febre e limitação de movimento. A radiografia simples (A) é útil para avaliar fraturas ou alterações ósseas crônicas, mas é insensível para infecções precoces ou tecidos moles. A tomografia computadorizada (C) é excelente para avaliar ossos e estruturas ósseas, mas a ressonância magnética (B) é superior para avaliar tecidos moles (músculos, gordura, fáscia, cápsula articular) e detectar sinais precoces de infecção articular (sinovite, pus) ou osteomielite, sendo o exame de escolha inicial para diferenciar processos infecciosos/inflamatórios articulares de outras patologias, especialmente em um paciente politraumatizado com sinais de infecção sistêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico sugere uma infecção/inflamação grave na região da coxa, possivelmente uma celulite/erisipela complicada ou, mais preocupante, uma osteomielite ou artrite séptica da articulação coxo-femoral, dada a dor intensa, eritema, febre e limitação de movimento. A radiografia simples (A) é útil para avaliar fraturas ou alterações ósseas crônicas, mas é insensível para infecções precoces ou tecidos moles. A tomografia computadorizada (C) é excelente para avaliar ossos e estruturas ósseas, mas a ressonância magnética (B) é superior para avaliar tecidos moles (músculos, gordura, fáscia, cápsula articular) e detectar sinais precoces de infecção articular (sinovite, pus) ou osteomielite, sendo o exame de escolha inicial para diferenciar processos infecciosos/inflamatórios articulares de outras patologias, especialmente em um paciente politraumatizado com sinais de infecção sistêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ffb3c76d-eafc-485c-8c7d-7ddf5b67d1fc",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 368,
+    "total_tokens": 608,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

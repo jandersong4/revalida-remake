@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:35.277413+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c25fa6be80e8fd1ed60d14e31fc06bf9c0a403d591c9091494b0a37385e31ef5",
+  "elapsed_seconds": 1.666,
+  "text": "{\"answer\": \"A\", \"justification\": \"O peso da criança (7 kg) está abaixo do percentil 3 para 11 meses de idade, conforme as curvas de crescimento da OMS. Isso configura peso baixo para a idade, o que é uma classificação específica de desnutrição ou crescimento inadequado, diferente de 'peso muito baixo' (que geralmente implica risco mais grave ou desnutrição severa, dependendo da classificação utilizada, mas 'baixo para a idade' é o termo mais preciso para estar abaixo do P3).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O peso da criança (7 kg) está abaixo do percentil 3 para 11 meses de idade, conforme as curvas de crescimento da OMS. Isso configura peso baixo para a idade, o que é uma classificação específica de desnutrição ou crescimento inadequado, diferente de 'peso muito baixo' (que geralmente implica risco mais grave ou desnutrição severa, dependendo da classificação utilizada, mas 'baixo para a idade' é o termo mais preciso para estar abaixo do P3).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-51f9a890-70a2-42cc-88f7-c4e77eda1854",
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 324,
+    "total_tokens": 437,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

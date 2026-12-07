@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:47:17.641117+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c008ea0bf88c29fd9fd0113adcbb3366162ea31d4bbc1b939bd539b3f09c4385",
+  "elapsed_seconds": 1.398,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso apresenta claramente o quadro de hipotireoidismo primário, evidenciado pelos sintomas (fadiga, ganho de peso, intolerância ao frio, constipação, edema periorbitário), sinais físicos (pele seca, cabelos quebradiços, reflexos lentificados) e alterações laboratoriais (TSH elevada, T4 livre baixa). A presença de anti-corpo anti-cardílico positivo (45 GPL, referência <10 GPL) indica síndrome do anticorpo antifosfolipídio. A ausência de FAN e anti-DNAds, juntamente com exames de imagem e laboratoriais normais (ureia, creatinina, urina), torna improvável o diagnóstico de lúpus eritematoso sistêmico ou nefrite lúpica. Portanto, o diagnóstico mais adequado é hipotireoidismo associado com síndrome do anticorpo antifosfolipídio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso apresenta claramente o quadro de hipotireoidismo primário, evidenciado pelos sintomas (fadiga, ganho de peso, intolerância ao frio, constipação, edema periorbitário), sinais físicos (pele seca, cabelos quebradiços, reflexos lentificados) e alterações laboratoriais (TSH elevada, T4 livre baixa). A presença de anti-corpo anti-cardílico positivo (45 GPL, referência <10 GPL) indica síndrome do anticorpo antifosfolipídio. A ausência de FAN e anti-DNAds, juntamente com exames de imagem e laboratoriais normais (ureia, creatinina, urina), torna improvável o diagnóstico de lúpus eritematoso sistêmico ou nefrite lúpica. Portanto, o diagnóstico mais adequado é hipotireoidismo associado com síndrome do anticorpo antifosfolipídio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7653a190-051d-4c50-a832-f15292237808",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 587,
+    "total_tokens": 803,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

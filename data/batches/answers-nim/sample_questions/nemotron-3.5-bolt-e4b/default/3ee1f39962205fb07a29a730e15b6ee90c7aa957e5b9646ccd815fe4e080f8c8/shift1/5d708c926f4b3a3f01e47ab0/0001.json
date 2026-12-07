@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:35.037851+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4cc3faa3622655851791aab843ac0d8e38aef27c74842aa9ce782f8a023f9b2f",
+  "elapsed_seconds": 3.637,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está assintomático, o que torna o tratamento antibiótico imediato (B) desnecessário sem indicação clínica clara, e o encaminhamento a centro de trauma (A) é inadequado para uma infecção hospitalar assintomática. A principal prioridade em um surto de patógeno multirresistente como Acinetobacter baumannii é o controle de infecção. Como a infecção é por via respiratória (secreção traqueal), a precaução padrão é a de contato (e, em alguns protocolos, a de aerossóis/gotículas, mas a de contato é fundamental para isolamento de contato com superfícies e pacientes). A precaução de contato é a medida imediata e mais apropriada para prevenir a disseminação do surto, enquanto a observação clínica permite avaliar a necessidade de intervenção terapêutica futura. A precaução de gotículas (D) é menos específica que a de contato para este cenário, e o banho com clorexidina é uma medida de higiene, não a principal estratégia de controle de surto neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está assintomático, o que torna o tratamento antibiótico imediato (B) desnecessário sem indicação clínica clara, e o encaminhamento a centro de trauma (A) é inadequado para uma infecção hospitalar assintomática. A principal prioridade em um surto de patógeno multirresistente como Acinetobacter baumannii é o controle de infecção. Como a infecção é por via respiratória (secreção traqueal), a precaução padrão é a de contato (e, em alguns protocolos, a de aerossóis/gotículas, mas a de contato é fundamental para isolamento de contato com superfícies e pacientes). A precaução de contato é a medida imediata e mais apropriada para prevenir a disseminação do surto, enquanto a observação clínica permite avaliar a necessidade de intervenção terapêutica futura. A precaução de gotículas (D) é menos específica que a de contato para este cenário, e o banho com clorexidina é uma medida de higiene, não a principal estratégia de controle de surto neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9a5d139a-5947-4835-a79e-e309b954ea56",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 305,
+    "total_tokens": 549,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-13T20:08:20.582587+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_73",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9d8213564894158d850b72219f6c1552d3606b7f04f6890455fe458ab482d58d",
+  "elapsed_seconds": 3.583,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a correta porque o quadro clínico descrito (febre alta seguida de exantema maculopapular em tronco e face, sem toxemia) em uma criança menor de 1 ano é altamente sugestivo de sarampo, exigindo descarte laboratorial. O sarampo tem início com febre alta e sintomas respiratórios (os três C's: tosse, coriza, conjuntivite), seguido por exantema que começa no rosto e tronco. Embora o caso não mencione os sintomas iniciais clássicos, a idade do paciente (menor de 1 ano) e o padrão de exantema tornam o sarampo o diagnóstico diferencial prioritário que deve ser confirmado ou descartado por exames sorológicos, especialmente considerando a gravidade e as complicações potenciais da doença em lactentes. As outras alternativas estão incorretas: A (mão-pé-boca geralmente apresenta vesículas e afecções orais); C (exantema súbito geralmente tem febre contínua e exame físico/síntomas são insuficientes para diagnóstico definitivo sem exames); D (escarlatina apresenta febre alta persistente e exantema com aspecto de 'papela de sabão', não apenas maculopapular súbito após cese da febre).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a correta porque o quadro clínico descrito (febre alta seguida de exantema maculopapular em tronco e face, sem toxemia) em uma criança menor de 1 ano é altamente sugestivo de sarampo, exigindo descarte laboratorial. O sarampo tem início com febre alta e sintomas respiratórios (os três C's: tosse, coriza, conjuntivite), seguido por exantema que começa no rosto e tronco. Embora o caso não mencione os sintomas iniciais clássicos, a idade do paciente (menor de 1 ano) e o padrão de exantema tornam o sarampo o diagnóstico diferencial prioritário que deve ser confirmado ou descartado por exames sorológicos, especialmente considerando a gravidade e as complicações potenciais da doença em lactentes. As outras alternativas estão incorretas: A (mão-pé-boca geralmente apresenta vesículas e afecções orais); C (exantema súbito geralmente tem febre contínua e exame físico/síntomas são insuficientes para diagnóstico definitivo sem exames); D (escarlatina apresenta febre alta persistente e exantema com aspecto de 'papela de sabão', não apenas maculopapular súbito após cese da febre).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f8ff8765-1ca2-4390-93cc-0d25c9bfadbb",
+  "usage": {
+    "completion_tokens": 295,
+    "prompt_tokens": 420,
+    "total_tokens": 715,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

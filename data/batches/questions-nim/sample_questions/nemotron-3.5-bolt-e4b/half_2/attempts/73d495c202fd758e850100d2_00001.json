@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_84",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "8e634f557e393cef5cb5bf813612659bea4f03cecf5d40a0964bbf64233f066a",
+  "timestamp": "2026-11-27T13:59:13.071924+00:00",
+  "raw_response": {
+    "id": "chatcmpl-3244a9c7-28ac-47fc-ad27-a73e6810a042",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão é uma mulher de 30 anos, com histórico de endometriose bilateral, e apresenta um quadro clínico sugestivo de gestação ectópica corionária, com níveis de beta-hCG que, embora em ascensão, estão em um patamar que sugere uma gestação ectópica não rota ou em fase inicial, sem sinais de instabilidade hemodinâmica. Títulos de beta-hCG realizados há dois dias eram de 2.500 mUI/mL. Títulos de beta-hCG realizados no pronto-socorro são de 3.500 mUI/mL. Foi solicitada ultrassonografia transvaginal, que demonstrou ausência de saco gestacional intrauterino e presença de massa anexial à direita, medindo 3 cm, contendo no seu interior imagem compatível com embrião, sem batimentos cardíacos. Com base no quadro clínico e nos achados dos exames complementares, a conduta mais adequada a ser realizada nessa paciente é\\nA) laparoscopia imediata, considerando os níveis em ascenção de beta-hCG e o tamanho da massa anexial.\\nB) tratamento com metotrexato intramuscular, considerando os níveis de beta-hCG e o tamanho da massa anexial.\\nC) laparotomia imediata, considerando os níveis em ascenção do beta-hCG e a presença de embrião na massa anexial.\\nD) monitoramento com ultrassonografia transvaginal e beta-hCG em 48 horas, considerando os níveis em ascenção de beta-hCG.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787953,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 343,
+      "prompt_tokens": 493,
+      "total_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-3244a9c7-28ac-47fc-ad27-a73e6810a042",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão é uma mulher de 30 anos, com histórico de endometriose bilateral, e apresenta um quadro clínico sugestivo de gestação ectópica corionária, com níveis de beta-hCG que, embora em ascensão, estão em um patamar que sugere uma gestação ectópica não rota ou em fase inicial, sem sinais de instabilidade hemodinâmica. Títulos de beta-hCG realizados há dois dias eram de 2.500 mUI/mL. Títulos de beta-hCG realizados no pronto-socorro são de 3.500 mUI/mL. Foi solicitada ultrassonografia transvaginal, que demonstrou ausência de saco gestacional intrauterino e presença de massa anexial à direita, medindo 3 cm, contendo no seu interior imagem compatível com embrião, sem batimentos cardíacos. Com base no quadro clínico e nos achados dos exames complementares, a conduta mais adequada a ser realizada nessa paciente é\\nA) laparoscopia imediata, considerando os níveis em ascenção de beta-hCG e o tamanho da massa anexial.\\nB) tratamento com metotrexato intramuscular, considerando os níveis de beta-hCG e o tamanho da massa anexial.\\nC) laparotomia imediata, considerando os níveis em ascenção do beta-hCG e a presença de embrião na massa anexial.\\nD) monitoramento com ultrassonografia transvaginal e beta-hCG em 48 horas, considerando os níveis em ascenção de beta-hCG.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 343,
+    "prompt_tokens": 493,
+    "total_tokens": 836,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

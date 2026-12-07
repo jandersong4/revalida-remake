@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:10:11.127934+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_41",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1f0b9f472fa23b93b9b80fa59cb642fb49b9299a37e7766fa5044dac7f28d046",
+  "elapsed_seconds": 3.017,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta crise tireotóxica por doença de Graves. Após estabilização clínica inicial, o tratamento de escolha para o controle definitivo do hipertireoidismo em pacientes com doença de Graves é o uso de fármacos antitireoidianos, como o metimazol, devido ao seu perfil de segurança e eficácia. A terapia com iodo radioativo é uma alternativa eficaz, mas em contexto de crise tireotóxica recentemente estabilizada, o controle medicamentoso é preferencial para evitar complicações agudas. A tireoidectomia (subtotal ou total) é geralmente reservada para casos específicos, como gozzo grande, resistência ao fármaco ou gravidez, e não é o tratamento de primeira escolha neste cenário pós-estabilização.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta crise tireotóxica por doença de Graves. Após estabilização clínica inicial, o tratamento de escolha para o controle definitivo do hipertireoidismo em pacientes com doença de Graves é o uso de fármacos antitireoidianos, como o metimazol, devido ao seu perfil de segurança e eficácia. A terapia com iodo radioativo é uma alternativa eficaz, mas em contexto de crise tireotóxica recentemente estabilizada, o controle medicamentoso é preferencial para evitar complicações agudas. A tireoidectomia (subtotal ou total) é geralmente reservada para casos específicos, como gozzo grande, resistência ao fármaco ou gravidez, e não é o tratamento de primeira escolha neste cenário pós-estabilização.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-76c8b9a7-be41-4e01-8d5c-22a020560a76",
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 336,
+    "total_tokens": 507,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

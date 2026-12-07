@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:19.889839+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "13b853051b898a5f1ad3dba6a3fa99404efd8a4fb28abc327d242c16984a7ce0",
+  "elapsed_seconds": 4.241,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico apresentado (úlceras orais e genitais recorrentes, dor ocular, visão turva, e pústulas em local de punção venosa) é altamente sugestivo de Sífilis, especialmente a fase secundária ou manifestações cutâneas/mucosas. A pústula em local de punção venosa é um sinal clássico de Sífilis secundária (lesões nodulares ou pápulas que podem evoluir para pústulas). O teste de Patergia (ou VDRL/RPR) é o exame sorológico de rastreio padrão para sífilis. O achado esperado em um quadro ativo de sífilis secundária, após um período de incubação/manifestação (7 dias), seria a visualização de pústulas ou lesões compatíveis com a doença no local da punção, embora o teste sorológico seja o diagnóstico primário. As outras opções não se encaixam: B (parasitológico de fezes) é para parasitoses intestinais; C (FAN) é para doenças autoimunes sistêmicas (lúpus, etc.), não sendo o diagnóstico primário aqui; D (colonoscopia/granuloma não caseoso) sugere doenças inflamatórias intestinais ou granulomatosas, não o quadro infeccioso/sexualmente transmissível descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico apresentado (úlceras orais e genitais recorrentes, dor ocular, visão turva, e pústulas em local de punção venosa) é altamente sugestivo de Sífilis, especialmente a fase secundária ou manifestações cutâneas/mucosas. A pústula em local de punção venosa é um sinal clássico de Sífilis secundária (lesões nodulares ou pápulas que podem evoluir para pústulas). O teste de Patergia (ou VDRL/RPR) é o exame sorológico de rastreio padrão para sífilis. O achado esperado em um quadro ativo de sífilis secundária, após um período de incubação/manifestação (7 dias), seria a visualização de pústulas ou lesões compatíveis com a doença no local da punção, embora o teste sorológico seja o diagnóstico primário. As outras opções não se encaixam: B (parasitológico de fezes) é para parasitoses intestinais; C (FAN) é para doenças autoimunes sistêmicas (lúpus, etc.), não sendo o diagnóstico primário aqui; D (colonoscopia/granuloma não caseoso) sugere doenças inflamatórias intestinais ou granulomatosas, não o quadro infeccioso/sexualmente transmissível descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4e8fd4a5-eef0-4a11-8fa2-37a68ad3a759",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 379,
+    "total_tokens": 675,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

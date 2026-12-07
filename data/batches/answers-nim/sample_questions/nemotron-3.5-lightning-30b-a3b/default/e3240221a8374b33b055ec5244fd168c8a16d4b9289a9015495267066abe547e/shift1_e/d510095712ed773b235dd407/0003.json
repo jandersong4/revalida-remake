@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:08:07.075421+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_21",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "807a94fa0cff554c258326ea5cdbd58f3192b9a6643c3d4d656ebddb2be93c36",
+  "elapsed_seconds": 1.245,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta dor lombar súbita após esforço físico, histórico de osteoporose e limitação da mobilidade com dor à palpação. A osteoporose é a principal causa de fraturas vertebrais por compressionamento, que podem ocorrer após traumas mínimos. A tomografia computadorizada é o exame de imagem de escolha para confirmar a presença de fraturas vertebrais e avaliar a gravidade. As outras alternativas não se encaixam no quadro clínico descrito: hiperparatireoidismo e anemia falciforme não explicam o trauma e a limitação aguda; espondilite anquilosante geralmente apresenta dor inflamatória e rigidez matinal, não típica deste caso de trauma em paciente osteoporótico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta dor lombar súbita após esforço físico, histórico de osteoporose e limitação da mobilidade com dor à palpação. A osteoporose é a principal causa de fraturas vertebrais por compressionamento, que podem ocorrer após traumas mínimos. A tomografia computadorizada é o exame de imagem de escolha para confirmar a presença de fraturas vertebrais e avaliar a gravidade. As outras alternativas não se encaixam no quadro clínico descrito: hiperparatireoidismo e anemia falciforme não explicam o trauma e a limitação aguda; espondilite anquilosante geralmente apresenta dor inflamatória e rigidez matinal, não típica deste caso de trauma em paciente osteoporótico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b34650a2-bd86-40ba-ba42-5445f2730f82",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 396,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

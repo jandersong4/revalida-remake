@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:06.234351+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f287b130107974431b9bc833c3236e3f0bd97278087a6da7adb75254d862d683",
+  "elapsed_seconds": 3.941,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta um quadro agudo de exacerbação de asma (dispneia intensa, uso de musculatura acessória, sibilância, piora progressiva sem resposta adequada ao salbutamol). Em uma crise aguda grave, a prioridade terapêutica é o alívio rápido dos sintomas. O tratamento de escolha imediato é a administração de broncodilatador de curta ação (SABA, como salbutamol) e, crucialmente, um corticoide sistêmico (oral ou intravenoso) para controle da inflamação subjacente da exacerbação. As opções A e B descrevem tratamentos de manutenção (controle crônico), não a terapia de resgate aguda. A opção D inclui LABA (tratamento de manutenção) e brometo de ipratrópio (que pode ser usado, mas não é a prioridade inicial sobre o corticoide sistêmico). A opção C (Corticoide oral + SABA para alívio agudo) representa o manejo padrão e mais eficaz para estabilização de uma exacerbação asmática moderada a grave em ambiente de pronto-socorro, antes de se definir um plano de manutenção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta um quadro agudo de exacerbação de asma (dispneia intensa, uso de musculatura acessória, sibilância, piora progressiva sem resposta adequada ao salbutamol). Em uma crise aguda grave, a prioridade terapêutica é o alívio rápido dos sintomas. O tratamento de escolha imediato é a administração de broncodilatador de curta ação (SABA, como salbutamol) e, crucialmente, um corticoide sistêmico (oral ou intravenoso) para controle da inflamação subjacente da exacerbação. As opções A e B descrevem tratamentos de manutenção (controle crônico), não a terapia de resgate aguda. A opção D inclui LABA (tratamento de manutenção) e brometo de ipratrópio (que pode ser usado, mas não é a prioridade inicial sobre o corticoide sistêmico). A opção C (Corticoide oral + SABA para alívio agudo) representa o manejo padrão e mais eficaz para estabilização de uma exacerbação asmática moderada a grave em ambiente de pronto-socorro, antes de se definir um plano de manutenção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b17b6f61-a823-434a-a5fe-0c761723d9a2",
+  "usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 430,
+    "total_tokens": 691,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:27.762402+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "677066a999b70a5c7fef14557354c4431dc2bc346c49b41fc23d767eb11ee635",
+  "elapsed_seconds": 4.13,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta múltiplos pólipos (3 em reto e 5 em sigmoide) e uma lesão estenosante na junção reto-sigmoidiana, indicando um quadro de neoplasia colorretal em desenvolvimento. No entanto, a investigação excluiu síndromes hereditárias conhecidas (não há mutações germinativas, nem histórico claro de múltiplos casos em primeiro grau ou início precoce). A ausência de história de polipose familiar e a não identificação de síndromes hereditárias tornam as opções A (Lynch), B (Polipose Recessiva) e C (Polipose Adenomatosa Familiar - PAF) improváveis. A PAF exige um número muito maior de pólipos (geralmente >100) e um histórico familiar muito mais forte. A Síndrome de Lynch (A) é caracterizada por pólipos e câncer, mas a ausência de mutações germinativas e o padrão familiar não são típicos. Portanto, o quadro é mais compatível com o câncer colorretal esporádico (D), que ocorre sem uma predisposição genética clara, apesar da presença de pólipos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta múltiplos pólipos (3 em reto e 5 em sigmoide) e uma lesão estenosante na junção reto-sigmoidiana, indicando um quadro de neoplasia colorretal em desenvolvimento. No entanto, a investigação excluiu síndromes hereditárias conhecidas (não há mutações germinativas, nem histórico claro de múltiplos casos em primeiro grau ou início precoce). A ausência de história de polipose familiar e a não identificação de síndromes hereditárias tornam as opções A (Lynch), B (Polipose Recessiva) e C (Polipose Adenomatosa Familiar - PAF) improváveis. A PAF exige um número muito maior de pólipos (geralmente >100) e um histórico familiar muito mais forte. A Síndrome de Lynch (A) é caracterizada por pólipos e câncer, mas a ausência de mutações germinativas e o padrão familiar não são típicos. Portanto, o quadro é mais compatível com o câncer colorretal esporádico (D), que ocorre sem uma predisposição genética clara, apesar da presença de pólipos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-704dce43-995f-407e-86ee-82c922769905",
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 417,
+    "total_tokens": 669,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

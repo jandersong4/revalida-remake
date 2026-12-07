@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:11:12.183924+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fede19f30fa77f8d56ae7fa71c070ec6d8b5bbe27ce1a0061074ff2c49c65b4a",
+  "elapsed_seconds": 1.456,
+  "text": "{\"answer\":\"C\",\"justification\":\"A apresentação clínica do paciente (fadiga, perda de peso, palidez, icterícia, parestesias, perda de propriocepção e sensibilidade vibratória) associada à hematoscopia que demonstra plurissegmentação dos neutrófilos (hypersegmentation) é altamente sugestiva de anemia megaloblástica. A anemia megaloblástica pode ser causada por deficiência de vitamina B12 ou ácido fólico. A presença de parestesias e perda de sensibilidade vibratória/propriocepção indica comprometimento do sistema nervoso (coluna dorsal), que é uma manifestação clássica da deficiência de vitamina B12 (anemia perniciosa), pois a B12 é essencial para a manutenção da bainha de mielina. Embora a deficiência de ácido fólico também cause anemia megaloblástica, ela não causa lesões neurológicas. Portanto, a etiologia mais provável é a anemia perniciosa, geralmente decorrente de deficiência de vitamina B12.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A apresentação clínica do paciente (fadiga, perda de peso, palidez, icterícia, parestesias, perda de propriocepção e sensibilidade vibratória) associada à hematoscopia que demonstra plurissegmentação dos neutrófilos (hypersegmentation) é altamente sugestiva de anemia megaloblástica. A anemia megaloblástica pode ser causada por deficiência de vitamina B12 ou ácido fólico. A presença de parestesias e perda de sensibilidade vibratória/propriocepção indica comprometimento do sistema nervoso (coluna dorsal), que é uma manifestação clássica da deficiência de vitamina B12 (anemia perniciosa), pois a B12 é essencial para a manutenção da bainha de mielina. Embora a deficiência de ácido fólico também cause anemia megaloblástica, ela não causa lesões neurológicas. Portanto, a etiologia mais provável é a anemia perniciosa, geralmente decorrente de deficiência de vitamina B12.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-06e8dd25-b531-4c5e-967f-ff950d6e1b88",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 435,
+    "total_tokens": 672,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

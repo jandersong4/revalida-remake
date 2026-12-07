@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:12.306332+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0bbec8ebb627bbce3ca20472cdddb1d2c9854a4ddf05fa5ffa8a6423e240db6c",
+  "elapsed_seconds": 3.324,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (febre baixa, mal-estar, mialgia e artralgia difusa há 7 dias) é inespecífico e sugere um processo inflamatório ou infeccioso sistêmico inicial. A investigação inicial deve ser ampla e não invasiva. O hemograma avalia anemia, leucocitose/leucopenia e plaquetopenia, enquanto as provas de atividade inflamatória (VHS e PCR) quantificam a resposta inflamatória sistêmica. As outras opções são menos adequadas como primeira linha: A) Antiestreptolisina O é específico para infecções estreptocócicas, e ecocardiograma é mais indicado em suspeita de endocardite. B) FAN e FR são marcadores de doenças autoimunes, mas a investigação inicial deve ser mais básica. C) Ultrassonografia e punção articular são procedimentos mais invasivos e específicos para artrite, sendo desnecessários antes de avaliar a inflamação sistêmica geral (D).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (febre baixa, mal-estar, mialgia e artralgia difusa há 7 dias) é inespecífico e sugere um processo inflamatório ou infeccioso sistêmico inicial. A investigação inicial deve ser ampla e não invasiva. O hemograma avalia anemia, leucocitose/leucopenia e plaquetopenia, enquanto as provas de atividade inflamatória (VHS e PCR) quantificam a resposta inflamatória sistêmica. As outras opções são menos adequadas como primeira linha: A) Antiestreptolisina O é específico para infecções estreptocócicas, e ecocardiograma é mais indicado em suspeita de endocardite. B) FAN e FR são marcadores de doenças autoimunes, mas a investigação inicial deve ser mais básica. C) Ultrassonografia e punção articular são procedimentos mais invasivos e específicos para artrite, sendo desnecessários antes de avaliar a inflamação sistêmica geral (D).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ff8eb2e8-af72-43f2-ac1d-86963033e6fd",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 332,
+    "total_tokens": 552,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_81",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "1b0d5398d9ddcb4817a0893d01a1359912a284412b322c4369ab0db96376a32b",
+  "timestamp": "2026-11-27T04:23:58.729076+00:00",
+  "raw_response": {
+    "id": "chatcmpl-39bf04fc-b3e2-4b28-93ff-56692c11513b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma paciente de 57 anos, assintomática, com hipercalcemia (11,5 mg/dL) e PTH elevado (189 pg/mL), associada a nefrocalcinose, colelitíase, osteoporose (T < -2,5) e um nódulo cervical de 2,5 cm detectado por SPECT, qual achado é o principal indicativo de que a colelitíase deve ser abordada cirurgicamente, mesmo na ausência de sintomas agudos?\\nA) O desenvolvimento de colelitíase.\\nB) A idade superior a 50 anos da paciente.\\nC) O tamanho do nódulo cervical ao exame SPECT.\\nD) O escore T menor que -2,5 na densitometria óssea.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753438,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 177,
+      "prompt_tokens": 612,
+      "total_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-39bf04fc-b3e2-4b28-93ff-56692c11513b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma paciente de 57 anos, assintomática, com hipercalcemia (11,5 mg/dL) e PTH elevado (189 pg/mL), associada a nefrocalcinose, colelitíase, osteoporose (T < -2,5) e um nódulo cervical de 2,5 cm detectado por SPECT, qual achado é o principal indicativo de que a colelitíase deve ser abordada cirurgicamente, mesmo na ausência de sintomas agudos?\\nA) O desenvolvimento de colelitíase.\\nB) A idade superior a 50 anos da paciente.\\nC) O tamanho do nódulo cervical ao exame SPECT.\\nD) O escore T menor que -2,5 na densitometria óssea.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 612,
+    "total_tokens": 789,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

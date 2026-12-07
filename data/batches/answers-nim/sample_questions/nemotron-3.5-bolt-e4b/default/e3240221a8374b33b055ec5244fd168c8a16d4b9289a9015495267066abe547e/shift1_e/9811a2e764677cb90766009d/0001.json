@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:17.604654+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9d906763087dea7d40e216d1ccededb31d109b395d3292df93e65d42be90f606",
+  "elapsed_seconds": 3.349,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente está hemodinamicamente estável (PA 110x70 mmHg, FC 92 bpm) após 24 horas de observação, sem sinais de irritação peritoneal. Lesões hepáticas (hematoma subcapsular de 30% e laceração de 4 cm) em pacientes estáveis, sem sinais de choque ou instabilidade, geralmente são manejadas de forma conservadora inicialmente. A internação em UTI com monitorização hemodinâmica e acompanhamento laboratorial (hematócrito seriado) é padrão para monitorar a evolução do sangramento. A reavaliação por imagem (TC de abdome) a cada 48 horas é o método mais seguro e menos invasivo para determinar se há progressão do sangramento ou necessidade de intervenção cirúrgica (laparotomia). As opções A e B sugerem cirurgia imediata ou precoce, o que é desnecessário em um paciente estável. A opção C é incompleta, pois não especifica o seguimento por imagem, que é crucial para decidir a conduta definitiva.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente está hemodinamicamente estável (PA 110x70 mmHg, FC 92 bpm) após 24 horas de observação, sem sinais de irritação peritoneal. Lesões hepáticas (hematoma subcapsular de 30% e laceração de 4 cm) em pacientes estáveis, sem sinais de choque ou instabilidade, geralmente são manejadas de forma conservadora inicialmente. A internação em UTI com monitorização hemodinâmica e acompanhamento laboratorial (hematócrito seriado) é padrão para monitorar a evolução do sangramento. A reavaliação por imagem (TC de abdome) a cada 48 horas é o método mais seguro e menos invasivo para determinar se há progressão do sangramento ou necessidade de intervenção cirúrgica (laparotomia). As opções A e B sugerem cirurgia imediata ou precoce, o que é desnecessário em um paciente estável. A opção C é incompleta, pois não especifica o seguimento por imagem, que é crucial para decidir a conduta definitiva.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dac8d4f2-59ef-4172-8f1e-b64724ab713f",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 436,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

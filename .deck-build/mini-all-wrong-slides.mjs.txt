@@ -1,0 +1,34 @@
+
+// Three item comparisons: all five versions are represented. The two E versions
+// retain their base stems and A-D options and add the shared E option below.
+const miniWrong = JSON.parse(await fs.readFile(`${root}/.deck-build/mini-all-wrong.json`, 'utf8'));
+const miniVersionNames = {
+ original: 'Original', original_e: 'Original + E', shift1: 'Shift 1',
+ shift1_e: 'Shift 1 + E', from_answers: 'From Answers'
+};
+for (const item of miniWrong) {
+ const s = base(`Questão ${item.number} · erro nas cinco versões`, 'GPT-4.1 Mini');
+ box(s, 'Gabarito de referência → resposta do Mini', 70, 141, 1400, 30, 20, C.muted);
+ const versions = ['original', 'original_e', 'shift1', 'shift1_e', 'from_answers'];
+ versions.forEach((version, i) => {
+  const x = 70 + i * 296;
+  box(s, miniVersionNames[version], x, 174, 270, 29, 20, C.navy, true);
+  const r = item.results[version];
+  box(s, `${r.gold} → ${r.mini}`, x, 205, 265, 33, 24, C.red, true);
+ });
+ const stemColumns = [
+  ['Original', item.stems.original, 70, C.navy],
+  ['Shift 1', item.stems.shift1, 575, C.red],
+  ['From Answers', item.stems.from_answers, 1080, C.green],
+ ];
+ stemColumns.forEach(([label, stem, x, color]) => {
+  box(s, label, x, 266, 450, 32, 24, color, true);
+  box(s, stem, x, 304, 450, 304, item.number === 42 ? 18 : 19, C.navy);
+ });
+ box(s, 'Alternativas A–D · texto idêntico nas cinco versões', 70, 617, 1400, 32, 21, C.navy, true);
+ const optionFont = item.number === 98 ? 19 : 20;
+ box(s, `${item.options.A}\n${item.options.B}`, 70, 655, 690, 158, optionFont, C.navy);
+ box(s, `${item.options.C}\n${item.options.D}`, 810, 655, 690, 158, optionFont, C.navy);
+ box(s, `Nas versões + E: ${item.option_e}`, 70, 818, 1430, 29, 18, C.muted);
+ foot(s, 'Respostas observadas. O gabarito das versões geradas ainda exige revisão clínica independente.');
+}

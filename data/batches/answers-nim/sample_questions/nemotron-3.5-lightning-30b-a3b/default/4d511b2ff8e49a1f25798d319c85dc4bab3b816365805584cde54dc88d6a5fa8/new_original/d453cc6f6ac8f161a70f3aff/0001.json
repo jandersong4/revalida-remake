@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:01:01.819623+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "465e3b4d9851aade4104a69a400e7e2fa3279af57192879dd33698ce56085e68",
+  "elapsed_seconds": 2.844,
+  "text": "{\"answer\":\"C\",\"justification\":\"O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é confirmado pela espirometria que demonstra obstrução ventilatória persistente. O critério diagnóstico fundamental é um VEF1 (Volume Expiratório Forçado no 1º segundo) inferior a 80% do valor previsto, seja antes ou após a administração de broncodilatador. Embora a relação VEF1/CVF também seja reduzida (geralmente < 0,70), a alternativa C descreve corretamente o valor absoluto do VEF1, que é o parâmetro essencial para o diagnóstico. As outras alternativas são incorretas: A descreve um achado normal ou de hiperinflação; B descreve critério para asma (resposta ao broncodilatador), não para DPOC; e D está errado pois a alternativa C é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é confirmado pela espirometria que demonstra obstrução ventilatória persistente. O critério diagnóstico fundamental é um VEF1 (Volume Expiratório Forçado no 1º segundo) inferior a 80% do valor previsto, seja antes ou após a administração de broncodilatador. Embora a relação VEF1/CVF também seja reduzida (geralmente < 0,70), a alternativa C descreve corretamente o valor absoluto do VEF1, que é o parâmetro essencial para o diagnóstico. As outras alternativas são incorretas: A descreve um achado normal ou de hiperinflação; B descreve critério para asma (resposta ao broncodilatador), não para DPOC; e D está errado pois a alternativa C é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-cbc2f793-c071-48b6-920a-9d09add0a0d2",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 496,
+    "total_tokens": 699,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

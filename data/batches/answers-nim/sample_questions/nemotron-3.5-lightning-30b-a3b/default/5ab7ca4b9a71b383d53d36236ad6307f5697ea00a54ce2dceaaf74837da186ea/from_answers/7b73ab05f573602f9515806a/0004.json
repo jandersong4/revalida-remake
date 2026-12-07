@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:10.700325+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "407104c918fbabded6cc01dc1bddf0d8752219a95d495888d6ed796cca3bfbf8",
+  "elapsed_seconds": 2.069,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta pneumonia adquirida na comunidade com melhora parcial após 3 dias de tratamento com amoxicilina + clavulanato, sem sinais de gravidade ou complicações (sem insuficiência respiratória, instabilidade hemodinâmica ou derrame pleural). Nesses casos, a conduta padrão é continuar o tratamento antibiótico adequado e reavaliar a resposta clínica e radiológica. A repetição do raio-X em 1 semana é essencial para avaliar a resolução da consolidação e descartar complicações ou a necessidade de mudança de esquema terapêutico. A drenagem de tórax (A) é indicada apenas para derrames ou abscessos. A suspensão do antibiótico para iniciar levofloxacina (C) não é recomendado sem evidência de falha terapêutica ou resistência. A coleta de BAAR (D) é importante para investigação de tuberculose, mas o cenário atual sugere pneumonia bacteriana comum, e a conduta imediata é a continuidade do tratamento e controle radiológico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta pneumonia adquirida na comunidade com melhora parcial após 3 dias de tratamento com amoxicilina + clavulanato, sem sinais de gravidade ou complicações (sem insuficiência respiratória, instabilidade hemodinâmica ou derrame pleural). Nesses casos, a conduta padrão é continuar o tratamento antibiótico adequado e reavaliar a resposta clínica e radiológica. A repetição do raio-X em 1 semana é essencial para avaliar a resolução da consolidação e descartar complicações ou a necessidade de mudança de esquema terapêutico. A drenagem de tórax (A) é indicada apenas para derrames ou abscessos. A suspensão do antibiótico para iniciar levofloxacina (C) não é recomendado sem evidência de falha terapêutica ou resistência. A coleta de BAAR (D) é importante para investigação de tuberculose, mas o cenário atual sugere pneumonia bacteriana comum, e a conduta imediata é a continuidade do tratamento e controle radiológico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b1c31820-96c3-4a6a-9183-b74ef0460ea0",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 434,
+    "total_tokens": 678,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

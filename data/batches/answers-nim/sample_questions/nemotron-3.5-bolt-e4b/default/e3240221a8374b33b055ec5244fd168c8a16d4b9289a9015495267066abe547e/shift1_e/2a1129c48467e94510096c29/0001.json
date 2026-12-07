@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:14.093695+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f7146168468e1d4eefb41b163699e39d02880aa08d7c1ea617d847d38d50599a",
+  "elapsed_seconds": 4.864,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta TSH elevado (6,0 mUI/L) e T4 livre dentro da normalidade (0,8 ng/dL), caracterizando hipotireoidismo subclínico. O tratamento com levotiroxina em hipotireoidismo subclínico é geralmente reservado para pacientes com sintomas significativos, fatores de risco cardiovascular (como histórico familiar ou uso de amiodarona, que pode afetar a função tireoidiana) ou em casos de gestação. Como o paciente apresenta apenas fadiga e ganho de peso discretos, sem sinais clínicos francos de hipotireoidismo, a conduta inicial mais adequada é a observação e reavaliação, sem iniciar a reposição hormonal imediatamente. A amiodarona é um fator de risco conhecido para disfunção tireoidiana, mas o quadro atual é subclínico. As opções A e B estão incorretas porque o quadro não é francamente hipotireoidiano (T4 livre normal) e a etiologia (primária vs. secundária) não pode ser determinada apenas por esses dados, sendo a abordagem sintomática/subclínica mais relevante. A opção D é excessiva, pois o diagnóstico de hipotireoidismo subclínico é laboratorial, e a cintilografia não é rotina para este diagnóstico. Portanto, a orientação de não iniciar a levotiroxina imediatamente, dada a ausência de sintomas graves e o status subclínico, é a mais prudente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta TSH elevado (6,0 mUI/L) e T4 livre dentro da normalidade (0,8 ng/dL), caracterizando hipotireoidismo subclínico. O tratamento com levotiroxina em hipotireoidismo subclínico é geralmente reservado para pacientes com sintomas significativos, fatores de risco cardiovascular (como histórico familiar ou uso de amiodarona, que pode afetar a função tireoidiana) ou em casos de gestação. Como o paciente apresenta apenas fadiga e ganho de peso discretos, sem sinais clínicos francos de hipotireoidismo, a conduta inicial mais adequada é a observação e reavaliação, sem iniciar a reposição hormonal imediatamente. A amiodarona é um fator de risco conhecido para disfunção tireoidiana, mas o quadro atual é subclínico. As opções A e B estão incorretas porque o quadro não é francamente hipotireoidiano (T4 livre normal) e a etiologia (primária vs. secundária) não pode ser determinada apenas por esses dados, sendo a abordagem sintomática/subclínica mais relevante. A opção D é excessiva, pois o diagnóstico de hipotireoidismo subclínico é laboratorial, e a cintilografia não é rotina para este diagnóstico. Portanto, a orientação de não iniciar a levotiroxina imediatamente, dada a ausência de sintomas graves e o status subclínico, é a mais prudente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e78d048a-e762-44d4-84f4-bd527355511e",
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 434,
+    "total_tokens": 755,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

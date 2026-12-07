@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:15.936151+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c023a11e8f2a7d04563e63d21da064cf4ed25ab593866b4fe9dc0f8d55057ca8",
+  "elapsed_seconds": 3.875,
+  "text": "{\"answer\": \"D\", \"justification\": \"O problema descrito é claramente de veiculação hídrica (água não tratada de poço artesiano, ausência de filtros e má higienização). A principal estratégia de controle de surtos de diarreia de origem hídrica é a garantia da potabilidade da água. O uso de hipoclorito (cloração) e a instalação de filtros são medidas de saneamento básico e controle ambiental diretas e eficazes para interromper a cadeia de transmissão dos agentes etiológicos (bactérias, vírus, protozoários) presentes na água. As alternativas A e B estão incorretas porque a profilaxia medicamentosa (A) não é a primeira linha de controle de surto hídrico e a educação em saúde (B) é importante, mas não é *suficiente* sem a correção da fonte de contaminação. A alternativa C foca em um fator de agravamento (acesso à saúde) e não na causa primária do surto (água contaminada). Portanto, a medida de intervenção imediata e mais crucial é a correção da qualidade da água, conforme descrito na alternativa D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O problema descrito é claramente de veiculação hídrica (água não tratada de poço artesiano, ausência de filtros e má higienização). A principal estratégia de controle de surtos de diarreia de origem hídrica é a garantia da potabilidade da água. O uso de hipoclorito (cloração) e a instalação de filtros são medidas de saneamento básico e controle ambiental diretas e eficazes para interromper a cadeia de transmissão dos agentes etiológicos (bactérias, vírus, protozoários) presentes na água. As alternativas A e B estão incorretas porque a profilaxia medicamentosa (A) não é a primeira linha de controle de surto hídrico e a educação em saúde (B) é importante, mas não é *suficiente* sem a correção da fonte de contaminação. A alternativa C foca em um fator de agravamento (acesso à saúde) e não na causa primária do surto (água contaminada). Portanto, a medida de intervenção imediata e mais crucial é a correção da qualidade da água, conforme descrito na alternativa D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-88664798-9a2f-4e1c-a59f-316bcd75bd42",
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 500,
+    "total_tokens": 750,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

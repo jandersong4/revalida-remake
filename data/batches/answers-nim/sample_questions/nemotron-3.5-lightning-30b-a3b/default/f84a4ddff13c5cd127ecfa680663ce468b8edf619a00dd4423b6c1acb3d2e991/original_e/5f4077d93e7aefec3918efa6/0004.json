@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:33:22.966982+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_31",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a56a236b226c8de468d285d33421733104e60fc856728d39b7fe7d7f8e3207f7",
+  "elapsed_seconds": 7.154,
+  "text": "{\"answer\":\"A\",\"justification\":\"A alternativa A está correta porque descreve fielmente o quadro clínico clássico da peritonite relacionada ao cateter de diálise peritoneal. A literatura e as diretrizes de nefrologia (como as da ISN/IRR e KDIGO) indicam que, embora febre e sintomas constitucionais sejam comuns, a sua ausência não exclui o diagnóstico. De fato, muitos pacientes, especialmente aqueles imunocomprometidos ou com diabetes (como o caso apresentado), podem apresentar peritonite sem febre óbvia, manifestando-se principalmente por sintomas locais (dor abdominal, aspecto turvo do efluente) e sinais de descompensação metabólica (hiperglicemia e hipoalbuminemia decorrentes da perda de proteínas e glicose pelo peritônio). As outras alternativas estão incorretas: B porque o limiar diagnóstico de peritonite é ≥ 100 polimorfonucleares/mm³ (não 250); C porque a hiperglicemia e hipoalbuminemia são conseqüências intrínsecas da própria técnica de CAPD (perda de proteínas e glicose para o espaço peritoneal), não sendo exclusivas de uma infecção; D porque a retirada do cateter não é o tratamento de primeira linha obrigatório para isolamento de Pseudomonas, sendo preferível tentar tratamento conservador com antibióticos específicos e troca de regime, reservando a cateterectomia para falhas terapêuticas ou complicações graves.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A alternativa A está correta porque descreve fielmente o quadro clínico clássico da peritonite relacionada ao cateter de diálise peritoneal. A literatura e as diretrizes de nefrologia (como as da ISN/IRR e KDIGO) indicam que, embora febre e sintomas constitucionais sejam comuns, a sua ausência não exclui o diagnóstico. De fato, muitos pacientes, especialmente aqueles imunocomprometidos ou com diabetes (como o caso apresentado), podem apresentar peritonite sem febre óbvia, manifestando-se principalmente por sintomas locais (dor abdominal, aspecto turvo do efluente) e sinais de descompensação metabólica (hiperglicemia e hipoalbuminemia decorrentes da perda de proteínas e glicose pelo peritônio). As outras alternativas estão incorretas: B porque o limiar diagnóstico de peritonite é ≥ 100 polimorfonucleares/mm³ (não 250); C porque a hiperglicemia e hipoalbuminemia são conseqüências intrínsecas da própria técnica de CAPD (perda de proteínas e glicose para o espaço peritoneal), não sendo exclusivas de uma infecção; D porque a retirada do cateter não é o tratamento de primeira linha obrigatório para isolamento de Pseudomonas, sendo preferível tentar tratamento conservador com antibióticos específicos e troca de regime, reservando a cateterectomia para falhas terapêuticas ou complicações graves.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5c94734a-a8c1-4895-82ec-fecb91fde5ad",
+  "usage": {
+    "completion_tokens": 336,
+    "prompt_tokens": 543,
+    "total_tokens": 879,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

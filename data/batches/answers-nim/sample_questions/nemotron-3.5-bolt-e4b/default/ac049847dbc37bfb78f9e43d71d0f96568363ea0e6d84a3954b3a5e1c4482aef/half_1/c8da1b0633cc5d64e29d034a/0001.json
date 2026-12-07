@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:18.478678+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "22bc4493b7225c4d72369fc7aefdf918f134fcbaf415a48a92c9b3ba4e639be5",
+  "elapsed_seconds": 2.729,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro clássico de infecção do trato urinário (ITU) baixa (cistite) com sintomas agudos (disúria, polaciúria, dor suprapúbica) e hematúria, sem sinais de pielonefrite ou sepse (afebril, sem sinais sistêmicos). Em casos de ITU não complicada em mulheres jovens e sexualmente ativas, o tratamento empírico com antibiótico é a conduta padrão, pois a probabilidade de infecção bacteriana é muito alta. A urocultura (A) é útil para confirmação ou em casos mais complexos, mas não deve atrasar o início do tratamento. Antifúngicos (C) são inadequados, pois a etiologia mais provável é bacteriana. A bacterioscopia vaginal (D) é mais indicada para vaginites ou cervicites, e não é o exame primário para ITU sintomática.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro clássico de infecção do trato urinário (ITU) baixa (cistite) com sintomas agudos (disúria, polaciúria, dor suprapúbica) e hematúria, sem sinais de pielonefrite ou sepse (afebril, sem sinais sistêmicos). Em casos de ITU não complicada em mulheres jovens e sexualmente ativas, o tratamento empírico com antibiótico é a conduta padrão, pois a probabilidade de infecção bacteriana é muito alta. A urocultura (A) é útil para confirmação ou em casos mais complexos, mas não deve atrasar o início do tratamento. Antifúngicos (C) são inadequados, pois a etiologia mais provável é bacteriana. A bacterioscopia vaginal (D) é mais indicada para vaginites ou cervicites, e não é o exame primário para ITU sintomática.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-199120e1-568b-40de-8988-9d4f1967d3bf",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 332,
+    "total_tokens": 542,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

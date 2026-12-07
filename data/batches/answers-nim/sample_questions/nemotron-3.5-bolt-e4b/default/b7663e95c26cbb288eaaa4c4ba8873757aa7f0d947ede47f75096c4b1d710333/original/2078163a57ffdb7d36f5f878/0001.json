@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:09.939342+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ec3e1bf18e2e3db16cc2b897151f362a610631e5c1592060d2fef5fcf032c248",
+  "elapsed_seconds": 6.266,
+  "text": "{\"answer\": \"B\", \"justification\": \"O resultado citopatológico apresentado (metaplasia escamosa, alterações inflamatórias moderadas e presença de bacilos de Doderlein) é considerado um achado benigno e não sugestivo de lesão pré-maligna ou maligna (como displasia ou lesão intraepitelial escamosa - LIE). A metaplasia escamosa é uma alteração fisiológica ou reacional comum. A presença de bacilos de Doderlein indica um pH vaginal normal e flora protetora. De acordo com os protocolos clínicos e diretrizes de rastreamento (como o do Ministério da Saúde/INCA), quando o resultado é benigno e o exame anterior (há 1 ano) era normal, o seguimento recomendado é a repetição da citologia em um intervalo maior, tipicamente 3 anos, para mulheres na faixa etária de baixo risco (nuligestas, sem fatores de risco conhecidos). As opções A (cauterização) e C (repetição em 6 meses) são desnecessárias para achados benignos. A opção D (uso de metronidazol) é inadequada, pois a presença de bacilos de Doderlein indica ausência de vaginose bacteriana ou infecção tratável com esse medicamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O resultado citopatológico apresentado (metaplasia escamosa, alterações inflamatórias moderadas e presença de bacilos de Doderlein) é considerado um achado benigno e não sugestivo de lesão pré-maligna ou maligna (como displasia ou lesão intraepitelial escamosa - LIE). A metaplasia escamosa é uma alteração fisiológica ou reacional comum. A presença de bacilos de Doderlein indica um pH vaginal normal e flora protetora. De acordo com os protocolos clínicos e diretrizes de rastreamento (como o do Ministério da Saúde/INCA), quando o resultado é benigno e o exame anterior (há 1 ano) era normal, o seguimento recomendado é a repetição da citologia em um intervalo maior, tipicamente 3 anos, para mulheres na faixa etária de baixo risco (nuligestas, sem fatores de risco conhecidos). As opções A (cauterização) e C (repetição em 6 meses) são desnecessárias para achados benignos. A opção D (uso de metronidazol) é inadequada, pois a presença de bacilos de Doderlein indica ausência de vaginose bacteriana ou infecção tratável com esse medicamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-30e26336-50a9-4bd2-9dbe-143c37ca2b40",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 278,
+    "total_tokens": 554,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

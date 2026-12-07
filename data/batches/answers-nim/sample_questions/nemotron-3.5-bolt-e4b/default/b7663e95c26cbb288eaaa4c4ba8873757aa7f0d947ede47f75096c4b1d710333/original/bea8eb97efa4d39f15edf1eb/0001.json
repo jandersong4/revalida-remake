@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:24.685554+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2de7cbd03ba88b5253a7eb5652c216f919c50937e78c67d9c0061c8185441697",
+  "elapsed_seconds": 5.475,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico/distributivo (PA 60 mmHg, FC 140 bpm, inconsciência) após trauma toracoabdominal. A distensão venosa cervical, em um contexto de instabilidade hemodinâmica grave pós-trauma, sugere tamponamento cardíaco ou choque obstrutivo, mas a presença de murmúrio vesicular bilateral e a prioridade no manejo de trauma instável é garantir a ventilação e a estabilidade hemodinâmica. A prioridade imediata em um paciente inconsciente e instável é a garantia da via aérea (entubação orotraqueal) e a avaliação rápida da causa da instabilidade, sendo a ultrassonografia de tórax (FAST/POCUS) o método mais rápido e eficaz no ambiente pré-hospitalar/emergência para identificar pneumotórax hipertensivo, hemotórax ou tamponamento, guiando a intervenção imediata (ex: descompressão de tórax, se for o caso). As opções A e D são procedimentos invasivos que não são a primeira linha em um paciente instável sem confirmação diagnóstica imediata. A opção B (pericardiocentese) é específica para tamponamento, mas a avaliação inicial deve ser mais ampla e rápida (USG) antes de um procedimento invasivo definitivo, e a prioridade inicial é a via aérea.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico/distributivo (PA 60 mmHg, FC 140 bpm, inconsciência) após trauma toracoabdominal. A distensão venosa cervical, em um contexto de instabilidade hemodinâmica grave pós-trauma, sugere tamponamento cardíaco ou choque obstrutivo, mas a presença de murmúrio vesicular bilateral e a prioridade no manejo de trauma instável é garantir a ventilação e a estabilidade hemodinâmica. A prioridade imediata em um paciente inconsciente e instável é a garantia da via aérea (entubação orotraqueal) e a avaliação rápida da causa da instabilidade, sendo a ultrassonografia de tórax (FAST/POCUS) o método mais rápido e eficaz no ambiente pré-hospitalar/emergência para identificar pneumotórax hipertensivo, hemotórax ou tamponamento, guiando a intervenção imediata (ex: descompressão de tórax, se for o caso). As opções A e D são procedimentos invasivos que não são a primeira linha em um paciente instável sem confirmação diagnóstica imediata. A opção B (pericardiocentese) é específica para tamponamento, mas a avaliação inicial deve ser mais ampla e rápida (USG) antes de um procedimento invasivo definitivo, e a prioridade inicial é a via aérea.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-41cc8ee7-f4a3-440f-92c7-248cd461cffe",
+  "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 343,
+    "total_tokens": 646,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

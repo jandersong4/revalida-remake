@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:56.387876+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d3925868f086f87265441d0a5ac560fb0becb9ba9add12169b287e8b3fd953bf",
+  "elapsed_seconds": 4.235,
+  "text": "{\"answer\": \"C\", \"justification\": \"A glicemia de jejum de 132 mg/dL em gestantes é um valor limítrofe ou sugestivo de diabetes gestacional (DG) ou diabetes pré-existente. O rastreio padrão para DG é realizado entre 24 e 28 semanas, mas a presença de glicemia de jejum ≥ 126 mg/dL (ou ≥ 140 mg/dL em alguns protocolos) em qualquer momento da gestação, ou valores limítrofes como 132 mg/dL, justifica a investigação imediata. O teste de tolerância à glicose oral (TTGO) com 75g é o padrão-ouro para o diagnóstico de DG (ou para confirmar diabetes pré-existente). A conduta correta é solicitar este teste imediatamente, e não esperar até 26 semanas (opção D), pois o diagnóstico precoce é crucial para manejo adequado. Não se pode classificar automaticamente como DG (A) ou diabetes prévio (B) apenas com este valor isolado; é necessário o TTGO. Portanto, a solicitação imediata do TTGO (C) é a conduta mais adequada para elucidar o diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A glicemia de jejum de 132 mg/dL em gestantes é um valor limítrofe ou sugestivo de diabetes gestacional (DG) ou diabetes pré-existente. O rastreio padrão para DG é realizado entre 24 e 28 semanas, mas a presença de glicemia de jejum ≥ 126 mg/dL (ou ≥ 140 mg/dL em alguns protocolos) em qualquer momento da gestação, ou valores limítrofes como 132 mg/dL, justifica a investigação imediata. O teste de tolerância à glicose oral (TTGO) com 75g é o padrão-ouro para o diagnóstico de DG (ou para confirmar diabetes pré-existente). A conduta correta é solicitar este teste imediatamente, e não esperar até 26 semanas (opção D), pois o diagnóstico precoce é crucial para manejo adequado. Não se pode classificar automaticamente como DG (A) ou diabetes prévio (B) apenas com este valor isolado; é necessário o TTGO. Portanto, a solicitação imediata do TTGO (C) é a conduta mais adequada para elucidar o diagnóstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8556c1a2-c610-4763-b169-07a21f61f32f",
+  "usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 454,
+    "total_tokens": 715,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

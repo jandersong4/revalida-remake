@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:28.489955+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_21",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2951ea1f5ea8574e161e922cb571f6262faf9ef9ea8771cb0a86b8104f46381a",
+  "elapsed_seconds": 3.392,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (homem de 68 anos, tabagista pesado, tosse persistente, perda de peso não intencional e dor torácica) é altamente sugestivo de neoplasia pulmonar (câncer de pulmão). A investigação complementar inicial e de primeira linha para qualquer sintoma respiratório ou massa suspeita no tórax é a radiografia de tórax, pois é um exame rápido, acessível e fundamental para triagem, caracterização de opacidades, pneumotórax ou derrame, guiando os próximos passos (como tomografia computadorizada). A dosagem de CA 19-9 é um marcador tumoral, não diagnóstico inicial. A ressonância magnética é mais indicada para estadiamento ou avaliação de tecidos moles, não como primeira linha. A sorologia para Chagas é inadequada para este quadro agudo/subagudo com forte suspeita oncológica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (homem de 68 anos, tabagista pesado, tosse persistente, perda de peso não intencional e dor torácica) é altamente sugestivo de neoplasia pulmonar (câncer de pulmão). A investigação complementar inicial e de primeira linha para qualquer sintoma respiratório ou massa suspeita no tórax é a radiografia de tórax, pois é um exame rápido, acessível e fundamental para triagem, caracterização de opacidades, pneumotórax ou derrame, guiando os próximos passos (como tomografia computadorizada). A dosagem de CA 19-9 é um marcador tumoral, não diagnóstico inicial. A ressonância magnética é mais indicada para estadiamento ou avaliação de tecidos moles, não como primeira linha. A sorologia para Chagas é inadequada para este quadro agudo/subagudo com forte suspeita oncológica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5a2003b3-58a4-4e03-aff1-570be2aefd3a",
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 282,
+    "total_tokens": 488,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

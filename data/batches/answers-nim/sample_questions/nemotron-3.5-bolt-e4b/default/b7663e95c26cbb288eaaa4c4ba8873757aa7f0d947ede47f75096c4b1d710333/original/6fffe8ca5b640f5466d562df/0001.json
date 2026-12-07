@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:10.573810+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "52fb5cc22d7f7149bfd6769559638e48c3b27d010bb4f2f408330e7820385636",
+  "elapsed_seconds": 3.945,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais e sintomas de processo infeccioso grave no trato genital inferior (dor pélvica intensa, febre alta, dor à descompressão brusca em fossas ilíacas, dor à mobilização do colo e anexos bilateralmente, e secreção purulenta). O quadro clínico é altamente sugestivo de doença inflamatória pélvica (DIP) complicada, possivelmente com sinais de sepse ou choque (PA 100x60 mmHg e febre alta). A presença de instabilidade hemodinâmica relativa (PA limítrofe) e sinais de infecção sistêmica (febre alta) exige manejo imediato em ambiente hospitalar, com hidratação, monitorização e antibioticoterapia intravenosa (injetável), sem esperar a identificação etiológica (A) ou tentar tratamento ambulatorial (C), que é inadequado para casos graves. A cirurgia (D) não é a conduta imediata, sendo reservada para casos de abscesso não responsivo ou perfuração, após estabilização e início da antibioticoterapia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas de processo infeccioso grave no trato genital inferior (dor pélvica intensa, febre alta, dor à descompressão brusca em fossas ilíacas, dor à mobilização do colo e anexos bilateralmente, e secreção purulenta). O quadro clínico é altamente sugestivo de doença inflamatória pélvica (DIP) complicada, possivelmente com sinais de sepse ou choque (PA 100x60 mmHg e febre alta). A presença de instabilidade hemodinâmica relativa (PA limítrofe) e sinais de infecção sistêmica (febre alta) exige manejo imediato em ambiente hospitalar, com hidratação, monitorização e antibioticoterapia intravenosa (injetável), sem esperar a identificação etiológica (A) ou tentar tratamento ambulatorial (C), que é inadequado para casos graves. A cirurgia (D) não é a conduta imediata, sendo reservada para casos de abscesso não responsivo ou perfuração, após estabilização e início da antibioticoterapia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8b87d2c4-ab3d-4418-91b2-b27f32f0f5e3",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 447,
+    "total_tokens": 689,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

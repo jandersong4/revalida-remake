@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:15.297717+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "032d52addcb7a2c93647a55be8138f86898637a3c4add4d8bac194dcf05b2949",
+  "elapsed_seconds": 7.617,
+  "text": "{\"answer\": \"B\", \"justification\": \"1. **Cálculo da SCQ pela Regra dos Nove (Homem Adulto):** O membro superior (direito) corresponde a 9% e o membro inferior (esquerdo) corresponde a 18%. Total da SCQ = 9% + 18% = 27%. (A regra dos nove é utilizada para estimar a área, independentemente do grau da queimadura, embora o grau influencie a gravidade e o tratamento). 2. **Cálculo da Reposição Hídrica (Fórmula de Parkland):** A fórmula de Parkland é: Volume total de fluidos (mL) = 4 mL $\\times$ Peso (kg) $\\times$ %SCQ. Volume total = $4 \\text{ mL} \\times 50 \\text{ kg} \\times 27 = 5400 \\text{ mL}$ nas primeiras 24 horas. 3. **Distribuição do Volume:** Metade do volume total (5400 mL / 2 = 2700 mL) deve ser administrada nas primeiras 8 horas, e a outra metade (2700 mL) deve ser administrada nas 16 horas seguintes. **Revisão das Alternativas:** Nenhuma alternativa corresponde exatamente ao cálculo de 5400 mL. Vamos reavaliar as opções fornecidas com base nos valores calculados (27% de SCQ). A alternativa A sugere 27% de SCQ e 2700 mL em 24h (incorreto, deve ser 5400 mL total). A alternativa B sugere 27% de SCQ e 1350 mL nas primeiras 8h e 1350 mL nas 16h. Se 1350 mL é metade do volume total, o volume total seria $1350 \\times 2 = 2700 \\text{ mL}$. Este valor (2700 mL) corresponde a $4 \\times 50 \\times 13.5$ ou $4 \\times 50 \\times 13.5/2$. **Correção da Interpretação da Alternativa B:** A alternativa B afirma: \"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "1. **Cálculo da SCQ pela Regra dos Nove (Homem Adulto):** O membro superior (direito) corresponde a 9% e o membro inferior (esquerdo) corresponde a 18%. Total da SCQ = 9% + 18% = 27%. (A regra dos nove é utilizada para estimar a área, independentemente do grau da queimadura, embora o grau influencie a gravidade e o tratamento). 2. **Cálculo da Reposição Hídrica (Fórmula de Parkland):** A fórmula de Parkland é: Volume total de fluidos (mL) = 4 mL $\times$ Peso (kg) $\times$ %SCQ. Volume total = $4 \text{ mL} \times 50 \text{ kg} \times 27 = 5400 \text{ mL}$ nas primeiras 24 horas. 3. **Distribuição do Volume:** Metade do volume total (5400 mL / 2 = 2700 mL) deve ser administrada nas primeiras 8 horas, e a outra metade (2700 mL) deve ser administrada nas 16 horas seguintes. **Revisão das Alternativas:** Nenhuma alternativa corresponde exatamente ao cálculo de 5400 mL. Vamos reavaliar as opções fornecidas com base nos valores calculados (27% de SCQ). A alternativa A sugere 27% de SCQ e 2700 mL em 24h (incorreto, deve ser 5400 mL total). A alternativa B sugere 27% de SCQ e 1350 mL nas primeiras 8h e 1350 mL nas 16h. Se 1350 mL é metade do volume total, o volume total seria $1350 \times 2 = 2700 \text{ mL}$. Este valor (2700 mL) corresponde a $4 \times 50 \times 13.5$ ou $4 \times 50 \times 13.5/2$. **Correção da Interpretação da Alternativa B:** A alternativa B afirma: ",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-16627aa9-f3ef-40d6-854c-60ea06c555ce",
+  "usage": {
+    "completion_tokens": 487,
+    "prompt_tokens": 435,
+    "total_tokens": 922,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

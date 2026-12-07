@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:26.057227+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_16",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1414ab05f039befb01a1ee8d888bfc22f77550356f7d2e9fc154bb9869487be4",
+  "elapsed_seconds": 3.61,
+  "text": "{\"answer\": \"D\", \"justification\": \"A apresentação clínica (icterícia, desconforto no quadrante superior direito, fadiga, febre, náuseas/vômitos) associada aos achados laboratoriais (elevação de transaminases e bilirrubinas) e, crucialmente, à sorologia positiva para anticorpos IgM contra o vírus da hepatite A, confirma o diagnóstico de hepatite aguda viral (Hepatite A). A leptospirose (A) geralmente envolve febre alta, mialgias e pode ter envolvimento hepático, mas o diagnóstico é confirmado por sorologia específica e não pela positividade IgM anti-HAV. A mononucleose (B) é mais associada a linfadenopatia e esplenomegalia, e não tipicamente a este padrão de elevação de transaminases e icterícia por HAV. A colecistite aguda (C) é caracterizada por dor intensa no quadrante superior direito, frequentemente associada a sinais de irritação peritoneal e leucocitose, e não é primariamente diagnosticada por positividade IgM anti-HAV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A apresentação clínica (icterícia, desconforto no quadrante superior direito, fadiga, febre, náuseas/vômitos) associada aos achados laboratoriais (elevação de transaminases e bilirrubinas) e, crucialmente, à sorologia positiva para anticorpos IgM contra o vírus da hepatite A, confirma o diagnóstico de hepatite aguda viral (Hepatite A). A leptospirose (A) geralmente envolve febre alta, mialgias e pode ter envolvimento hepático, mas o diagnóstico é confirmado por sorologia específica e não pela positividade IgM anti-HAV. A mononucleose (B) é mais associada a linfadenopatia e esplenomegalia, e não tipicamente a este padrão de elevação de transaminases e icterícia por HAV. A colecistite aguda (C) é caracterizada por dor intensa no quadrante superior direito, frequentemente associada a sinais de irritação peritoneal e leucocitose, e não é primariamente diagnosticada por positividade IgM anti-HAV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-61f6c2b5-069f-438f-8e6e-6a122928d8b5",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 357,
+    "total_tokens": 595,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

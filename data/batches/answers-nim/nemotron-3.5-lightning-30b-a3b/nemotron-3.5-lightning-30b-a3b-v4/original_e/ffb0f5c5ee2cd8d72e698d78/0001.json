@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:00.223692+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_68",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "933a023b50eb0ed2c3503eb3e61d0fda58908b7b13598541e0e80aaa4b74cb76",
+  "elapsed_seconds": 3.757,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a conduta correta porque, segundo os protocolos do Ministério da Saúde, o diagnóstico de tuberculose pulmonar em crianças requer a realização de exames complementares, como a prova tuberculínica e a radiografia de tórax, para confirmar a suspeita clínica. Embora o menino tenha fatores de risco (contato com caso de tuberculose) e sintomas sugestivos (tosse prolongada, febre baixa, cansaço, perda de apetite), o tratamento empírico sem confirmação diagnóstica (alternativa B) não é a conduta padrão inicial. A alternativa A é incorreta porque antibióticos de amplo espectro não são indicados para suspeita de tuberculose e o retorno em 15 dias atrasa o diagnóstico. A alternativa D é incorreta porque a recomendação de afastamento do avô até completar 6 meses de tratamento não é a conduta padrão para a investigação inicial da criança na UBS; o foco deve ser no diagnóstico e no tratamento do caso ativo, e as medidas de controle de infecção devem ser orientadas pelo serviço de saúde, mas o afastamento prolongado não é o primeiro passo no protocolo ambulatorial. Portanto, a solicitação dos exames e a explicação à família são as condutas adequadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a conduta correta porque, segundo os protocolos do Ministério da Saúde, o diagnóstico de tuberculose pulmonar em crianças requer a realização de exames complementares, como a prova tuberculínica e a radiografia de tórax, para confirmar a suspeita clínica. Embora o menino tenha fatores de risco (contato com caso de tuberculose) e sintomas sugestivos (tosse prolongada, febre baixa, cansaço, perda de apetite), o tratamento empírico sem confirmação diagnóstica (alternativa B) não é a conduta padrão inicial. A alternativa A é incorreta porque antibióticos de amplo espectro não são indicados para suspeita de tuberculose e o retorno em 15 dias atrasa o diagnóstico. A alternativa D é incorreta porque a recomendação de afastamento do avô até completar 6 meses de tratamento não é a conduta padrão para a investigação inicial da criança na UBS; o foco deve ser no diagnóstico e no tratamento do caso ativo, e as medidas de controle de infecção devem ser orientadas pelo serviço de saúde, mas o afastamento prolongado não é o primeiro passo no protocolo ambulatorial. Portanto, a solicitação dos exames e a explicação à família são as condutas adequadas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0bf2e222-3a3a-494e-869a-f5831c5eeb1e",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 424,
+    "total_tokens": 720,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

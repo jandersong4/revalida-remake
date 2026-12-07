@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:53:08.544240+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f7146168468e1d4eefb41b163699e39d02880aa08d7c1ea617d847d38d50599a",
+  "elapsed_seconds": 1.272,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta TSH levemente elevada (6,0 mUI/L) com T4 livre dentro do limite inferior normal (0,8 ng/dL), configurando hipotireoidismo subclínico. O uso de amiodarona é um fator de risco conhecido para alterações tireoidianas, podendo induzir hipotireoidismo. Na ausência de sintomas consistentes de hipotireoidismo clínico e com valores laboratoriais nessa faixa, o manejo inicial recomendado é o monitoramento sem iniciar substituição hormonal imediata com levotiroxina. A alternativa C corresponde ao conduta adequado para este cenário de hipotireoidismo subclínico assintomático ou com sintomas inespecíficos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta TSH levemente elevada (6,0 mUI/L) com T4 livre dentro do limite inferior normal (0,8 ng/dL), configurando hipotireoidismo subclínico. O uso de amiodarona é um fator de risco conhecido para alterações tireoidianas, podendo induzir hipotireoidismo. Na ausência de sintomas consistentes de hipotireoidismo clínico e com valores laboratoriais nessa faixa, o manejo inicial recomendado é o monitoramento sem iniciar substituição hormonal imediata com levotiroxina. A alternativa C corresponde ao conduta adequado para este cenário de hipotireoidismo subclínico assintomático ou com sintomas inespecíficos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-cb91a5b5-df5e-4fab-9da7-abad45f7f08f",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 451,
+    "total_tokens": 619,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:39.712717+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cb0cc7ef903dc5a3f5c1520ef566db4cc98a35df6130690421f83a797d388cc7",
+  "elapsed_seconds": 4.127,
+  "text": "{\"answer\": \"D\", \"justification\": \"O líquido pleural é classificado como transudato quando os critérios de Light são preenchidos de forma negativa, indicando um desequilíbrio hidrostático ou oncotico (ex: insuficiência cardíaca, cirrose). Os critérios de Light para exsudato são: 1) LDH pleural > 2/3 do limite superior do LDH sérico; 2) LDH pleural > 200 UI/L; ou 3) Proteínas pleurais > 0,5 g/dL. Em transudato, espera-se que as proteínas sejam baixas, tipicamente < 3 g/100 mL (ou < 3 g/dL, dependendo da referência, mas a opção D reflete um valor baixo). As outras opções são incorretas: A) Em transudato, o pH é geralmente normal ou ligeiramente ácido, não maior que 7,2. B) LDH baixo é característico de transudato (geralmente < 200 UI/L). C) Glicose é tipicamente normal em transudato (geralmente > 60 mg/dL), mas a opção D é a característica mais definidora e consistente de transudato em relação às opções apresentadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O líquido pleural é classificado como transudato quando os critérios de Light são preenchidos de forma negativa, indicando um desequilíbrio hidrostático ou oncotico (ex: insuficiência cardíaca, cirrose). Os critérios de Light para exsudato são: 1) LDH pleural > 2/3 do limite superior do LDH sérico; 2) LDH pleural > 200 UI/L; ou 3) Proteínas pleurais > 0,5 g/dL. Em transudato, espera-se que as proteínas sejam baixas, tipicamente < 3 g/100 mL (ou < 3 g/dL, dependendo da referência, mas a opção D reflete um valor baixo). As outras opções são incorretas: A) Em transudato, o pH é geralmente normal ou ligeiramente ácido, não maior que 7,2. B) LDH baixo é característico de transudato (geralmente < 200 UI/L). C) Glicose é tipicamente normal em transudato (geralmente > 60 mg/dL), mas a opção D é a característica mais definidora e consistente de transudato em relação às opções apresentadas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8e58288e-a4d5-44be-aae1-4ff14f3a9105",
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 381,
+    "total_tokens": 656,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

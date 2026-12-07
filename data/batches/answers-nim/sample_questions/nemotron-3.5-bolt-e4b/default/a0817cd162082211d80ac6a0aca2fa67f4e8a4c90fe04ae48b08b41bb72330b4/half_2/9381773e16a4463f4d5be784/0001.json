@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:04.406498+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_35",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cd32c753603858a19764c8c0b4cf4a02d321bda53e46105750e9c0cee9af838d",
+  "elapsed_seconds": 3.642,
+  "text": "{\"answer\": \"C\", \"justification\": \"As diretrizes do Ministério da Saúde (e protocolos clínicos brasileiros) recomendam, no primeiro trimestre, a solicitação de hemograma, tipagem sanguínea e fator Rh, glicemia de jejum (para rastreio de diabetes gestacional, embora o teste de tolerância oral seja mais comum no 2º trimestre, a glicemia de jejum é um rastreio inicial), e testes para sífilis, HIV e hepatite B. O exame de urina e urocultura também é rotineiro. A alternativa C abrange os principais rastreios obrigatórios e rotineiros sem incluir exames específicos (como CMV ou toxoplasmose) que, embora importantes, não são universalmente solicitados como rotina *para todas* as gestantes no primeiro trimestre, diferentemente dos listados na C. A alternativa A inclui CMV, mas omite hepatite B; a B inclui TTOG (que é mais do 2º trimestre); e a D inclui CMV e hepatite C, que não são prioritários no rastreio universal inicial como os listados na C.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "As diretrizes do Ministério da Saúde (e protocolos clínicos brasileiros) recomendam, no primeiro trimestre, a solicitação de hemograma, tipagem sanguínea e fator Rh, glicemia de jejum (para rastreio de diabetes gestacional, embora o teste de tolerância oral seja mais comum no 2º trimestre, a glicemia de jejum é um rastreio inicial), e testes para sífilis, HIV e hepatite B. O exame de urina e urocultura também é rotineiro. A alternativa C abrange os principais rastreios obrigatórios e rotineiros sem incluir exames específicos (como CMV ou toxoplasmose) que, embora importantes, não são universalmente solicitados como rotina *para todas* as gestantes no primeiro trimestre, diferentemente dos listados na C. A alternativa A inclui CMV, mas omite hepatite B; a B inclui TTOG (que é mais do 2º trimestre); e a D inclui CMV e hepatite C, que não são prioritários no rastreio universal inicial como os listados na C.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-51099e0a-3e46-4aaf-91dc-c0706960bad2",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 411,
+    "total_tokens": 650,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

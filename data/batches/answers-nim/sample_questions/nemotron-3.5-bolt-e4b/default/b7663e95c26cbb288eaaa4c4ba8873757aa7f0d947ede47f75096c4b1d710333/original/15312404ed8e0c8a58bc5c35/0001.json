@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:39.393545+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_39",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a13170e22e8fa9b3d6099f0a60361ada3d36d2cf72c268cc15ee9f65bfa99fc7",
+  "elapsed_seconds": 2.797,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente está em termo (40 semanas), com bom controle pressórico da hipertensão gestacional e sinais de maturidade cervical (Índice de Bishop = 8). A cardiotocografia (CTG) apresenta um padrão de aceleração fetal (aumento abrupto $\\\\ge 15$ bpm por $\\\\ge 15$ segundos) e um batimento basal normal (130 bpm) com variabilidade adequada (20 bpm). Este padrão é considerado tranquilizador ou reativo, indicando bem-estar fetal. De acordo com as diretrizes do Ministério da Saúde para gestações a termo com critérios favoráveis (Bishop $\\\\ge 8$ e bem-estar fetal), a conduta adequada é a indução do trabalho de parto, visando o parto a termo, e não apenas a vigilância ou exames adicionais (A e B), nem o adiamento (D).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente está em termo (40 semanas), com bom controle pressórico da hipertensão gestacional e sinais de maturidade cervical (Índice de Bishop = 8). A cardiotocografia (CTG) apresenta um padrão de aceleração fetal (aumento abrupto $\\ge 15$ bpm por $\\ge 15$ segundos) e um batimento basal normal (130 bpm) com variabilidade adequada (20 bpm). Este padrão é considerado tranquilizador ou reativo, indicando bem-estar fetal. De acordo com as diretrizes do Ministério da Saúde para gestações a termo com critérios favoráveis (Bishop $\\ge 8$ e bem-estar fetal), a conduta adequada é a indução do trabalho de parto, visando o parto a termo, e não apenas a vigilância ou exames adicionais (A e B), nem o adiamento (D).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f853654c-88db-4b39-9645-968573e9387a",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 567,
+    "total_tokens": 768,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

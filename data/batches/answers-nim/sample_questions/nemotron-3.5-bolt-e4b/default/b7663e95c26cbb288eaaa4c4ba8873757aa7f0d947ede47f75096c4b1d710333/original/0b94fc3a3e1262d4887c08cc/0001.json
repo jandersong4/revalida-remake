@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:21.517008+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "36d04201a097fe6bc135fd4a58c3e05cdfe1a08551b8bb040c3c09bb9d0a6064",
+  "elapsed_seconds": 3.008,
+  "text": "{\"answer\": \"D\", \"justification\": \"A classificação de elegibilidade dos métodos contraceptivos orais combinados pela OMS (e diretrizes clínicas baseadas nela, como as do MEC/Brasil) segue o sistema de risco (CHADS/CDC). A Categoria 4 indica contraindicação absoluta. As opções A e B estão incorretas porque cefaleia tensional não é uma contraindicação absoluta, e trombofilia conhecida (se não for tratada ou se houver alto risco) é uma contraindicação forte, mas a opção D descreve as contraindicações mais graves e absolutas relacionadas a eventos tromboembólicos (trombose venosa profunda ou embolia pulmonar atual ou prévia), que são motivos categóricos para não usar COCs. A opção C está incorreta porque câncer de mama não é uma contraindicação absoluta para COCs em si, mas sim outras condições vasculares. A opção D reflete corretamente as contraindicações absolutas (Categoria 4) relacionadas a eventos tromboembólicos estabelecidos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A classificação de elegibilidade dos métodos contraceptivos orais combinados pela OMS (e diretrizes clínicas baseadas nela, como as do MEC/Brasil) segue o sistema de risco (CHADS/CDC). A Categoria 4 indica contraindicação absoluta. As opções A e B estão incorretas porque cefaleia tensional não é uma contraindicação absoluta, e trombofilia conhecida (se não for tratada ou se houver alto risco) é uma contraindicação forte, mas a opção D descreve as contraindicações mais graves e absolutas relacionadas a eventos tromboembólicos (trombose venosa profunda ou embolia pulmonar atual ou prévia), que são motivos categóricos para não usar COCs. A opção C está incorreta porque câncer de mama não é uma contraindicação absoluta para COCs em si, mas sim outras condições vasculares. A opção D reflete corretamente as contraindicações absolutas (Categoria 4) relacionadas a eventos tromboembólicos estabelecidos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c0b93972-a5aa-417a-bbfb-28e9caf6011b",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 405,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

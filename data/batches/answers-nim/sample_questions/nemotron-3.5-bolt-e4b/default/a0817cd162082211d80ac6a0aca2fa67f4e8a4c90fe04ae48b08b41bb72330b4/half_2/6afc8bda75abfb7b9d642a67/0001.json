@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:26.001633+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "64078f19b59ce0d2408f225db58799965846658dac12698063738c9aa34ce473",
+  "elapsed_seconds": 3.338,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes atuais de ventilação mecânica, incluindo as da AMIB, favorecem a desmame e a extubação precoce, visando reduzir o tempo de ventilação invasiva e os riscos associados (como pneumonia associada à ventilação mecânica). A traqueostomia precoce (geralmente sugerida antes de 7 dias de entubação, dependendo da necessidade de ventilação prolongada e da avaliação clínica) é preferível à manutenção prolongada da via aérea orotraqueal, especialmente em pacientes com previsão de ventilação prolongada, para otimizar o conforto e reduzir complicações. As opções A e D sugerem prazos tardios, e a cricotireoidostomia (C) é um procedimento de emergência, não uma conduta de rotina para desmame.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes atuais de ventilação mecânica, incluindo as da AMIB, favorecem a desmame e a extubação precoce, visando reduzir o tempo de ventilação invasiva e os riscos associados (como pneumonia associada à ventilação mecânica). A traqueostomia precoce (geralmente sugerida antes de 7 dias de entubação, dependendo da necessidade de ventilação prolongada e da avaliação clínica) é preferível à manutenção prolongada da via aérea orotraqueal, especialmente em pacientes com previsão de ventilação prolongada, para otimizar o conforto e reduzir complicações. As opções A e D sugerem prazos tardios, e a cricotireoidostomia (C) é um procedimento de emergência, não uma conduta de rotina para desmame.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-151de884-0c88-4374-86a7-36a86be86037",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 538,
+    "total_tokens": 729,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

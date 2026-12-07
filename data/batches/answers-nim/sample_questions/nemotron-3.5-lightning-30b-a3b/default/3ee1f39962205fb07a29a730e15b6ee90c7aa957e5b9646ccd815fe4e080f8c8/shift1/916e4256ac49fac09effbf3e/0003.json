@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:07:13.137993+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "06a11ed45992d2fc29f3c593891e3751c2203834aafd2810a500caadd73d2f95",
+  "elapsed_seconds": 1.366,
+  "text": "{\"answer\":\"D\",\"justification\":\"A ferida ocorreu há 1 hora em ambiente domiciliar com uso de faca de cozinha, o que caracteriza uma ferida contaminada ou potencialmente contaminada. No entanto, como não há sinais de infecção local (rubor, calor, inchaço, pus) e o tempo decorrido é curto, a classificação mais adequada é 'potencialmente contaminada', pois há risco de infecção devido ao mecanismo de lesão e ao ambiente, mas ainda não houve estabelecimento do processo infeccioso. A alternativa 'contaminada' (C) seria mais genérica, mas 'potencialmente contaminada' (D) reflete melhor a situação aguda sem sinais de infecção estabelecida, alinhando-se ao conceito de ferida limpa-contaminada em cirurgia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A ferida ocorreu há 1 hora em ambiente domiciliar com uso de faca de cozinha, o que caracteriza uma ferida contaminada ou potencialmente contaminada. No entanto, como não há sinais de infecção local (rubor, calor, inchaço, pus) e o tempo decorrido é curto, a classificação mais adequada é 'potencialmente contaminada', pois há risco de infecção devido ao mecanismo de lesão e ao ambiente, mas ainda não houve estabelecimento do processo infeccioso. A alternativa 'contaminada' (C) seria mais genérica, mas 'potencialmente contaminada' (D) reflete melhor a situação aguda sem sinais de infecção estabelecida, alinhando-se ao conceito de ferida limpa-contaminada em cirurgia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bb60eb29-ce1c-492c-86da-64d476523193",
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 263,
+    "total_tokens": 447,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

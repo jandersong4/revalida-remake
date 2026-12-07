@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:46.596600+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d5f0ae7cbcd0c58060bbcce5c49815a3ef2ed8c79dec6fb09907b3e2d4502dc6",
+  "elapsed_seconds": 3.979,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico (PA 85/60 mmHg, FC 135 bpm) após trauma de alta energia (queda de altura). A prioridade inicial no trauma é o ABCDE (Airway, Breathing, Circulation, Disability, Exposure). Embora a via aérea esteja pérvia, a respiração rápida e superficial, juntamente com a hipotensão, sugere instabilidade hemodinâmica e possível comprometimento respiratório/circulatório. A conduta inicial mais segura e diagnóstica, mantendo a estabilidade, é garantir a via aérea (se houver deterioração iminente, entubação é necessária) e realizar uma ultrassonografia de tórax (FAST/POCUS) para identificar rapidamente causas de instabilidade (ex: hemotórax, pneumotórax hipertensivo, tamponamento cardíaco) sem atrasar o manejo inicial. As opções A e B são procedimentos invasivos específicos que não são a primeira linha sem confirmação diagnóstica imediata. A opção D é um procedimento cirúrgico definitivo e não é a conduta inicial no pronto-socorro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico (PA 85/60 mmHg, FC 135 bpm) após trauma de alta energia (queda de altura). A prioridade inicial no trauma é o ABCDE (Airway, Breathing, Circulation, Disability, Exposure). Embora a via aérea esteja pérvia, a respiração rápida e superficial, juntamente com a hipotensão, sugere instabilidade hemodinâmica e possível comprometimento respiratório/circulatório. A conduta inicial mais segura e diagnóstica, mantendo a estabilidade, é garantir a via aérea (se houver deterioração iminente, entubação é necessária) e realizar uma ultrassonografia de tórax (FAST/POCUS) para identificar rapidamente causas de instabilidade (ex: hemotórax, pneumotórax hipertensivo, tamponamento cardíaco) sem atrasar o manejo inicial. As opções A e B são procedimentos invasivos específicos que não são a primeira linha sem confirmação diagnóstica imediata. A opção D é um procedimento cirúrgico definitivo e não é a conduta inicial no pronto-socorro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7fbb5a4e-cf27-4a04-aae3-2e35f91ec994",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 337,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

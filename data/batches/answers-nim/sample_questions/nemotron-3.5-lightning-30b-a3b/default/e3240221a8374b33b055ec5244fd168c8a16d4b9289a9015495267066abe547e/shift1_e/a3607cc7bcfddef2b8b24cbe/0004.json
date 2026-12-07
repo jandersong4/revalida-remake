@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:09.970909+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_79",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8fb4635db7667cc0b2af4fca9b07c33af6db6d44472bba37d9cf01d02fed79b8",
+  "elapsed_seconds": 2.724,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente apresenta hipertensão arterial crônica (história prévia e pressão >140/90 mmHg persistente após repouso) associada à gravidez (primigesta, 10 semanas), mas sem sinais de pré-eclâmpsia (proteinúria negativa, sem queixas clínicas). O manejo inicial da hipertensão crônica na gestação inclui medidas não farmacológicas (dieta hipossódica) e monitoramento da pressão arterial com curva pressórica para avaliar a evolução e definir a necessidade de tratamento farmacológico. A administração de hidralazina endovenosa (A) é indicada para emergências hipertensivas. O captopril (B) é contraindicado na gestação por risco de fetotoxicidade. A metildopa (C) é um tratamento de primeira linha, mas o manejo inicial neste caso assintomático e precocemente gestacional foca na dieta e monitoramento, não na iniciação imediata de medicação oral sem curva pressórica confirmatória. Portanto, a conduta mais adequada é a orientação dietética e a curva pressórica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta hipertensão arterial crônica (história prévia e pressão >140/90 mmHg persistente após repouso) associada à gravidez (primigesta, 10 semanas), mas sem sinais de pré-eclâmpsia (proteinúria negativa, sem queixas clínicas). O manejo inicial da hipertensão crônica na gestação inclui medidas não farmacológicas (dieta hipossódica) e monitoramento da pressão arterial com curva pressórica para avaliar a evolução e definir a necessidade de tratamento farmacológico. A administração de hidralazina endovenosa (A) é indicada para emergências hipertensivas. O captopril (B) é contraindicado na gestação por risco de fetotoxicidade. A metildopa (C) é um tratamento de primeira linha, mas o manejo inicial neste caso assintomático e precocemente gestacional foca na dieta e monitoramento, não na iniciação imediata de medicação oral sem curva pressórica confirmatória. Portanto, a conduta mais adequada é a orientação dietética e a curva pressórica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3f1a40a6-3644-4a45-9c83-090652ef395a",
+  "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 380,
+    "total_tokens": 637,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

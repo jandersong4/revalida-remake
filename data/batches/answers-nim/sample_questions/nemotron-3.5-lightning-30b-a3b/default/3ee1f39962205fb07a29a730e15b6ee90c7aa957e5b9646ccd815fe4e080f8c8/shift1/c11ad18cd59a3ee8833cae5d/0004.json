@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:40:19.354364+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_80",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "efe65276b0727f67696a6168145ee5423f9045f4693e5bd5ec41104c40e5b4ba",
+  "elapsed_seconds": 1.301,
+  "text": "{\"answer\":\"A\",\"justification\":\"A alternativa A está correta porque: 1) A morte da gestante não ocorreu (ela evoluiu sem complicações e recebeu alta), portanto não é contabilizada na mortalidade materna. 2) O óbito do recém-nascido ocorreu após 12 horas de vida, o que o classifica como morte neonatal precoce. Esse óbito deve ser contabilizado no cálculo da natalidade (por ser um nascido vivo) e na mortalidade neonatal precoce (por ocorrer nas primeiras 7 dias de vida). A alternativa B está incorreta pois a mãe não morreu. A alternativa C está incorreta pois a criança, sendo nascida viva, contribui para a natalidade. A alternativa D está incorreta pois a mãe não faleceu.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A alternativa A está correta porque: 1) A morte da gestante não ocorreu (ela evoluiu sem complicações e recebeu alta), portanto não é contabilizada na mortalidade materna. 2) O óbito do recém-nascido ocorreu após 12 horas de vida, o que o classifica como morte neonatal precoce. Esse óbito deve ser contabilizado no cálculo da natalidade (por ser um nascido vivo) e na mortalidade neonatal precoce (por ocorrer nas primeiras 7 dias de vida). A alternativa B está incorreta pois a mãe não morreu. A alternativa C está incorreta pois a criança, sendo nascida viva, contribui para a natalidade. A alternativa D está incorreta pois a mãe não faleceu.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-829e2cfd-188f-415b-a90d-8f46a70e330a",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 478,
+    "total_tokens": 651,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

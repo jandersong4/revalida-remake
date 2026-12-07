@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:17.633396+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4ff7130cfd0aa839c90ccfe263627c56157c465ea4598ab15c7f7372967d7367",
+  "elapsed_seconds": 3.505,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (dor abdominal intensa, distensão, vômitos, sinais de irritação peritoneal, pneumoperitônio, perfuração de alça jejunal com necrose) é altamente sugestivo de isquemia intestinal complicada por perfuração, necessitando de ressecção do segmento necrótico (enterectomia segmentar). Devido à contaminação fecal (perfuração intestinal), o manejo cirúrgico primário deve incluir a descompressão intestinal. A ileostomia é a escolha mais adequada neste cenário de perfuração de alça delgada, pois permite a drenagem do conteúdo intestinal contaminado, reduzindo o risco de sepse e permitindo o manejo temporário da anastomose, que pode ser realizada em um segundo tempo, após o controle da infecção e estabilização do paciente. As opções B e D envolvem cólon, o que não é o segmento afetado (jejuno). A opção C é insuficiente, pois requer ressecção do segmento necrótico. Portanto, enterectomia segmentar com ileostomia é a conduta padrão para perfuração de alça delgada necrosada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (dor abdominal intensa, distensão, vômitos, sinais de irritação peritoneal, pneumoperitônio, perfuração de alça jejunal com necrose) é altamente sugestivo de isquemia intestinal complicada por perfuração, necessitando de ressecção do segmento necrótico (enterectomia segmentar). Devido à contaminação fecal (perfuração intestinal), o manejo cirúrgico primário deve incluir a descompressão intestinal. A ileostomia é a escolha mais adequada neste cenário de perfuração de alça delgada, pois permite a drenagem do conteúdo intestinal contaminado, reduzindo o risco de sepse e permitindo o manejo temporário da anastomose, que pode ser realizada em um segundo tempo, após o controle da infecção e estabilização do paciente. As opções B e D envolvem cólon, o que não é o segmento afetado (jejuno). A opção C é insuficiente, pois requer ressecção do segmento necrótico. Portanto, enterectomia segmentar com ileostomia é a conduta padrão para perfuração de alça delgada necrosada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d80bb61a-d9ec-4621-ab33-d1779309bad3",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 398,
+    "total_tokens": 647,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

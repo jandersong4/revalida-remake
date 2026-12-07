@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:43.001553+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bf24a76560a8988005243b3ed4699f8dd252e8b3d8ac0cc8cdae1bc79de9275e",
+  "elapsed_seconds": 3.723,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta instabilidade hemodinâmica leve (PA 100x60 mmHg, embora não hipotensa gravemente, está no limite inferior) após trauma abdominal com lesões hepáticas (hematoma subcapsular de 40% e laceração de 5 cm). Em pacientes estáveis ou com instabilidade leve, a abordagem inicial é conservadora, monitorizando a evolução do sangramento. A intervenção cirúrgica imediata (A ou B) é reservada para sinais claros de instabilidade hemodinâmica refratária, sangramento ativo ou deterioração clínica. A conduta mais segura e atual para lesões hepáticas moderadas/graves em pacientes clinicamente estáveis é a internação em UTI com monitorização rigorosa (hemodinâmica e hematócrito seriado) e reavaliação por imagem (TC) em intervalos definidos (ex: 24-48h) para detectar sinais de deterioração ou progressão do sangramento. A opção D reflete este manejo conservador e vigilante, enquanto a opção C é incompleta por não prever a reavaliação por imagem, essencial para guiar a conduta futura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta instabilidade hemodinâmica leve (PA 100x60 mmHg, embora não hipotensa gravemente, está no limite inferior) após trauma abdominal com lesões hepáticas (hematoma subcapsular de 40% e laceração de 5 cm). Em pacientes estáveis ou com instabilidade leve, a abordagem inicial é conservadora, monitorizando a evolução do sangramento. A intervenção cirúrgica imediata (A ou B) é reservada para sinais claros de instabilidade hemodinâmica refratária, sangramento ativo ou deterioração clínica. A conduta mais segura e atual para lesões hepáticas moderadas/graves em pacientes clinicamente estáveis é a internação em UTI com monitorização rigorosa (hemodinâmica e hematócrito seriado) e reavaliação por imagem (TC) em intervalos definidos (ex: 24-48h) para detectar sinais de deterioração ou progressão do sangramento. A opção D reflete este manejo conservador e vigilante, enquanto a opção C é incompleta por não prever a reavaliação por imagem, essencial para guiar a conduta futura.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-91f13475-f2b4-4dd3-8200-2bfbc4cc7f11",
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 449,
+    "total_tokens": 709,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

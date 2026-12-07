@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:18.003331+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a7c86440b89478c46d928aee27d3a402cbd90b8ddf74d8cd89457976c10b4cc0",
+  "elapsed_seconds": 1.678,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais adequada porque, diante de um paciente com HIV/AIDS em uso de antirretrovirais, mas com carga viral detectável (95.000 cópias/mL), a investigação de resistência viral é essencial para adequar o esquema terapêutico. Além disso, a presença de carga viral alta associada ao diagnóstico de tuberculose exige o início imediato do tratamento antituberculoso, sem atrasos, para evitar progressão da doença e mortalidade, conforme diretrizes de co-infecção HIV/TB. A alternativa A sugere atraso no tratamento da tuberculose, o que é incorreto. A alternativa C é falsa, pois a carga viral acima de 50 cópias/mL indica possível falha ou resistência e requer investigação. A alternativa D é incompleta, pois a contagem de linfócitos CD4, embora importante para estratificação de risco, não substitui a investigação de resistência viral para decisão de mudança de esquema.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais adequada porque, diante de um paciente com HIV/AIDS em uso de antirretrovirais, mas com carga viral detectável (95.000 cópias/mL), a investigação de resistência viral é essencial para adequar o esquema terapêutico. Além disso, a presença de carga viral alta associada ao diagnóstico de tuberculose exige o início imediato do tratamento antituberculoso, sem atrasos, para evitar progressão da doença e mortalidade, conforme diretrizes de co-infecção HIV/TB. A alternativa A sugere atraso no tratamento da tuberculose, o que é incorreto. A alternativa C é falsa, pois a carga viral acima de 50 cópias/mL indica possível falha ou resistência e requer investigação. A alternativa D é incompleta, pois a contagem de linfócitos CD4, embora importante para estratificação de risco, não substitui a investigação de resistência viral para decisão de mudança de esquema.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1aebadba-0fab-4d3e-8df0-154abef74275",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 363,
+    "total_tokens": 589,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

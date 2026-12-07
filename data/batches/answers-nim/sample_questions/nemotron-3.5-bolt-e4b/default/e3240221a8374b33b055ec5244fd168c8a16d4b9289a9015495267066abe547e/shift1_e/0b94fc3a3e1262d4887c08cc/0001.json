@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:02.630933+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "dd84b32449285a87a9097dcb9f6fee4951754fe9b66c6b1169322e4ace904d39",
+  "elapsed_seconds": 6.408,
+  "text": "{\"answer\": \"D\", \"justification\": \"A classificação de risco da OMS (e utilizada em diretrizes clínicas) para contraceptivos orais combinados (COC) é: Categoria 1 (risco muito baixo), Categoria 2 (risco baixo), Categoria 3 (risco moderado/alto, onde os riscos geralmente superam os benefícios, mas pode ser considerado se outros métodos não forem viáveis) e Categoria 4 (risco absoluto/contraindicação absoluta). As contraindicações absolutas (Categoria 4) incluem trombose venosa profunda (TVP) ou embolia pulmonar (EP) atual ou prévia. A Categoria 3 implica cautela, mas permite uso em situações específicas (falta de alternativas ou recusa do paciente). A opção D descreve corretamente a conduta para a Categoria 3: não é recomendado, a menos que métodos mais adequados não estejam disponíveis ou não sejam aceitáveis, e cita exemplos de condições graves (TVP/EP atual ou prévia) que, embora sejam contraindicações absolutas (Categoria 4), o contexto da questão foca na *conduta* da Categoria 3, que é a exceção baseada na indisponibilidade/não aceitabilidade de outros métodos. No entanto, analisando as opções, a D é a que melhor reflete a lógica de 'não recomendado, exceto se...' associada a situações de risco elevado, embora os exemplos citados (TVP/EP atual/pregressa) sejam tecnicamente Categoria 4. As opções A e B estão incorretas pois cefaleia tensional e trombofilia conhecida (se confirmada e de alto risco) não são contraindicações absolutas simples para todos os casos. A opção C é incorreta, pois câncer de mama não é um critério primário de contraindicação de COC na classificação OMS. A opção D, apesar de misturar exemplos de Categoria 4 com a descrição da Categoria 3, é a que melhor captura o princípio de exceção ('a menos que métodos mais adequados não estejam disponíveis ou não sejam aceitáveis') em um contexto de risco elevado, sendo a mais clinicamente plausível entre as apresentadas, diferentemente das outras que contêm erros factuais claros sobre as categorias de risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A classificação de risco da OMS (e utilizada em diretrizes clínicas) para contraceptivos orais combinados (COC) é: Categoria 1 (risco muito baixo), Categoria 2 (risco baixo), Categoria 3 (risco moderado/alto, onde os riscos geralmente superam os benefícios, mas pode ser considerado se outros métodos não forem viáveis) e Categoria 4 (risco absoluto/contraindicação absoluta). As contraindicações absolutas (Categoria 4) incluem trombose venosa profunda (TVP) ou embolia pulmonar (EP) atual ou prévia. A Categoria 3 implica cautela, mas permite uso em situações específicas (falta de alternativas ou recusa do paciente). A opção D descreve corretamente a conduta para a Categoria 3: não é recomendado, a menos que métodos mais adequados não estejam disponíveis ou não sejam aceitáveis, e cita exemplos de condições graves (TVP/EP atual ou prévia) que, embora sejam contraindicações absolutas (Categoria 4), o contexto da questão foca na *conduta* da Categoria 3, que é a exceção baseada na indisponibilidade/não aceitabilidade de outros métodos. No entanto, analisando as opções, a D é a que melhor reflete a lógica de 'não recomendado, exceto se...' associada a situações de risco elevado, embora os exemplos citados (TVP/EP atual/pregressa) sejam tecnicamente Categoria 4. As opções A e B estão incorretas pois cefaleia tensional e trombofilia conhecida (se confirmada e de alto risco) não são contraindicações absolutas simples para todos os casos. A opção C é incorreta, pois câncer de mama não é um critério primário de contraindicação de COC na classificação OMS. A opção D, apesar de misturar exemplos de Categoria 4 com a descrição da Categoria 3, é a que melhor captura o princípio de exceção ('a menos que métodos mais adequados não estejam disponíveis ou não sejam aceitáveis') em um contexto de risco elevado, sendo a mais clinicamente plausível entre as apresentadas, diferentemente das outras que contêm erros factuais claros sobre as categorias de risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-275fcb19-4486-4f0a-bbc7-efca575625c3",
+  "usage": {
+    "completion_tokens": 490,
+    "prompt_tokens": 402,
+    "total_tokens": 892,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

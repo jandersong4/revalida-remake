@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:41:37.763862+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "64eb2ac75d9b1c2f49854f2e10c4d1799e163eaf145e383a1a9ae43ba063442a",
+  "elapsed_seconds": 2.249,
+  "text": "{\"answer\":\"B\",\"justification\":\"De acordo com as diretrizes da American Thyroid Association e do sistema de classificação Bethesda, nódulos tireoidianos com citologia inconclusiva (Bethesda Categoria I) exigem repetição da punção aspirativa com agulha fina (FNA) para obter um diagnóstico mais seguro. A ultrassonografia já realizada mostrou características benignas, mas a inconclusividade citológica justifica a repetição do exame antes de definir condutas mais agressivas como cirurgia ou acompanhamento prolongado. A cintilografia não é o próximo passo adequado neste cenário e o acompanhamento a cada 6 meses seria indicado apenas após diagnóstico confirmado de nódulo benigno ou indeterminado com baixo risco de malignidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "De acordo com as diretrizes da American Thyroid Association e do sistema de classificação Bethesda, nódulos tireoidianos com citologia inconclusiva (Bethesda Categoria I) exigem repetição da punção aspirativa com agulha fina (FNA) para obter um diagnóstico mais seguro. A ultrassonografia já realizada mostrou características benignas, mas a inconclusividade citológica justifica a repetição do exame antes de definir condutas mais agressivas como cirurgia ou acompanhamento prolongado. A cintilografia não é o próximo passo adequado neste cenário e o acompanhamento a cada 6 meses seria indicado apenas após diagnóstico confirmado de nódulo benigno ou indeterminado com baixo risco de malignidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9bf53435-a59d-4925-b155-e6ba5d65b21f",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 322,
+    "total_tokens": 492,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

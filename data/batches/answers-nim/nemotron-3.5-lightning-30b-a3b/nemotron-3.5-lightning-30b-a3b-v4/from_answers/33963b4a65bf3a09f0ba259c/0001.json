@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:09:30.850230+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "625e5cf8ad95dacc4bd37e4941d02f78ca3a2bff97531b69bbdb3ace5eb64a0b",
+  "elapsed_seconds": 10.549,
+  "text": "{\"answer\":\"A\",\"justification\":\"A alternativa A descreve o esquema terapêutico recomendado para asma persistente moderada segundo as diretrizes atuais (como as da GINA - Global Initiative for Asthma). Nessa condição, o tratamento de base deve ser o corticoide inalatório (não mencionado explicitamente na alternativa, mas implicitamente na lógica do controle), e o antileucotrieno via oral é uma opção de terapia de controle. A associação com corticoide inalatório durante as exacerbações ou para controle adicional é parte do manejo. As outras alternativas são incorretas: B e D sugerem o uso inadequado de LABA sem corticoide inalatório de base (aumenta risco de morte); C sugere corticoide oral como primeira linha, o que não é o padrão para controle crônico devido aos efeitos colaterais sistêmicos; e D associa corticoide oral nas crises, o que não é o esquema padrão de 'step-up' ou manejo agudo recomendado nas diretrizes atuais para manutenção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A alternativa A descreve o esquema terapêutico recomendado para asma persistente moderada segundo as diretrizes atuais (como as da GINA - Global Initiative for Asthma). Nessa condição, o tratamento de base deve ser o corticoide inalatório (não mencionado explicitamente na alternativa, mas implicitamente na lógica do controle), e o antileucotrieno via oral é uma opção de terapia de controle. A associação com corticoide inalatório durante as exacerbações ou para controle adicional é parte do manejo. As outras alternativas são incorretas: B e D sugerem o uso inadequado de LABA sem corticoide inalatório de base (aumenta risco de morte); C sugere corticoide oral como primeira linha, o que não é o padrão para controle crônico devido aos efeitos colaterais sistêmicos; e D associa corticoide oral nas crises, o que não é o esquema padrão de 'step-up' ou manejo agudo recomendado nas diretrizes atuais para manutenção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8ba31d59-c99a-426c-9217-9edd7f05b1a4",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 377,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

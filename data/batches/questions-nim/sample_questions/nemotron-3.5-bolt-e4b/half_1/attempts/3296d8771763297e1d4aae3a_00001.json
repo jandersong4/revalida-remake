@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_26",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "2b857c34a8ece01642e4ba0d3f56e75ca187d9aacda20f07c08392dc08d7de7e",
+  "timestamp": "2026-11-27T13:47:26.183066+00:00",
+  "raw_response": {
+    "id": "chatcmpl-0c8723ec-786b-49f4-981b-5481a8753244",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um homem com 48 anos de idade, tabagista, em tratamento irregular de hipertensão arterial sistêmica, diabetes mellitus e dislipidemia, é admitido na unidade de emergência de hospital de pequeno município do interior, com quadro de dor torácica de forte intensidade, tipicamente anginosa, associada a diaforese, náuseas e vômitos. Segundo informa, o quadro álgico tem cerca de 4 horas de evolução, não tendo procurado antes a unidade de saúde por receio de contaminação devido à pandemia em curso. O exame físico dirigido revela um paciente em moderado desconforto agudo, ansioso, com pressão arterial (PA) de 102 x 70 mmHg, frequência cardíaca de 102 batimentos por minuto, levemente taquipneico, frequência respiratória de 22 incursões respiratórias por minuto. Na ausculta cardíaca, revelam-se uma 4º bulha e um sopro sistólico suave na ponta. Os exames laboratoriais iniciais demonstram elevação de troponinas e ECG com supradesnivelamento do segmento ST em derivações antero-septais. Considerando o histórico de uso irregular de anti-hipertensivos e a presença de sopro sistólico na ponta, qual das seguintes afirmações é a mais provável em relação ao manejo inicial deste paciente?\\nA) agravamento da hipercalemia pelo AAS.\\nB) desenvolvimento de rotura de septo interventricular.\\nC) medicação inadequada na coexistência de infarto de ventrículo direito.\\nD) instalação de choque cardiogênico por grave disfunção ventricular esquerda.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787247,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 360,
+      "prompt_tokens": 522,
+      "total_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-0c8723ec-786b-49f4-981b-5481a8753244",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um homem com 48 anos de idade, tabagista, em tratamento irregular de hipertensão arterial sistêmica, diabetes mellitus e dislipidemia, é admitido na unidade de emergência de hospital de pequeno município do interior, com quadro de dor torácica de forte intensidade, tipicamente anginosa, associada a diaforese, náuseas e vômitos. Segundo informa, o quadro álgico tem cerca de 4 horas de evolução, não tendo procurado antes a unidade de saúde por receio de contaminação devido à pandemia em curso. O exame físico dirigido revela um paciente em moderado desconforto agudo, ansioso, com pressão arterial (PA) de 102 x 70 mmHg, frequência cardíaca de 102 batimentos por minuto, levemente taquipneico, frequência respiratória de 22 incursões respiratórias por minuto. Na ausculta cardíaca, revelam-se uma 4º bulha e um sopro sistólico suave na ponta. Os exames laboratoriais iniciais demonstram elevação de troponinas e ECG com supradesnivelamento do segmento ST em derivações antero-septais. Considerando o histórico de uso irregular de anti-hipertensivos e a presença de sopro sistólico na ponta, qual das seguintes afirmações é a mais provável em relação ao manejo inicial deste paciente?\\nA) agravamento da hipercalemia pelo AAS.\\nB) desenvolvimento de rotura de septo interventricular.\\nC) medicação inadequada na coexistência de infarto de ventrículo direito.\\nD) instalação de choque cardiogênico por grave disfunção ventricular esquerda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 360,
+    "prompt_tokens": 522,
+    "total_tokens": 882,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

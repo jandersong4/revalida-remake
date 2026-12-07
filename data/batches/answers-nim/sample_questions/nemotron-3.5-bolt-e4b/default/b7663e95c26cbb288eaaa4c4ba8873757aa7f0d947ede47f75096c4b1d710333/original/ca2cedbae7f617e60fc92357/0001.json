@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:55.652792+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d18aa820525c8ef16f9b3a70fbe7b47ade7f49286d33830992d780d2dc97615d",
+  "elapsed_seconds": 2.541,
+  "text": "{\"answer\": \"C\", \"justification\": \"O prontuário médico contém tanto documentos técnicos (relacionados aos atos médicos, diagnósticos, tratamentos) quanto administrativos (relacionados à internação, procedimentos burocráticos). A guarda e a responsabilidade legal pela manutenção do prontuário são do estabelecimento de saúde (hospital/clínica), mas o conteúdo do prontuário é um registro do paciente e, portanto, é de propriedade do paciente, conforme a legislação brasileira (como o Código de Ética Médica e a LGPD). As alternativas A e B estão incorretas ao atribuir a propriedade integral ao hospital. A alternativa D está incorreta ao limitar o prontuário apenas aos atos médicos, excluindo os aspectos administrativos da internação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O prontuário médico contém tanto documentos técnicos (relacionados aos atos médicos, diagnósticos, tratamentos) quanto administrativos (relacionados à internação, procedimentos burocráticos). A guarda e a responsabilidade legal pela manutenção do prontuário são do estabelecimento de saúde (hospital/clínica), mas o conteúdo do prontuário é um registro do paciente e, portanto, é de propriedade do paciente, conforme a legislação brasileira (como o Código de Ética Médica e a LGPD). As alternativas A e B estão incorretas ao atribuir a propriedade integral ao hospital. A alternativa D está incorreta ao limitar o prontuário apenas aos atos médicos, excluindo os aspectos administrativos da internação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b31798c1-34e4-4018-8050-e4dfb041a75d",
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 345,
+    "total_tokens": 506,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

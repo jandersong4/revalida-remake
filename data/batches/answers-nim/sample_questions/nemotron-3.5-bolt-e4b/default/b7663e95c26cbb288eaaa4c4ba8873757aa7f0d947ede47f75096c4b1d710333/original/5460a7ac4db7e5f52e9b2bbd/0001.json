@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:37.894401+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "61d8afc15408875c6162ee977755192b4ce282890b6c70002a4607a979161419",
+  "elapsed_seconds": 2.752,
+  "text": "{\"answer\": \"D\", \"justification\": \"Em um recém-nascido (RN) que nasce em apneia e não responde aos passos iniciais de reanimação (estimulação tátil e secagem/calor, realizados em até 30 segundos), a conduta subsequente, conforme as diretrizes atuais de reanimação neonatal (ex: PALS/NRP), é a ventilação com pressão positiva (VPP) por máscara. A opção A (oxigênio inalatório) é insuficiente para reverter a apneia. A opção B (entubação) é reservada para falha da VPP ou vias aéreas inadequadas, não sendo o passo imediato após a falha dos passos iniciais. A opção C (estímulo tátil) já foi realizada nos passos iniciais e não é a conduta para apneia persistente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Em um recém-nascido (RN) que nasce em apneia e não responde aos passos iniciais de reanimação (estimulação tátil e secagem/calor, realizados em até 30 segundos), a conduta subsequente, conforme as diretrizes atuais de reanimação neonatal (ex: PALS/NRP), é a ventilação com pressão positiva (VPP) por máscara. A opção A (oxigênio inalatório) é insuficiente para reverter a apneia. A opção B (entubação) é reservada para falha da VPP ou vias aéreas inadequadas, não sendo o passo imediato após a falha dos passos iniciais. A opção C (estímulo tátil) já foi realizada nos passos iniciais e não é a conduta para apneia persistente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-401fbd3d-56f5-4120-926e-69822933773a",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 315,
+    "total_tokens": 504,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

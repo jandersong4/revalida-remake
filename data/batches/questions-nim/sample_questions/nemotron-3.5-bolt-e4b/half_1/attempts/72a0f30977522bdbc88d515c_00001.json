@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_70",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "e8f3cc8e78bc2e953c1cbf5f3e9ec921e2cc09b93368f36bfdc6af14613f53a3",
+  "timestamp": "2026-11-27T13:39:21.512928+00:00",
+  "raw_response": {
+    "id": "chatcmpl-b4e3c19c-482e-4801-b425-50edd88b1ffb",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher de 50 anos, residente na região Sul, e procedente de estado da região amazônica há cerca de 30 dias, comparece à unidade básica de saúde (UBS) com quadro de febre alta, calafrios e dor de cabeça há 1 mês. Relata que, incialmente, atribuiu os episódios diários de febre e calafrios a adaptação mudança brusca de temperatura. Passados 15 dias, a febre passou a ocorrer a cada 48 horas, ter início súbito e ser seguida de muito calor e sudorese abundante, ela atribuiu esse sintoma à menopausa. Percebeu aumento do volume abdominal e relatou episódios de náuseas e de vômitos que não a impediram de ingerir líquidos, porém, recentemente, a levaram a procurar a UBS. **Considerando a epidemiologia da região de procedência, o padrão febril (intermitente/recidivante) e a apresentação clínica, qual é o diagnóstico mais provável e a conduta inicial mais adequada?**\\nA) Malária; hematoscopia (esfregaço de sangue periférico); uso de antimaláricos e medidas de suporte.\\nB) Chikungunya; sorologia no 5º dia; uso de sintomáticos, repouso e hidratação em regime ambulatorial.\\nC) Febre amarela; sorologia no 5º dia e marcadores de lesão hepática; internação e suplementação com vitamina A.\\nD) Doença de Chagas; pesquisa a fresco de tripanossomídeos após 30 dias do sintoma; administração de benzonidazol.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786762,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 364,
+      "prompt_tokens": 548,
+      "total_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-b4e3c19c-482e-4801-b425-50edd88b1ffb",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher de 50 anos, residente na região Sul, e procedente de estado da região amazônica há cerca de 30 dias, comparece à unidade básica de saúde (UBS) com quadro de febre alta, calafrios e dor de cabeça há 1 mês. Relata que, incialmente, atribuiu os episódios diários de febre e calafrios a adaptação mudança brusca de temperatura. Passados 15 dias, a febre passou a ocorrer a cada 48 horas, ter início súbito e ser seguida de muito calor e sudorese abundante, ela atribuiu esse sintoma à menopausa. Percebeu aumento do volume abdominal e relatou episódios de náuseas e de vômitos que não a impediram de ingerir líquidos, porém, recentemente, a levaram a procurar a UBS. **Considerando a epidemiologia da região de procedência, o padrão febril (intermitente/recidivante) e a apresentação clínica, qual é o diagnóstico mais provável e a conduta inicial mais adequada?**\\nA) Malária; hematoscopia (esfregaço de sangue periférico); uso de antimaláricos e medidas de suporte.\\nB) Chikungunya; sorologia no 5º dia; uso de sintomáticos, repouso e hidratação em regime ambulatorial.\\nC) Febre amarela; sorologia no 5º dia e marcadores de lesão hepática; internação e suplementação com vitamina A.\\nD) Doença de Chagas; pesquisa a fresco de tripanossomídeos após 30 dias do sintoma; administração de benzonidazol.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 364,
+    "prompt_tokens": 548,
+    "total_tokens": 912,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

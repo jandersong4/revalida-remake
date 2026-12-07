@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:41.908651+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7281352d229b7cc31d0a59bfb2398210bfc6598b314f459562f6ac73a7fe1e8e",
+  "elapsed_seconds": 4.907,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro clínico sugestivo de colecistite aguda (dor no quadrante superior direito, febre baixa, náuseas, vômitos, dor à palpação e parede vesical espessada na ultrassonografia). A ultrassonografia mostra vesícula com parede espessada e múltiplos cálculos, sem dilatação das vias biliares, descartando colangite. O paciente tem histórico de episódios autolimitados semelhantes. Na colecistite aguda simples, sem sinais de sepse ou obstrução biliar, a conduta padrão é a colecistectomia laparoscópica, que pode ser realizada de forma eletiva ou urgente, dependendo da estabilidade clínica. A administração de antibióticos sozinhos (A) não é a conduta definitiva. A TC (B) não é necessária para o diagnóstico inicial quando a ultrassonografia já é conclusiva. A CPRE (D) é indicada para litíase na via biliar principal, o que não está presente neste caso, já que não há dilatação das vias biliares.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clínico sugestivo de colecistite aguda (dor no quadrante superior direito, febre baixa, náuseas, vômitos, dor à palpação e parede vesical espessada na ultrassonografia). A ultrassonografia mostra vesícula com parede espessada e múltiplos cálculos, sem dilatação das vias biliares, descartando colangite. O paciente tem histórico de episódios autolimitados semelhantes. Na colecistite aguda simples, sem sinais de sepse ou obstrução biliar, a conduta padrão é a colecistectomia laparoscópica, que pode ser realizada de forma eletiva ou urgente, dependendo da estabilidade clínica. A administração de antibióticos sozinhos (A) não é a conduta definitiva. A TC (B) não é necessária para o diagnóstico inicial quando a ultrassonografia já é conclusiva. A CPRE (D) é indicada para litíase na via biliar principal, o que não está presente neste caso, já que não há dilatação das vias biliares.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2c819f4c-491d-4d8c-a9f1-c5f7a7570814",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 438,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

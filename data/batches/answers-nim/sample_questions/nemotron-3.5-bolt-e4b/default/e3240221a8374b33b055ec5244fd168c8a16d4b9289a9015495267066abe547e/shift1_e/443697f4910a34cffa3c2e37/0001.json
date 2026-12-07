@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:47.168187+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_38",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e7c47e01d7743f7d2b0299245edae819f820c71d2d056cbb4919b1a96f6214ef",
+  "elapsed_seconds": 4.256,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta status epiléptico refratário, necessitando de controle convulsivo durante a indução anestésica. O Propofol é um agente de escolha para indução e manutenção em casos de status epiléptico refratário, pois possui propriedades anticonvulsivantes. O principal risco associado ao uso de Propofol, especialmente em pacientes com trauma cranioencefálico grave e necessidade de controle pressórico, é a instabilidade hemodinâmica (hipotensão), devido ao seu potente efeito vasodilatador e depressor miocárdico. As outras opções estão incorretas: A) Tiopental é um barbitúrico, mas o Propofol é mais usado hoje; o risco principal não é primariamente arritmia cardíaca. B) Midazolam é um benzodiazepínico, que já foi tentado e falhou; o risco principal não é hipertensão intracraniana, mas sim sedação/depressão. D) Fenobarbital sódico já foi utilizado e falhou, e seu uso como agente anestésico não é o padrão para controle agudo refratário em emergência, sendo o risco primário a depressão respiratória, mas não é a opção terapêutica correta neste cenário de indução.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta status epiléptico refratário, necessitando de controle convulsivo durante a indução anestésica. O Propofol é um agente de escolha para indução e manutenção em casos de status epiléptico refratário, pois possui propriedades anticonvulsivantes. O principal risco associado ao uso de Propofol, especialmente em pacientes com trauma cranioencefálico grave e necessidade de controle pressórico, é a instabilidade hemodinâmica (hipotensão), devido ao seu potente efeito vasodilatador e depressor miocárdico. As outras opções estão incorretas: A) Tiopental é um barbitúrico, mas o Propofol é mais usado hoje; o risco principal não é primariamente arritmia cardíaca. B) Midazolam é um benzodiazepínico, que já foi tentado e falhou; o risco principal não é hipertensão intracraniana, mas sim sedação/depressão. D) Fenobarbital sódico já foi utilizado e falhou, e seu uso como agente anestésico não é o padrão para controle agudo refratário em emergência, sendo o risco primário a depressão respiratória, mas não é a opção terapêutica correta neste cenário de indução.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4ffa86d1-7efc-4232-b1e9-fc2f4edfbb05",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 342,
+    "total_tokens": 624,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:10.731984+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3fc5276cbe1988f62a023a4d8a98c3176650ca715900e611f0e23db61a3324f2",
+  "elapsed_seconds": 2.503,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (tosse produtiva > 2 meses, febre baixa, emagrecimento) é altamente sugestivo de tuberculose pulmonar, mesmo com negação de contato prévio. O TRM negativo não exclui a infecção ou a doença, especialmente em casos de baixa baciloscopia ou formas atípicas. A conduta correta é manter o encaminhamento para o ambulatório de referência (centro especializado), pois o diagnóstico definitivo requer métodos mais sensíveis e confirmatórios, como baciloscopia (escarro) e, idealmente, cultura e teste de sensibilidade. Não se deve cancelar o encaminhamento nem iniciar tratamento empírico sem confirmação laboratorial adequada, pois isso pode mascarar diagnósticos ou levar à resistência medicamentosa. A baciloscopia deve ser solicitada como parte da investigação inicial no centro especializado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (tosse produtiva > 2 meses, febre baixa, emagrecimento) é altamente sugestivo de tuberculose pulmonar, mesmo com negação de contato prévio. O TRM negativo não exclui a infecção ou a doença, especialmente em casos de baixa baciloscopia ou formas atípicas. A conduta correta é manter o encaminhamento para o ambulatório de referência (centro especializado), pois o diagnóstico definitivo requer métodos mais sensíveis e confirmatórios, como baciloscopia (escarro) e, idealmente, cultura e teste de sensibilidade. Não se deve cancelar o encaminhamento nem iniciar tratamento empírico sem confirmação laboratorial adequada, pois isso pode mascarar diagnósticos ou levar à resistência medicamentosa. A baciloscopia deve ser solicitada como parte da investigação inicial no centro especializado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-222905f7-4494-4df1-8657-3b58a4c4d43d",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 435,
+    "total_tokens": 627,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

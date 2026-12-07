@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:43.849115+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e43830ce3bd080d77a875cac089525706997c509a54f71aa6ec76d54a8d078ac",
+  "elapsed_seconds": 1.541,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico é endometrite puerperal grave. O tratamento padrão para endometrite puerperal grave envolve antibioticoterapia intravenosa ampla (geralmente clindamicina e gentamicina) e internação hospitalar. A amamentação deve ser mantida, pois não há contraindicação e os antibióticos utilizados (clindamicina e gentamicina) são compatíveis com o aleitamento materno. A opção C está incorreta porque não há indicação de curetagem uterina sem evidência de restos ovulares, e a opção A/B estão erradas por recomendarem tratamento ambulatorial e suspensão da amamentação, o que não se alinha ao manejo de caso grave com sinais de sepse (taquicardia, hipotensão).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico é endometrite puerperal grave. O tratamento padrão para endometrite puerperal grave envolve antibioticoterapia intravenosa ampla (geralmente clindamicina e gentamicina) e internação hospitalar. A amamentação deve ser mantida, pois não há contraindicação e os antibióticos utilizados (clindamicina e gentamicina) são compatíveis com o aleitamento materno. A opção C está incorreta porque não há indicação de curetagem uterina sem evidência de restos ovulares, e a opção A/B estão erradas por recomendarem tratamento ambulatorial e suspensão da amamentação, o que não se alinha ao manejo de caso grave com sinais de sepse (taquicardia, hipotensão).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7e9a02fa-8a62-42f3-b080-dcf50cde30c9",
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 467,
+    "total_tokens": 648,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

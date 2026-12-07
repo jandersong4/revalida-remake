@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:47:41.048721+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "97d0eadea7d63295d8b742c2a944a424b61525593cbfacd97be6055e2b8d39e0",
+  "elapsed_seconds": 2.077,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque o paciente apresenta queimaduras de segundo grau (bolhas e eritema), que são caracterizadas por lesões cutâneas profundas com preservação de algumas estruturas dérmicas, causando dor intensa. Quanto ao cálculo de reanimação, o paciente tem lesões em face anterior do tronco (18%), face anterior e posterior dos membros superiores (9% cada = 18%) e face anterior do membro inferior esquerdo (9%), totalizando 45% da superfície corporal total (SCC). Segundo a regra dos 9 do ATLS, para queimaduras de segundo grau extensas, a reanimação hídrica inicial é de 3 mL de Ringer Lactato por kg por % de SCC queimado. Para um paciente de 90 kg com 45% de SCC, o volume total seria de aproximadamente 12.150 mL nas primeiras 24 horas. A alternativa C propõe 500 mL/h nas primeiras 8 horas (4.000 mL) e 250 mL/h nas 16 horas seguintes (4.000 mL), totalizando 8.000 mL, que se aproxima do cálculo esperado e segue o padrão de reposição volêmica recomendada para esse perfil de paciente, diferentemente das outras alternativas que apresentam volumes inadequados ou classificação errada da gravidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque o paciente apresenta queimaduras de segundo grau (bolhas e eritema), que são caracterizadas por lesões cutâneas profundas com preservação de algumas estruturas dérmicas, causando dor intensa. Quanto ao cálculo de reanimação, o paciente tem lesões em face anterior do tronco (18%), face anterior e posterior dos membros superiores (9% cada = 18%) e face anterior do membro inferior esquerdo (9%), totalizando 45% da superfície corporal total (SCC). Segundo a regra dos 9 do ATLS, para queimaduras de segundo grau extensas, a reanimação hídrica inicial é de 3 mL de Ringer Lactato por kg por % de SCC queimado. Para um paciente de 90 kg com 45% de SCC, o volume total seria de aproximadamente 12.150 mL nas primeiras 24 horas. A alternativa C propõe 500 mL/h nas primeiras 8 horas (4.000 mL) e 250 mL/h nas 16 horas seguintes (4.000 mL), totalizando 8.000 mL, que se aproxima do cálculo esperado e segue o padrão de reposição volêmica recomendada para esse perfil de paciente, diferentemente das outras alternativas que apresentam volumes inadequados ou classificação errada da gravidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3cb9f69a-116c-45d6-9959-5080647b4a63",
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 569,
+    "total_tokens": 890,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

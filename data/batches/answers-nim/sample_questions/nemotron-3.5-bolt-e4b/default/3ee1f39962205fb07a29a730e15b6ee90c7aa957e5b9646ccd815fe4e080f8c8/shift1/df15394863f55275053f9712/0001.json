@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:58.268501+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "57290b717407001fbd1153484b2051ca421b51102c2b9bcc88d7ff5a4c35d923",
+  "elapsed_seconds": 3.328,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta quadro sugestivo de endometrite puerperal leve (febre baixa, dor pélvica discreta, loquiação alterada, útero discretamente doloroso), mas sem sinais de infecção grave (ausência de calafrios, estabilidade hemodinâmica, ausência de sinais de mastite/abscesso, ultrassonografia normal, leucocitose discreta). A conduta inicial para endometrite puerperal leve, sem sinais de sepse ou infecção grave, é o tratamento ambulatorial com antibióticos (clindamicina é uma opção comum, especialmente em lactantes) e, crucialmente, a manutenção da amamentação, pois ela possui efeito protetor imunológico. As opções A e C estão incorretas porque sugerem suspender a amamentação ou intervenções invasivas (curetagem) desnecessárias neste quadro leve. A opção D sugere internação e antibióticos IV, o que é excessivo para um quadro ambulatorial leve.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro sugestivo de endometrite puerperal leve (febre baixa, dor pélvica discreta, loquiação alterada, útero discretamente doloroso), mas sem sinais de infecção grave (ausência de calafrios, estabilidade hemodinâmica, ausência de sinais de mastite/abscesso, ultrassonografia normal, leucocitose discreta). A conduta inicial para endometrite puerperal leve, sem sinais de sepse ou infecção grave, é o tratamento ambulatorial com antibióticos (clindamicina é uma opção comum, especialmente em lactantes) e, crucialmente, a manutenção da amamentação, pois ela possui efeito protetor imunológico. As opções A e C estão incorretas porque sugerem suspender a amamentação ou intervenções invasivas (curetagem) desnecessárias neste quadro leve. A opção D sugere internação e antibióticos IV, o que é excessivo para um quadro ambulatorial leve.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f7c365ec-f115-43c0-8711-867fd0405da6",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 467,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

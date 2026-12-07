@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:02:16.059186+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_84",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "88024ed37292bb54cc093d3962328421d55729d51752658e3dac6d44921cf86f",
+  "elapsed_seconds": 4.262,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro clínico sugestivo de gravidez ectópica. Os principais argumentos para a escolha do tratamento com metotrexato intramuscular (opção B) são: 1) A ausência de saco gestacional intrauterino com níveis de beta-hCG entre 1.500 e 3.500 mUI/mL (regra do 'discórdio' ou 'zona de sombra'), que é o cenário clássico para gravidez ectópica; 2) A massa anexial de 3 cm com embrião sem batimentos cardíacos confirma o diagnóstico de gravidez ectópica; 3) A paciente é hemodinamicamente estável (sinais vitais normais) e não apresenta sinais de ruptura ou hemorragia aguda; 4) O tratamento expectante (monitoramento) não é adequado devido ao embrião vivo na massa anexial e ao risco de ruptura; 5) A laparoscopia ou laparotomia imediatas (opções A e C) são reservadas para pacientes instáveis ou com evidência de ruptura. O metotrexato é a conduta padrão para gravidezes ectópicas estáveis com massa anexial pequena e embrião não viável ou com batimentos cardíacos ausentes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro clínico sugestivo de gravidez ectópica. Os principais argumentos para a escolha do tratamento com metotrexato intramuscular (opção B) são: 1) A ausência de saco gestacional intrauterino com níveis de beta-hCG entre 1.500 e 3.500 mUI/mL (regra do 'discórdio' ou 'zona de sombra'), que é o cenário clássico para gravidez ectópica; 2) A massa anexial de 3 cm com embrião sem batimentos cardíacos confirma o diagnóstico de gravidez ectópica; 3) A paciente é hemodinamicamente estável (sinais vitais normais) e não apresenta sinais de ruptura ou hemorragia aguda; 4) O tratamento expectante (monitoramento) não é adequado devido ao embrião vivo na massa anexial e ao risco de ruptura; 5) A laparoscopia ou laparotomia imediatas (opções A e C) são reservadas para pacientes instáveis ou com evidência de ruptura. O metotrexato é a conduta padrão para gravidezes ectópicas estáveis com massa anexial pequena e embrião não viável ou com batimentos cardíacos ausentes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-00e8df5d-44c0-4490-9fe3-afdf03f6b690",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 526,
+    "total_tokens": 816,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

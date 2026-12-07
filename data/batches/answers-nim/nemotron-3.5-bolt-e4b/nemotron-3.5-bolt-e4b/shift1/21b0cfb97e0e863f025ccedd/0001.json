@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:03.898396+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d31e2dc082286dc5e1f90e7613962382c5ca716b13bdf1836d3f8cdcd4b2a61c",
+  "elapsed_seconds": 2.382,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico descrito (desacelerações tardias recorrentes, bradicardia fetal persistente de 90 bpm por mais de 10 minutos, ausência de resposta a medidas de suporte como mudança de posição e oxigênio, e presença de mecônio espesso) configura sofrimento fetal agudo grave e indica comprometimento fetal significativo. Nesses casos, a conduta prioritária é a resolução rápida do parto, sendo a cesariana a via mais segura para evitar acidose fetal e morte intrauterina. As opções B e C são inadequadas, pois a aceleração do parto ou a inibição das contrações não resolvem a hipóxia fetal estabelecida. A opção D já foi tentada e falhou, não sendo mais uma conduta inicial adequada diante da persistência da bradicardia grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico descrito (desacelerações tardias recorrentes, bradicardia fetal persistente de 90 bpm por mais de 10 minutos, ausência de resposta a medidas de suporte como mudança de posição e oxigênio, e presença de mecônio espesso) configura sofrimento fetal agudo grave e indica comprometimento fetal significativo. Nesses casos, a conduta prioritária é a resolução rápida do parto, sendo a cesariana a via mais segura para evitar acidose fetal e morte intrauterina. As opções B e C são inadequadas, pois a aceleração do parto ou a inibição das contrações não resolvem a hipóxia fetal estabelecida. A opção D já foi tentada e falhou, não sendo mais uma conduta inicial adequada diante da persistência da bradicardia grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-280707b7-36ff-442e-991f-b928f65726a7",
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 372,
+    "total_tokens": 558,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

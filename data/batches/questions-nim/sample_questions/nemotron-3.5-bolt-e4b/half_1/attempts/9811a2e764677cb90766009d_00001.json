@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_7",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "7d600c907a391dc03380208a0a3c234ac0d66a4bd51ba716bc83cafd5c413ba5",
+  "timestamp": "2026-11-27T13:46:36.461760+00:00",
+  "raw_response": {
+    "id": "chatcmpl-243af80e-8766-4890-8065-2126c07461a9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente com 35 anos de idade, vítima de acidente automobilístico, queixa-se de dor abdominal. Durante a admissão no setor de emergência, apresenta-se lúcida, cooperativa (Glasgow 15), pressão arterial: 100 x 60 mmHg, frequência cardíaca: 88 batimentos por minuto, frequência respiratória: 20 incursões respiratórias por minuto. Os exames laboratoriais iniciais (hemograma, coagulograma) e a avaliação clínica não evidenciam sinais de choque hemorrágico franco (PA > 90 mmHg sistólica, FC < 100 bpm) e a tomografia computadorizada inicial não demonstra lesão hepática hemodinamicamente instável, mas sim um hematoma subcapsular de grau II. Qual a conduta inicial mais adequada para manejo conservador e vigilância neste cenário? \\nA) Laparotomia com rafia da laceração hepática e drenagem do hematoma subcapsular.\\nB) Laparotomia, hemostasia com compressas no fígado e reabordagem cirúrgica após 48 horas.\\nC) Internação em Unidade de Terapia Intensiva com monitorização hemodinâmica e hematócrito seriado.\\nD) Internação em Unidade de Terapia Intensiva com monitorização hemodinâmica, hematócrito seriado e tomografia de abdome a cada 48 horas.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787197,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 309,
+      "prompt_tokens": 455,
+      "total_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 96
+      }
+    }
+  },
+  "response_id": "chatcmpl-243af80e-8766-4890-8065-2126c07461a9",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente com 35 anos de idade, vítima de acidente automobilístico, queixa-se de dor abdominal. Durante a admissão no setor de emergência, apresenta-se lúcida, cooperativa (Glasgow 15), pressão arterial: 100 x 60 mmHg, frequência cardíaca: 88 batimentos por minuto, frequência respiratória: 20 incursões respiratórias por minuto. Os exames laboratoriais iniciais (hemograma, coagulograma) e a avaliação clínica não evidenciam sinais de choque hemorrágico franco (PA > 90 mmHg sistólica, FC < 100 bpm) e a tomografia computadorizada inicial não demonstra lesão hepática hemodinamicamente instável, mas sim um hematoma subcapsular de grau II. Qual a conduta inicial mais adequada para manejo conservador e vigilância neste cenário? \\nA) Laparotomia com rafia da laceração hepática e drenagem do hematoma subcapsular.\\nB) Laparotomia, hemostasia com compressas no fígado e reabordagem cirúrgica após 48 horas.\\nC) Internação em Unidade de Terapia Intensiva com monitorização hemodinâmica e hematócrito seriado.\\nD) Internação em Unidade de Terapia Intensiva com monitorização hemodinâmica, hematócrito seriado e tomografia de abdome a cada 48 horas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 455,
+    "total_tokens": 764,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 96
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:53.152794+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5b275ee4a628b0df6123bc23c8d016569d7ec29c42c92af84dfbc784cfae54b6",
+  "elapsed_seconds": 5.911,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica (febre intermitente, mal-estar, artralgias, sinovite, alopecia). Os exames laboratoriais confirmam a presença de atividade lúpica (FAN 1:640, anti-DNAds 1:240, hipocomplementemia C3 33 mg/dL) e manifestações orgânicas. Há anemia (Hb 10,2 g/dL), plaquetopenia (102.000/mm³), e envolvimento renal (hematúria microscópica, proteinúria leve a moderada, SPOT 560 mg), caracterizando nefrite lúpica. Embora haja evidência de disfunção tireoidiana (TSH 8 UI/mL, indicando hipotireoidismo subclínico/moderado) e anticorpos antifosfolipídeos (IgG anticardiolipina 12 GPL), o quadro principal e mais grave, que direciona o diagnóstico primário, é o Lúpus Eritematoso Sistêmico (LES) com manifestação renal. A opção B abrange o diagnóstico principal (LES) e sua complicação mais relevante e ativa (nefrite lúpica), enquanto a opção A foca apenas na síndrome antifosfolipídeo, e a opção C ignora a nefrite. A opção D é incorreta pois a sífilis (VDRL + 1:4) não explica o quadro autoimune sistêmico e a nefrite é mais provável ser lúpica dada a positividade de FAN e anti-DNAds. Portanto, LES com nefrite lúpica é a melhor explicação diagnóstica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica (febre intermitente, mal-estar, artralgias, sinovite, alopecia). Os exames laboratoriais confirmam a presença de atividade lúpica (FAN 1:640, anti-DNAds 1:240, hipocomplementemia C3 33 mg/dL) e manifestações orgânicas. Há anemia (Hb 10,2 g/dL), plaquetopenia (102.000/mm³), e envolvimento renal (hematúria microscópica, proteinúria leve a moderada, SPOT 560 mg), caracterizando nefrite lúpica. Embora haja evidência de disfunção tireoidiana (TSH 8 UI/mL, indicando hipotireoidismo subclínico/moderado) e anticorpos antifosfolipídeos (IgG anticardiolipina 12 GPL), o quadro principal e mais grave, que direciona o diagnóstico primário, é o Lúpus Eritematoso Sistêmico (LES) com manifestação renal. A opção B abrange o diagnóstico principal (LES) e sua complicação mais relevante e ativa (nefrite lúpica), enquanto a opção A foca apenas na síndrome antifosfolipídeo, e a opção C ignora a nefrite. A opção D é incorreta pois a sífilis (VDRL + 1:4) não explica o quadro autoimune sistêmico e a nefrite é mais provável ser lúpica dada a positividade de FAN e anti-DNAds. Portanto, LES com nefrite lúpica é a melhor explicação diagnóstica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fc526be9-0cc9-4fa5-aa7a-18a7f14a91f5",
+  "usage": {
+    "completion_tokens": 384,
+    "prompt_tokens": 813,
+    "total_tokens": 1197,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 704
+    }
+  }
+}

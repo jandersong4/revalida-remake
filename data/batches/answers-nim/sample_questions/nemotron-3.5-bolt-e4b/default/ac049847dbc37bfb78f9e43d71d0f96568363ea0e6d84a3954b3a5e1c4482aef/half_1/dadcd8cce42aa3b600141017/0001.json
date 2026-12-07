@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:09.215941+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9556ba43c4a0a8a3bd3e1b110aee36efd72ff41fa7e192b748736da4bd013296",
+  "elapsed_seconds": 3.104,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais de alarme (dor abdominal persistente, vômitos em mais de duas ocasiões nas últimas 6 horas) e petéquias, além de sinais de instabilidade hemodinâmica incipiente (PA 90x60 mmHg, FC 110 bpm), o que o classifica como Dengue com Sinais de Alarme ou, dependendo da evolução, em fase crítica, necessitando de monitoramento mais rigoroso do que o Grupo A. O Grupo B exige solicitação de hemograma e observação hospitalar até a confirmação laboratorial, diferentemente do Grupo A que é ambulatorial. A opção D (internação por 48h) é excessiva sem critérios claros de choque ou extravasamento plasmático grave, enquanto a opção C (Grupo B: solicitar hemograma e manter em observação) é a conduta mais adequada para monitorar a evolução e detectar sinais de gravidade, como plaquetopenia ou hemoconcentração, antes de uma decisão de internação mais prolongada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de alarme (dor abdominal persistente, vômitos em mais de duas ocasiões nas últimas 6 horas) e petéquias, além de sinais de instabilidade hemodinâmica incipiente (PA 90x60 mmHg, FC 110 bpm), o que o classifica como Dengue com Sinais de Alarme ou, dependendo da evolução, em fase crítica, necessitando de monitoramento mais rigoroso do que o Grupo A. O Grupo B exige solicitação de hemograma e observação hospitalar até a confirmação laboratorial, diferentemente do Grupo A que é ambulatorial. A opção D (internação por 48h) é excessiva sem critérios claros de choque ou extravasamento plasmático grave, enquanto a opção C (Grupo B: solicitar hemograma e manter em observação) é a conduta mais adequada para monitorar a evolução e detectar sinais de gravidade, como plaquetopenia ou hemoconcentração, antes de uma decisão de internação mais prolongada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-70c50776-3a04-4fd3-a6a3-cd1ce3a4be2a",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 408,
+    "total_tokens": 637,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

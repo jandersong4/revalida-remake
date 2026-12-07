@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-13T20:08:28.540889+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a3f6a574da26661172ac9a012a67388d3a06526067c65919b955ce943bb3333d",
+  "elapsed_seconds": 1.354,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente possui uma diretiva antecipada de vontade explicitando o não desejo de procedimentos invasivos. Nesse contexto de cuidados paliativos exclusivos e recusa a intubação, a conduta adequada é o controle sintomático da dispneia e do desconforto respiratório utilizando morfina por via parenteral, que é o padrão ouro no manejo do sofrimento respiratório refratário em pacientes em fim de vida, respeitando a autonomia do paciente e os princípios do cuidados paliativos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente possui uma diretiva antecipada de vontade explicitando o não desejo de procedimentos invasivos. Nesse contexto de cuidados paliativos exclusivos e recusa a intubação, a conduta adequada é o controle sintomático da dispneia e do desconforto respiratório utilizando morfina por via parenteral, que é o padrão ouro no manejo do sofrimento respiratório refratário em pacientes em fim de vida, respeitando a autonomia do paciente e os princípios do cuidados paliativos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8c96d93f-88ea-4730-8a20-25c1012467d2",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 419,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

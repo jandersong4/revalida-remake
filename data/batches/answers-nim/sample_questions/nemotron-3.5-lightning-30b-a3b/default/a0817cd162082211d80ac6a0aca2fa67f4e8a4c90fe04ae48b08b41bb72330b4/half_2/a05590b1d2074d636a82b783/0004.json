@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:17:11.658127+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_97",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f7c3d4d1b9297a3d76e928ad524fc4884e2fcf9a3f4d1b0c7ed39cf310e3d6bf",
+  "elapsed_seconds": 3.422,
+  "text": "{\"answer\":\"B\",\"justification\":\"A hipótese diagnóstica principal é pancreatite aguda. O paciente apresenta quadro clássico: dor abdominal intensa em epigastrio irradiando para o dorso, piora após ingestão de gorduras (sinal de gordofobia), náuseas e vômitos. O histórico de etilismo crônico é o principal fator de risco. Os exames laboratoriais confirmam a suspeita: amilase e lipase levemente elevadas (lipase 130 U/L, embora abaixo do limite de 3x o limite superior normal, o contexto clínico é sugestivo; entretanto, a lipase é mais específica). A gasometria venosa mostra acidose metabólica (pH 7,32) com lactato elevado (27 mg/dL), indicando gravidade e possível comprometimento da perfusão secundário à inflamação. O quadro de icterícia e sinais de desidratação também são consistentes. As outras opções são menos prováveis: úlcera perfurada geralmente apresenta quadro de peritonite seca súbita sem sinais de icterícia ou elevação de amilase/lipase; obstrução intestinal não explica a dor irradiante para o dorso e os marcadores enzimáticos; isquemia mesentérica é menos provável sem história de fibrilação atrial ou embolia e os exames de imagem/enzimáticos não são típicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A hipótese diagnóstica principal é pancreatite aguda. O paciente apresenta quadro clássico: dor abdominal intensa em epigastrio irradiando para o dorso, piora após ingestão de gorduras (sinal de gordofobia), náuseas e vômitos. O histórico de etilismo crônico é o principal fator de risco. Os exames laboratoriais confirmam a suspeita: amilase e lipase levemente elevadas (lipase 130 U/L, embora abaixo do limite de 3x o limite superior normal, o contexto clínico é sugestivo; entretanto, a lipase é mais específica). A gasometria venosa mostra acidose metabólica (pH 7,32) com lactato elevado (27 mg/dL), indicando gravidade e possível comprometimento da perfusão secundário à inflamação. O quadro de icterícia e sinais de desidratação também são consistentes. As outras opções são menos prováveis: úlcera perfurada geralmente apresenta quadro de peritonite seca súbita sem sinais de icterícia ou elevação de amilase/lipase; obstrução intestinal não explica a dor irradiante para o dorso e os marcadores enzimáticos; isquemia mesentérica é menos provável sem história de fibrilação atrial ou embolia e os exames de imagem/enzimáticos não são típicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1dddcbb1-0039-4a25-bf81-d330ee902fd3",
+  "usage": {
+    "completion_tokens": 324,
+    "prompt_tokens": 514,
+    "total_tokens": 838,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

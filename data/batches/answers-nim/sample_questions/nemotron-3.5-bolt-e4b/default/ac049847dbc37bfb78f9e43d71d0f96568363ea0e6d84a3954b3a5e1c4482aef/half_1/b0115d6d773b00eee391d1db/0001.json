@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:34.602318+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1e5215f870f8f87769c17cffd1c09282bfee18dbffacbb11fd3c5d3054eb0181",
+  "elapsed_seconds": 3.65,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (abaulamento do hemitórax direito, ausência de murmúrio vesicular à direita, timpanismo à percussão, hipotensão e turgência jugular) é altamente sugestivo de pneumotórax hipertensivo. O pneumotórax hipertensivo é uma emergência médica que causa colapso pulmonar e tamponamento hemodinâmico, levando à parada cardiorrespiratória. O tratamento imediato e definitivo é a descompressão do tórax, realizada por toracocentese de alívio (agulha ou tubo) no local clássico (5º EIC, linha axilar média/anterior). A cardioversão (A) é indicada para FA com instabilidade hemodinâmica, mas a causa da instabilidade aqui é mecânica (pneumotórax hipertensivo). A amiodarona (C) não trata a causa mecânica. A esternotomia (D) é um procedimento invasivo de último recurso, não o manejo inicial de uma emergência de pneumotórax hipertensivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (abaulamento do hemitórax direito, ausência de murmúrio vesicular à direita, timpanismo à percussão, hipotensão e turgência jugular) é altamente sugestivo de pneumotórax hipertensivo. O pneumotórax hipertensivo é uma emergência médica que causa colapso pulmonar e tamponamento hemodinâmico, levando à parada cardiorrespiratória. O tratamento imediato e definitivo é a descompressão do tórax, realizada por toracocentese de alívio (agulha ou tubo) no local clássico (5º EIC, linha axilar média/anterior). A cardioversão (A) é indicada para FA com instabilidade hemodinâmica, mas a causa da instabilidade aqui é mecânica (pneumotórax hipertensivo). A amiodarona (C) não trata a causa mecânica. A esternotomia (D) é um procedimento invasivo de último recurso, não o manejo inicial de uma emergência de pneumotórax hipertensivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7de35785-c62b-45df-bd4b-4726c606bafb",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 375,
+    "total_tokens": 612,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

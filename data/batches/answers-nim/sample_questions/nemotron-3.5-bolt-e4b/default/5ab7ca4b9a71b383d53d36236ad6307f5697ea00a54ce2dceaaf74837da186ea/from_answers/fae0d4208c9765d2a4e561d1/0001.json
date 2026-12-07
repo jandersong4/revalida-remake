@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:11.746409+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_57",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "acbab8cce24941f7eabefff01fe359fbb35ff26148ee05ec2107493e63b50394",
+  "elapsed_seconds": 6.104,
+  "text": "{\"answer\": \"C\", \"justification\": \"A esofagostomia é a criação de uma abertura cirúrgica diretamente no esôfago, permitindo a passagem de sonda de nutrição enteral (sonda nasoenteral ou esofágica) para o estômago ou intestino, contornando a área de carcinoma avançado e a disfagia grave. A esofagectomia (A) remove o esôfago, não sendo o procedimento primário para suporte nutricional enteral definitivo. A tunelização cirúrgica (B) é um procedimento de revascularização ou reconstrução, não focado primariamente no suporte nutricional enteral. A gastrostomia (D) é uma via de acesso gástrico (percutânea ou cirúrgica) que contorna o esôfago, mas a esofagostomia (C) é mais direta e indicada quando o problema é a passagem alimentar através do esôfago comprometido, garantindo o suporte enteral diretamente no trato digestivo superior, sendo a opção mais específica para o suporte nutricional enteral definitivo em casos de disfagia esofágica avançada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A esofagostomia é a criação de uma abertura cirúrgica diretamente no esôfago, permitindo a passagem de sonda de nutrição enteral (sonda nasoenteral ou esofágica) para o estômago ou intestino, contornando a área de carcinoma avançado e a disfagia grave. A esofagectomia (A) remove o esôfago, não sendo o procedimento primário para suporte nutricional enteral definitivo. A tunelização cirúrgica (B) é um procedimento de revascularização ou reconstrução, não focado primariamente no suporte nutricional enteral. A gastrostomia (D) é uma via de acesso gástrico (percutânea ou cirúrgica) que contorna o esôfago, mas a esofagostomia (C) é mais direta e indicada quando o problema é a passagem alimentar através do esôfago comprometido, garantindo o suporte enteral diretamente no trato digestivo superior, sendo a opção mais específica para o suporte nutricional enteral definitivo em casos de disfagia esofágica avançada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c80084ad-7502-4d24-9c53-3429d7ccbfb3",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 232,
+    "total_tokens": 474,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

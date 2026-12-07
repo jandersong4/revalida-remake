@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_51",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "7e91e216c1c8e6d7c1fdf2308518659b590f9116aebecc768a51771829ce3485",
+  "timestamp": "2026-11-27T05:11:51.883366+00:00",
+  "raw_response": {
+    "id": "chatcmpl-a3a3d5b7-c21a-45f0-bc26-6e921b82e34b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com suspeita clínica de infecção do trato urinário (ITU) não complicada, qual conduta terapêutica inicial é mais apropriada, considerando a necessidade de manejo rápido e a probabilidade diagnóstica alta?\\nA) solicitar urocultura.\\nB) prescrever empiricamente antibiótico.\\nC) prescrever empiricamente antifúngico.\\nD) solicitar bacterioscopia do conteúdo vaginal.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756312,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 93,
+      "prompt_tokens": 272,
+      "total_tokens": 365,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-a3a3d5b7-c21a-45f0-bc26-6e921b82e34b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com suspeita clínica de infecção do trato urinário (ITU) não complicada, qual conduta terapêutica inicial é mais apropriada, considerando a necessidade de manejo rápido e a probabilidade diagnóstica alta?\\nA) solicitar urocultura.\\nB) prescrever empiricamente antibiótico.\\nC) prescrever empiricamente antifúngico.\\nD) solicitar bacterioscopia do conteúdo vaginal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 272,
+    "total_tokens": 365,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

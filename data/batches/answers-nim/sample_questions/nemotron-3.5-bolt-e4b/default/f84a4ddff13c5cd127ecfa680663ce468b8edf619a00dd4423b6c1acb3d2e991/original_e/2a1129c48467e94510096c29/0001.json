@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:20.961764+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "13c28d51d99cc95d1c3cb5d2b7e979a5b415a97b99d867af3f9441f17b9777b7",
+  "elapsed_seconds": 3.875,
+  "text": "{\"answer\": \"C\", \"justification\": \"Os exames laboratoriais (TSH = 5,3 mUI/L e T4 livre = 1,1 ng/dL) estão alterados, com TSH elevado (acima de 4,5 mUI/mL) e T4 livre dentro da normalidade (0,7 a 1,8 ng/dL). Esta combinação define o hipotireoidismo subclínico. A paciente está assintomática, com IMC normal (22 kg/m²) e tireoide não palpável, o que é compatível com a fase subclínica. O tratamento com levotiroxina é indicado para sintomas ou TSH muito elevado, mas não é mandatório apenas pelo diagnóstico subclínico em pacientes assintomáticos, devendo-se priorizar a orientação e monitoramento, e não a insistência no uso imediato do medicamento, como sugerem as opções A e B. A cintilografia (opção D) não é o exame padrão para confirmar hipotireoidismo subclínico, que é primariamente laboratorial. Portanto, a conduta mais adequada é orientar sobre o hipotireoidismo subclínico e discutir os riscos/benefícios do tratamento com a paciente, sem forçar a medicação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Os exames laboratoriais (TSH = 5,3 mUI/L e T4 livre = 1,1 ng/dL) estão alterados, com TSH elevado (acima de 4,5 mUI/mL) e T4 livre dentro da normalidade (0,7 a 1,8 ng/dL). Esta combinação define o hipotireoidismo subclínico. A paciente está assintomática, com IMC normal (22 kg/m²) e tireoide não palpável, o que é compatível com a fase subclínica. O tratamento com levotiroxina é indicado para sintomas ou TSH muito elevado, mas não é mandatório apenas pelo diagnóstico subclínico em pacientes assintomáticos, devendo-se priorizar a orientação e monitoramento, e não a insistência no uso imediato do medicamento, como sugerem as opções A e B. A cintilografia (opção D) não é o exame padrão para confirmar hipotireoidismo subclínico, que é primariamente laboratorial. Portanto, a conduta mais adequada é orientar sobre o hipotireoidismo subclínico e discutir os riscos/benefícios do tratamento com a paciente, sem forçar a medicação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-91729ad0-a9bb-4c65-b0a7-245ea7aab0f7",
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 701,
+    "total_tokens": 974,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 608
+    }
+  }
+}

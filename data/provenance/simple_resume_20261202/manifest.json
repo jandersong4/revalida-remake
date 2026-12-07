@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "authorization": "Comparação por question ID com answer preenchido; auditoria separada no final, por pedido explícito do usuário.",
+  "drive_file_id": "1S0gYGoP5MPyHrjhUmsfhrwsZjyjq4fwe",
+  "before": {
+    "data/provenance/simple_resume_20261202/before/drive.ipynb": "3ef1aa68b016e4e61c4b58938f42653e359bfa339e05a4c92108525f7d338f32",
+    "data/provenance/simple_resume_20261202/before/local_export.ipynb": "234ac7327700e0ba44b8455e3cdceae746d724d400c57f88aefd9ab22cb5f8cb"
+  },
+  "after": {
+    "path": "data/drive/Answer Questions Local.ipynb",
+    "sha256": "0b9336ab04fe2a8935f1cfb26885fc6ca552476e5a658fc0b83b61a92e4785e5",
+    "md5": "c718bc20601a8d1d9e7fbd33ce789432"
+  },
+  "resume_rule": "question ID presente na prova e no resultado, com answer não vazio. Sem comparar conteúdo para reutilizar.",
+  "old_response_metadata": "Preservados integralmente; divergências de conteúdo/gabarito/prompt ficam para auditoria.",
+  "history_policy": "Não consultado na coleta; novas tentativas gravadas em runs/<run_id>/attempts para evitar sobrescritas e auditadas separadamente.",
+  "audit": "Última célula, RUN_AUDIT=False por padrão; verificações estritas de provas, resultados, configuração, hashes registrados e tentativas.",
+  "checks": {
+    "tests_passed": 11,
+    "all_cells_compile": true,
+    "notebook_format_valid": true,
+    "new_ids_only": true,
+    "blank_answers_remain_pending": true,
+    "prior_metadata_preserved": true,
+    "normal_flow_does_not_read_histories": true
+  },
+  "model_calls": 0,
+  "benchmark_on_user_colab": false
+}

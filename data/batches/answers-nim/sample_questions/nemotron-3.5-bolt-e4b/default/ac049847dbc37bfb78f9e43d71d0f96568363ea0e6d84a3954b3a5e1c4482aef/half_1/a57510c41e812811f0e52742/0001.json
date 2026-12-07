@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:46.818606+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "490b9dafcd047cb0c78b358eaca6de8b4641829f5b14c5d46758a71d4d5e8b87",
+  "elapsed_seconds": 2.939,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta lesão de alto grau (NIC 2 ou NIC 3, dependendo da classificação citológica, mas confirmada por colposcopia como restrita à zona de transformação) sem sinais de invasão. O tratamento padrão-ouro para lesões cervicais de alto grau, quando confinadas à zona de transformação e sem invasão, é a conização (excisão da zona de transformação) para garantir margens de segurança negativas. A conização a frio é um método eficaz para este fim. A opção A (exérese com alça de alta frequência) é uma técnica de excisão, mas a conização é o termo mais específico para a remoção da zona de transformação. A opção C (repetição em 6 meses) é inadequada, pois a lesão já foi confirmada como de alto grau e requer tratamento, não apenas vigilância. A opção D (amputação) é um procedimento excessivo e reservado para casos mais avançados ou refratários.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta lesão de alto grau (NIC 2 ou NIC 3, dependendo da classificação citológica, mas confirmada por colposcopia como restrita à zona de transformação) sem sinais de invasão. O tratamento padrão-ouro para lesões cervicais de alto grau, quando confinadas à zona de transformação e sem invasão, é a conização (excisão da zona de transformação) para garantir margens de segurança negativas. A conização a frio é um método eficaz para este fim. A opção A (exérese com alça de alta frequência) é uma técnica de excisão, mas a conização é o termo mais específico para a remoção da zona de transformação. A opção C (repetição em 6 meses) é inadequada, pois a lesão já foi confirmada como de alto grau e requer tratamento, não apenas vigilância. A opção D (amputação) é um procedimento excessivo e reservado para casos mais avançados ou refratários.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-eab604f4-5d68-45ae-ae64-a06defdfa71b",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 359,
+    "total_tokens": 580,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

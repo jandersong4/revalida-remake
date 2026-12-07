@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_37",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c2577a4138d47c21a98a70086dc7edaba7b6ee1c39740a107cd4006234a326db",
+  "timestamp": "2026-11-27T13:52:49.716177+00:00",
+  "raw_response": {
+    "id": "chatcmpl-92aff900-92d6-4629-b233-f1e05334e5a5",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um lactente, de 6 meses de idade, comparece sem queixas ao consultório médico com história de internações devido a infecção urinária alta aos 20 dias e aos 3 meses. Com 5 meses, apresentou quadro de febre intermitente, inapetência e vômitos, com exame qualitativo de urina que apontou nitrito (+), esterase leucocitária (+) e urocultura colhida por sondagem vesical com mais de 100000 UFC/mL de E. coli, tendo completado o tratamento com antimicrobiano com remissão dos sintomas. Dada a recorrência de infecções urinárias altas em lactente, a investigação subsequente deve focar na identificação de lesões renais ou alterações estruturais que predisponham a infecções recorrentes.\\nA) Cintilografia renal com DMSA.\\nB) Urografia excretora.\\nC) Uretrocistografia miccional.\\nD) Ressonância magnética de abdome.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787571,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 412,
+      "total_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-92aff900-92d6-4629-b233-f1e05334e5a5",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um lactente, de 6 meses de idade, comparece sem queixas ao consultório médico com história de internações devido a infecção urinária alta aos 20 dias e aos 3 meses. Com 5 meses, apresentou quadro de febre intermitente, inapetência e vômitos, com exame qualitativo de urina que apontou nitrito (+), esterase leucocitária (+) e urocultura colhida por sondagem vesical com mais de 100000 UFC/mL de E. coli, tendo completado o tratamento com antimicrobiano com remissão dos sintomas. Dada a recorrência de infecções urinárias altas em lactente, a investigação subsequente deve focar na identificação de lesões renais ou alterações estruturais que predisponham a infecções recorrentes.\\nA) Cintilografia renal com DMSA.\\nB) Urografia excretora.\\nC) Uretrocistografia miccional.\\nD) Ressonância magnética de abdome.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 412,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

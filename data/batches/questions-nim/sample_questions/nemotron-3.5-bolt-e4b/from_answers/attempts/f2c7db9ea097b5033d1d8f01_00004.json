@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_3",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 4,
+  "attempt_in_pass": 4,
+  "max_tokens": 1200,
+  "prompt_sha256": "8c0ddcd61e50b4d5cdd94d03c7edcd1f4f94b2506fb2fb56c8d79326f928420f",
+  "timestamp": "2026-11-27T05:24:41.698755+00:00",
+  "raw_response": {
+    "id": "chatcmpl-37f03cac-47bc-4c8e-b1fc-a1f3b9d6b06f",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com infecção por HIV e tuberculose, qual a conduta mais adequada em relação à avaliação de resistência do HIV aos antirretrovirais em uso, considerando as diretrizes clínicas atuais?\\nA) avaliar eventual resistência do HIV aos antirretrovirais em uso para depois desse resultado iniciar o tratamento da tuberculose.\\nB) avaliar eventual resistência do HIV aos antirretrovirais em uso, sem atrasar início do tratamento da tuberculose.\\nC) avaliar eventual resistência aos antirretrovirais não é necessário, pois a carga viral está abaixo de 100000 cópias.\\nD) avaliar eventual resistência do HIV através da quantificação de linfócitos CD4.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795757082,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 336,
+      "total_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-37f03cac-47bc-4c8e-b1fc-a1f3b9d6b06f",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com infecção por HIV e tuberculose, qual a conduta mais adequada em relação à avaliação de resistência do HIV aos antirretrovirais em uso, considerando as diretrizes clínicas atuais?\\nA) avaliar eventual resistência do HIV aos antirretrovirais em uso para depois desse resultado iniciar o tratamento da tuberculose.\\nB) avaliar eventual resistência do HIV aos antirretrovirais em uso, sem atrasar início do tratamento da tuberculose.\\nC) avaliar eventual resistência aos antirretrovirais não é necessário, pois a carga viral está abaixo de 100000 cópias.\\nD) avaliar eventual resistência do HIV através da quantificação de linfócitos CD4.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 336,
+    "total_tokens": 488,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

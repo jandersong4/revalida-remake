@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:11.231280+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8d9ee5877855314b296f96b1c2b71ed1247902b3dbb8094875387d462e139ed6",
+  "elapsed_seconds": 3.702,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor abdominal súbita difusa, distensão progressiva, náuseas/vômitos, ausência de evacuação/gases há 48h) é altamente sugestivo de íleo/obstrução intestinal. O exame físico (abdome distendido, timpanismo, ruídos hidroaéreos aumentados e dolorosos, mas sem sinais claros de irritação peritoneal) apoia a obstrução. Os exames laboratoriais (leucocitose leve, PCR discreta, enzimas pancreáticas normais) afastam pancreatite aguda (B) e isquemia mesentérica (D) como primárias. A ausência de sinais de irritação peritoneal (abdome flácido/doloroso, mas não rígido/em tábua) torna a perfuração (A) menos provável neste momento. A história de cirurgia abdominal prévia é um fator de risco para aderências e obstrução intestinal (C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor abdominal súbita difusa, distensão progressiva, náuseas/vômitos, ausência de evacuação/gases há 48h) é altamente sugestivo de íleo/obstrução intestinal. O exame físico (abdome distendido, timpanismo, ruídos hidroaéreos aumentados e dolorosos, mas sem sinais claros de irritação peritoneal) apoia a obstrução. Os exames laboratoriais (leucocitose leve, PCR discreta, enzimas pancreáticas normais) afastam pancreatite aguda (B) e isquemia mesentérica (D) como primárias. A ausência de sinais de irritação peritoneal (abdome flácido/doloroso, mas não rígido/em tábua) torna a perfuração (A) menos provável neste momento. A história de cirurgia abdominal prévia é um fator de risco para aderências e obstrução intestinal (C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2f756d95-a3c5-40ca-afb8-fb08cb0fe3f7",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 493,
+    "total_tokens": 711,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

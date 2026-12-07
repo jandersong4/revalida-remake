@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:07.751224+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8cb4cc3af72ae1274e2962de56da4ec281a0546c6cbd5fda7c8f43801a22a3eb",
+  "elapsed_seconds": 3.436,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está hemodinamicamente estável (PA 110x70 mmHg, FC 92 bpm, sem sinais de choque). A hemoglobina de 11 g/dL não indica instabilidade grave que justifique transfusão imediata. A conduta inicial prioritária em hematêmese volumosa estável é a estabilização hemodinâmica com reposição volêmica (cristaloides) e, simultaneamente, o tratamento etiológico, sendo os Inibidores da Bomba Protônica (IBP) a terapia de primeira linha para controle da sangramento digestivo superior (causa mais comum de hematêmese). Transfusões (A, B, D) são reservadas para instabilidade hemodinâmica, hemoglobina muito baixa (<7 g/dL ou <8 g/dL em pacientes com comorbidades) ou sinais de coagulopatia/choque, o que não é o caso aqui.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está hemodinamicamente estável (PA 110x70 mmHg, FC 92 bpm, sem sinais de choque). A hemoglobina de 11 g/dL não indica instabilidade grave que justifique transfusão imediata. A conduta inicial prioritária em hematêmese volumosa estável é a estabilização hemodinâmica com reposição volêmica (cristaloides) e, simultaneamente, o tratamento etiológico, sendo os Inibidores da Bomba Protônica (IBP) a terapia de primeira linha para controle da sangramento digestivo superior (causa mais comum de hematêmese). Transfusões (A, B, D) são reservadas para instabilidade hemodinâmica, hemoglobina muito baixa (<7 g/dL ou <8 g/dL em pacientes com comorbidades) ou sinais de coagulopatia/choque, o que não é o caso aqui.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a078e68c-885e-4458-8531-80a6e82bbb95",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 351,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

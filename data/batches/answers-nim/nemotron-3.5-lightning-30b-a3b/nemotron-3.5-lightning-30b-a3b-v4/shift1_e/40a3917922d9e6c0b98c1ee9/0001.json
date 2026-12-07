@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:07:06.799383+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_22",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4c5624d2ff7e6d9f00d14d27296d0030efd1ad97b730eae513d7910c99976b21",
+  "elapsed_seconds": 2.441,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro de queratite infecciosa (infiltrado branco na córnea com bordas mal definidas) secundária a trauma ocular por galho de árvore. O trauma com material vegetal introduz bactérias e fungos, exigindo cobertura antibiótica ampla via endovenosa, especialmente fluoroquinolonas, que têm boa penetração corneal. O escudo rígido protege o olho de maiores lesões e o manejo da dor. A verificação da imunização antitetânica é essencial devido ao mecanismo de ferimento (trauma com objeto sujo/natural). As outras alternativas são inadequadas: A sugere penicilina (cobertura incompleta para anaeróbios/gram-negativos oculares) e irrigação imediata pode piorar infecção estabelecida; C usa corticoide que pode agravar infecção; D não trata a infecção de forma adequada nem previne tetano de forma sistemática.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro de queratite infecciosa (infiltrado branco na córnea com bordas mal definidas) secundária a trauma ocular por galho de árvore. O trauma com material vegetal introduz bactérias e fungos, exigindo cobertura antibiótica ampla via endovenosa, especialmente fluoroquinolonas, que têm boa penetração corneal. O escudo rígido protege o olho de maiores lesões e o manejo da dor. A verificação da imunização antitetânica é essencial devido ao mecanismo de ferimento (trauma com objeto sujo/natural). As outras alternativas são inadequadas: A sugere penicilina (cobertura incompleta para anaeróbios/gram-negativos oculares) e irrigação imediata pode piorar infecção estabelecida; C usa corticoide que pode agravar infecção; D não trata a infecção de forma adequada nem previne tetano de forma sistemática.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5f210a19-15cd-40a6-8069-d98d1ce06dd5",
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 442,
+    "total_tokens": 665,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

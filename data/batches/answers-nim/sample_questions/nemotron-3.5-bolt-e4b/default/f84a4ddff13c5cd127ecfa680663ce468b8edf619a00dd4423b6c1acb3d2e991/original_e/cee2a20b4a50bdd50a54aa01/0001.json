@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:45.924511+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "16e7946c91712e90f9cf51b69f4590e92bfa52c3fa5d482b5c1aefe55f395617",
+  "elapsed_seconds": 4.738,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta uma emergência hipertensiva grave (PA 230x150 mmHg) associada a sinais neurológicos (estado confusional, pupilas dilatadas, edema papilar) e hipoxemia (SatO2 89%), indicando risco iminente de lesão orgânica. A prioridade imediata é estabilizar as vias aéreas, a respiração e a circulação (ABC). A hipoxemia exige oxigenoterapia imediata. A hipertensão grave e refratária requer redução pressórica rápida e controlada, sendo o nitroprussiato de sódio uma opção intravenosa adequada para emergências hipertensivas graves, em conjunto com monitorização e acesso venoso calibroso. A intubação imediata (A) não é a prioridade sem avaliação de via aérea, e a internação em enfermaria (C e D) é inadequada devido à gravidade do quadro. A investigação adicional (RM) deve ocorrer após a estabilização hemodinâmica e respiratória.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta uma emergência hipertensiva grave (PA 230x150 mmHg) associada a sinais neurológicos (estado confusional, pupilas dilatadas, edema papilar) e hipoxemia (SatO2 89%), indicando risco iminente de lesão orgânica. A prioridade imediata é estabilizar as vias aéreas, a respiração e a circulação (ABC). A hipoxemia exige oxigenoterapia imediata. A hipertensão grave e refratária requer redução pressórica rápida e controlada, sendo o nitroprussiato de sódio uma opção intravenosa adequada para emergências hipertensivas graves, em conjunto com monitorização e acesso venoso calibroso. A intubação imediata (A) não é a prioridade sem avaliação de via aérea, e a internação em enfermaria (C e D) é inadequada devido à gravidade do quadro. A investigação adicional (RM) deve ocorrer após a estabilização hemodinâmica e respiratória.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0eb77b5a-920c-4d69-83e6-191aadbe061c",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 549,
+    "total_tokens": 778,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 448
+    }
+  }
+}

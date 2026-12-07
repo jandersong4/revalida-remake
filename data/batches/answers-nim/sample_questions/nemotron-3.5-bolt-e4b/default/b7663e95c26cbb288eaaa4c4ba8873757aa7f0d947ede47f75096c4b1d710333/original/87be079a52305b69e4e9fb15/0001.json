@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:14.779240+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_35",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6dc78fbb1ac4afe3e736f50f768442fa188348bef0e4b90eef444df66a048272",
+  "elapsed_seconds": 3.935,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente tem 76 anos e exames de PSA recentes (3 e 4 anos atrás) com valores muito baixos (0,8 ng/mL e 0,78 ng/mL). A rastreio de câncer de próstata (PSA e toque retal) em homens com idade avançada (geralmente acima de 75-80 anos) deve ser individualizado, considerando a expectativa de vida, comorbidades e o risco-benefício do rastreio (risco de sobretratamento). Com valores de PSA baixos e idade avançada, o benefício do rastreio diminui, e o risco de detecção de lesões indolentes e sobretratamento é maior. Portanto, a recomendação mais prudente, na ausência de sintomas ou fatores de risco significativos, é suspender o rastreio periódico, seguindo a conduta individualizada do paciente e discutindo isso com ele.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente tem 76 anos e exames de PSA recentes (3 e 4 anos atrás) com valores muito baixos (0,8 ng/mL e 0,78 ng/mL). A rastreio de câncer de próstata (PSA e toque retal) em homens com idade avançada (geralmente acima de 75-80 anos) deve ser individualizado, considerando a expectativa de vida, comorbidades e o risco-benefício do rastreio (risco de sobretratamento). Com valores de PSA baixos e idade avançada, o benefício do rastreio diminui, e o risco de detecção de lesões indolentes e sobretratamento é maior. Portanto, a recomendação mais prudente, na ausência de sintomas ou fatores de risco significativos, é suspender o rastreio periódico, seguindo a conduta individualizada do paciente e discutindo isso com ele.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-69bdd1d9-afde-41a7-9e9e-c8bcd84f3503",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 291,
+    "total_tokens": 501,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

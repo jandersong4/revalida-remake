@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:06.025857+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6e60498530ca4041fc42e1e979dea491dc85cec26916fdc9922c06849c94dd47",
+  "elapsed_seconds": 2.961,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sinais de alarme para dengue grave, como dor abdominal intensa, vômitos persistentes, letargia, hepatomegalia e, crucialmente, Prova do Laço positiva com mais de 20 petéquias (sinal de sangramento/coagulopatia). De acordo com os critérios de classificação da dengue (OMS/Ministério da Saúde), a presença de sinais de alarme ou choque (que pode ser iminente dada a pressão limítrofe e letargia) exige internação hospitalar imediata. O Grupo B, neste contexto de sinais de alarme, requer monitorização rigorosa em leito de internação, geralmente por um período mínimo de 48 horas, para acompanhar a evolução laboratorial (hemograma, plaquetas) e a estabilidade hemodinâmica, prevenindo a progressão para dengue grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais de alarme para dengue grave, como dor abdominal intensa, vômitos persistentes, letargia, hepatomegalia e, crucialmente, Prova do Laço positiva com mais de 20 petéquias (sinal de sangramento/coagulopatia). De acordo com os critérios de classificação da dengue (OMS/Ministério da Saúde), a presença de sinais de alarme ou choque (que pode ser iminente dada a pressão limítrofe e letargia) exige internação hospitalar imediata. O Grupo B, neste contexto de sinais de alarme, requer monitorização rigorosa em leito de internação, geralmente por um período mínimo de 48 horas, para acompanhar a evolução laboratorial (hemograma, plaquetas) e a estabilidade hemodinâmica, prevenindo a progressão para dengue grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b44b6413-0bf4-404f-9f42-39410199a76d",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 377,
+    "total_tokens": 569,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

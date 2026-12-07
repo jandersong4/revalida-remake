@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_80",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "8eb4c9bf7883a8088f1f382871d000bd7c36911fccb822a31992ae88b4a226d1",
+  "timestamp": "2026-11-27T05:05:01.165421+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d87b15c9-639e-41e3-94ed-7154aed05506",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário de vacinação pediátrica, considerando as diretrizes atuais de imunização para crianças de diferentes faixas etárias e sexos, qual das seguintes afirmações é a mais precisa?\\nA) O menino e a menina podem receber dose única nessa visita.\\nB) O menino e a menina podem receber a primeira dose nessa visita e agendar a segunda dose em 60 dias.\\nC) A menina não deve ser vacinada e o menino poderá receber a primeira dose ao completar 11 anos.\\nD) A menina pode ser vacinada em dose única nessa visita e não há indicação para que o filho seja vacinado agora.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755901,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 141,
+      "prompt_tokens": 327,
+      "total_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-d87b15c9-639e-41e3-94ed-7154aed05506",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário de vacinação pediátrica, considerando as diretrizes atuais de imunização para crianças de diferentes faixas etárias e sexos, qual das seguintes afirmações é a mais precisa?\\nA) O menino e a menina podem receber dose única nessa visita.\\nB) O menino e a menina podem receber a primeira dose nessa visita e agendar a segunda dose em 60 dias.\\nC) A menina não deve ser vacinada e o menino poderá receber a primeira dose ao completar 11 anos.\\nD) A menina pode ser vacinada em dose única nessa visita e não há indicação para que o filho seja vacinado agora.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 327,
+    "total_tokens": 468,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

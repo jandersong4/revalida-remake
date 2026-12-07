@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:35.941761+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f656b5396c7fa1f4e737ec5d6e77c0ac763aa8d7d5d83b2d6cd670f23d98f70d",
+  "elapsed_seconds": 4.174,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, mal-estar, disgeusia/anosmia, dor abdominal no hipocôndrio direito, icterícia, elevação acentuada de TGO/ALT, predomínio de bilirrubina direta) é altamente sugestivo de hepatite aguda. O fator de risco mais relevante apresentado é o uso de drogas ilícitas injetáveis. A transmissão do vírus da Hepatite B (HBV) e Hepatite C (HCV) ocorre majoritariamente por via parenteral (compartilhamento de agulhas). Embora a Hepatite C seja comum, a Hepatite B também é uma infecção grave associada a este comportamento de risco. A Hepatite B é uma causa clássica de hepatite aguda em usuários de drogas injetáveis. As outras opções são menos prováveis: A) HCV é possível, mas a associação direta com o uso de drogas injetáveis aponta fortemente para HBV ou HCV; B) Hepatite autoimune é rara e não tem correlação direta com o uso de drogas; D) Leptospirose causa icterícia e elevação de transaminases, mas o quadro infeccioso inicial (coriza, mialgias) e a forte associação com o uso de drogas tornam a hepatite viral mais provável. Portanto, a Hepatite Viral Aguda pelo HBV (ou HCV, mas HBV é uma resposta clássica nesse contexto) é o diagnóstico mais provável baseado no perfil de risco e na apresentação laboratorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, mal-estar, disgeusia/anosmia, dor abdominal no hipocôndrio direito, icterícia, elevação acentuada de TGO/ALT, predomínio de bilirrubina direta) é altamente sugestivo de hepatite aguda. O fator de risco mais relevante apresentado é o uso de drogas ilícitas injetáveis. A transmissão do vírus da Hepatite B (HBV) e Hepatite C (HCV) ocorre majoritariamente por via parenteral (compartilhamento de agulhas). Embora a Hepatite C seja comum, a Hepatite B também é uma infecção grave associada a este comportamento de risco. A Hepatite B é uma causa clássica de hepatite aguda em usuários de drogas injetáveis. As outras opções são menos prováveis: A) HCV é possível, mas a associação direta com o uso de drogas injetáveis aponta fortemente para HBV ou HCV; B) Hepatite autoimune é rara e não tem correlação direta com o uso de drogas; D) Leptospirose causa icterícia e elevação de transaminases, mas o quadro infeccioso inicial (coriza, mialgias) e a forte associação com o uso de drogas tornam a hepatite viral mais provável. Portanto, a Hepatite Viral Aguda pelo HBV (ou HCV, mas HBV é uma resposta clássica nesse contexto) é o diagnóstico mais provável baseado no perfil de risco e na apresentação laboratorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c400508c-c235-4e7c-a878-aa5a98e965d6",
+  "usage": {
+    "completion_tokens": 324,
+    "prompt_tokens": 782,
+    "total_tokens": 1106,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 672
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:01.912449+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "773bb2e91ea5879bd3090f63e76c9f44e588a8e84c241d78d0efcd92bccdafb2",
+  "elapsed_seconds": 5.174,
+  "text": "{\"answer\": \"B\", \"justification\": \"O neonato em questão (33 semanas, rotura de membranas > 18h, apneia, hipotonia, FC < 100 bpm) necessita de avaliação imediata, mas o manejo inicial depende da vitalidade. A opção B descreve corretamente o manejo de um recém-nascido que já demonstra sinais de boa vitalidade (começa a respirar/chorar e está ativo): secagem rápida, envolvimento em campo aquecido para prevenir hipotermia, e contato pele a pele (posição no abdome/tórax materno) como medida de termorregulação e estabilização. A opção A está incorreta, pois o clampeamento não é imediato se houver risco de asfixia/hipóxia, e não previne diretamente a enterocolite necrosante por si só. A opção C está incorreta, pois em neonatos com má vitalidade, o clampeamento não é imediato, e o foco inicial é a reanimação (ventilação/massagem), não apenas a manutenção da temperatura com touca dupla e saco plástico. A opção D está incorreta, pois a aspiração de vias aéreas em recém-nascidos é realizada de forma suave, sem pressão máxima de 100 mmHg, e a aspiração não é o primeiro passo em um neonato que já está ativo. Portanto, a descrição do manejo de boa vitalidade na opção B é a mais correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O neonato em questão (33 semanas, rotura de membranas > 18h, apneia, hipotonia, FC < 100 bpm) necessita de avaliação imediata, mas o manejo inicial depende da vitalidade. A opção B descreve corretamente o manejo de um recém-nascido que já demonstra sinais de boa vitalidade (começa a respirar/chorar e está ativo): secagem rápida, envolvimento em campo aquecido para prevenir hipotermia, e contato pele a pele (posição no abdome/tórax materno) como medida de termorregulação e estabilização. A opção A está incorreta, pois o clampeamento não é imediato se houver risco de asfixia/hipóxia, e não previne diretamente a enterocolite necrosante por si só. A opção C está incorreta, pois em neonatos com má vitalidade, o clampeamento não é imediato, e o foco inicial é a reanimação (ventilação/massagem), não apenas a manutenção da temperatura com touca dupla e saco plástico. A opção D está incorreta, pois a aspiração de vias aéreas em recém-nascidos é realizada de forma suave, sem pressão máxima de 100 mmHg, e a aspiração não é o primeiro passo em um neonato que já está ativo. Portanto, a descrição do manejo de boa vitalidade na opção B é a mais correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4568648d-b928-4f4d-9d9d-7fb51d247b85",
+  "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 502,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

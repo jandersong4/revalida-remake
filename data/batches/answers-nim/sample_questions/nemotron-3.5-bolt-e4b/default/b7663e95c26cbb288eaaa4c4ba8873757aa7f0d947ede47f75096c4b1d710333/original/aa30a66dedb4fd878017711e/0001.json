@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:43.137034+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d85893b7777146f58c8d3a2c0ee2dfc69ee65b2ebe47fb176dc44f106907a3e0",
+  "elapsed_seconds": 6.041,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro de exacerbação asmática moderada a grave, caracterizado por dispneia, taquipneia (22 irpm), taquicardia (102 bpm), sibilos expiratórios e limitação funcional (prefere ficar sentada), apesar do uso de SABA (salbutamol) em casa sem melhora. A saturação de 95% é limítrofe, mas a clínica sugere necessidade de intervenção imediata em emergência. O tratamento inicial de uma exacerbação moderada/grave inclui broncodilatador de curta ação (SABA) em doses repetidas (ex: 4 jatos a cada 20 minutos) e corticosteroide sistêmico (geralmente prednisona oral, 40mg, em adultos, para controle inflamatório). A reavaliação em 1 hora é crucial para monitorar a resposta ao tratamento. A alternativa B segue este protocolo de manejo agudo. As alternativas A e D são inadequadas pois liberam a paciente sem tratamento sistêmico adequado para a exacerbação atual. A alternativa C sugere hidrocortisona EV e reavaliação em 24h, o que é mais reservado para casos mais graves ou instáveis, e o esquema de SABA é menos imediato que o proposto na B.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de exacerbação asmática moderada a grave, caracterizado por dispneia, taquipneia (22 irpm), taquicardia (102 bpm), sibilos expiratórios e limitação funcional (prefere ficar sentada), apesar do uso de SABA (salbutamol) em casa sem melhora. A saturação de 95% é limítrofe, mas a clínica sugere necessidade de intervenção imediata em emergência. O tratamento inicial de uma exacerbação moderada/grave inclui broncodilatador de curta ação (SABA) em doses repetidas (ex: 4 jatos a cada 20 minutos) e corticosteroide sistêmico (geralmente prednisona oral, 40mg, em adultos, para controle inflamatório). A reavaliação em 1 hora é crucial para monitorar a resposta ao tratamento. A alternativa B segue este protocolo de manejo agudo. As alternativas A e D são inadequadas pois liberam a paciente sem tratamento sistêmico adequado para a exacerbação atual. A alternativa C sugere hidrocortisona EV e reavaliação em 24h, o que é mais reservado para casos mais graves ou instáveis, e o esquema de SABA é menos imediato que o proposto na B.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7883344f-17c1-4984-9598-8f49c783243f",
+  "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 539,
+    "total_tokens": 843,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

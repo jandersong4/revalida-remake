@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:16:33.090357+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e51599fc34e58cb0d091a523ba0102d67e1ecfcb1ebb80eae268bf214ac155b4",
+  "elapsed_seconds": 1.719,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro clínico sugestivo de gravidez ectópica tubária rompendo ou prestes a romper, caracterizado por atraso menstrual, dor abdominal, sangramento vaginal, massa anexial e BHCG entre 1.000 e 5.000 mUI/mL. O diagnóstico é confirmado pela ultrassonografia que descarta gestação intrauterina e identifica massa anexial. Diante do desejo de preservação da fertilidade futura e da estabilidade hemodinâmica da paciente, a conduta de escolha é o tratamento medicamentoso com metotrexato, que permite a resolução da gravidez ectópica preservando a tuba. A cirurgia (opções A e D) seria indicada em casos de instabilidade hemodinâmica, suspeita de ruptura com sangramento ativo ou falha do tratamento medicamentoso. A conduta expectante (opção B) não é recomendada devido ao risco de ruptura e complicações hemorrágicas em paciente com massa anexial e BHCG significativo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro clínico sugestivo de gravidez ectópica tubária rompendo ou prestes a romper, caracterizado por atraso menstrual, dor abdominal, sangramento vaginal, massa anexial e BHCG entre 1.000 e 5.000 mUI/mL. O diagnóstico é confirmado pela ultrassonografia que descarta gestação intrauterina e identifica massa anexial. Diante do desejo de preservação da fertilidade futura e da estabilidade hemodinâmica da paciente, a conduta de escolha é o tratamento medicamentoso com metotrexato, que permite a resolução da gravidez ectópica preservando a tuba. A cirurgia (opções A e D) seria indicada em casos de instabilidade hemodinâmica, suspeita de ruptura com sangramento ativo ou falha do tratamento medicamentoso. A conduta expectante (opção B) não é recomendada devido ao risco de ruptura e complicações hemorrágicas em paciente com massa anexial e BHCG significativo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-35e055e8-e00c-4725-923e-0ad4ae1f9765",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 370,
+    "total_tokens": 608,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:32.921766+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b0ab2b7db7a7189e5aa90ae9cb64d1477b4ba4afcb09da2198a06465f94d5c88",
+  "elapsed_seconds": 3.587,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta Colangite Esclerosante Primária (CEP), caracterizada por icterícia progressiva, prurido intenso e dor abdominal, com elevação de bilirrubinas e fosfatase alcalina, e dilatação das vias biliares intra-hepáticas na ultrassonografia. O exame complementar inicial mais adequado para melhor caracterizar a doença e avaliar a extensão da fibrose/colestase, sem ser invasivo como a CPRE, é a Tomografia Computadorizada (TC) de abdome. A conduta terapêutica padrão e fundamental no tratamento da CEP é a administração de Ácido Ursodesoxicólico (AUDC), que reduz a colestase e melhora os sintomas (prurido e icterícia). A amitriptilina (A) é usada para dor neuropática, mas não é o tratamento primário da CEP. A CPRE (B e D) é um procedimento terapêutico/diagnóstico invasivo, não o primeiro passo após a USG, e gabapentina (B) ou enzimas pancreáticas (D) não são o tratamento de primeira linha para CEP. Portanto, TC + AUDC (Alternativa C) é a combinação mais correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta Colangite Esclerosante Primária (CEP), caracterizada por icterícia progressiva, prurido intenso e dor abdominal, com elevação de bilirrubinas e fosfatase alcalina, e dilatação das vias biliares intra-hepáticas na ultrassonografia. O exame complementar inicial mais adequado para melhor caracterizar a doença e avaliar a extensão da fibrose/colestase, sem ser invasivo como a CPRE, é a Tomografia Computadorizada (TC) de abdome. A conduta terapêutica padrão e fundamental no tratamento da CEP é a administração de Ácido Ursodesoxicólico (AUDC), que reduz a colestase e melhora os sintomas (prurido e icterícia). A amitriptilina (A) é usada para dor neuropática, mas não é o tratamento primário da CEP. A CPRE (B e D) é um procedimento terapêutico/diagnóstico invasivo, não o primeiro passo após a USG, e gabapentina (B) ou enzimas pancreáticas (D) não são o tratamento de primeira linha para CEP. Portanto, TC + AUDC (Alternativa C) é a combinação mais correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-02a8820e-3dd5-4a06-9bd8-da7e2e05dd53",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 359,
+    "total_tokens": 624,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

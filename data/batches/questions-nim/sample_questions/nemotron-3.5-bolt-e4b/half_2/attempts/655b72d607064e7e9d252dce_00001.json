@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_69",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "fd91935ab0c64ac0150b553f239b4fa78ee41e455385a520889307f6d3409601",
+  "timestamp": "2026-11-27T14:21:08.867333+00:00",
+  "raw_response": {
+    "id": "chatcmpl-35c0644c-f51d-4d08-99fe-fadf7134794b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma gestante, com histórico vacinal que consta vacinação contra influenza e administração da dTpa há 2 anos, durante sua primeira gestação. Ela está em acompanhamento pré-natal e necessita de atualização vacinal. Com relação à vacinação dessa paciente contra influenza e coqueluche, deve-se\\nA) realizar a vacinação contra influenza em dose única imediata e administrar nova dose de dTpa.\\nB) administrar nova dose de dTpa, não havendo necessidade de nova vacinação contra influenza.\\nC) realizar vacinação contra influenza em 2 doses (imediata e após 30 dias) e administrar nova dose de dTpa.\\nD) realizar vacinação contra influenza em dose única imediata, não havendo indicação de nova dose da dTpa.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789269,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 168,
+      "prompt_tokens": 380,
+      "total_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-35c0644c-f51d-4d08-99fe-fadf7134794b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma gestante, com histórico vacinal que consta vacinação contra influenza e administração da dTpa há 2 anos, durante sua primeira gestação. Ela está em acompanhamento pré-natal e necessita de atualização vacinal. Com relação à vacinação dessa paciente contra influenza e coqueluche, deve-se\\nA) realizar a vacinação contra influenza em dose única imediata e administrar nova dose de dTpa.\\nB) administrar nova dose de dTpa, não havendo necessidade de nova vacinação contra influenza.\\nC) realizar vacinação contra influenza em 2 doses (imediata e após 30 dias) e administrar nova dose de dTpa.\\nD) realizar vacinação contra influenza em dose única imediata, não havendo indicação de nova dose da dTpa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 380,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

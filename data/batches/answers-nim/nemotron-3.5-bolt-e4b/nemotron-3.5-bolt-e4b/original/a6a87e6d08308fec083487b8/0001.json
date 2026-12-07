@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:42:03.782927+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_99",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cb609e00377bc88dab605d6f528307c3f035c0e83dc339e79626aa0515b8c20b",
+  "elapsed_seconds": 2.649,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é pós-tratamento de câncer de mama (há 3 anos) e utiliza tamoxifeno, um modulador seletivo do receptor de estrogênio (SERM), que pode causar alterações menstruais e endometrial. O achado ultrassonográfico de endométrio heterogêneo de 15 mm (espessura aumentada) em uma paciente com histórico de câncer de mama e uso de terapia hormonal (tamoxifeno) é um sinal de alerta que exige investigação histológica (biópsia endometrial) para descartar hiperplasia atípica ou carcinoma endometrial, mesmo na ausência de sangramento ativo. As outras opções são inadequadas: A) DIU hormonal não resolve a necessidade de avaliar a causa do espessamento endometrial. B) Suspender o tamoxifeno sem avaliação oncológica prévia pode comprometer a terapia do câncer de mama. D) Prescrever progestogênio em altas doses sem confirmação histológica pode mascarar lesões ou ser insuficiente para diagnóstico definitivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é pós-tratamento de câncer de mama (há 3 anos) e utiliza tamoxifeno, um modulador seletivo do receptor de estrogênio (SERM), que pode causar alterações menstruais e endometrial. O achado ultrassonográfico de endométrio heterogêneo de 15 mm (espessura aumentada) em uma paciente com histórico de câncer de mama e uso de terapia hormonal (tamoxifeno) é um sinal de alerta que exige investigação histológica (biópsia endometrial) para descartar hiperplasia atípica ou carcinoma endometrial, mesmo na ausência de sangramento ativo. As outras opções são inadequadas: A) DIU hormonal não resolve a necessidade de avaliar a causa do espessamento endometrial. B) Suspender o tamoxifeno sem avaliação oncológica prévia pode comprometer a terapia do câncer de mama. D) Prescrever progestogênio em altas doses sem confirmação histológica pode mascarar lesões ou ser insuficiente para diagnóstico definitivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e0cf720d-c390-42e8-bba9-3e4ef87139d0",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 381,
+    "total_tokens": 606,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

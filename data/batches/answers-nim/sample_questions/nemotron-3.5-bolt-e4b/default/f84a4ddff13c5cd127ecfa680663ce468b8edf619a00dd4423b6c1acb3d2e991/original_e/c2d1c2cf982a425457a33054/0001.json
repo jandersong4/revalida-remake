@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:49.238370+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_40",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ecf768135ec93a08bc23cb18827c0f458163c4be11d637f4753bbf1cbd81f6ba",
+  "elapsed_seconds": 4.164,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico apresentado (paciente masculino, 62 anos, tremor que piora com estresse/nervosismo, melhora com atividade, dificuldade em iniciar movimentos (bradicinesia/acinesia), lentidão ao levantar-se, instabilidade postural e dificuldade em parar de caminhar (marcha arrastada/gait freezing)) é altamente sugestivo de Doença de Parkinson. O tremor de repouso (embora não explicitamente descrito como repouso, a melhora com atividade é característica) e os sintomas extrapiramidais (bradicinesia, rigidez e instabilidade postural) são pilares do diagnóstico de Parkinson. O tremor essencial (A) geralmente piora com a ação, não melhora; a Paralisia Supranuclear Progressiva (B) tipicamente apresenta instabilidade axial e oftalmoplegia precoce; a Doença de Huntington (C) é caracterizada por coreia (movimentos involuntários de dança), não primariamente por tremor e bradicinesia; e a combinação de sintomas motores (bradicinesia, rigidez, instabilidade) com tremor é clássica da Doença de Parkinson.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico apresentado (paciente masculino, 62 anos, tremor que piora com estresse/nervosismo, melhora com atividade, dificuldade em iniciar movimentos (bradicinesia/acinesia), lentidão ao levantar-se, instabilidade postural e dificuldade em parar de caminhar (marcha arrastada/gait freezing)) é altamente sugestivo de Doença de Parkinson. O tremor de repouso (embora não explicitamente descrito como repouso, a melhora com atividade é característica) e os sintomas extrapiramidais (bradicinesia, rigidez e instabilidade postural) são pilares do diagnóstico de Parkinson. O tremor essencial (A) geralmente piora com a ação, não melhora; a Paralisia Supranuclear Progressiva (B) tipicamente apresenta instabilidade axial e oftalmoplegia precoce; a Doença de Huntington (C) é caracterizada por coreia (movimentos involuntários de dança), não primariamente por tremor e bradicinesia; e a combinação de sintomas motores (bradicinesia, rigidez, instabilidade) com tremor é clássica da Doença de Parkinson.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f6451c12-f6b4-4b4b-8fb5-7b3a4308c880",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 363,
+    "total_tokens": 621,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

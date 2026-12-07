@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:20:22.154470+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2824a6d06622eaa083b60f7f6a7da79521bdc92965ac5f94072c364e3e379de2",
+  "elapsed_seconds": 3.283,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável, o que sugere hemorragia interna significativa. O manejo inicial prioritário em trauma é o suporte hemodinâmico (reposição volêmica com cristaloides) e a estabilização das vias aéreas/respiração (que já estão adequadas, satO2 97%). A avaliação ortopédica é crucial para confirmar a instabilidade pélvica e guiar o manejo definitivo. A radiografia (A) é secundária ao estabilização inicial. O tratamento operatório imediato (C) só é indicado após a ressuscitação inicial e confirmação da necessidade cirúrgica, não sendo o *manejo inicial* primário. Portanto, a reposição volêmica e a avaliação especializada (D) são os passos imediatos corretos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável, o que sugere hemorragia interna significativa. O manejo inicial prioritário em trauma é o suporte hemodinâmico (reposição volêmica com cristaloides) e a estabilização das vias aéreas/respiração (que já estão adequadas, satO2 97%). A avaliação ortopédica é crucial para confirmar a instabilidade pélvica e guiar o manejo definitivo. A radiografia (A) é secundária ao estabilização inicial. O tratamento operatório imediato (C) só é indicado após a ressuscitação inicial e confirmação da necessidade cirúrgica, não sendo o *manejo inicial* primário. Portanto, a reposição volêmica e a avaliação especializada (D) são os passos imediatos corretos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6d87b2c7-9d29-4939-8017-a5878fe3d27f",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 407,
+    "total_tokens": 628,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

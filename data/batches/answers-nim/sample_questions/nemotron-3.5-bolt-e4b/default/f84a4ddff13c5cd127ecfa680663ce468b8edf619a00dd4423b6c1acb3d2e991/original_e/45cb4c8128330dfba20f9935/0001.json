@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:49.024560+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b563aea236866b14a7c400c0697f7e3b50d492148bfe58c3cfbb5ae3d5409567",
+  "elapsed_seconds": 10.742,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável. Em casos de instabilidade pélvica, a prioridade imediata é controlar a fonte de sangramento (pelve) e ressuscitar o paciente. A estabilização pélvica (cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a hemorragia. Dada a instabilidade hemodinâmica, a ressuscitação volêmica inicial deve ser agressiva, e a indicação precoce de hemocomponentes (transfusão) é necessária, pois o choque por trauma grave geralmente requer mais do que apenas cristaloides. A radiografia (A) é secundária à estabilização e ressuscitação. O tratamento operatório (C) é reservado após a estabilização inicial e avaliação completa. A simples infusão de cristaloides (D) é insuficiente para um choque grave por trauma pélvico instável, necessitando de controle do sangramento e, provavelmente, transfusão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável. Em casos de instabilidade pélvica, a prioridade imediata é controlar a fonte de sangramento (pelve) e ressuscitar o paciente. A estabilização pélvica (cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a hemorragia. Dada a instabilidade hemodinâmica, a ressuscitação volêmica inicial deve ser agressiva, e a indicação precoce de hemocomponentes (transfusão) é necessária, pois o choque por trauma grave geralmente requer mais do que apenas cristaloides. A radiografia (A) é secundária à estabilização e ressuscitação. O tratamento operatório (C) é reservado após a estabilização inicial e avaliação completa. A simples infusão de cristaloides (D) é insuficiente para um choque grave por trauma pélvico instável, necessitando de controle do sangramento e, provavelmente, transfusão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dfb96d42-95bb-4173-86cd-af8731ca61b9",
+  "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 441,
+    "total_tokens": 700,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

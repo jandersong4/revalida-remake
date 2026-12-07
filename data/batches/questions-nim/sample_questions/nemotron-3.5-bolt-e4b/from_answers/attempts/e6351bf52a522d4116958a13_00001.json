@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_17",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "e88be154f3c69f719d3a806b8da5512b0e1489e596aeca7c6f24bb8c8b127c57",
+  "timestamp": "2026-11-27T05:14:23.897683+00:00",
+  "raw_response": {
+    "id": "chatcmpl-06db878e-e854-4aba-832b-a363958f9f64",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com diagnóstico recente de esofagite erosiva grave, qual conduta terapêutica inicial e subsequente é mais adequada para manejo e confirmação diagnóstica, considerando a necessidade de intervenção terapêutica direta?\\nA) reposição volêmica e nova endoscopia para terapêutica endoscópica.\\nB) terapia intensiva, inibidor de bomba de prótons e tratamento operatório.\\nC) transferência para angiografia terapêutica e embolização em hospital terciário.\\nD) terapia intensiva e dobrar a dose de inibidor de bomba de prótons endovenoso.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756464,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 135,
+      "prompt_tokens": 313,
+      "total_tokens": 448,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-06db878e-e854-4aba-832b-a363958f9f64",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com diagnóstico recente de esofagite erosiva grave, qual conduta terapêutica inicial e subsequente é mais adequada para manejo e confirmação diagnóstica, considerando a necessidade de intervenção terapêutica direta?\\nA) reposição volêmica e nova endoscopia para terapêutica endoscópica.\\nB) terapia intensiva, inibidor de bomba de prótons e tratamento operatório.\\nC) transferência para angiografia terapêutica e embolização em hospital terciário.\\nD) terapia intensiva e dobrar a dose de inibidor de bomba de prótons endovenoso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 313,
+    "total_tokens": 448,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

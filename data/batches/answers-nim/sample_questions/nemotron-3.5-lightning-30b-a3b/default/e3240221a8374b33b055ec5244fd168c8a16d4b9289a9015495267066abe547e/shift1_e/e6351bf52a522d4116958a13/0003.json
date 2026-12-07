@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:08:05.759370+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7adb3685d45540ab181810943df95aef70e86a69994197c6cb30793ee0792df0",
+  "elapsed_seconds": 1.534,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta choque hemorrágico refratário ao tratamento inicial com reposição volêmica e endoscopia sem sucesso. Nesses casos de sangramento alto do trato gastrointestinal superior incontrolável, as diretrizes recomendam a abordagem cirúrgica (ressecção gástrica e vagotomia ou ligadura) após estabilização inicial, associada à terapia intensiva e ao uso de inibidores de bomba de prótons. A angiografia (alternativa C) é uma opção menos invasiva, mas em cenário de choque hemodinâmico refratário e falha da endoscopia, a cirurgia é a conduta padrão para controle definitivo do sangramento e correção da anatomia. Dobrar a dose de IBP (alternativa D) não é suficiente para controlar o sangramento ativo em choque. Portanto, a alternativa B é a mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta choque hemorrágico refratário ao tratamento inicial com reposição volêmica e endoscopia sem sucesso. Nesses casos de sangramento alto do trato gastrointestinal superior incontrolável, as diretrizes recomendam a abordagem cirúrgica (ressecção gástrica e vagotomia ou ligadura) após estabilização inicial, associada à terapia intensiva e ao uso de inibidores de bomba de prótons. A angiografia (alternativa C) é uma opção menos invasiva, mas em cenário de choque hemodinâmico refratário e falha da endoscopia, a cirurgia é a conduta padrão para controle definitivo do sangramento e correção da anatomia. Dobrar a dose de IBP (alternativa D) não é suficiente para controlar o sangramento ativo em choque. Portanto, a alternativa B é a mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-78d3dc78-24ff-4d11-8795-3a399b34b500",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 417,
+    "total_tokens": 620,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_49",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "b2bd44f8f61adec5786a6c54210d88cee9e7f26716817b2c87d1a9a187e8cb63",
+  "timestamp": "2026-11-27T05:07:33.560006+00:00",
+  "raw_response": {
+    "id": "chatcmpl-5ed66868-f81c-4fa4-8227-2757dae1f56d",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Qual modalidade de imagem é considerada o padrão-ouro não invasivo para o mapeamento detalhado e caracterização das lesões profundas de endometriose, permitindo a avaliação da extensão e profundidade das lesões em comparação com outras técnicas? \\nA) tomografia do abdome para a identificação das lesões profundas de endometriose.\\nB) laparoscopia para visualização da distorção da anatomia pélvica causada pela endometriose.\\nC) histerossonossalpingografia para avaliação da distorção da anatomia pélvica pela endometriose.\\nD) ressonância magnética da pelve para mapeamento das lesões profundas de endometriose.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756053,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 150,
+      "prompt_tokens": 325,
+      "total_tokens": 475,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-5ed66868-f81c-4fa4-8227-2757dae1f56d",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Qual modalidade de imagem é considerada o padrão-ouro não invasivo para o mapeamento detalhado e caracterização das lesões profundas de endometriose, permitindo a avaliação da extensão e profundidade das lesões em comparação com outras técnicas? \\nA) tomografia do abdome para a identificação das lesões profundas de endometriose.\\nB) laparoscopia para visualização da distorção da anatomia pélvica causada pela endometriose.\\nC) histerossonossalpingografia para avaliação da distorção da anatomia pélvica pela endometriose.\\nD) ressonância magnética da pelve para mapeamento das lesões profundas de endometriose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 325,
+    "total_tokens": 475,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

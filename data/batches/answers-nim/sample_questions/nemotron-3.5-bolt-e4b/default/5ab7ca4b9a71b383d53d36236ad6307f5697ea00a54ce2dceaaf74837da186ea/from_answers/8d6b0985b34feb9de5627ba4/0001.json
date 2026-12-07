@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:29:11.511570+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5c2362d92568e29ad03fb7cfe42678539f5716e2977661861fd2fb6eb8ef0d1c",
+  "elapsed_seconds": 4.571,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sinais de hipertensão intracraniana (cefaleia intensa, vômitos, confusão mental, rebaixamento do nível de consciência) associados a hiponatremia dilucional (Sódio sérico de 118 mEq/L, osmolaridade plasmática diminuída). A osmolaridade urinária aumentada (> osmolaridade plasmática) indica que os rins estão retendo água, apesar da hiponatremia. A correção da hiponatremia sintomática (com alteração do nível de consciência) deve ser feita de forma rápida, mas controlada, utilizando solução salina hipertônica (3% NaCl) em infusão controlada (0,05 mL/kg/min) para elevar o sódio sérico e reduzir o edema cerebral, que é a causa provável da hipertensão intracraniana. As outras opções são inadequadas: B) Dexametasona é usada em edema cerebral por tumores, não primariamente por hiponatremia dilucional. C) Desmopressina (ADH) seria contraindicada, pois a retenção hídrica é o problema. D) Restrição hídrica é uma medida de longo prazo, mas em um paciente com alteração do nível de consciência, a correção imediata e controlada da hiponatremia com solução salina hipertônica é a prioridade para prevenir complicações neurológicas graves (como herniação cerebral).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de hipertensão intracraniana (cefaleia intensa, vômitos, confusão mental, rebaixamento do nível de consciência) associados a hiponatremia dilucional (Sódio sérico de 118 mEq/L, osmolaridade plasmática diminuída). A osmolaridade urinária aumentada (> osmolaridade plasmática) indica que os rins estão retendo água, apesar da hiponatremia. A correção da hiponatremia sintomática (com alteração do nível de consciência) deve ser feita de forma rápida, mas controlada, utilizando solução salina hipertônica (3% NaCl) em infusão controlada (0,05 mL/kg/min) para elevar o sódio sérico e reduzir o edema cerebral, que é a causa provável da hipertensão intracraniana. As outras opções são inadequadas: B) Dexametasona é usada em edema cerebral por tumores, não primariamente por hiponatremia dilucional. C) Desmopressina (ADH) seria contraindicada, pois a retenção hídrica é o problema. D) Restrição hídrica é uma medida de longo prazo, mas em um paciente com alteração do nível de consciência, a correção imediata e controlada da hiponatremia com solução salina hipertônica é a prioridade para prevenir complicações neurológicas graves (como herniação cerebral).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-58a35c5d-29f8-48c9-900f-072019a983fc",
+  "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 369,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

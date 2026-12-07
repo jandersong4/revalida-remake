@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:43:47.168413+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f00c310d1d8c991bf16c5dfa5d5605e4292db777ab6d80ac02d6489da3389c7c",
+  "elapsed_seconds": 2.22,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta glicemia de jejum de 140 mg/dL (limiar para diagnóstico de diabetes) e hemoglobina glicada de 7,5% (acima do normal, indicando controle glicêmico inadequado prévio ou diabetes estabelecido). Embora o diagnóstico mais provável seja Diabetes Mellitus (e não apenas Gestacional, dado o IMC de 32 e o histórico de glicemia alterada), a conduta correta envolve o manejo do pré-natal de alto risco devido à presença de fatores de risco maternos (obesidade) e possíveis complicações. A alternativa C descreve o encaminhamento para pré-natal de alto risco, que é a conduta adequada para gestantes com diabetes ou fatores de risco significativos, permitindo o acompanhamento longitudinal necessário. As outras alternativas são incorretas: A classifica como gestacional não detectado sem justificativa adequada para o IMC e glicemia de jejum alta; B sugere insulinoterapia inicial na USF sem a devida especialização em alto risco; D usa o termo 'Diabetes mellitus' de forma genérica e sugere suspensão do pré-natal habitual, o que não é a conduta padrão inicial sem avaliação especializada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta glicemia de jejum de 140 mg/dL (limiar para diagnóstico de diabetes) e hemoglobina glicada de 7,5% (acima do normal, indicando controle glicêmico inadequado prévio ou diabetes estabelecido). Embora o diagnóstico mais provável seja Diabetes Mellitus (e não apenas Gestacional, dado o IMC de 32 e o histórico de glicemia alterada), a conduta correta envolve o manejo do pré-natal de alto risco devido à presença de fatores de risco maternos (obesidade) e possíveis complicações. A alternativa C descreve o encaminhamento para pré-natal de alto risco, que é a conduta adequada para gestantes com diabetes ou fatores de risco significativos, permitindo o acompanhamento longitudinal necessário. As outras alternativas são incorretas: A classifica como gestacional não detectado sem justificativa adequada para o IMC e glicemia de jejum alta; B sugere insulinoterapia inicial na USF sem a devida especialização em alto risco; D usa o termo 'Diabetes mellitus' de forma genérica e sugere suspensão do pré-natal habitual, o que não é a conduta padrão inicial sem avaliação especializada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c66cc4e1-9cd2-4826-9c2d-b7e9bb37de35",
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 453,
+    "total_tokens": 738,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

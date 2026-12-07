@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:11:10.929312+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2024_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e5812b2b1a015c00ff76e187e56a8d28cba983aa20baa06afb4a286811e72ce2",
+  "elapsed_seconds": 2.631,
+  "text": "{\"answer\": \"C\", \"justification\": \"O recém-nascido de mãe diabética gestacional tem risco aumentado de hipoglicemia neonatal. A conduta inicial correta para a suspeita ou confirmação de hipoglicemia é a monitorização da glicemia capilar. A reposição de glicose venosa é indicada quando a glicemia capilar for $\\\\le 60 \\\\text{ mg/dL}$ (ou conforme protocolos institucionais específicos, mas $60 \\\\text{ mg/dL}$ é o limiar clássico de intervenção). A alternativa B (complementar com fórmula) não é a conduta primária para *prevenir* a hipoglicemia em risco, pois o aleitamento materno é a principal fonte de glicose. A alternativa D (reposição apenas por sinais neurológicos) é tardia; a hipoglicemia pode ser assintomática ou apresentar apenas alterações laboratoriais antes de causar letargia ou convulsão. Portanto, a avaliação laboratorial (C) é o passo diagnóstico e terapêutico inicial correto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O recém-nascido de mãe diabética gestacional tem risco aumentado de hipoglicemia neonatal. A conduta inicial correta para a suspeita ou confirmação de hipoglicemia é a monitorização da glicemia capilar. A reposição de glicose venosa é indicada quando a glicemia capilar for $\\le 60 \\text{ mg/dL}$ (ou conforme protocolos institucionais específicos, mas $60 \\text{ mg/dL}$ é o limiar clássico de intervenção). A alternativa B (complementar com fórmula) não é a conduta primária para *prevenir* a hipoglicemia em risco, pois o aleitamento materno é a principal fonte de glicose. A alternativa D (reposição apenas por sinais neurológicos) é tardia; a hipoglicemia pode ser assintomática ou apresentar apenas alterações laboratoriais antes de causar letargia ou convulsão. Portanto, a avaliação laboratorial (C) é o passo diagnóstico e terapêutico inicial correto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b8f8f25a-0f4f-4096-884d-4a527052d9d5",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 317,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

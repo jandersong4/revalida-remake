@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:58.322708+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4048768c287c7d61dc6d359e97215cca1d3042c6f9713444adc0d4e15877a665",
+  "elapsed_seconds": 3.523,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais e sintomas sugestivos de endometrite puerperal leve (febre baixa, dor uterina discreta, loquiação alterada), mas não há sinais de sepse (instabilidade hemodinâmica, febre alta, calafrios) ou infecção grave (abscesso, endometrite purulenta evidente, sinais de infecção sistêmica). O útero está pouco aumentado e a USG é normal. A leucocitose é discreta. O manejo inicial de endometrite puerperal leve, sem sinais de gravidade, é ambulatorial. A clindamicina é um antibiótico de escolha para infecções puerperais, sendo eficaz e segura na amamentação. A amamentação deve ser mantida, pois não há sinais de mastite ou abscesso mamário, e a suspensão não é indicada neste quadro. A internação e antibioticoterapia intravenosa (opções C e D) são reservadas para casos mais graves ou falha do tratamento ambulatorial. A opção A está incorreta porque a amamentação deve ser mantida. Portanto, a conduta mais adequada é manter a amamentação e iniciar clindamicina oral em nível ambulatorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas sugestivos de endometrite puerperal leve (febre baixa, dor uterina discreta, loquiação alterada), mas não há sinais de sepse (instabilidade hemodinâmica, febre alta, calafrios) ou infecção grave (abscesso, endometrite purulenta evidente, sinais de infecção sistêmica). O útero está pouco aumentado e a USG é normal. A leucocitose é discreta. O manejo inicial de endometrite puerperal leve, sem sinais de gravidade, é ambulatorial. A clindamicina é um antibiótico de escolha para infecções puerperais, sendo eficaz e segura na amamentação. A amamentação deve ser mantida, pois não há sinais de mastite ou abscesso mamário, e a suspensão não é indicada neste quadro. A internação e antibioticoterapia intravenosa (opções C e D) são reservadas para casos mais graves ou falha do tratamento ambulatorial. A opção A está incorreta porque a amamentação deve ser mantida. Portanto, a conduta mais adequada é manter a amamentação e iniciar clindamicina oral em nível ambulatorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b49605a1-7fd6-40d4-b5d4-16fc1e957575",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 483,
+    "total_tokens": 750,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

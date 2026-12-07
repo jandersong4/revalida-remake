@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:04.171084+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6e202c7460b4991a9dc5c839235344dddfbe6d8efb845609efe8412a0d4fa215",
+  "elapsed_seconds": 5.304,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro clínico clássico de hipertireoidismo (fibrilação atrial, emagrecimento, irritabilidade, tremores, intolerância ao calor, taquicardia, bócio difuso, exoftalmia, mixedema pré-tibial, etc.), confirmado laboratorialmente por TSH muito baixo (< 0,004 mUI/L) e T4 livre elevado (4,2 ng/dL). O tratamento instituído visa inibir a síntese hormonal tireoidiana, reduzindo a oxidação e organificação do iodo, e diminuindo autoanticorpos. O metimazol (ou propiltiouracil - PTU) é um antitiroidiano de primeira linha que atua precisamente inibindo a enzima tireoperoxidase (TPO). O radioiodo (A) é usado para destruição tireoidiana, não primariamente para inibir a síntese inicial. A dexametasona (B) é um corticosteroide, usado em tireoidites autoimunes (como Tireoidite de Hashimoto) ou em crises tireotóxicas graves, mas não é o agente primário para inibir a síntese. A colestiramina (D) é um sequestrante de iodo, usado em certas situações, mas o metimazol é o agente que inibe a TPO, conforme descrito no enunciado. Portanto, metimazol é a intervenção correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro clínico clássico de hipertireoidismo (fibrilação atrial, emagrecimento, irritabilidade, tremores, intolerância ao calor, taquicardia, bócio difuso, exoftalmia, mixedema pré-tibial, etc.), confirmado laboratorialmente por TSH muito baixo (< 0,004 mUI/L) e T4 livre elevado (4,2 ng/dL). O tratamento instituído visa inibir a síntese hormonal tireoidiana, reduzindo a oxidação e organificação do iodo, e diminuindo autoanticorpos. O metimazol (ou propiltiouracil - PTU) é um antitiroidiano de primeira linha que atua precisamente inibindo a enzima tireoperoxidase (TPO). O radioiodo (A) é usado para destruição tireoidiana, não primariamente para inibir a síntese inicial. A dexametasona (B) é um corticosteroide, usado em tireoidites autoimunes (como Tireoidite de Hashimoto) ou em crises tireotóxicas graves, mas não é o agente primário para inibir a síntese. A colestiramina (D) é um sequestrante de iodo, usado em certas situações, mas o metimazol é o agente que inibe a TPO, conforme descrito no enunciado. Portanto, metimazol é a intervenção correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6298abfb-f00a-48fd-8a2e-f2583b1f1fa8",
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 588,
+    "total_tokens": 904,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 480
+    }
+  }
+}

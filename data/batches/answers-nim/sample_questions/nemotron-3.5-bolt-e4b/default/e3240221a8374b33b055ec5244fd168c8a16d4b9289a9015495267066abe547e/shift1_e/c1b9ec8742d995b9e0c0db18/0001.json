@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:51.671157+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9a4adb8d44d5038ccd4658cdc82d762220139a4b794b6a26c0b77e86084b9b32",
+  "elapsed_seconds": 3.616,
+  "text": "{\"answer\": \"A\", \"justification\": \"As diretrizes atuais (como as do Ministério da Saúde do Brasil) recomendam que o rastreamento do câncer do colo do útero em mulheres na faixa etária de rastreamento (geralmente 25 a 64 anos) seja feito por Papanicolau (citopatológico) ou, em alguns protocolos mais recentes, por teste de HPV. Se o último exame foi há 3 anos e não há registro recente, e a paciente está na faixa etária de rastreamento sem sintomas, a conduta mais segura e alinhada com a rotina da Atenção Primária é realizar o exame no momento da consulta para garantir a vigilância adequada. As opções B e D sugerem intervalos de tempo (12 ou 6 meses) baseados em resultados alterados, o que não é o caso. A opção C (colposcopia) é um exame de investigação para lesões suspeitas, não para rastreamento inicial em paciente assintomática com resultado anterior normal. Portanto, a repetição imediata do exame é a conduta padrão na ausência de registro recente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "As diretrizes atuais (como as do Ministério da Saúde do Brasil) recomendam que o rastreamento do câncer do colo do útero em mulheres na faixa etária de rastreamento (geralmente 25 a 64 anos) seja feito por Papanicolau (citopatológico) ou, em alguns protocolos mais recentes, por teste de HPV. Se o último exame foi há 3 anos e não há registro recente, e a paciente está na faixa etária de rastreamento sem sintomas, a conduta mais segura e alinhada com a rotina da Atenção Primária é realizar o exame no momento da consulta para garantir a vigilância adequada. As opções B e D sugerem intervalos de tempo (12 ou 6 meses) baseados em resultados alterados, o que não é o caso. A opção C (colposcopia) é um exame de investigação para lesões suspeitas, não para rastreamento inicial em paciente assintomática com resultado anterior normal. Portanto, a repetição imediata do exame é a conduta padrão na ausência de registro recente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a692b4e4-4758-43f8-89fd-030e7a10b67a",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 414,
+    "total_tokens": 656,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

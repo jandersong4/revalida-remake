@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:06.826359+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "513b54b01ffd69d0fcc341dcdcc7539d32c024f29ea1904aa5b9a8ad4b170b09",
+  "elapsed_seconds": 4.823,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta Cetoacidose Diabética (CAD), caracterizada por hiperglicemia (420 mg/dL), acidose metabólica (pH 7,15, HCO3 9 mEq/L) e cetonúria. O tratamento inicial envolve hidratação e insulina. Uma complicação comum da insulinoterapia na CAD é a hipocalemia, pois a insulina e a deficiência de insulina promovem o deslocamento de potássio do espaço extracelular para o intracelular. O potássio sérico do paciente está caindo abaixo de 3,5 mEq/L, o que é uma emergência. A reposição de potássio deve ser feita imediatamente, adicionando 40 mEq de potássio por litro da solução intravenosa, mantendo o potássio sérico dentro da faixa terapêutica (geralmente >3,3 mEq/L). As outras opções estão incorretas: A) Bicarbonato não é rotina na CAD, exceto em pH muito baixo (<6,9). B) Glicose é usada para prevenir hipoglicemia, não para tratar a hipocalemia. C) Manitol é usado para edema cerebral ou hipertensão intracraniana, não para hipocalemia. E) A alternativa D é o manejo padrão para hipocalemia durante o tratamento da CAD.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta Cetoacidose Diabética (CAD), caracterizada por hiperglicemia (420 mg/dL), acidose metabólica (pH 7,15, HCO3 9 mEq/L) e cetonúria. O tratamento inicial envolve hidratação e insulina. Uma complicação comum da insulinoterapia na CAD é a hipocalemia, pois a insulina e a deficiência de insulina promovem o deslocamento de potássio do espaço extracelular para o intracelular. O potássio sérico do paciente está caindo abaixo de 3,5 mEq/L, o que é uma emergência. A reposição de potássio deve ser feita imediatamente, adicionando 40 mEq de potássio por litro da solução intravenosa, mantendo o potássio sérico dentro da faixa terapêutica (geralmente >3,3 mEq/L). As outras opções estão incorretas: A) Bicarbonato não é rotina na CAD, exceto em pH muito baixo (<6,9). B) Glicose é usada para prevenir hipoglicemia, não para tratar a hipocalemia. C) Manitol é usado para edema cerebral ou hipertensão intracraniana, não para hipocalemia. E) A alternativa D é o manejo padrão para hipocalemia durante o tratamento da CAD.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-84580d73-5bbd-4b32-8f4e-3952047ab852",
+  "usage": {
+    "completion_tokens": 303,
+    "prompt_tokens": 430,
+    "total_tokens": 733,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

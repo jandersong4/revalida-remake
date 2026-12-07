@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:29.791928+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "33d5b2bf3c49f383bfbeaf26b443da710bae3368fbdac46c5883dc39de899ece",
+  "elapsed_seconds": 4.268,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta quadro grave de diverticulite complicada com perfuração (evidenciada por dor intensa, febre, sepse, instabilidade hemodinâmica - PA 90x50 mmHg, e pneumoperitôneo volumoso). O tratamento cirúrgico inicial em casos de perfuração diverticular complicada e instabilidade sistêmica é a ressecção do segmento doente (colectomia segmentar) seguida de um procedimento de alívio intestinal temporário, como a colostomia de Hartmann. A colostomia de Hartmann (ressecção do segmento doente com anastomose proximal e colostomia distal) é o padrão-ouro em pacientes instáveis ou com contaminação severa, pois permite o controle da infecção e a recuperação do paciente antes de uma anastomose definitiva, minimizando o risco de vazamento anastomótico em um contexto séptico. As opções A e B envolvem anastomoses primárias (ileostomia ou coloanastomose), que são de maior risco em sepse grave. A opção C (limpeza e drenagem) é insuficiente para tratar a perfuração e a inflamação transmural, necessitando de ressecção do segmento doente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta quadro grave de diverticulite complicada com perfuração (evidenciada por dor intensa, febre, sepse, instabilidade hemodinâmica - PA 90x50 mmHg, e pneumoperitôneo volumoso). O tratamento cirúrgico inicial em casos de perfuração diverticular complicada e instabilidade sistêmica é a ressecção do segmento doente (colectomia segmentar) seguida de um procedimento de alívio intestinal temporário, como a colostomia de Hartmann. A colostomia de Hartmann (ressecção do segmento doente com anastomose proximal e colostomia distal) é o padrão-ouro em pacientes instáveis ou com contaminação severa, pois permite o controle da infecção e a recuperação do paciente antes de uma anastomose definitiva, minimizando o risco de vazamento anastomótico em um contexto séptico. As opções A e B envolvem anastomoses primárias (ileostomia ou coloanastomose), que são de maior risco em sepse grave. A opção C (limpeza e drenagem) é insuficiente para tratar a perfuração e a inflamação transmural, necessitando de ressecção do segmento doente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b8d097b9-9e59-4414-ae01-9b3ef141d5c3",
+  "usage": {
+    "completion_tokens": 262,
+    "prompt_tokens": 391,
+    "total_tokens": 653,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

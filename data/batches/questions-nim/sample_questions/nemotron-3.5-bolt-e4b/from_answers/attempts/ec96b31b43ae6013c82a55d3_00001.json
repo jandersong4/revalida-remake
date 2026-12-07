@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_90",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "fc4f2ecf78772d229c47691175818e0cac2546453b274f951ffbdfd85a379275",
+  "timestamp": "2026-11-27T05:13:30.011374+00:00",
+  "raw_response": {
+    "id": "chatcmpl-9e3ecbe5-9644-4ba7-91dd-1c79cf418764",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um município que busca otimizar a cobertura da Atenção Primária à Saúde (APS) em consonância com as diretrizes do Sistema Único de Saúde (SUS), qual critério deve ser prioritariamente utilizado para dimensionar o número de Agentes Comunitários de Saúde (ACS) por Estratégia Saúde da Família (ESF)?\\nA) Definição do número de ACS por ESF com base em critérios demográficos e socioeconômicos fornecidos pelo censo e em dados epidemiológicos do município.\\nB) Implantação de, pelo menos, 1 NASF, considerando-se o número de ESF previsto e da população encontrada pelo censo, para prover assistência especializada focal à população.\\nC) Definição da modalidade das equipes de saúde bucal que irão compor as ESF, considerando-se os dados sobre condições de saúde bucal coletados e consolidados pelo censo.\\nD) Implantação de, pelo menos, 3 ESF para atender a toda a população do município, considerando-se que o crescimento populacional encontrado tenha sido menor que 10% desde 2010.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756410,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 249,
+      "prompt_tokens": 401,
+      "total_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-9e3ecbe5-9644-4ba7-91dd-1c79cf418764",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um município que busca otimizar a cobertura da Atenção Primária à Saúde (APS) em consonância com as diretrizes do Sistema Único de Saúde (SUS), qual critério deve ser prioritariamente utilizado para dimensionar o número de Agentes Comunitários de Saúde (ACS) por Estratégia Saúde da Família (ESF)?\\nA) Definição do número de ACS por ESF com base em critérios demográficos e socioeconômicos fornecidos pelo censo e em dados epidemiológicos do município.\\nB) Implantação de, pelo menos, 1 NASF, considerando-se o número de ESF previsto e da população encontrada pelo censo, para prover assistência especializada focal à população.\\nC) Definição da modalidade das equipes de saúde bucal que irão compor as ESF, considerando-se os dados sobre condições de saúde bucal coletados e consolidados pelo censo.\\nD) Implantação de, pelo menos, 3 ESF para atender a toda a população do município, considerando-se que o crescimento populacional encontrado tenha sido menor que 10% desde 2010.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 401,
+    "total_tokens": 650,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

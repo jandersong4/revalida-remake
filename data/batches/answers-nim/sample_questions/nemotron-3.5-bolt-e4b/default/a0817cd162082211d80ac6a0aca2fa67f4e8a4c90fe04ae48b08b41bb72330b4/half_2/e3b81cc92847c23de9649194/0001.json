@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:41:06.824464+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fc17bef604fe4dba71578228abf5df372858ac4e3496b8eea84602a1e816762e",
+  "elapsed_seconds": 4.762,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sinais e sintomas de hipotireoidismo (fadiga, pele seca, queda de cabelo, obstipação) e exames laboratoriais confirmam disfunção tireoidiana (TSH elevado: 5,0 mcU/L; T4 livre baixo: 0,6 ng/L). Em gestantes, o tratamento com levotiroxina visa normalizar os níveis hormonais maternos, pois a tireoide materna é crucial para o desenvolvimento fetal. As diretrizes clínicas recomendam monitoramento rigoroso, especialmente no início do tratamento, com dosagem mensal de TSH e T4 livre até que a meta terapêutica (geralmente TSH entre 0,1 e 2,5 mcU/L na gestação) seja atingida. O monitoramento frequente é essencial para otimizar a dose e reduzir riscos obstétricos, como o risco de feto grande para a idade gestacional (macrosomia) associado à tireotoxicose ou hipotiroidismo não corrigido.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sinais e sintomas de hipotireoidismo (fadiga, pele seca, queda de cabelo, obstipação) e exames laboratoriais confirmam disfunção tireoidiana (TSH elevado: 5,0 mcU/L; T4 livre baixo: 0,6 ng/L). Em gestantes, o tratamento com levotiroxina visa normalizar os níveis hormonais maternos, pois a tireoide materna é crucial para o desenvolvimento fetal. As diretrizes clínicas recomendam monitoramento rigoroso, especialmente no início do tratamento, com dosagem mensal de TSH e T4 livre até que a meta terapêutica (geralmente TSH entre 0,1 e 2,5 mcU/L na gestação) seja atingida. O monitoramento frequente é essencial para otimizar a dose e reduzir riscos obstétricos, como o risco de feto grande para a idade gestacional (macrosomia) associado à tireotoxicose ou hipotiroidismo não corrigido.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b7fe1727-fd6d-42eb-90c7-09ed5f6c2c86",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 392,
+    "total_tokens": 619,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

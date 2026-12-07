@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:28.201008+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "25a7253bed965558244a1f137323048c087f4954c751ea9a0ba2b47d1f4682de",
+  "elapsed_seconds": 2.945,
+  "text": "{\"answer\": \"A\", \"justification\": \"A monitorização do tipo sentinela é uma estratégia de vigilância epidemiológica utilizada para monitorar a ocorrência de doenças em uma amostra representativa (sentinela), em vez de notificar todos os casos (o que seria inviável e excessivo para uma doença comum como a diarreia aguda em nível primário). Isso permite avaliar tendências e a eficácia das intervenções sem sobrecarregar o sistema de notificação. As outras opções estão incorretas: B e C impõem periodicidade ou obrigatoriedade de notificação imediata para casos individuais de forma restritiva, o que não reflete a orientação padrão para monitoramento contínuo. D é incorreta porque a notificação compulsória não se restringe apenas a casos causados por água/alimento, e a vigilância deve ser mais ampla que apenas casos isolados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A monitorização do tipo sentinela é uma estratégia de vigilância epidemiológica utilizada para monitorar a ocorrência de doenças em uma amostra representativa (sentinela), em vez de notificar todos os casos (o que seria inviável e excessivo para uma doença comum como a diarreia aguda em nível primário). Isso permite avaliar tendências e a eficácia das intervenções sem sobrecarregar o sistema de notificação. As outras opções estão incorretas: B e C impõem periodicidade ou obrigatoriedade de notificação imediata para casos individuais de forma restritiva, o que não reflete a orientação padrão para monitoramento contínuo. D é incorreta porque a notificação compulsória não se restringe apenas a casos causados por água/alimento, e a vigilância deve ser mais ampla que apenas casos isolados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-473b33db-eab2-4978-a753-2f70bbfdeb77",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 370,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

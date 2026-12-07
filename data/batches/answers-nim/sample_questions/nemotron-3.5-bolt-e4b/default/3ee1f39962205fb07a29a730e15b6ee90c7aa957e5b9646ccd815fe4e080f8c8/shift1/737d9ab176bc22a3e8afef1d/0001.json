@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:13.414903+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5e62e0d6d397847f4647b02e2697d3a717944eb40b55601946cac12969cdc495",
+  "elapsed_seconds": 3.131,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (dor escrotal unilateral, aumento de volume, febre e disúria) é altamente sugestivo de epididimite/orquite, frequentemente infecciosa. No entanto, a principal preocupação em dor escrotal aguda em homens jovens é a torção testicular, uma emergência cirúrgica que deve ser descartada imediatamente. A ultrassonografia com Doppler é o exame de imagem padrão-ouro para diferenciar epididimite/orquite de torção testicular, além de avaliar a presença de abscesso ou outras patologias. A conduta inicial deve ser diagnóstica (imagem) antes de iniciar o tratamento definitivo (antibioticoterapia ou cirurgia), embora o tratamento empírico possa ser iniciado após a exclusão de torção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (dor escrotal unilateral, aumento de volume, febre e disúria) é altamente sugestivo de epididimite/orquite, frequentemente infecciosa. No entanto, a principal preocupação em dor escrotal aguda em homens jovens é a torção testicular, uma emergência cirúrgica que deve ser descartada imediatamente. A ultrassonografia com Doppler é o exame de imagem padrão-ouro para diferenciar epididimite/orquite de torção testicular, além de avaliar a presença de abscesso ou outras patologias. A conduta inicial deve ser diagnóstica (imagem) antes de iniciar o tratamento definitivo (antibioticoterapia ou cirurgia), embora o tratamento empírico possa ser iniciado após a exclusão de torção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9bfd7326-32d9-4689-898d-908d281235d4",
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 277,
+    "total_tokens": 449,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

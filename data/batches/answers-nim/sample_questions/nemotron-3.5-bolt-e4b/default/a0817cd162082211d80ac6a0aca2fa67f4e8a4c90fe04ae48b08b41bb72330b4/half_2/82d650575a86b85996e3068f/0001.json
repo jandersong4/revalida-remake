@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:13.094907+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_44",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0cc742f5b23c174fe89fb4f308a59139c9288935a568d48657e4fbea35f136c5",
+  "elapsed_seconds": 3.412,
+  "text": "{\"answer\": \"C\", \"justification\": \"A fenitoína é um potente indutor enzimático hepático (principalmente CYP3A4), o que pode diminuir significativamente a concentração plasmática de hormônios contraceptivos orais combinados (CHO), reduzindo sua eficácia contraceptiva. Além disso, a paciente já relatou sangramento intermenstrual com CHO. Devido à interação medicamentosa (fenitoína) e à necessidade de alta eficácia, métodos não dependentes de absorção oral são preferíveis. O DIU (cobre ou hormonal) não é afetado pelo metabolismo hepático induzido pela fenitoína e oferece alta eficácia, sendo a opção mais segura e confiável neste cenário. As opções A e B não resolvem a questão da interação medicamentosa e da eficácia. A opção D sugere um CHO específico, mas não resolve a interação com a fenitoína, e o acetato de ciproterona não é necessariamente a causa primária do sangramento intermenstrual em todos os CHO.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A fenitoína é um potente indutor enzimático hepático (principalmente CYP3A4), o que pode diminuir significativamente a concentração plasmática de hormônios contraceptivos orais combinados (CHO), reduzindo sua eficácia contraceptiva. Além disso, a paciente já relatou sangramento intermenstrual com CHO. Devido à interação medicamentosa (fenitoína) e à necessidade de alta eficácia, métodos não dependentes de absorção oral são preferíveis. O DIU (cobre ou hormonal) não é afetado pelo metabolismo hepático induzido pela fenitoína e oferece alta eficácia, sendo a opção mais segura e confiável neste cenário. As opções A e B não resolvem a questão da interação medicamentosa e da eficácia. A opção D sugere um CHO específico, mas não resolve a interação com a fenitoína, e o acetato de ciproterona não é necessariamente a causa primária do sangramento intermenstrual em todos os CHO.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f4abccfa-9139-40d9-b2c0-378b42a49d0e",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 513,
+    "total_tokens": 737,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:33.156105+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4c02a615e808e8fe38f427acc1ddb7148b852595663e5528c7d209a70592b5e7",
+  "elapsed_seconds": 2.883,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente foi admitido com TCE leve, mas evoluiu com sinais claros de lesão intracraniana grave (rebaixamento do nível de consciência, anisocoria, hipertensão intracraniana e, crucialmente, herniação do úncus). A herniação do úncus é um sinal de herniação cerebral, indicando um aumento de pressão intracraniana (PIC) grave e iminente comprometimento do tronco cerebral, o que é uma emergência neurocirúrgica absoluta. A conduta mais adequada e urgente é a avaliação neurocirúrgica imediata para descompressão (ex: craniotomia descompressiva ou outras intervenções neurocirúrgicas), e não a repetição de tomografias ou a investigação de choque (hipovolêmico ou neurogênico) como prioridade imediata, pois a herniação é a ameaça de vida mais imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente foi admitido com TCE leve, mas evoluiu com sinais claros de lesão intracraniana grave (rebaixamento do nível de consciência, anisocoria, hipertensão intracraniana e, crucialmente, herniação do úncus). A herniação do úncus é um sinal de herniação cerebral, indicando um aumento de pressão intracraniana (PIC) grave e iminente comprometimento do tronco cerebral, o que é uma emergência neurocirúrgica absoluta. A conduta mais adequada e urgente é a avaliação neurocirúrgica imediata para descompressão (ex: craniotomia descompressiva ou outras intervenções neurocirúrgicas), e não a repetição de tomografias ou a investigação de choque (hipovolêmico ou neurogênico) como prioridade imediata, pois a herniação é a ameaça de vida mais imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e99f26f0-d7fb-42a9-aa1b-cc31f48854c8",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 493,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

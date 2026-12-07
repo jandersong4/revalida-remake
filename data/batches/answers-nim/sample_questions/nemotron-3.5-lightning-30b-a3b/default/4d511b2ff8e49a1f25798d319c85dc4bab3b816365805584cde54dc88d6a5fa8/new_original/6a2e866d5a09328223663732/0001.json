@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:57:29.228638+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a845fa2bd13619e3dcc8cf99b01e700d3379d46cbf929608d53f5590d314eaf8",
+  "elapsed_seconds": 2.423,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um menino de 3 anos com quadro de início subagudo (5 dias), tosse produtiva, febre e sinais de infecção respiratória inferior (tachicardia, taquipneia, tiragem subcostal, estertores crepitantes em base direita na ausculta e condensação em base direita no raio-X). A ausculta cardíaca e abdominal está normal, descartando patologias cardíacas ou abdominais. A apresentação clínica e o achado radiográfico de condensação (pneumonia consolidativa) são mais sugestivos de pneumonia bacteriana comunitária. Na pediatria, o agente mais comum é o Streptococcus pneumoniae. A ceftazidima é um cefalosporina de terceira geração com amplo espectro de ação contra pneumococos e outros agentes comuns de pneumonia, sendo uma opção de primeira escolha para tratamento empírico de pneumonia grave em crianças, especialmente quando há necessidade de administração intravenosa em ambiente hospitalar. As outras alternativas são inadequadas: a gentamicina é um aminoglicosídeo usado geralmente em associação ou para infecções específicas; a vancomicina é reservada para infecções por MRSA ou resistentes a outros antibióticos, não sendo primeira escolha para pneumonia comunitária típica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um menino de 3 anos com quadro de início subagudo (5 dias), tosse produtiva, febre e sinais de infecção respiratória inferior (tachicardia, taquipneia, tiragem subcostal, estertores crepitantes em base direita na ausculta e condensação em base direita no raio-X). A ausculta cardíaca e abdominal está normal, descartando patologias cardíacas ou abdominais. A apresentação clínica e o achado radiográfico de condensação (pneumonia consolidativa) são mais sugestivos de pneumonia bacteriana comunitária. Na pediatria, o agente mais comum é o Streptococcus pneumoniae. A ceftazidima é um cefalosporina de terceira geração com amplo espectro de ação contra pneumococos e outros agentes comuns de pneumonia, sendo uma opção de primeira escolha para tratamento empírico de pneumonia grave em crianças, especialmente quando há necessidade de administração intravenosa em ambiente hospitalar. As outras alternativas são inadequadas: a gentamicina é um aminoglicosídeo usado geralmente em associação ou para infecções específicas; a vancomicina é reservada para infecções por MRSA ou resistentes a outros antibióticos, não sendo primeira escolha para pneumonia comunitária típica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1efe14a4-570c-4ce1-b9da-1eda889c7bea",
+  "usage": {
+    "completion_tokens": 297,
+    "prompt_tokens": 448,
+    "total_tokens": 745,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

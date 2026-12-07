@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:04.142903+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_25",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "796f5f3d117101ec82140cfeab52ffe4a7955a158fadfec2793b118c72366c22",
+  "elapsed_seconds": 3.963,
+  "text": "{\"answer\": \"C\", \"justification\": \"O atestado de óbito deve ser preenchido pelo médico que atestou o óbito, que neste caso é o médico de família, pois ele realizou a avaliação clínica e constatou o óbito, e não há suspeita de violência ou necessidade de perícia legal (legista). A determinação das causas de morte segue uma hierarquia: a causa básica é a doença ou lesão que desencadeou o processo mórbido final (neste caso, a broncopneumonia/infecção respiratória aguda); as causas antecedentes são as condições crônicas que predisponham ou agravaram o quadro (DPOC); e as causas contribuintes são as condições prévias que influenciaram o curso da doença (HAS, hemiplegia e sequela de AVC). A alternativa C reflete corretamente o preenchimento pelo médico de família e a correta hierarquização das causas de morte.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O atestado de óbito deve ser preenchido pelo médico que atestou o óbito, que neste caso é o médico de família, pois ele realizou a avaliação clínica e constatou o óbito, e não há suspeita de violência ou necessidade de perícia legal (legista). A determinação das causas de morte segue uma hierarquia: a causa básica é a doença ou lesão que desencadeou o processo mórbido final (neste caso, a broncopneumonia/infecção respiratória aguda); as causas antecedentes são as condições crônicas que predisponham ou agravaram o quadro (DPOC); e as causas contribuintes são as condições prévias que influenciaram o curso da doença (HAS, hemiplegia e sequela de AVC). A alternativa C reflete corretamente o preenchimento pelo médico de família e a correta hierarquização das causas de morte.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-db083e01-462a-43f0-be0b-7a4830d4e481",
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 698,
+    "total_tokens": 905,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 608
+    }
+  }
+}

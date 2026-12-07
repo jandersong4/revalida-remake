@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:49.692334+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5e68e6038866b9b82c9e38454ca11cef08442be8e934360cf63e5d9f62f736e8",
+  "elapsed_seconds": 3.539,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente é Rh negativo (O negativo) e seu parceiro é Rh positivo (A positivo). Ela não recebeu imunoglobulina anti-D após o parto anterior (há 2 anos). O risco de desenvolver anticorpos anti-D e, consequentemente, causar hemólise fetal, existe em gestações subsequentes em mães Rh negativo expostas a sangue Rh positivo (como no parto). A conduta correta é primeiro investigar a presença de anticorpos irregulares (dosagem) para saber se houve sensibilização prévia. Se a dosagem for negativa, a profilaxia com imunoglobulina anti-D deve ser administrada, conforme protocolo padrão, para prevenir a sensibilização. As outras opções estão incorretas: B e C sugerem aplicar a imunoglobulina antes de saber o status de sensibilização, o que não é o protocolo inicial. D sugere aplicação semanal, o que não é o padrão; a profilaxia é geralmente administrada uma única vez após eventos de risco ou conforme protocolo, não semanalmente até 34 semanas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente é Rh negativo (O negativo) e seu parceiro é Rh positivo (A positivo). Ela não recebeu imunoglobulina anti-D após o parto anterior (há 2 anos). O risco de desenvolver anticorpos anti-D e, consequentemente, causar hemólise fetal, existe em gestações subsequentes em mães Rh negativo expostas a sangue Rh positivo (como no parto). A conduta correta é primeiro investigar a presença de anticorpos irregulares (dosagem) para saber se houve sensibilização prévia. Se a dosagem for negativa, a profilaxia com imunoglobulina anti-D deve ser administrada, conforme protocolo padrão, para prevenir a sensibilização. As outras opções estão incorretas: B e C sugerem aplicar a imunoglobulina antes de saber o status de sensibilização, o que não é o protocolo inicial. D sugere aplicação semanal, o que não é o padrão; a profilaxia é geralmente administrada uma única vez após eventos de risco ou conforme protocolo, não semanalmente até 34 semanas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-84d3bc1f-87d0-4bf0-b8de-a9ccaea72e46",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 406,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

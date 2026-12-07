@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:52.073911+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "335cf41a3f1757f9fca9f94485cc7a787850ceca5bbf958e11f8ddc958481c43",
+  "elapsed_seconds": 3.688,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta cefaleia tensional crônica (mais de 6 meses), bilateral, moderada, sem sinais de alarme e exame neurológico normal. As opções A (punção lombar) e C (ressonância magnética) são investigações invasivas ou de imagem, indicadas primariamente quando há sinais de alarme (ex: piora súbita, febre, alterações neurológicas focais, etc.), o que não é o caso. A opção B (reiniciar propranolol) é um tratamento para enxaqueca, não sendo a primeira linha para cefaleia tensional. O tratamento de primeira linha para cefaleia tensional crônica, especialmente quando há impacto funcional significativo, inclui modificações no estilo de vida e, frequentemente, o uso de antidepressivos tricíclicos (como amitriptilina) em doses baixas, que demonstram eficácia no controle da frequência e intensidade das crises, sendo a conduta mais adequada para iniciar o manejo sintomático e preventivo neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta cefaleia tensional crônica (mais de 6 meses), bilateral, moderada, sem sinais de alarme e exame neurológico normal. As opções A (punção lombar) e C (ressonância magnética) são investigações invasivas ou de imagem, indicadas primariamente quando há sinais de alarme (ex: piora súbita, febre, alterações neurológicas focais, etc.), o que não é o caso. A opção B (reiniciar propranolol) é um tratamento para enxaqueca, não sendo a primeira linha para cefaleia tensional. O tratamento de primeira linha para cefaleia tensional crônica, especialmente quando há impacto funcional significativo, inclui modificações no estilo de vida e, frequentemente, o uso de antidepressivos tricíclicos (como amitriptilina) em doses baixas, que demonstram eficácia no controle da frequência e intensidade das crises, sendo a conduta mais adequada para iniciar o manejo sintomático e preventivo neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7647165d-830c-4f43-bdd1-fc5e6349a38e",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 294,
+    "total_tokens": 522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

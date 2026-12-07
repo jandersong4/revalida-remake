@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:03:34.551027+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f1ca7d9489e56577a6fe56b5ff842577f25d8b25c751981baead00867cb649e6",
+  "elapsed_seconds": 2.405,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico de DPOC é confirmado pela espirometria quando há obstrução persistente ao fluxo aéreo, caracterizada por um VEF1/CVF (ou FEV1/FVC) inferior a 0,7 (ou 70%), que não se normaliza completamente após o uso de broncodilatador. A alternativa D descreve corretamente esse critério diagnóstico. A alternativa C descreve o limite para diagnóstico de DPOC em estágios iniciais ou para classificação de gravidade, mas não a confirmação da obstrução persistente após broncodilatador, que é o padrão ouro para o diagnóstico da doença. As alternativas A e B são incorretas pois descrevem valores dentro do normal ou inversos ao esperado para obstrução.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico de DPOC é confirmado pela espirometria quando há obstrução persistente ao fluxo aéreo, caracterizada por um VEF1/CVF (ou FEV1/FVC) inferior a 0,7 (ou 70%), que não se normaliza completamente após o uso de broncodilatador. A alternativa D descreve corretamente esse critério diagnóstico. A alternativa C descreve o limite para diagnóstico de DPOC em estágios iniciais ou para classificação de gravidade, mas não a confirmação da obstrução persistente após broncodilatador, que é o padrão ouro para o diagnóstico da doença. As alternativas A e B são incorretas pois descrevem valores dentro do normal ou inversos ao esperado para obstrução.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8f62ff0f-0c35-4494-96e3-6b8ff90a4a95",
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 289,
+    "total_tokens": 466,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

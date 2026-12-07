@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:08:30.705781+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_97",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "55c9f43d0d02c2711434c3d07f6b85b8e1416352d0208e5f0fe96d17a03bff86",
+  "elapsed_seconds": 3.668,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta um carcinoma epidermoide invasivo do esôfago com estenose importante. A conduta inicial em casos de obstrução esofágica sintomática ou severa, visando restabelecer a passagem alimentar e aliviar sintomas, é a dilatação endoscópica da estenose. O uso de inibidor de bomba de prótons é padrão para controle do refluxo e proteção da mucosa, especialmente se houver componente de refluxo ou para preparo cirúrgico. As outras opções são inapropriadas: a esofagectomia (A) é tratamento definitivo, mas não a conduta inicial imediata sem tentativa de dilatação ou estabilização; a toxina botulínica (B) é usada para disfagia por achalasia, não para carcinoma; e a fundoplicatura (C) é indicada para refluxo gastroesofágico refratário, não como primeira medida em lesão neoplásica obstrutiva. Portanto, a dilatação endoscópica associada a IBP é a conduta inicial mais apropriada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um carcinoma epidermoide invasivo do esôfago com estenose importante. A conduta inicial em casos de obstrução esofágica sintomática ou severa, visando restabelecer a passagem alimentar e aliviar sintomas, é a dilatação endoscópica da estenose. O uso de inibidor de bomba de prótons é padrão para controle do refluxo e proteção da mucosa, especialmente se houver componente de refluxo ou para preparo cirúrgico. As outras opções são inapropriadas: a esofagectomia (A) é tratamento definitivo, mas não a conduta inicial imediata sem tentativa de dilatação ou estabilização; a toxina botulínica (B) é usada para disfagia por achalasia, não para carcinoma; e a fundoplicatura (C) é indicada para refluxo gastroesofágico refratário, não como primeira medida em lesão neoplásica obstrutiva. Portanto, a dilatação endoscópica associada a IBP é a conduta inicial mais apropriada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f84133aa-68c6-458c-9cb5-4db5cc5f7311",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 375,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

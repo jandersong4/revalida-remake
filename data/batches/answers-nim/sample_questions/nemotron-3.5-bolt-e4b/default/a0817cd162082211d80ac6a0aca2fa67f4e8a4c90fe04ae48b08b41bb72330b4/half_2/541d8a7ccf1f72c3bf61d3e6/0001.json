@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:12.269624+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "65c6988cc57bb5ed9684fda88bbbcde31ca0e100f9d5f4e35d6e585189191f46",
+  "elapsed_seconds": 4.219,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico da paciente (dor musculoesquelética difusa há mais de 6 meses, fadiga, sono não reparador, rigidez matinal, piora com estresse e melhora com repouso, sem sinais sistêmicos como febre ou perda de peso) é altamente sugestivo de Fibromialgia. Os achados do exame físico, como a dor à compressão e palpação muscular difusa, e a sensibilidade em pontos específicos (incluindo a dor induzida pela insuflação do esfigmomanômetro, um teste de sensibilidade comum), corroboram este diagnóstico. Os exames laboratoriais (hemograma, PCR, TSH, T4 livre, VHS) estão normais, descartando causas inflamatórias ou tireoidianas (B). Embora transtornos psicossomáticos (C) e depressão (D) possam coexistir ou mimetizar sintomas, a descrição clínica e os achados somáticos específicos apontam primariamente para Fibromialgia, que é uma síndrome de dor crônica caracterizada por hipersensibilidade central, e não apenas um transtorno puramente psicossomático ou depressivo isolado, dado o padrão de dor difusa e a resposta aos estímulos físicos descritos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico da paciente (dor musculoesquelética difusa há mais de 6 meses, fadiga, sono não reparador, rigidez matinal, piora com estresse e melhora com repouso, sem sinais sistêmicos como febre ou perda de peso) é altamente sugestivo de Fibromialgia. Os achados do exame físico, como a dor à compressão e palpação muscular difusa, e a sensibilidade em pontos específicos (incluindo a dor induzida pela insuflação do esfigmomanômetro, um teste de sensibilidade comum), corroboram este diagnóstico. Os exames laboratoriais (hemograma, PCR, TSH, T4 livre, VHS) estão normais, descartando causas inflamatórias ou tireoidianas (B). Embora transtornos psicossomáticos (C) e depressão (D) possam coexistir ou mimetizar sintomas, a descrição clínica e os achados somáticos específicos apontam primariamente para Fibromialgia, que é uma síndrome de dor crônica caracterizada por hipersensibilidade central, e não apenas um transtorno puramente psicossomático ou depressivo isolado, dado o padrão de dor difusa e a resposta aos estímulos físicos descritos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-15f5cf50-4835-42da-8001-00cb05c0ca0b",
+  "usage": {
+    "completion_tokens": 278,
+    "prompt_tokens": 475,
+    "total_tokens": 753,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

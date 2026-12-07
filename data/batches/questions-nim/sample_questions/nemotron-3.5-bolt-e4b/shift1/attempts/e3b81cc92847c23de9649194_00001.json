@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_24",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "873750a8e54d0a83d293a3a8e552cdbaa575384a1b0f448d61fda5a07fcc4281",
+  "timestamp": "2026-11-27T04:15:10.796538+00:00",
+  "raw_response": {
+    "id": "chatcmpl-5d67b883-3114-4e3a-a36b-a1231c4e6783",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma gestante com diabetes mellitus tipo 1 e sinais clínicos sugestivos de hipotireoidismo subclínico, com TSH de 5,0 mcU/L e T4 livre de 0,6 ng/L, após o início da reposição com levotiroxina, o monitoramento laboratorial inicial deve ser realizado com dosagem mensal de\\nA) TSH e T4 livre, para reduzir o risco de feto grande para a idade gestacional.\\nB) T3 livre, com a finalidade de reduzir o risco de abortamento.\\nC) T4 livre, a fim de se reduzir o risco de pré-eclâmpsia.\\nD) TSH, para se evitar o parto prematuro.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795752910,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 159,
+      "prompt_tokens": 518,
+      "total_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-5d67b883-3114-4e3a-a36b-a1231c4e6783",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma gestante com diabetes mellitus tipo 1 e sinais clínicos sugestivos de hipotireoidismo subclínico, com TSH de 5,0 mcU/L e T4 livre de 0,6 ng/L, após o início da reposição com levotiroxina, o monitoramento laboratorial inicial deve ser realizado com dosagem mensal de\\nA) TSH e T4 livre, para reduzir o risco de feto grande para a idade gestacional.\\nB) T3 livre, com a finalidade de reduzir o risco de abortamento.\\nC) T4 livre, a fim de se reduzir o risco de pré-eclâmpsia.\\nD) TSH, para se evitar o parto prematuro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 518,
+    "total_tokens": 677,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:19:32.358196+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ee7777ef76f6a364868b9e067c54c95f06cf54de08f17f698c8c2218d257476c",
+  "elapsed_seconds": 1.271,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta história de trauma craniano com perda de consciência e vômito, além de alteração do nível de consciência (responde de forma confusa). Segundo as diretrizes do Revalida e protocolos de traumatismo craniano, este cenário classifica o caso como traumatismo moderado. A conduta adequada para traumatismo moderado é a realização de tomografia computadorizada de crânio para excluir lesões estruturais e a avaliação clínica seriada para monitorização de possíveis deteriorações neurológicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta história de trauma craniano com perda de consciência e vômito, além de alteração do nível de consciência (responde de forma confusa). Segundo as diretrizes do Revalida e protocolos de traumatismo craniano, este cenário classifica o caso como traumatismo moderado. A conduta adequada para traumatismo moderado é a realização de tomografia computadorizada de crânio para excluir lesões estruturais e a avaliação clínica seriada para monitorização de possíveis deteriorações neurológicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9b6f4969-95e1-4b11-86db-fc9fd9ac5aa3",
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 476,
+    "total_tokens": 603,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

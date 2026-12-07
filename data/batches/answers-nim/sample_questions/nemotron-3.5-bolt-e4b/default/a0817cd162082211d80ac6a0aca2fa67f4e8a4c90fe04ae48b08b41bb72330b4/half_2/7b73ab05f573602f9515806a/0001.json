@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:59.708721+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e81b0e04438b7dfa9fa4c12d5acd3fd6ed5c8cf582e6a229b1ac012dbff57328",
+  "elapsed_seconds": 8.247,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresentou quadro de pneumonia comunitária (consolidação em lobo inferior direito com derrame pleural). O tratamento inicial com amoxicilina + clavulanato foi instituído. Os resultados da punção pleural (líquido amarelo-citrino, 2.300 células com predomínio de neutrófilos, pH 7,3, glicose 60 mg/dL, LHD 300 U/L, proteína 4 g/L) são sugestivos de um processo infeccioso (exsudato inflamatório/purulento), mas o Gram negativo não identificou bactérias. A glicose pleural (60 mg/dL) está baixa, o que sugere inflamação significativa ou infecção. A glicose sérica (80 mg/dL) está normal. A presença de derrame pleural em pneumonia requer investigação etiológica, especialmente para tuberculose, que é importante no contexto brasileiro e pode não ser capturada apenas pelo Gram. A solicitação de BAAR em escarro é fundamental para rastrear tuberculose, que pode cursar com quadro de pneumonia e derrame pleural, mesmo com melhora clínica inicial. Manter o antibiótico inicial (amoxicilina+clavulanato) enquanto se investiga a etiologia (BAAR) é a conduta mais prudente, em vez de suspender ou apenas aguardar (B). A drenagem de tórax (A) não é indicada apenas com base nos dados atuais, pois o derrame é pequeno (200 mL) e o paciente está estável. A troca imediata de antibiótico (C) não é justificada sem evidência de falha terapêutica ou suspeita de resistência, sendo prioritária a investigação etiológica (BAAR).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresentou quadro de pneumonia comunitária (consolidação em lobo inferior direito com derrame pleural). O tratamento inicial com amoxicilina + clavulanato foi instituído. Os resultados da punção pleural (líquido amarelo-citrino, 2.300 células com predomínio de neutrófilos, pH 7,3, glicose 60 mg/dL, LHD 300 U/L, proteína 4 g/L) são sugestivos de um processo infeccioso (exsudato inflamatório/purulento), mas o Gram negativo não identificou bactérias. A glicose pleural (60 mg/dL) está baixa, o que sugere inflamação significativa ou infecção. A glicose sérica (80 mg/dL) está normal. A presença de derrame pleural em pneumonia requer investigação etiológica, especialmente para tuberculose, que é importante no contexto brasileiro e pode não ser capturada apenas pelo Gram. A solicitação de BAAR em escarro é fundamental para rastrear tuberculose, que pode cursar com quadro de pneumonia e derrame pleural, mesmo com melhora clínica inicial. Manter o antibiótico inicial (amoxicilina+clavulanato) enquanto se investiga a etiologia (BAAR) é a conduta mais prudente, em vez de suspender ou apenas aguardar (B). A drenagem de tórax (A) não é indicada apenas com base nos dados atuais, pois o derrame é pequeno (200 mL) e o paciente está estável. A troca imediata de antibiótico (C) não é justificada sem evidência de falha terapêutica ou suspeita de resistência, sendo prioritária a investigação etiológica (BAAR).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dd7f1d0e-b300-4a69-a719-e870bee67d52",
+  "usage": {
+    "completion_tokens": 384,
+    "prompt_tokens": 672,
+    "total_tokens": 1056,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

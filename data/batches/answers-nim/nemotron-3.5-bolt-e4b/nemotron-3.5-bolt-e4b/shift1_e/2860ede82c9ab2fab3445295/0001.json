@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:32.585454+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "34090f5eb5865787523ed11dd65cdcf04a3640e1c9ba237af1c0fb29976ab27e",
+  "elapsed_seconds": 2.931,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta poliúria, polidipsia e desidratação leve após gastroenterite, com densidade urinária baixa e ausência de infecção. O relato de 'não conseguir urinar espontaneamente' em um contexto de desidratação leve e sem sinais de obstrução (trauma, equimoses, uretrorragia, globo vesical palpável) sugere mais uma alteração transitória ou um quadro de hipovolemia/desidratação leve, e não uma retenção urinária obstrutiva aguda. A conduta inicial mais segura e adequada para desidratação leve pós-gastroenterite é a hidratação venosa (reposição volêmica). As opções A e B (sondagem/cistostomia) são invasivas e desnecessárias sem evidência clara de retenção obstrutiva. A opção C (diurético endovenoso) é contraindicada em um quadro de desidratação/hipovolemia, pois pioraria a depleção volêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta poliúria, polidipsia e desidratação leve após gastroenterite, com densidade urinária baixa e ausência de infecção. O relato de 'não conseguir urinar espontaneamente' em um contexto de desidratação leve e sem sinais de obstrução (trauma, equimoses, uretrorragia, globo vesical palpável) sugere mais uma alteração transitória ou um quadro de hipovolemia/desidratação leve, e não uma retenção urinária obstrutiva aguda. A conduta inicial mais segura e adequada para desidratação leve pós-gastroenterite é a hidratação venosa (reposição volêmica). As opções A e B (sondagem/cistostomia) são invasivas e desnecessárias sem evidência clara de retenção obstrutiva. A opção C (diurético endovenoso) é contraindicada em um quadro de desidratação/hipovolemia, pois pioraria a depleção volêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-65b81316-ed08-4861-b948-e61f1a9ebb11",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 355,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:42.676079+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b10fb3e74a757cb89612fd57d556b5efd856849a1b40099826c751d9e8aad6d8",
+  "elapsed_seconds": 3.229,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está no 5º dia pós-operatório de gastroduodenopancreatectomia, um procedimento que envolve o pâncreas. Embora a drenagem seja clara e límpida (sugerindo ausência de infecção franca no momento), a principal complicação a ser investigada em um dreno abdominal pós-pancreatectomia é a pancreatite ou infecção do sítio cirúrgico. A presença de drenagem, mesmo que inicialmente límpida, exige monitoramento. A cultura e o antibiograma da secreção são essenciais para identificar a presença de infecção (septicemia ou infecção do sítio cirúrgico) e guiar o tratamento antibiótico adequado, sendo o passo diagnóstico primário para complicação infecciosa. As outras opções são menos indicadas neste momento: A (USG endoscópica) e D (CPRE) são mais invasivas e indicadas para avaliar ductos biliares/pancreáticos, não sendo o primeiro passo para avaliar a drenagem. C (Amilase/Lipase) pode ser útil, mas a cultura é mais direta para confirmar infecção bacteriana, que é a complicação mais urgente a ser descartada/confirmada no contexto de drenagem pós-cirúrgica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está no 5º dia pós-operatório de gastroduodenopancreatectomia, um procedimento que envolve o pâncreas. Embora a drenagem seja clara e límpida (sugerindo ausência de infecção franca no momento), a principal complicação a ser investigada em um dreno abdominal pós-pancreatectomia é a pancreatite ou infecção do sítio cirúrgico. A presença de drenagem, mesmo que inicialmente límpida, exige monitoramento. A cultura e o antibiograma da secreção são essenciais para identificar a presença de infecção (septicemia ou infecção do sítio cirúrgico) e guiar o tratamento antibiótico adequado, sendo o passo diagnóstico primário para complicação infecciosa. As outras opções são menos indicadas neste momento: A (USG endoscópica) e D (CPRE) são mais invasivas e indicadas para avaliar ductos biliares/pancreáticos, não sendo o primeiro passo para avaliar a drenagem. C (Amilase/Lipase) pode ser útil, mas a cultura é mais direta para confirmar infecção bacteriana, que é a complicação mais urgente a ser descartada/confirmada no contexto de drenagem pós-cirúrgica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4c785094-5a0d-4bc5-a6e1-c8d36105e526",
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 321,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

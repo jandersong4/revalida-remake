@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:19.754884+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "93a1276e14aa517aa3aff86fadc7b87f5669fe38bf7990e34f0fa25d37874dd4",
+  "elapsed_seconds": 5.766,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta hipertensão arterial sistêmica (HAS) de início recente (<1 ano), hematúria macroscópica recorrente (especialmente após infecções de vias aéreas superiores), hipertensão descontrolada (160/100 mmHg), edema e proteinúria discreta com cilindros hemáticos no sedimento urinário. A presença de hematúria, hipertensão e cilindros hemáticos é característica de uma síndrome nefrítica. A nefropatia por IgA (ou glomerulonefrite por IgA) é classicamente associada a episódios de hematúria (muitas vezes pós-infecciosa) e pode se manifestar em pacientes com HAS, encaixando-se melhor neste quadro clínico do que as outras opções. Síndrome nefrótica é definida primariamente por proteinúria maciça (>3,5g/dia) e hipoalbuminemia, o que não é o caso (proteinúria discreta). Doença de lesões mínimas causa hematúria e proteinúria, mas tipicamente sem sinais nefríticos proeminentes (como cilindros hemáticos ou HAS grave inicial). Amiloidose e nefropatia membranosa geralmente têm apresentações mais crônicas ou específicas, e a associação com infecções de vias aéreas superiores aponta fortemente para a nefropatia por IgA.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta hipertensão arterial sistêmica (HAS) de início recente (<1 ano), hematúria macroscópica recorrente (especialmente após infecções de vias aéreas superiores), hipertensão descontrolada (160/100 mmHg), edema e proteinúria discreta com cilindros hemáticos no sedimento urinário. A presença de hematúria, hipertensão e cilindros hemáticos é característica de uma síndrome nefrítica. A nefropatia por IgA (ou glomerulonefrite por IgA) é classicamente associada a episódios de hematúria (muitas vezes pós-infecciosa) e pode se manifestar em pacientes com HAS, encaixando-se melhor neste quadro clínico do que as outras opções. Síndrome nefrótica é definida primariamente por proteinúria maciça (>3,5g/dia) e hipoalbuminemia, o que não é o caso (proteinúria discreta). Doença de lesões mínimas causa hematúria e proteinúria, mas tipicamente sem sinais nefríticos proeminentes (como cilindros hemáticos ou HAS grave inicial). Amiloidose e nefropatia membranosa geralmente têm apresentações mais crônicas ou específicas, e a associação com infecções de vias aéreas superiores aponta fortemente para a nefropatia por IgA.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1a7bfbe3-92b0-4aa8-a650-9ba6bc771823",
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 328,
+    "total_tokens": 628,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

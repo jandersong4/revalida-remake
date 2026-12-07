@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:04:33.945873+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "91dd415b08c9f5d74eca314ca151b02d9ae82a12fd93d801c6852b32261f9601",
+  "elapsed_seconds": 2.575,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de lesão urogenital traumática grave com hematúria pelo meato uretral, distensão vesical e sangramento ativo. A impossibilidade de micção espontânea associada a sangramento ativo e distensão vesical indica obstrução ou lesão que impede o esvaziamento normal. A cistostomia por punção (cateterismo vesical de emergência) é a conduta inicial mais adequada para drenar a bexiga, controlar o sangramento e permitir a avaliação urológica, evitando complicações como rupturas vesicais ou lesões ureterais adicionais. A passagem de sonda vesical de demora (A) é contraindicada em casos de sangramento ativo e lesão traumática grave devido ao risco de piorar o sangramento. O estímulo com diurético (C) e o incremento de hidratação (D) são inadequados, pois o paciente não consegue urinar e o acúmulo de urina pode agravar o quadro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de lesão urogenital traumática grave com hematúria pelo meato uretral, distensão vesical e sangramento ativo. A impossibilidade de micção espontânea associada a sangramento ativo e distensão vesical indica obstrução ou lesão que impede o esvaziamento normal. A cistostomia por punção (cateterismo vesical de emergência) é a conduta inicial mais adequada para drenar a bexiga, controlar o sangramento e permitir a avaliação urológica, evitando complicações como rupturas vesicais ou lesões ureterais adicionais. A passagem de sonda vesical de demora (A) é contraindicada em casos de sangramento ativo e lesão traumática grave devido ao risco de piorar o sangramento. O estímulo com diurético (C) e o incremento de hidratação (D) são inadequados, pois o paciente não consegue urinar e o acúmulo de urina pode agravar o quadro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2b924682-426b-4388-b536-c79a9d55a302",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 326,
+    "total_tokens": 564,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

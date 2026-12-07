@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_94",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "490f73168d349714422aaa6197c2747607bf7e3a62c2d3f1dd9979235ef2ec9c",
+  "timestamp": "2026-11-27T04:34:15.844647+00:00",
+  "raw_response": {
+    "id": "chatcmpl-65d1c9c3-7f93-4cf7-9293-5e500ae2af20",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 72 anos, com histórico de uso crônico de AINEs e múltiplas comorbidades (HAS, DM2), apresenta dor epigástrica intensa, vômitos persistentes e sinais de instabilidade hemodinâmica (PA 80/50 mmHg) em pronto-socorro. A avaliação inicial sugere perfuração de úlcera gástrica. Qual a conduta terapêutica imediata e definitiva mais apropriada neste cenário de instabilidade grave?\\nA) Solicitar endoscopia com biópsias seriadas para excluir neoplasia gástrica e pesquisar *Helicobacter pylori*.\\nB) Indicar tratamento operatório pela localização da úlcera e risco de perfuração.\\nC) Prescrever inibidor de secreção gástrica por 6 a 8 semanas e solicitar endoscopia com pesquisa de *Helicobacter pylori*, avaliando a cicatrização.\\nD) Prescrever inibidor da secreção gástrica e tratar *Helicobacter pylori* empiricamente por sua prevalência em ulcerosos, evitando recidiva.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795754055,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 238,
+      "prompt_tokens": 467,
+      "total_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-65d1c9c3-7f93-4cf7-9293-5e500ae2af20",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 72 anos, com histórico de uso crônico de AINEs e múltiplas comorbidades (HAS, DM2), apresenta dor epigástrica intensa, vômitos persistentes e sinais de instabilidade hemodinâmica (PA 80/50 mmHg) em pronto-socorro. A avaliação inicial sugere perfuração de úlcera gástrica. Qual a conduta terapêutica imediata e definitiva mais apropriada neste cenário de instabilidade grave?\\nA) Solicitar endoscopia com biópsias seriadas para excluir neoplasia gástrica e pesquisar *Helicobacter pylori*.\\nB) Indicar tratamento operatório pela localização da úlcera e risco de perfuração.\\nC) Prescrever inibidor de secreção gástrica por 6 a 8 semanas e solicitar endoscopia com pesquisa de *Helicobacter pylori*, avaliando a cicatrização.\\nD) Prescrever inibidor da secreção gástrica e tratar *Helicobacter pylori* empiricamente por sua prevalência em ulcerosos, evitando recidiva.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 467,
+    "total_tokens": 705,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

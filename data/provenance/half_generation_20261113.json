@@ -1,0 +1,143 @@
+{
+  "spec": "Specs/Spec 10.md",
+  "status": "exploratory_generation_both_proofs_complete",
+  "model": "gpt-4.1",
+  "temperature": 0,
+  "outputs": {
+    "half_1": {
+      "runs": [
+        {
+          "run_dir": "data/batches/half_1_prompt/20261113T172518Z_a124254d",
+          "batch_id": "batch_6af74808d0308190873cb76cf8d70b96",
+          "request_count": 85,
+          "accepted_count": 85,
+          "failed_ids": [],
+          "manifest_sha256": "ba901e712e5049920f61d257b02f519e47eb96524879d23d523900ab6d601fea",
+          "output_jsonl_sha256": "06cf86f6a98c2ac3758aa90c5812cf05f43362ab238c3731e8ff6b1b77e73156"
+        }
+      ],
+      "prompt_xlsx": "data/prontos/half_1_prompt.xlsx",
+      "prompt_xlsx_sha256": "70915710daf1fdb177cbb356890c69940a2763c408744aa64481a521220d2000",
+      "filled": 85,
+      "pending_ids": [],
+      "proof_xlsx": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_1.xlsx",
+      "proof_xlsx_sha256": "3468a951d8bcf18c203c34bc9d174654a78269e05874f29307029f3bbd3a1e0e"
+    },
+    "half_2": {
+      "runs": [
+        {
+          "run_dir": "data/batches/half_2_prompt/20261113T172518Z_d6ed889c",
+          "batch_id": "batch_6af7480b79648190be8d85aaa794ee28",
+          "request_count": 85,
+          "accepted_count": 61,
+          "failed_ids": [
+            "revalida_2025_5",
+            "revalida_2025_9",
+            "revalida_2025_15",
+            "revalida_2025_18",
+            "revalida_2025_22",
+            "revalida_2025_28",
+            "revalida_2025_35",
+            "revalida_2025_39",
+            "revalida_2025_40",
+            "revalida_2025_46",
+            "revalida_2025_58",
+            "revalida_2025_59",
+            "revalida_2025_63",
+            "revalida_2025_64",
+            "revalida_2025_65",
+            "revalida_2025_69",
+            "revalida_2025_72",
+            "revalida_2025_77",
+            "revalida_2025_78",
+            "revalida_2025_80",
+            "revalida_2025_82",
+            "revalida_2025_98",
+            "revalida_2025_99",
+            "revalida_2025_100"
+          ],
+          "manifest_sha256": "04345fbd59997a1a7acb527087312a31400a5724776c0eaf764e46fc05e67a2d",
+          "output_jsonl_sha256": "fe1aab39522186e08d9d569fc3822433abb1326516e481b95df23f8a75cbd3ed"
+        },
+        {
+          "run_dir": "data/batches/half_2_prompt/20261113T172927Z_bc804b07",
+          "batch_id": "batch_6af748fca8108190a1558ef9e3527289",
+          "request_count": 24,
+          "accepted_count": 11,
+          "failed_ids": [
+            "revalida_2025_9",
+            "revalida_2025_15",
+            "revalida_2025_22",
+            "revalida_2025_28",
+            "revalida_2025_35",
+            "revalida_2025_40",
+            "revalida_2025_58",
+            "revalida_2025_59",
+            "revalida_2025_63",
+            "revalida_2025_65",
+            "revalida_2025_72",
+            "revalida_2025_80",
+            "revalida_2025_98"
+          ],
+          "manifest_sha256": "b8ae9046590b806a2a7edb8173108a80dbd4fa15252b9f982291ff3cecac88e4",
+          "output_jsonl_sha256": "991076d37faddd24e5c6a409a7b2250b4087922a3cbaee15f68aa1356cfad220"
+        },
+        {
+          "run_dir": "data/batches/half_2_prompt/20261113T173123Z_77294720",
+          "batch_id": "batch_6af7496cdecc8190bc1afb9025e7bc94",
+          "request_count": 13,
+          "accepted_count": 2,
+          "failed_ids": [
+            "revalida_2025_9",
+            "revalida_2025_15",
+            "revalida_2025_22",
+            "revalida_2025_35",
+            "revalida_2025_40",
+            "revalida_2025_58",
+            "revalida_2025_59",
+            "revalida_2025_63",
+            "revalida_2025_65",
+            "revalida_2025_72",
+            "revalida_2025_80"
+          ],
+          "manifest_sha256": "79ff4ec72c0fe9f37be55a5484fbd984e11a3c056969c8c600afebc9457b5c6c",
+          "output_jsonl_sha256": "f071de89fb1d6cd0af58bd6be5e292c1e0120f4aaabbfb6660ed758afe92c5ea"
+        },
+        {
+          "run_dir": "data/batches/half_2_prompt/20261113T180010Z_7c33384b",
+          "batch_id": "batch_6af7502f18c481908be813bc3d6aa0ee",
+          "request_count": 11,
+          "accepted_count": 0,
+          "failed_ids": [
+            "revalida_2025_9",
+            "revalida_2025_15",
+            "revalida_2025_22",
+            "revalida_2025_35",
+            "revalida_2025_40",
+            "revalida_2025_58",
+            "revalida_2025_59",
+            "revalida_2025_63",
+            "revalida_2025_65",
+            "revalida_2025_72",
+            "revalida_2025_80"
+          ],
+          "manifest_sha256": "9644919c09a3604be978ebb3396b2040ae7c2b3654f173e5c58474b2588827b9",
+          "output_jsonl_sha256": "8fd84a29849063022d3765abba8a7a716af4768b60772dfdffcb92294daeb185"
+        }
+      ],
+      "prompt_xlsx": "data/prontos/half_2_prompt.xlsx",
+      "prompt_xlsx_sha256": "3c157cbbae86fdb627b7439b2c8a9813f9714dfbe7a2fc46492c4c1bdb31e679",
+      "filled": 85,
+      "pending_ids": [],
+      "proof_xlsx": "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_2.xlsx",
+      "proof_xlsx_sha256": "70c4a423fde64f27b347919353495b52e05ff96412ca88d14f1c1f5238341979",
+      "policy_acceptance": {
+        "selection_path": "data/batches/half_2_prompt/policy_accept_latest_20261113/selection.json",
+        "selection_sha256": "af6ae1587d2ad7cec8d8ae4af14c29cb7c604d886bab40bf79cc3a2cbcc21ad2",
+        "source_run": "data/batches/half_2_prompt/20261113T180010Z_7c33384b",
+        "selected_count": 11,
+        "fragment_preservation_required": false
+      }
+    }
+  }
+}

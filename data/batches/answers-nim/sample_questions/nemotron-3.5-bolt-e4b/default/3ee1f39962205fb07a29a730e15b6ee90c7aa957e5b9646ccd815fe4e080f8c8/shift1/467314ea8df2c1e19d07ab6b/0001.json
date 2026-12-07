@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:23.333846+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_88",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e142b0ca9a129124f236c418fcfae8b669df798fa12708415a160e9e6662f2c8",
+  "elapsed_seconds": 3.201,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sinais de cicatrização adequada (sem sinais de infecção, dor, abaulamento ou equimose) 7 dias após a sutura de um ferimento corto-contuso de 10 cm. Em feridas limpas e sem sinais inflamatórios, a remoção dos pontos pode ser realizada no tempo usual (geralmente entre 7 a 14 dias, dependendo da localização e tipo de sutura). Como a cicatrização está boa, a remoção de todos os pontos é indicada. A manutenção da aproximação das bordas com esparadrapo microporoso (ou curativo seco) é suficiente para manter a integridade da linha de sutura sem necessidade de manter os pontos por mais tempo ou de intervenções desnecessárias (como antibióticos ou revisão de hemostasia). As outras opções são inadequadas: B) Antibiótico não é necessário sem sinais de infecção; C) Não há sinais de problemas de hemostasia; D) Não há indicação de drenagem, pois a cicatrização está boa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de cicatrização adequada (sem sinais de infecção, dor, abaulamento ou equimose) 7 dias após a sutura de um ferimento corto-contuso de 10 cm. Em feridas limpas e sem sinais inflamatórios, a remoção dos pontos pode ser realizada no tempo usual (geralmente entre 7 a 14 dias, dependendo da localização e tipo de sutura). Como a cicatrização está boa, a remoção de todos os pontos é indicada. A manutenção da aproximação das bordas com esparadrapo microporoso (ou curativo seco) é suficiente para manter a integridade da linha de sutura sem necessidade de manter os pontos por mais tempo ou de intervenções desnecessárias (como antibióticos ou revisão de hemostasia). As outras opções são inadequadas: B) Antibiótico não é necessário sem sinais de infecção; C) Não há sinais de problemas de hemostasia; D) Não há indicação de drenagem, pois a cicatrização está boa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a6ec7ef3-5ed0-4731-957b-8b896c531a81",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 334,
+    "total_tokens": 576,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

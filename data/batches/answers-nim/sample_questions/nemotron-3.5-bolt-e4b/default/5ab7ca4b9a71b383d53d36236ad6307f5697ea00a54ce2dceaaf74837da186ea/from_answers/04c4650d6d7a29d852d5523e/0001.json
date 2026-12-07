@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:29.792791+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "dbbdf05e7511ab64e4ece404ca1837f76c137b6bfca426f59be50a4813818d76",
+  "elapsed_seconds": 5.041,
+  "text": "{\"answer\": \"A\", \"justification\": \"A profilaxia da doença hemolítica do recém-nascido por incompatibilidade Rh (Rh negativo materno e parceiro Rh positivo) é indicada após eventos de risco (como parto, aborto, amniocentese, etc.) ou rotineiramente em gestações de risco. No entanto, a aplicação da imunoglobulina anti-D (RhoGAM) é indicada *após* a identificação de risco ou em momentos específicos, e não rotineiramente no início do pré-natal sem evidência de risco ou sensibilização. A conduta inicial correta é verificar a presença de anticorpos irregulares (sorologia) para confirmar a ausência de sensibilização prévia. Se o resultado for negativo, a profilaxia (imunoglobulina anti-D) é administrada em momentos de risco (geralmente após 28 semanas, ou conforme protocolo local, mas a avaliação laboratorial precede a aplicação profilática rotineira). As opções B, C e D sugerem aplicação imediata ou rotineira sem a confirmação laboratorial prévia, o que não é o protocolo padrão. Portanto, a avaliação laboratorial (dosagem de anticorpos irregulares) deve vir antes da decisão de aplicar a imunoglobulina anti-D, caso o resultado seja negativo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A profilaxia da doença hemolítica do recém-nascido por incompatibilidade Rh (Rh negativo materno e parceiro Rh positivo) é indicada após eventos de risco (como parto, aborto, amniocentese, etc.) ou rotineiramente em gestações de risco. No entanto, a aplicação da imunoglobulina anti-D (RhoGAM) é indicada *após* a identificação de risco ou em momentos específicos, e não rotineiramente no início do pré-natal sem evidência de risco ou sensibilização. A conduta inicial correta é verificar a presença de anticorpos irregulares (sorologia) para confirmar a ausência de sensibilização prévia. Se o resultado for negativo, a profilaxia (imunoglobulina anti-D) é administrada em momentos de risco (geralmente após 28 semanas, ou conforme protocolo local, mas a avaliação laboratorial precede a aplicação profilática rotineira). As opções B, C e D sugerem aplicação imediata ou rotineira sem a confirmação laboratorial prévia, o que não é o protocolo padrão. Portanto, a avaliação laboratorial (dosagem de anticorpos irregulares) deve vir antes da decisão de aplicar a imunoglobulina anti-D, caso o resultado seja negativo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0062cea2-3f0f-47f0-abde-0d97f94fa559",
+  "usage": {
+    "completion_tokens": 277,
+    "prompt_tokens": 346,
+    "total_tokens": 623,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

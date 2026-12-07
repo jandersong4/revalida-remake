@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:11.108660+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fc7b2ec251862ba0bf643489417312a8583b418cf35bb24eb8472471034f9d2b",
+  "elapsed_seconds": 3.302,
+  "text": "{\"answer\": \"D\", \"justification\": \"A frequência cardíaca fetal (FCF) de 100 bpm em uma gestação a termo (40 semanas) é considerada bradicardia, mas o enunciado especifica que não há sinais de sofrimento fetal agudo ou desacelerações tardias na cardiotocografia, e a paciente está em posição supina. A compressão da veia cava (síndrome da hipóxia por compressão supina) é uma causa comum de bradicardia transitória em decúbito dorsal. A conduta inicial mais segura e não invasiva é otimizar a oxigenação (administrar oxigênio) e aliviar a compressão (mudar a posição da gestante, por exemplo, para lateral esquerda), seguida de reavaliação da FCF. As opções A e B estão incorretas pois não há sofrimento fetal agudo. A opção C (tocolíticos) é inadequada, pois o objetivo não é reduzir a atividade uterina, mas sim avaliar e tratar a bradicardia transitória, e não há indicação de inibição do trabalho de parto neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A frequência cardíaca fetal (FCF) de 100 bpm em uma gestação a termo (40 semanas) é considerada bradicardia, mas o enunciado especifica que não há sinais de sofrimento fetal agudo ou desacelerações tardias na cardiotocografia, e a paciente está em posição supina. A compressão da veia cava (síndrome da hipóxia por compressão supina) é uma causa comum de bradicardia transitória em decúbito dorsal. A conduta inicial mais segura e não invasiva é otimizar a oxigenação (administrar oxigênio) e aliviar a compressão (mudar a posição da gestante, por exemplo, para lateral esquerda), seguida de reavaliação da FCF. As opções A e B estão incorretas pois não há sofrimento fetal agudo. A opção C (tocolíticos) é inadequada, pois o objetivo não é reduzir a atividade uterina, mas sim avaliar e tratar a bradicardia transitória, e não há indicação de inibição do trabalho de parto neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4ea1305c-074a-47c4-b716-748b8b8e5484",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 366,
+    "total_tokens": 610,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

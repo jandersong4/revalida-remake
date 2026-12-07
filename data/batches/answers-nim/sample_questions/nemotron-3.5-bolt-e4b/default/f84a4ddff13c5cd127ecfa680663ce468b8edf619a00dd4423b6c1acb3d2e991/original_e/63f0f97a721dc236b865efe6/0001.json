@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:52.438259+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_98",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b2c73f76e033232d3c77ab04a18556e8c89a1e74358d78beeb30e66fb9f59e11",
+  "elapsed_seconds": 4.314,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sinais de desidratação (oligúria, taquicardia) e distúrbios eletrolíticos/ácidos (hiponatremia, acidose metabólica com bicarbonato baixo, azotemia - ureia e creatinina elevadas). A fração de excreção de sódio (<1%) indica má resposta à diurese e perda de volume efetivo. A prioridade imediata, após acesso venoso, é a correção da hipovolemia e da desidratação, o que é feito com expansão volêmica endovenosa utilizando solução isotônica, como NaCl 0,9%. A hiponatremia leve (128 mEq/L) e a acidose metabólica (HCO3- 13 mEq/L) são secundárias à depleção volêmica e à perda gastrointestinal. A correção agressiva da acidose (B) ou a diurese (D) ou a terapia renal (C) não são a conduta inicial. A expansão volêmica corrige a hipovolemia, melhora a perfusão renal e ajuda a corrigir os distúrbios metabólicos associados à desidratação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de desidratação (oligúria, taquicardia) e distúrbios eletrolíticos/ácidos (hiponatremia, acidose metabólica com bicarbonato baixo, azotemia - ureia e creatinina elevadas). A fração de excreção de sódio (<1%) indica má resposta à diurese e perda de volume efetivo. A prioridade imediata, após acesso venoso, é a correção da hipovolemia e da desidratação, o que é feito com expansão volêmica endovenosa utilizando solução isotônica, como NaCl 0,9%. A hiponatremia leve (128 mEq/L) e a acidose metabólica (HCO3- 13 mEq/L) são secundárias à depleção volêmica e à perda gastrointestinal. A correção agressiva da acidose (B) ou a diurese (D) ou a terapia renal (C) não são a conduta inicial. A expansão volêmica corrige a hipovolemia, melhora a perfusão renal e ajuda a corrigir os distúrbios metabólicos associados à desidratação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2d09fbcb-7f46-4a1d-a52e-d7dc7ef77852",
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 470,
+    "total_tokens": 730,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

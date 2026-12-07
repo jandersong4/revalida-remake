@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:14.103581+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "15939d9fbe50a23477167a9217b7ce5319625f65a32bbdb562e19ff4a2a55732",
+  "elapsed_seconds": 4.013,
+  "text": "{\"answer\": \"D\", \"justification\": \"A conduta inicial na prevenção da hipoglicemia neonatal, especialmente em recém-nascidos de risco (como filhos de mãe com diabetes gestacional), deve ser baseada na avaliação clínica e não apenas no valor isolado da glicemia capilar. A hipoglicemia sintomática (letargia, hipotonia, convulsão) exige intervenção imediata (reposição de glicose venosa). A opção C está incorreta porque a reposição venosa não é indicada *apenas* porque a glicemia é $\\\\le 60 \\\\text{ mg/dL}$ se o paciente estiver assintomático e em aleitamento materno exclusivo, pois a hipoglicemia assintomática pode ser transitória. A opção A é inadequada, pois o risco é alto e a monitorização passiva não é suficiente. A opção B (complementar com fórmula) pode ser uma estratégia de suporte, mas a prioridade na conduta imediata é a vigilância clínica. Portanto, a reposição venosa deve ser reservada para sinais de hipoglicemia grave (letargia ou convulsão), enquanto a vigilância clínica contínua é fundamental.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A conduta inicial na prevenção da hipoglicemia neonatal, especialmente em recém-nascidos de risco (como filhos de mãe com diabetes gestacional), deve ser baseada na avaliação clínica e não apenas no valor isolado da glicemia capilar. A hipoglicemia sintomática (letargia, hipotonia, convulsão) exige intervenção imediata (reposição de glicose venosa). A opção C está incorreta porque a reposição venosa não é indicada *apenas* porque a glicemia é $\\le 60 \\text{ mg/dL}$ se o paciente estiver assintomático e em aleitamento materno exclusivo, pois a hipoglicemia assintomática pode ser transitória. A opção A é inadequada, pois o risco é alto e a monitorização passiva não é suficiente. A opção B (complementar com fórmula) pode ser uma estratégia de suporte, mas a prioridade na conduta imediata é a vigilância clínica. Portanto, a reposição venosa deve ser reservada para sinais de hipoglicemia grave (letargia ou convulsão), enquanto a vigilância clínica contínua é fundamental.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-701a5068-be8a-4933-8d5b-b12bf97c4e2b",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 328,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

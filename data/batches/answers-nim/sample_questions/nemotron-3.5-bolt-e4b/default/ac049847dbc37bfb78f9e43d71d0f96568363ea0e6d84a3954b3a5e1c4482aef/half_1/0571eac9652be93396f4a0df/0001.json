@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:13.014951+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5d6c0734f1cb874c5a1cdee4dd81fa58371b55a6485da487686abd601abdd9e8",
+  "elapsed_seconds": 8.502,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (febre, tosse produtiva, sinais de consolidação/inflamação pulmonar em criança de 2 anos) sugere uma infecção respiratória aguda, provavelmente uma pneumonia. Em crianças pequenas (menores de 5 anos), a etiologia mais comum é viral, mas a presença de febre alta e sinais focais (murmúrio vesicular diminuído, frêmito toracovocal, crepitações) indica pneumonia bacteriana ou viral grave. Para tratamento ambulatorial de pneumonia em crianças, a amoxicilina é frequentemente a primeira escolha, mas em casos com suspeita de patógenos atípicos ou quando há necessidade de cobertura mais ampla inicial, macrolídeos como a azitromicina são indicados, especialmente se houver fatores de risco ou se a apresentação for mais sugestiva de patógenos atípicos (embora a amoxicilina seja padrão para pneumonias típicas). No entanto, considerando as opções e a prática pediátrica atual, a azitromicina é uma opção robusta para cobertura de patógenos comuns em pediatria e é frequentemente preferida em ambulatório quando há incerteza ou necessidade de boa penetração, embora a amoxicilina seja o padrão ouro para pneumonias típicas não complicadas. Dado que a azitromicina é um macrolídeo eficaz contra patógenos respiratórios comuns em pediatria e é frequentemente utilizada em ambulatório, ela é uma escolha forte. A ceftrixona é injetável e reservada para casos mais graves/hospitalares. Claritromicina é menos usada que azitromicina em pediatria. A amoxicilina (A) seria a primeira escolha clássica para pneumonia bacteriana típica não complicada. Contudo, em provas de múltipla escolha, se o quadro não é classicamente típico e há opções de macrolídeos, a azitromicina (B) é uma escolha segura e amplamente aceita para tratamento ambulatorial pediátrico de infecções respiratórias agudas, cobrindo bem os patógenos mais prevalentes em ambulatório, diferentemente das opções C e D (mais restritas ou hospitalares). Opta-se pela azitromicina como tratamento ambulatorial eficaz e seguro para este grupo etário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (febre, tosse produtiva, sinais de consolidação/inflamação pulmonar em criança de 2 anos) sugere uma infecção respiratória aguda, provavelmente uma pneumonia. Em crianças pequenas (menores de 5 anos), a etiologia mais comum é viral, mas a presença de febre alta e sinais focais (murmúrio vesicular diminuído, frêmito toracovocal, crepitações) indica pneumonia bacteriana ou viral grave. Para tratamento ambulatorial de pneumonia em crianças, a amoxicilina é frequentemente a primeira escolha, mas em casos com suspeita de patógenos atípicos ou quando há necessidade de cobertura mais ampla inicial, macrolídeos como a azitromicina são indicados, especialmente se houver fatores de risco ou se a apresentação for mais sugestiva de patógenos atípicos (embora a amoxicilina seja padrão para pneumonias típicas). No entanto, considerando as opções e a prática pediátrica atual, a azitromicina é uma opção robusta para cobertura de patógenos comuns em pediatria e é frequentemente preferida em ambulatório quando há incerteza ou necessidade de boa penetração, embora a amoxicilina seja o padrão ouro para pneumonias típicas não complicadas. Dado que a azitromicina é um macrolídeo eficaz contra patógenos respiratórios comuns em pediatria e é frequentemente utilizada em ambulatório, ela é uma escolha forte. A ceftrixona é injetável e reservada para casos mais graves/hospitalares. Claritromicina é menos usada que azitromicina em pediatria. A amoxicilina (A) seria a primeira escolha clássica para pneumonia bacteriana típica não complicada. Contudo, em provas de múltipla escolha, se o quadro não é classicamente típico e há opções de macrolídeos, a azitromicina (B) é uma escolha segura e amplamente aceita para tratamento ambulatorial pediátrico de infecções respiratórias agudas, cobrindo bem os patógenos mais prevalentes em ambulatório, diferentemente das opções C e D (mais restritas ou hospitalares). Opta-se pela azitromicina como tratamento ambulatorial eficaz e seguro para este grupo etário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a64c8e50-cbf3-4cc4-bbe5-7a48c623e545",
+  "usage": {
+    "completion_tokens": 492,
+    "prompt_tokens": 340,
+    "total_tokens": 832,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

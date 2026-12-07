@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:27.818027+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c0b1fd1fc01422dcfdf1b6d10575a0a6ccca12e28659a5217b3a6a79f8bc6ed7",
+  "elapsed_seconds": 2.997,
+  "text": "{\"answer\": \"A\", \"justification\": \"As diretrizes atuais de Suporte Avançado de Vida Pediátrico (PALS), alinhadas com as recomendações internacionais (como as do AHA), enfatizam a avaliação rápida da responsividade. Se não houver resposta, deve-se pedir ajuda imediatamente. A avaliação da respiração e da circulação (pulso carotídeo em pediatria, pois o radial é menos confiável em um colapso súbito) deve ser feita simultaneamente. Em caso de ausência de pulso carotídeo e respiração inadequada, o protocolo pediátrico padrão é a sequência de 15 compressões para 2 ventilações (15:2), e não 30:2 (que é o padrão adulto). A alternativa A reflete corretamente esta sequência pediátrica (15:2) e a priorização da avaliação inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "As diretrizes atuais de Suporte Avançado de Vida Pediátrico (PALS), alinhadas com as recomendações internacionais (como as do AHA), enfatizam a avaliação rápida da responsividade. Se não houver resposta, deve-se pedir ajuda imediatamente. A avaliação da respiração e da circulação (pulso carotídeo em pediatria, pois o radial é menos confiável em um colapso súbito) deve ser feita simultaneamente. Em caso de ausência de pulso carotídeo e respiração inadequada, o protocolo pediátrico padrão é a sequência de 15 compressões para 2 ventilações (15:2), e não 30:2 (que é o padrão adulto). A alternativa A reflete corretamente esta sequência pediátrica (15:2) e a priorização da avaliação inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-108ccda0-4407-4721-95b9-c43db63bcdb7",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 466,
+    "total_tokens": 660,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

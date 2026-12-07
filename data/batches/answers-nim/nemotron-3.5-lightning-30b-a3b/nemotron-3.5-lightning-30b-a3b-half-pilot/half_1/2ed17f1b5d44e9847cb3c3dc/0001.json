@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:03:36.332909+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_16",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "eb64986412a3c52e2f53cac99df86eea993f18263a90d4688f3674c194fb44d3",
+  "elapsed_seconds": 3.417,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro clássico de abstinência alcoólica grave, com início 48h após a interrupção do consumo crônico. Os sintomas (agitação, confusão mental, tremores, sudorese, taquicardia e hipertensão) são característicos do Delirium Tremens. A conduta inicial adequada no manejo da abstinência alcoólica grave é o uso de benzodiazepínicos intravenosos (como diazepam), que são os fármacos de escolha para controlar os sintomas autonômicos e prevenir complicações como convulsões e agitação severa. Antipsicóticos (como haloperidol) são contraindicados como primeira linha, pois podem baixar o limiar convulsivo e piorar o quadro. As opções C e D descrevem encefalopatia hipertensiva, que não se encaixa no cenário de abstinência alcoólica aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro clássico de abstinência alcoólica grave, com início 48h após a interrupção do consumo crônico. Os sintomas (agitação, confusão mental, tremores, sudorese, taquicardia e hipertensão) são característicos do Delirium Tremens. A conduta inicial adequada no manejo da abstinência alcoólica grave é o uso de benzodiazepínicos intravenosos (como diazepam), que são os fármacos de escolha para controlar os sintomas autonômicos e prevenir complicações como convulsões e agitação severa. Antipsicóticos (como haloperidol) são contraindicados como primeira linha, pois podem baixar o limiar convulsivo e piorar o quadro. As opções C e D descrevem encefalopatia hipertensiva, que não se encaixa no cenário de abstinência alcoólica aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a44248d1-6ac9-4b72-b7f1-b398d70ee8a1",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 406,
+    "total_tokens": 617,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

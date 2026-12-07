@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:10.668837+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_85",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d0c101f77071c858fee0883e4c1e60caf1f05e1ef45c7c1f542dd804a5c91168",
+  "elapsed_seconds": 2.809,
+  "text": "{\"answer\": \"D\", \"justification\": \"O caso descreve uma paciente em estágio terminal com câncer metastático e plano restrito de cuidados paliativos, incluindo prescrição de morfina. O foco dos cuidados paliativos em fase terminal é o controle sintomático e a qualidade de vida, e não a cura ou a investigação diagnóstica invasiva (como tomografia de tórax, opção A). A demora permitida e a orientação de sinais de alarme (opção B) são importantes, mas não abordam a necessidade de manejo sintomático agressivo. Encaminhar para emergência hospitalar (opção C) é inadequado, pois o plano é domiciliar e paliativo, não curativo. A sedação paliativa (opção D) é uma intervenção eticamente e clinicamente aceita nos cuidados paliativos quando os sintomas físicos (como dispneia refratária) são intoleráveis, graves e não respondem ao manejo convencional (morfina, etc.), visando conforto e dignidade no fim da vida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O caso descreve uma paciente em estágio terminal com câncer metastático e plano restrito de cuidados paliativos, incluindo prescrição de morfina. O foco dos cuidados paliativos em fase terminal é o controle sintomático e a qualidade de vida, e não a cura ou a investigação diagnóstica invasiva (como tomografia de tórax, opção A). A demora permitida e a orientação de sinais de alarme (opção B) são importantes, mas não abordam a necessidade de manejo sintomático agressivo. Encaminhar para emergência hospitalar (opção C) é inadequado, pois o plano é domiciliar e paliativo, não curativo. A sedação paliativa (opção D) é uma intervenção eticamente e clinicamente aceita nos cuidados paliativos quando os sintomas físicos (como dispneia refratária) são intoleráveis, graves e não respondem ao manejo convencional (morfina, etc.), visando conforto e dignidade no fim da vida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-30d9405d-58fb-41fb-a840-cdce096d29dd",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 339,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

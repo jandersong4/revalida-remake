@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_25",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "522caf1ef58a9ec8c01bb9c80d63b6aa9433fa195e488d9e27ab72be7bae80b9",
+  "timestamp": "2026-11-27T13:37:21.297677+00:00",
+  "raw_response": {
+    "id": "chatcmpl-4db50169-a347-472d-9f62-6b06f04eeb4b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um homem de 78 anos é acompanhado por médico de família em visitas domiciliares, por ser acamado desde que ficou hemiplégico, em decorrência de acidente vascular cerebral (AVC) aos 75 anos. É portador de hipertensão arterial sistêmica (HAS) controlada e de doença pulmonar obstrutiva crônica (DPOC) com exacerbações progressivamente mais frequentes. Na última, há 4 meses, foi necessário realizar internação hospitalar, ventilação não invasiva e antibioticoterapia sistêmica. Há 2 dias, segundo seu prontuário e familiares, apresentou tosse persistente, febre baixa e desconforto respiratório. O médico identificou, ao exame físico, panturrilhas livres e D-dímero normal e, à ausculta pulmonar, crepitações em ambos campos pulmonares. Considerando o quadro clínico atual e a abordagem do médico de família no contexto da atenção primária, qual a correta classificação etiológica do evento agudo?\\nA) O legista; <u>causa básica</u>: exacerbação de DPOC; <u>causa antecedente</u>: AVC; <u>causas contribuintes</u>: pneumonia, HAS e hemiplegia.\\nB) O legista; <u>causa básica</u>: sepse; <u>causa antecedente</u>: insuficiência respiratória; <u>causas contribuintes</u>: DPOC, HAS e sequela de AVC.\\nC) O médico de família; <u>causa básica</u>: broncopneumonia; <u>causa antecedente</u>: DPOC; <u>causas contribuintes</u>: HAS, hemiplegia e AVC.\\nD) O médico de família; <u>causa básica</u>: parada cardiorrespiratória; <u>causa antecedente</u>: pneumonia; <u>causas contribuintes</u>: DPOC, hemiplegia e AVC.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786642,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 439,
+      "prompt_tokens": 640,
+      "total_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-4db50169-a347-472d-9f62-6b06f04eeb4b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um homem de 78 anos é acompanhado por médico de família em visitas domiciliares, por ser acamado desde que ficou hemiplégico, em decorrência de acidente vascular cerebral (AVC) aos 75 anos. É portador de hipertensão arterial sistêmica (HAS) controlada e de doença pulmonar obstrutiva crônica (DPOC) com exacerbações progressivamente mais frequentes. Na última, há 4 meses, foi necessário realizar internação hospitalar, ventilação não invasiva e antibioticoterapia sistêmica. Há 2 dias, segundo seu prontuário e familiares, apresentou tosse persistente, febre baixa e desconforto respiratório. O médico identificou, ao exame físico, panturrilhas livres e D-dímero normal e, à ausculta pulmonar, crepitações em ambos campos pulmonares. Considerando o quadro clínico atual e a abordagem do médico de família no contexto da atenção primária, qual a correta classificação etiológica do evento agudo?\\nA) O legista; <u>causa básica</u>: exacerbação de DPOC; <u>causa antecedente</u>: AVC; <u>causas contribuintes</u>: pneumonia, HAS e hemiplegia.\\nB) O legista; <u>causa básica</u>: sepse; <u>causa antecedente</u>: insuficiência respiratória; <u>causas contribuintes</u>: DPOC, HAS e sequela de AVC.\\nC) O médico de família; <u>causa básica</u>: broncopneumonia; <u>causa antecedente</u>: DPOC; <u>causas contribuintes</u>: HAS, hemiplegia e AVC.\\nD) O médico de família; <u>causa básica</u>: parada cardiorrespiratória; <u>causa antecedente</u>: pneumonia; <u>causas contribuintes</u>: DPOC, hemiplegia e AVC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 439,
+    "prompt_tokens": 640,
+    "total_tokens": 1079,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

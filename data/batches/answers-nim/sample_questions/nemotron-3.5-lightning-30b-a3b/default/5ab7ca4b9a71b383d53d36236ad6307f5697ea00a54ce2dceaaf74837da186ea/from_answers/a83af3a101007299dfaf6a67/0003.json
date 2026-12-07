@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:09:02.743153+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_39",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9f1b2ef1d4ccb8dd2128e8ce825e85ce2a54ff6e4f8538cd165b1ae99ef84c02",
+  "elapsed_seconds": 0.915,
+  "text": "{\"answer\":\"A\",\"justification\":\"O cenário descreve um paciente jovem com sinais e sintomas sugestivos de trombose venosa profunda (TVP) em membro inferior (dor, edema discreto, aumento de temperatura local, dor à palpação da panturrilha). A ausência de sinais de infecção (sem celulite ou flegmasia) e a estabilidade hemodinâmica descartam emergências imediatas. O padrão-ouro para o diagnóstico inicial de TVP é o Eco-Doppler colorido venoso de membro inferior, que permite visualizar o trombo e avaliar o fluxo venoso, sendo a conduta mais adequada para confirmação diagnóstica antes de iniciar qualquer tratamento específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O cenário descreve um paciente jovem com sinais e sintomas sugestivos de trombose venosa profunda (TVP) em membro inferior (dor, edema discreto, aumento de temperatura local, dor à palpação da panturrilha). A ausência de sinais de infecção (sem celulite ou flegmasia) e a estabilidade hemodinâmica descartam emergências imediatas. O padrão-ouro para o diagnóstico inicial de TVP é o Eco-Doppler colorido venoso de membro inferior, que permite visualizar o trombo e avaliar o fluxo venoso, sendo a conduta mais adequada para confirmação diagnóstica antes de iniciar qualquer tratamento específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bd7c041e-601b-4ed0-98e8-a657c4105986",
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 366,
+    "total_tokens": 528,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

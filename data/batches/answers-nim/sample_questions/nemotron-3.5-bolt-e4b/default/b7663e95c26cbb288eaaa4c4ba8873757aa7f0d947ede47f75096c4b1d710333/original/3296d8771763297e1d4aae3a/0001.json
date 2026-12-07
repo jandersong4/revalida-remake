@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:08.172579+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "57a853f57db5df979b3db21b25bd1b6c5158779843d658ec95be1b8080613b91",
+  "elapsed_seconds": 5.577,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro de síndrome coronariana aguda com alterações isquêmicas em derivações inferiores (D2, D3, aVF) e antero-septais (V1), com supradesnível de ST superior e infradesnível em V2-V4. A presença de supradesnível em D2, D3 e aVF sugere envolvimento do território da artéria coronária direita (ACD) e/ou ramo descendente posterior (RDP), afetando o ventrículo direito (VD). A piora clínica súbita, associada à hipotensão grave (PA 80x46 mmHg) e palidez, logo após a administração de nitrato e AAS, é altamente sugestiva de complicações mecânicas do infarto, sendo a rotura do septo interventricular (RSIV) a mais provável neste contexto de infarto inferior/antero-septal com instabilidade hemodinâmica. A RSIV causa um shunt de sangue do ventrículo esquerdo para o direito, levando a insuficiência cardíaca aguda e choque obstrutivo/cardiogênico. A opção C é incorreta porque o tratamento inicial (nitrato/AAS) não é inadequado para infarto de VD; na verdade, o infarto inferior frequentemente envolve o VD. A opção D (choque cardiogênico por disfunção ventricular esquerda) é possível, mas a RSIV (B) é uma complicação mecânica mais específica e grave que explica a deterioração súbita em um contexto de infarto inferior/antero-septal, especialmente com a presença de alterações em V1-V4 e D2-D3-aVF. A opção A é improvável, pois o AAS não causa hipercalemia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de síndrome coronariana aguda com alterações isquêmicas em derivações inferiores (D2, D3, aVF) e antero-septais (V1), com supradesnível de ST superior e infradesnível em V2-V4. A presença de supradesnível em D2, D3 e aVF sugere envolvimento do território da artéria coronária direita (ACD) e/ou ramo descendente posterior (RDP), afetando o ventrículo direito (VD). A piora clínica súbita, associada à hipotensão grave (PA 80x46 mmHg) e palidez, logo após a administração de nitrato e AAS, é altamente sugestiva de complicações mecânicas do infarto, sendo a rotura do septo interventricular (RSIV) a mais provável neste contexto de infarto inferior/antero-septal com instabilidade hemodinâmica. A RSIV causa um shunt de sangue do ventrículo esquerdo para o direito, levando a insuficiência cardíaca aguda e choque obstrutivo/cardiogênico. A opção C é incorreta porque o tratamento inicial (nitrato/AAS) não é inadequado para infarto de VD; na verdade, o infarto inferior frequentemente envolve o VD. A opção D (choque cardiogênico por disfunção ventricular esquerda) é possível, mas a RSIV (B) é uma complicação mecânica mais específica e grave que explica a deterioração súbita em um contexto de infarto inferior/antero-septal, especialmente com a presença de alterações em V1-V4 e D2-D3-aVF. A opção A é improvável, pois o AAS não causa hipercalemia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d165248e-6410-466a-b95d-9f6aa240745b",
+  "usage": {
+    "completion_tokens": 387,
+    "prompt_tokens": 671,
+    "total_tokens": 1058,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

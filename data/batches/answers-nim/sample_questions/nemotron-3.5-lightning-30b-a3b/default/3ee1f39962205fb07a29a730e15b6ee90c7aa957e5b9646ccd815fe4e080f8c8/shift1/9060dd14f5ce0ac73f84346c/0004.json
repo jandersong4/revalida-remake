@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:39.048659+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "66082634b892fb458ba3969dd763f77b9f21cc58364af59367a6b71ee257844c",
+  "elapsed_seconds": 2.72,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque o paciente apresenta Trauma Cranioencefálico (TCE) leve à admissão (GCS 15, sem déficits neurológicos focais). A evolução para rebaixamento do nível de consciência (abertura ocular ao estímulo doloroso, fala incoerente), associada a dois episódios de vômitos e TC de crânio que, embora inicialmente mostre pequeno hematoma extradural sem desvio de linha média, agora sugere aumento da pressão intracraniana e risco de herniação doúncus. A hipertensão intracraniana é a conduta mais provável e a avaliação neurocirúrgica imediata para descompressão (como trepanação ou craniotomia) é a conduta adequada para evitar complicações graves. As outras alternativas são incorretas: A e B sugerem choque (hipovolêmico ou neurogênico), mas o paciente está hemodinamicamente estável; D sugere evolução de hematoma, mas o quadro clínico de rebaixamento de consciência com vômitos é mais sugestivo de hipertensão intracraniana e risco de herniação do que apenas crescimento de hematoma, exigindo intervenção neurocirúrgica urgente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque o paciente apresenta Trauma Cranioencefálico (TCE) leve à admissão (GCS 15, sem déficits neurológicos focais). A evolução para rebaixamento do nível de consciência (abertura ocular ao estímulo doloroso, fala incoerente), associada a dois episódios de vômitos e TC de crânio que, embora inicialmente mostre pequeno hematoma extradural sem desvio de linha média, agora sugere aumento da pressão intracraniana e risco de herniação doúncus. A hipertensão intracraniana é a conduta mais provável e a avaliação neurocirúrgica imediata para descompressão (como trepanação ou craniotomia) é a conduta adequada para evitar complicações graves. As outras alternativas são incorretas: A e B sugerem choque (hipovolêmico ou neurogênico), mas o paciente está hemodinamicamente estável; D sugere evolução de hematoma, mas o quadro clínico de rebaixamento de consciência com vômitos é mais sugestivo de hipertensão intracraniana e risco de herniação do que apenas crescimento de hematoma, exigindo intervenção neurocirúrgica urgente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7c45d538-ea77-4513-b9ca-fa95e1a7b806",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 788,
+    "total_tokens": 1076,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

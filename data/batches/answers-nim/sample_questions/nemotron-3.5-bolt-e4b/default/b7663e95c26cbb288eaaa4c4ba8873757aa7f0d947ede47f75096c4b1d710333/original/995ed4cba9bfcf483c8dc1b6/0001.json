@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:23.256147+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "498585f77eb8784f02c84bcced88fc37644cb9efee12c4b2abfdad12ccccae59",
+  "elapsed_seconds": 3.34,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica, caracterizado por artrite inflamatória migratória (mãos, punhos, joelhos, tornozelos), sintomas sistêmicos (fadiga), manifestações mucocutâneas (úlceras orais, cianose em frio), alterações laboratoriais (anemia, leucopenia, plaquetopenia) e icterícia leve. A presença de artrite inflamatória associada a manifestações sistêmicas e citopenias sugere fortemente Lúpus Eritematoso Sistêmico (LES). O Anticorpo Antinuclear (FAN) é o exame de rastreio mais sensível e fundamental para a investigação de doenças autoimunes sistêmicas como o LES. O Fator Reumatoide (FR) é mais específico para Artrite Reumatoide, o HLA-B27 é associado a espondiloartrites (ex: espondilite anquilosante), e o ASLO é marcador de infecção estreptocócica prévia, não sendo relevante para este quadro sistêmico. A combinação de artrite, citopenias, mucosas e icterícia aponta para uma doença sistêmica, sendo o FAN o exame inicial mais indicado para confirmar a suspeita de LES.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica, caracterizado por artrite inflamatória migratória (mãos, punhos, joelhos, tornozelos), sintomas sistêmicos (fadiga), manifestações mucocutâneas (úlceras orais, cianose em frio), alterações laboratoriais (anemia, leucopenia, plaquetopenia) e icterícia leve. A presença de artrite inflamatória associada a manifestações sistêmicas e citopenias sugere fortemente Lúpus Eritematoso Sistêmico (LES). O Anticorpo Antinuclear (FAN) é o exame de rastreio mais sensível e fundamental para a investigação de doenças autoimunes sistêmicas como o LES. O Fator Reumatoide (FR) é mais específico para Artrite Reumatoide, o HLA-B27 é associado a espondiloartrites (ex: espondilite anquilosante), e o ASLO é marcador de infecção estreptocócica prévia, não sendo relevante para este quadro sistêmico. A combinação de artrite, citopenias, mucosas e icterícia aponta para uma doença sistêmica, sendo o FAN o exame inicial mais indicado para confirmar a suspeita de LES.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-056ee8ba-0be2-45b8-8ddf-5a11c4807d60",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 637,
+    "total_tokens": 927,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

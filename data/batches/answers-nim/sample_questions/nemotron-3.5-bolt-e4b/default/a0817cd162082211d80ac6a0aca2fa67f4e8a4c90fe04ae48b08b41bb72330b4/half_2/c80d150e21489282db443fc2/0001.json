@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:10.460987+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ee7777ef76f6a364868b9e067c54c95f06cf54de08f17f698c8c2218d257476c",
+  "elapsed_seconds": 4.864,
+  "text": "{\"answer\": \"C\", \"justification\": \"A classificação do traumatismo craniano (leve, moderado ou grave) é tradicionalmente baseada na Escala de Coma de Glasgow (ECG). A paciente apresenta abertura ocular espontânea, responde de forma confusa e obedece ordens, o que sugere uma pontuação na ECG $\\\\ge 13$ (ou pelo menos não gravemente alterada). No entanto, a presença de perda de consciência e vômito após trauma, mesmo sem déficits focais ou fraturas evidentes, exige vigilância. A conduta padrão para pacientes com perda de consciência após trauma, mesmo que inicialmente estáveis (ECG $\\\\ge 13$), é a avaliação clínica seriada. A tomografia computadorizada (TC) de crânio não é rotineiramente indicada imediatamente em pacientes estáveis com ECG $\\\\ge 13$ e sem sinais de alarme (como deterioração neurológica, convulsões, ou sinais de hipertensão intracraniana), mas deve ser realizada se houver piora clínica (ex: ECG $< 15$ após 2 horas, ou outros sinais de lesão intracraniana progressiva). A opção C reflete melhor a abordagem moderna: vigilância clínica seriada e TC se houver deterioração neurológica significativa (ECG $< 15$ após 2 horas), classificando o quadro inicial como leve/monitorável, em vez de classificar rigidamente como leve ou moderado sem a pontuação exata da ECG.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A classificação do traumatismo craniano (leve, moderado ou grave) é tradicionalmente baseada na Escala de Coma de Glasgow (ECG). A paciente apresenta abertura ocular espontânea, responde de forma confusa e obedece ordens, o que sugere uma pontuação na ECG $\\ge 13$ (ou pelo menos não gravemente alterada). No entanto, a presença de perda de consciência e vômito após trauma, mesmo sem déficits focais ou fraturas evidentes, exige vigilância. A conduta padrão para pacientes com perda de consciência após trauma, mesmo que inicialmente estáveis (ECG $\\ge 13$), é a avaliação clínica seriada. A tomografia computadorizada (TC) de crânio não é rotineiramente indicada imediatamente em pacientes estáveis com ECG $\\ge 13$ e sem sinais de alarme (como deterioração neurológica, convulsões, ou sinais de hipertensão intracraniana), mas deve ser realizada se houver piora clínica (ex: ECG $< 15$ após 2 horas, ou outros sinais de lesão intracraniana progressiva). A opção C reflete melhor a abordagem moderna: vigilância clínica seriada e TC se houver deterioração neurológica significativa (ECG $< 15$ após 2 horas), classificando o quadro inicial como leve/monitorável, em vez de classificar rigidamente como leve ou moderado sem a pontuação exata da ECG.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d56331b8-9b9a-4d99-8f0b-5c452331bf5e",
+  "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 446,
+    "total_tokens": 768,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

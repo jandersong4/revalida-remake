@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-13",
+  "change": "Responder workflows prepared for half_1 and half_2",
+  "user_authorization": "Adapt both answer notebooks for the new half versions; do not run answering LLM yet.",
+  "selected_by_default": [
+    "half_1",
+    "half_2"
+  ],
+  "allowed_selections": [
+    [
+      "original",
+      "original_e",
+      "shift1",
+      "shift1_e",
+      "from_answers"
+    ],
+    [
+      "half_1",
+      "half_2"
+    ],
+    [
+      "original",
+      "original_e",
+      "shift1",
+      "shift1_e",
+      "from_answers",
+      "half_1",
+      "half_2"
+    ]
+  ],
+  "reference_answer_policy": "correct_answer is the original Revalida 2025 key; answer is reserved for the responding LLM.",
+  "status": "prepared_only_no_answering_model_called",
+  "verification": "42 tests and 9 subtests passed with simulated clients; code cells parsed without execution.",
+  "files": {
+    "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_1.xlsx": "3468a951d8bcf18c203c34bc9d174654a78269e05874f29307029f3bbd3a1e0e",
+    "data/Teacher Questions/2025/GPT-4.1/GPT-4.1_half_2.xlsx": "70c4a423fde64f27b347919353495b52e05ff96412ca88d14f1c1f5238341979",
+    "Answer Questions.ipynb": "b2381e8deec54ec92d45d81c4d32895905a820f173d0ad57d5636f7341e8328c",
+    "Answer Questions Local.ipynb": "12baf720688f6690de207734ae06b88aed5f334e8a97200e142736b9e9594f50",
+    "src/answer_batch.py": "6349f699763d3de3483d595e0dbfc7eb0d5019f486212cdc081b03f6850a81c5",
+    "src/answer_campaign.py": "e82ec2af6502981dc7552ec01c9bf98c3ce009198120c2c62d196f97d8d391d4",
+    "src/nim_answer.py": "ca44cf3ef7ac8800507467d4cabb2a2f378baf5abfae6ee1717f00356df68232",
+    "Specs/Answer Questions.md": "07df0e9119b4901d47cb7462fa2adfc70cd4d25f9893f64c51f9961d4989828f"
+  }
+}

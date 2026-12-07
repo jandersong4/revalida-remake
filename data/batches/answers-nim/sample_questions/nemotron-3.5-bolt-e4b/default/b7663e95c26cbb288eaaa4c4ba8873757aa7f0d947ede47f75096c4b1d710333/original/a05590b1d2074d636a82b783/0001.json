@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:35.936540+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0ac5be42ccdb26f8586ef1d9af08ed524cdacc1a3f89d3c3a7a3759f028d2134",
+  "elapsed_seconds": 4.788,
+  "text": "{\"answer\": \"B\", \"justification\": \"A principal hipótese diagnóstica é pancreatite aguda. Os dados clínicos (dor abdominal súbita e difusa, vômitos), fatores de risco (etilismo habitual, tabagismo, histórico de úlcera), e achados laboratoriais são altamente sugestivos: leucocitose (14.000/mm³), PCR elevada (8 mg/L), e, embora a lipase (130 U/L) não esteja marcadamente elevada (critério diagnóstico é $\\\\ge 3$ vezes o limite superior normal, que não foi fornecido, mas a amilase de 238 U/L está elevada), a combinação de dor, vômitos e fatores etiológicos aponta para pancreatite. A gasometria (pH 7,32 e lactato 27 mg/dL) indica acidose metabólica com hiperlactatemia, comum em sepse/choque associado à pancreatite grave. As outras opções são menos prováveis: A) Perfurativo por úlcera perfurada geralmente causa dor mais localizada e sinais de irritação peritoneal (abdome em tábua), ausentes no exame. C) Obstrutivo não apresenta sinais típicos de obstrução (distensão abdominal, vômitos biliosos/fecaloides) e a lipase/amilase não são o foco. D) Isquêmico (mesentérica) é uma emergência grave, mas a apresentação clínica e laboratorial é mais congruente com pancreatite, especialmente com o histórico etilista.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A principal hipótese diagnóstica é pancreatite aguda. Os dados clínicos (dor abdominal súbita e difusa, vômitos), fatores de risco (etilismo habitual, tabagismo, histórico de úlcera), e achados laboratoriais são altamente sugestivos: leucocitose (14.000/mm³), PCR elevada (8 mg/L), e, embora a lipase (130 U/L) não esteja marcadamente elevada (critério diagnóstico é $\\ge 3$ vezes o limite superior normal, que não foi fornecido, mas a amilase de 238 U/L está elevada), a combinação de dor, vômitos e fatores etiológicos aponta para pancreatite. A gasometria (pH 7,32 e lactato 27 mg/dL) indica acidose metabólica com hiperlactatemia, comum em sepse/choque associado à pancreatite grave. As outras opções são menos prováveis: A) Perfurativo por úlcera perfurada geralmente causa dor mais localizada e sinais de irritação peritoneal (abdome em tábua), ausentes no exame. C) Obstrutivo não apresenta sinais típicos de obstrução (distensão abdominal, vômitos biliosos/fecaloides) e a lipase/amilase não são o foco. D) Isquêmico (mesentérica) é uma emergência grave, mas a apresentação clínica e laboratorial é mais congruente com pancreatite, especialmente com o histórico etilista.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2f1545dc-6243-4b1a-bfcd-ccf2af80e6ae",
+  "usage": {
+    "completion_tokens": 343,
+    "prompt_tokens": 609,
+    "total_tokens": 952,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

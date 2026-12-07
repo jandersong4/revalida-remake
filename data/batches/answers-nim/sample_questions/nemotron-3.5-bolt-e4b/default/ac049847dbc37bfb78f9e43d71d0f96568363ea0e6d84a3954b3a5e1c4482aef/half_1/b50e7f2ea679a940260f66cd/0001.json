@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:08.555270+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_40",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9f05b45fc414bb1f2e000cc0af0769fff37fe266964fd894fae6b162b4362c42",
+  "elapsed_seconds": 2.333,
+  "text": "{\"answer\": \"D\", \"justification\": \"O perfil sorológico apresentado (HBsAg negativo, anti-HBc total negativo, anti-HBs positivo) é característico de imunidade adquirida ao vírus da hepatite B, geralmente por vacinação prévia ou infecção resolvida. A presença de anti-HBs positivo e HBsAg negativo indica proteção contra a infecção. Portanto, não há indicação de hepatite B aguda ou crônica, nem necessidade de iniciar esquema vacinal (pois já está imune). A paciente deve ser tranquilizada e continuar o acompanhamento pré-natal de rotina na USF, sem necessidade de classificação de alto risco por este achado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O perfil sorológico apresentado (HBsAg negativo, anti-HBc total negativo, anti-HBs positivo) é característico de imunidade adquirida ao vírus da hepatite B, geralmente por vacinação prévia ou infecção resolvida. A presença de anti-HBs positivo e HBsAg negativo indica proteção contra a infecção. Portanto, não há indicação de hepatite B aguda ou crônica, nem necessidade de iniciar esquema vacinal (pois já está imune). A paciente deve ser tranquilizada e continuar o acompanhamento pré-natal de rotina na USF, sem necessidade de classificação de alto risco por este achado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8dd3ad44-6800-4f6d-b881-489fec11ab04",
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 423,
+    "total_tokens": 569,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

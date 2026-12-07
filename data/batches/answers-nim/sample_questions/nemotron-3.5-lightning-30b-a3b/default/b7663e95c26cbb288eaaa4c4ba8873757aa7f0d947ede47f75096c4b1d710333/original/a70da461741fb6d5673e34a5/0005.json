@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:09:41.459455+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "73be9349b714ee96198d3d8816bac0259b168bc747c628c3dc3f884591000a0a",
+  "elapsed_seconds": 2.654,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta critérios clínicos e laboratoriais clássicos para o diagnóstico de Lúpus Eritematoso Sistêmico (LES), atendendo ao critério classificatório ACR (American College of Rheumatology) com artralgias/artrite em múltiplas articulações, alopecia generalizada, lesões mucosas (implicadas pelo padrão de alopecia e sintomas), e manifestações constitucionais. Os exames sorológicos são altamente sugestivos: FAN positivo em título alto (1:640) com padrão periférico, anti-DNAds positivo (1:240) e hipocomplementemia (C3 baixa). A combinação de proteinúria, hematúria microscópica e redução do clearance renal (ureia e creatinina levemente elevadas) indica nefrite lúpica, que é a manifestação renal mais comum e grave do LES. Embora haja positivos leves para anticorpos antifosfolipídicos (anti-DNAds e IgG anticardiolipina), o quadro clínico dominante é o da atividade da doença renal lúpica, e não a síndrome antifosfolipídica clássica (que exigiria trombose ou abortos). O hipotireoidismo subclínico (TSH elevada com T4 livre normal) é um achado frequente em LES por associação autoimune, mas não explica o quadro renal e articular. Portanto, a melhor explicação diagnóstica é LES com nefrite lúpica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta critérios clínicos e laboratoriais clássicos para o diagnóstico de Lúpus Eritematoso Sistêmico (LES), atendendo ao critério classificatório ACR (American College of Rheumatology) com artralgias/artrite em múltiplas articulações, alopecia generalizada, lesões mucosas (implicadas pelo padrão de alopecia e sintomas), e manifestações constitucionais. Os exames sorológicos são altamente sugestivos: FAN positivo em título alto (1:640) com padrão periférico, anti-DNAds positivo (1:240) e hipocomplementemia (C3 baixa). A combinação de proteinúria, hematúria microscópica e redução do clearance renal (ureia e creatinina levemente elevadas) indica nefrite lúpica, que é a manifestação renal mais comum e grave do LES. Embora haja positivos leves para anticorpos antifosfolipídicos (anti-DNAds e IgG anticardiolipina), o quadro clínico dominante é o da atividade da doença renal lúpica, e não a síndrome antifosfolipídica clássica (que exigiria trombose ou abortos). O hipotireoidismo subclínico (TSH elevada com T4 livre normal) é um achado frequente em LES por associação autoimune, mas não explica o quadro renal e articular. Portanto, a melhor explicação diagnóstica é LES com nefrite lúpica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d87d938b-f72e-4904-b0dc-201e5b59d3fa",
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 833,
+    "total_tokens": 1175,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

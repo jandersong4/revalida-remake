@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:36.995542+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5c284d92ae7d556ea1bfcfa84dfdbf43f7aded1b84979390636ecf4149fc8666",
+  "elapsed_seconds": 7.318,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais e sintomas de toxicidade por sulfato de magnésio (mal-estar, tonturas, sonolência, reflexo patelar ausente) e sinais de depressão neuromuscular (reflexo patelar ausente). A diurese baixa (70 mL em 4 horas) sugere hipomagnesemia ou função renal comprometida, mas o quadro clínico é de intoxicação. A principal complicação da toxicidade por sulfato de magnésio é a depressão neuromuscular e respiratória. O tratamento de escolha para reverter a toxicidade aguda é a administração de gluconato de cálcio (ou cálcio etilendiamino), que protege o miocárdio e antagoniza os efeitos do magnésio no sistema neuromuscular, sem alterar os níveis séricos de magnésio. Aumentar a dose (A) agravaria a intoxicação; aumentar diuréticos/cristaloides (C) não trata a toxicidade direta; e hidralazina (D) é um anti-hipertensivo, não o tratamento para toxicidade por magnésio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas de toxicidade por sulfato de magnésio (mal-estar, tonturas, sonolência, reflexo patelar ausente) e sinais de depressão neuromuscular (reflexo patelar ausente). A diurese baixa (70 mL em 4 horas) sugere hipomagnesemia ou função renal comprometida, mas o quadro clínico é de intoxicação. A principal complicação da toxicidade por sulfato de magnésio é a depressão neuromuscular e respiratória. O tratamento de escolha para reverter a toxicidade aguda é a administração de gluconato de cálcio (ou cálcio etilendiamino), que protege o miocárdio e antagoniza os efeitos do magnésio no sistema neuromuscular, sem alterar os níveis séricos de magnésio. Aumentar a dose (A) agravaria a intoxicação; aumentar diuréticos/cristaloides (C) não trata a toxicidade direta; e hidralazina (D) é um anti-hipertensivo, não o tratamento para toxicidade por magnésio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4ca6140c-54c5-4ea5-b6a6-8e228f5e645f",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 432,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:27.131786+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8e4a7c493f056d6a23d985426f0fc3a1b67b74a5ffd14f676b1c56fcb196439b",
+  "elapsed_seconds": 4.296,
+  "text": "{\"answer\": \"D\", \"justification\": \"A classificação de feridas (limpa, limpa-contaminada, contaminada, suja/infectada) depende da fonte da lesão e do ambiente em que ocorreu. Um ferimento por queda de skate no asfalto, mesmo que não haja sinais visíveis de infecção imediata (como pus, eritema intenso ou odor), está exposto a contaminantes ambientais (poeira, sujeira do asfalto). Portanto, é classificado como potencialmente contaminado, exigindo cuidados de limpeza rigorosos e avaliação de risco, mas não necessariamente classificado como 'contaminado' (que implica maior risco de introdução de microrganismos patogênicos) ou 'infectado' (que já apresenta sinais de infecção estabelecida). A conduta imediata é limpeza, hemostasia e avaliação de necessidade de profilaxia (tetano), seguindo o princípio da prevenção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A classificação de feridas (limpa, limpa-contaminada, contaminada, suja/infectada) depende da fonte da lesão e do ambiente em que ocorreu. Um ferimento por queda de skate no asfalto, mesmo que não haja sinais visíveis de infecção imediata (como pus, eritema intenso ou odor), está exposto a contaminantes ambientais (poeira, sujeira do asfalto). Portanto, é classificado como potencialmente contaminado, exigindo cuidados de limpeza rigorosos e avaliação de risco, mas não necessariamente classificado como 'contaminado' (que implica maior risco de introdução de microrganismos patogênicos) ou 'infectado' (que já apresenta sinais de infecção estabelecida). A conduta imediata é limpeza, hemostasia e avaliação de necessidade de profilaxia (tetano), seguindo o princípio da prevenção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-76d4640c-d31b-4a85-8f1b-ad06f2dc9fa5",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 282,
+    "total_tokens": 484,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

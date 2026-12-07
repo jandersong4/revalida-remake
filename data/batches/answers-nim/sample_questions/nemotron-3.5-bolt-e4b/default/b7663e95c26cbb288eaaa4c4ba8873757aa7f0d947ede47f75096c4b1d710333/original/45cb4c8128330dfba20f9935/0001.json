@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:13.146992+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a695335f6f1be7755ec5bcc32f9254d0c5a6baf2e17dcdd01fda194923a8b9c0",
+  "elapsed_seconds": 3.938,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável. Em casos de instabilidade pélvica, a prioridade imediata é controlar a fonte de sangramento (pelve) e ressuscitar o paciente. A estabilização pélvica (cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a hemorragia. Dada a instabilidade hemodinâmica, a ressuscitação volêmica inicial deve ser agressiva, mas a indicação precoce de hemocomponentes (transfusão) é necessária, pois o sangramento pélvico é frequentemente maciço e não responde apenas a cristaloides. A radiografia (A) é secundária à estabilização e ressuscitação. O tratamento operatório (C) é reservado após a estabilização inicial e avaliação de danos, e a simples infusão de cristaloides (D) é insuficiente para um choque hemorrágico grave, necessitando de componentes sanguíneos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável. Em casos de instabilidade pélvica, a prioridade imediata é controlar a fonte de sangramento (pelve) e ressuscitar o paciente. A estabilização pélvica (cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a hemorragia. Dada a instabilidade hemodinâmica, a ressuscitação volêmica inicial deve ser agressiva, mas a indicação precoce de hemocomponentes (transfusão) é necessária, pois o sangramento pélvico é frequentemente maciço e não responde apenas a cristaloides. A radiografia (A) é secundária à estabilização e ressuscitação. O tratamento operatório (C) é reservado após a estabilização inicial e avaliação de danos, e a simples infusão de cristaloides (D) é insuficiente para um choque hemorrágico grave, necessitando de componentes sanguíneos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c0867d39-103a-49c9-b8a8-2455d13d4d29",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 425,
+    "total_tokens": 679,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:04:21.825243+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_68",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f9e23c2050441b445ec1c0127946a05720501534c39c76e366cc7a7024d836b5",
+  "elapsed_seconds": 3.448,
+  "text": "{\"answer\":\"C\",\"justification\":\"A conduta mais adequada é solicitar a radiografia de tórax e a prova tuberculínica. O quadro clínico do menino (tosse persistente >3 semanas, febre baixa vespertina, cansaço e perda de apetite) junto com o histórico de contato familiar (avô com tuberculose pulmonar em tratamento) sugere fortemente a possibilidade de tuberculose pulmonar. No entanto, o exame físico está dentro dos limites normais (eupneia, ausculta clara e ausência de linfadenomegalia), o que não permite o diagnóstico clínico definitivo. A radiografia de tórax é o exame de imagem de escolha para investigar lesões pulmonares sugestivas de TB, e a tuberculina (teste de Mantoux) ajuda a demonstrar infecção latente ou ativa. A prescrição de antibióticos (A) ou tratamento empírico para TB (B) sem confirmação diagnóstica não é recomendada, pois atrasa o diagnóstico adequado e pode contribuir para resistência ou progressão da doença. A opção D é incorreta pois a isolamento familiar prolongado até 6 meses de tratamento não é a conduta inicial padrão; o foco deve ser no diagnóstico e no início do tratamento adequado ao avô, não no afastamento injustificado da criança.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A conduta mais adequada é solicitar a radiografia de tórax e a prova tuberculínica. O quadro clínico do menino (tosse persistente >3 semanas, febre baixa vespertina, cansaço e perda de apetite) junto com o histórico de contato familiar (avô com tuberculose pulmonar em tratamento) sugere fortemente a possibilidade de tuberculose pulmonar. No entanto, o exame físico está dentro dos limites normais (eupneia, ausculta clara e ausência de linfadenomegalia), o que não permite o diagnóstico clínico definitivo. A radiografia de tórax é o exame de imagem de escolha para investigar lesões pulmonares sugestivas de TB, e a tuberculina (teste de Mantoux) ajuda a demonstrar infecção latente ou ativa. A prescrição de antibióticos (A) ou tratamento empírico para TB (B) sem confirmação diagnóstica não é recomendada, pois atrasa o diagnóstico adequado e pode contribuir para resistência ou progressão da doença. A opção D é incorreta pois a isolamento familiar prolongado até 6 meses de tratamento não é a conduta inicial padrão; o foco deve ser no diagnóstico e no início do tratamento adequado ao avô, não no afastamento injustificado da criança.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8bc5517f-3a8f-410f-b44f-369d7d3b802a",
+  "usage": {
+    "completion_tokens": 298,
+    "prompt_tokens": 454,
+    "total_tokens": 752,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

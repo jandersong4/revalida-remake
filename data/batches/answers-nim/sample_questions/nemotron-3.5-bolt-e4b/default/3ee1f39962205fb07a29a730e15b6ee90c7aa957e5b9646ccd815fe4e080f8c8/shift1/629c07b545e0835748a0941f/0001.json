@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:44.756898+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "855ed3d70d1ec41a4e8052a80f6ec15e10c6c3a7b8463f6b97a1b69fd5c1d102",
+  "elapsed_seconds": 3.633,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente tem 10 dias de vida, TGA simples com CIA ampla, está em bom estado geral, com pulsos normais e sem sinais de insuficiência cardíaca. O ecocardiograma já confirmou anatomia favorável para correção cirúrgica. Em casos de TGA simples estável, com boa perfusão e anatomia adequada, a correção cirúrgica é a conduta definitiva e imediata, após a estabilização inicial (que já ocorreu com a prostaglandina e saturação estável). A atriosseptostomia por balão (A) é uma opção, mas a cirurgia é o padrão ouro quando a anatomia é favorável. A prostaglandina (B) já está sendo administrada e não é a conduta *imediata* de decisão terapêutica neste momento de estabilidade. A oxigenoterapia (D) deve ser usada para otimizar a saturação, mas não é a conduta *principal* de manejo definitivo quando a correção cirúrgica é indicada e possível.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente tem 10 dias de vida, TGA simples com CIA ampla, está em bom estado geral, com pulsos normais e sem sinais de insuficiência cardíaca. O ecocardiograma já confirmou anatomia favorável para correção cirúrgica. Em casos de TGA simples estável, com boa perfusão e anatomia adequada, a correção cirúrgica é a conduta definitiva e imediata, após a estabilização inicial (que já ocorreu com a prostaglandina e saturação estável). A atriosseptostomia por balão (A) é uma opção, mas a cirurgia é o padrão ouro quando a anatomia é favorável. A prostaglandina (B) já está sendo administrada e não é a conduta *imediata* de decisão terapêutica neste momento de estabilidade. A oxigenoterapia (D) deve ser usada para otimizar a saturação, mas não é a conduta *principal* de manejo definitivo quando a correção cirúrgica é indicada e possível.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1d9bb64b-92c2-46d7-9749-36e842daaebb",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 335,
+    "total_tokens": 561,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

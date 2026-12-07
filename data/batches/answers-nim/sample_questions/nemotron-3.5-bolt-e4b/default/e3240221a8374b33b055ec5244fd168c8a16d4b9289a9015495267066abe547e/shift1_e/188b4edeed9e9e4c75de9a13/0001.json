@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:02.242017+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "97c29b8d8038837ef20dfd720b1e882c1eb6f76919e3fb7431ea2733907b2ac1",
+  "elapsed_seconds": 4.798,
+  "text": "{\"answer\": \"E\", \"justification\": \"Análise das alternativas:\\nA) Fatores de risco para câncer de mama incluem menarca precoce, menopausa tardia, nuliparidade e obesidade, não menarca tardia, menopausa precoce e gestações múltiplas (estas últimas geralmente são protetoras).\\nB) A Terapia de Reposição Hormonal (TRH) combinada (estrógeno + progestágeno) é um fator de risco conhecido para câncer de mama, especialmente em mulheres pós-menopausa. A afirmação de que a TRH não é fator de risco está incorreta.\\nC) Em pacientes com fatores de risco (histórico familiar positivo) e nódulo suspeito, a ressonância magnética (RM) pode complementar a mamografia, especialmente em mamas densas ou para melhor caracterização local, aumentando a informação, e não apenas a especificidade isoladamente, mas é um exame complementar válido.\\nD) A presença de mutação BRCA1 está associada a um risco elevado, mas a coexpressão de receptores (ER+, PR+, HER2+) é característica de tumores hormônio-sensíveis, e não um preditor específico de mutação BRCA1. Tumores triplo-positivos (ER+/PR+/HER2+) são mais comuns em populações gerais, embora BRCA1 possa ocorrer em qualquer subtipo.\\nComo as alternativas A, B, C e D contêm informações factualmente incorretas ou imprecisas no contexto oncológico padrão, a alternativa E é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "Análise das alternativas:\nA) Fatores de risco para câncer de mama incluem menarca precoce, menopausa tardia, nuliparidade e obesidade, não menarca tardia, menopausa precoce e gestações múltiplas (estas últimas geralmente são protetoras).\nB) A Terapia de Reposição Hormonal (TRH) combinada (estrógeno + progestágeno) é um fator de risco conhecido para câncer de mama, especialmente em mulheres pós-menopausa. A afirmação de que a TRH não é fator de risco está incorreta.\nC) Em pacientes com fatores de risco (histórico familiar positivo) e nódulo suspeito, a ressonância magnética (RM) pode complementar a mamografia, especialmente em mamas densas ou para melhor caracterização local, aumentando a informação, e não apenas a especificidade isoladamente, mas é um exame complementar válido.\nD) A presença de mutação BRCA1 está associada a um risco elevado, mas a coexpressão de receptores (ER+, PR+, HER2+) é característica de tumores hormônio-sensíveis, e não um preditor específico de mutação BRCA1. Tumores triplo-positivos (ER+/PR+/HER2+) são mais comuns em populações gerais, embora BRCA1 possa ocorrer em qualquer subtipo.\nComo as alternativas A, B, C e D contêm informações factualmente incorretas ou imprecisas no contexto oncológico padrão, a alternativa E é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-523e2d34-3176-47b2-b6bf-476fb1ba0b07",
+  "usage": {
+    "completion_tokens": 335,
+    "prompt_tokens": 451,
+    "total_tokens": 786,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

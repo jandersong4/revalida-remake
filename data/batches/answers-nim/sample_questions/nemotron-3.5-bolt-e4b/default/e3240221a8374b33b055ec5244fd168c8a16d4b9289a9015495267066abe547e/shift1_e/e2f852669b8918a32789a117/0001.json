@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:52.882801+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "10e9b4e9a608e3457a94cea8c34caf31ec5ad45d19ca61367061d852fbc380ca",
+  "elapsed_seconds": 3.312,
+  "text": "{\"answer\": \"D\", \"justification\": \"O nódulo tireoidiano tem 1,0 cm e função tireoidiana normal. O resultado da Punção Aspirativa por Agulha Fina (PAAF) foi inconclusivo (Bethesda I). De acordo com as diretrizes clínicas (como as do ACR TI-RADS ou as recomendações brasileiras), um nódulo pequeno (<1,5 cm) com PAAF inconclusiva (Bethesda I) geralmente não justifica intervenção imediata (cirurgia ou repetição de PAAF), mas sim um acompanhamento ultrassonográfico periódico. A opção D (ultrassonografia a cada 6 meses) é o manejo padrão para monitorar a estabilidade do nódulo sem expor a paciente a procedimentos desnecessários, enquanto as outras opções são prematuras: A é invasiva sem indicação clara; B não é o padrão para Bethesda I; C é inadequada sem suspeita de hiperfunção ou malignidade; E está incorreta pois D é a conduta mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O nódulo tireoidiano tem 1,0 cm e função tireoidiana normal. O resultado da Punção Aspirativa por Agulha Fina (PAAF) foi inconclusivo (Bethesda I). De acordo com as diretrizes clínicas (como as do ACR TI-RADS ou as recomendações brasileiras), um nódulo pequeno (<1,5 cm) com PAAF inconclusiva (Bethesda I) geralmente não justifica intervenção imediata (cirurgia ou repetição de PAAF), mas sim um acompanhamento ultrassonográfico periódico. A opção D (ultrassonografia a cada 6 meses) é o manejo padrão para monitorar a estabilidade do nódulo sem expor a paciente a procedimentos desnecessários, enquanto as outras opções são prematuras: A é invasiva sem indicação clara; B não é o padrão para Bethesda I; C é inadequada sem suspeita de hiperfunção ou malignidade; E está incorreta pois D é a conduta mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4149f342-3534-4ddb-b446-d1fa08be2849",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 321,
+    "total_tokens": 545,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

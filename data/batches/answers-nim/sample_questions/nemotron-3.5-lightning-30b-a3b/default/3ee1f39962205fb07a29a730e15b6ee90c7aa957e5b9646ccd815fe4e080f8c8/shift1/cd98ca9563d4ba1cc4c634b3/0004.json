@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:42:03.864232+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "57e763c826e97ee7a57dba8eb9e67d219282c6a0838ae106a1fc1bba291e0891",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta anemia grave (Hb 5,8 g/dL) secundária à insuficiência renal crônica, com sintomas de hipóxia tecidual (fraqueza, palpitações, dispneia). A anemia é o principal fator contribuinte para o seu estado clínico. A transfusão de hemácias é a medida mais adequada e urgente para restabelecer a capacidade de transporte de oxigênio e aliviar os sintomas, sendo a conduta prioritária neste cenário. A hemodiálise (A) pode ser necessária posteriormente para controle da sobrecarga de líquidos e uremia, mas não é a medida imediata para tratar a anemia sintomática. Os cristaloides (B) não corrigem a anemia. A insuficiência adrenal (D) não é o diagnóstico mais provável diante do quadro de anemia crônica renal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia grave (Hb 5,8 g/dL) secundária à insuficiência renal crônica, com sintomas de hipóxia tecidual (fraqueza, palpitações, dispneia). A anemia é o principal fator contribuinte para o seu estado clínico. A transfusão de hemácias é a medida mais adequada e urgente para restabelecer a capacidade de transporte de oxigênio e aliviar os sintomas, sendo a conduta prioritária neste cenário. A hemodiálise (A) pode ser necessária posteriormente para controle da sobrecarga de líquidos e uremia, mas não é a medida imediata para tratar a anemia sintomática. Os cristaloides (B) não corrigem a anemia. A insuficiência adrenal (D) não é o diagnóstico mais provável diante do quadro de anemia crônica renal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-abfc3c5c-ce1f-4ec6-9ff0-c08e96ee79c8",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 469,
+    "total_tokens": 670,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

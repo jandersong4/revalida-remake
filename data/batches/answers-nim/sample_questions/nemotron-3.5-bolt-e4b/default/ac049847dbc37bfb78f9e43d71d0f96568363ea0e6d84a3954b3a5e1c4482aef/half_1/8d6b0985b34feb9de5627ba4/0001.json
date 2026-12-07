@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:25.899227+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f258df2396b9a473e422e2fc2bb20071c6f513d50cc25507d55a2efc150e1c4f",
+  "elapsed_seconds": 4.877,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta hiponatremia euvolêmica/hipovolêmica (sinais de turgência jugular e edema de membros superiores sugerem sobrecarga volêmica, mas a hiponatremia é causada por excesso de água livre, não por hipovolemia clássica). Os exames laboratoriais (Na 118 mEq/L, Osmolalidade plasmática 250 mOsm/kg, Osmolalidade urinária 600 mOsm/kg) indicam hiponatremia hipotônica com inadequada excreção urinária (SIADH ou outra causa de retenção hídrica). Em casos de hiponatremia sintomática (rebaixamento do nível de consciência, convulsões), a correção deve ser lenta para evitar a síndrome de desmielinização osmótica (SDO). A conduta inicial mais segura e adequada é a restrição hídrica rigorosa, limitando a ingestão de líquidos hipotônicos (como soro fisiológico ou água pura) a cerca de 1,2 L/dia, enquanto se investiga a causa subjacente (provavelmente SIADH secundário ao câncer de pulmão de pequenas células). A infusão de solução salina hipertônica (A) é reservada para hiponatremia grave e sintomática, mas deve ser feita com cautela e não é a primeira linha sem avaliação da taxa de correção necessária. A dexametasona (B) é um tratamento etiológico para SIADH, mas não é a conduta inicial de estabilização. A desmopressina (C) é um análogo da vasopressina e não é usada para tratar hiponatremia por SIADH; na verdade, a hiponatremia por SIADH é causada por ação inapropriada da vasopressina, e a correção deve ser feita controlando a água livre.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta hiponatremia euvolêmica/hipovolêmica (sinais de turgência jugular e edema de membros superiores sugerem sobrecarga volêmica, mas a hiponatremia é causada por excesso de água livre, não por hipovolemia clássica). Os exames laboratoriais (Na 118 mEq/L, Osmolalidade plasmática 250 mOsm/kg, Osmolalidade urinária 600 mOsm/kg) indicam hiponatremia hipotônica com inadequada excreção urinária (SIADH ou outra causa de retenção hídrica). Em casos de hiponatremia sintomática (rebaixamento do nível de consciência, convulsões), a correção deve ser lenta para evitar a síndrome de desmielinização osmótica (SDO). A conduta inicial mais segura e adequada é a restrição hídrica rigorosa, limitando a ingestão de líquidos hipotônicos (como soro fisiológico ou água pura) a cerca de 1,2 L/dia, enquanto se investiga a causa subjacente (provavelmente SIADH secundário ao câncer de pulmão de pequenas células). A infusão de solução salina hipertônica (A) é reservada para hiponatremia grave e sintomática, mas deve ser feita com cautela e não é a primeira linha sem avaliação da taxa de correção necessária. A dexametasona (B) é um tratamento etiológico para SIADH, mas não é a conduta inicial de estabilização. A desmopressina (C) é um análogo da vasopressina e não é usada para tratar hiponatremia por SIADH; na verdade, a hiponatremia por SIADH é causada por ação inapropriada da vasopressina, e a correção deve ser feita controlando a água livre.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-561a60a1-183f-49f3-9390-7fb35104586f",
+  "usage": {
+    "completion_tokens": 398,
+    "prompt_tokens": 550,
+    "total_tokens": 948,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

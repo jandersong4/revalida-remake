@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-10-30T13:31:31.927876+00:00",
+  "dataset": "GPT-4.1_from_answers",
+  "rows": 85,
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "question",
+    "correct_answer",
+    "prompt",
+    "model"
+  ],
+  "sources": [
+    {
+      "path": "data/prontos/From Answers Prompts.xlsx",
+      "sha256": "3c71f995553d8f3abbd832aaef25af5e3e18b34bc04c91ae1e75736c0f6ef650"
+    },
+    {
+      "path": "data/tests/2025/original question.xlsx",
+      "sha256": "8e92cefe8c31e17da9f248217271e0b00bb2fbe83d82aae099fc40a09989d38f"
+    }
+  ],
+  "output_sha256": "38cc76c2b81082073afe99ca88e8d08def4c1ee2e2906c7d7f702057eda116c9",
+  "generation_batch_ids": [
+    "batch_6ae496d337ec819090da7cb81db92217",
+    "batch_6ae499d9894081909baaeb91bcbe100e"
+  ],
+  "manual_resolution": "data/batches/From Answers Prompts/20261030T131138Z_2f2bd3c4/manual_resolution.json",
+  "correct_answer": "igual a Original Answer e ao correct_answer da prova original em todos os 85 itens",
+  "clinical_validity": "não avaliada"
+}

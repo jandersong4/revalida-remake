@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:18.026765+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_67",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b82bfff84a1416c65bd3aff68af55c6fc0a12cb06022d7c26416eaff87e4cba6",
+  "elapsed_seconds": 4.234,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico de aumento difuso, homogêneo e indolor da tireoide, sem sintomas compressivos ou sistêmicos, e com função tireoidiana normal, é classicamente descrito como bócio. Como não há nódulos palpáveis ou sinais de malignidade/inflamação aguda, a primeira abordagem diagnóstica não deve ser invasiva (como PAAF) ou altamente especializada (como RNM ou cintilografia, que são mais indicadas para avaliar função ou lesões focais). A tomografia computadorizada (TC) de pescoço com contraste é um exame de imagem inicial útil para avaliar a extensão do aumento, a relação com estruturas adjacentes e descartar massas extratiroideanas, sendo um passo mais adequado que a ultrassonografia isolada neste cenário inicial de bócio difuso assintomático, embora a ultrassonografia seja frequentemente o primeiro exame de imagem. No entanto, comparando as opções, o diagnóstico mais provável é Bócio (A), e a TC é um exame de imagem relevante para caracterização inicial, enquanto as outras opções (B, C, D) sugerem diagnósticos mais específicos (Hashimoto, Cisto, Câncer) ou exames mais avançados/invasivos que não são a primeira linha para um bócio difuso assintomático com TSH normal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico de aumento difuso, homogêneo e indolor da tireoide, sem sintomas compressivos ou sistêmicos, e com função tireoidiana normal, é classicamente descrito como bócio. Como não há nódulos palpáveis ou sinais de malignidade/inflamação aguda, a primeira abordagem diagnóstica não deve ser invasiva (como PAAF) ou altamente especializada (como RNM ou cintilografia, que são mais indicadas para avaliar função ou lesões focais). A tomografia computadorizada (TC) de pescoço com contraste é um exame de imagem inicial útil para avaliar a extensão do aumento, a relação com estruturas adjacentes e descartar massas extratiroideanas, sendo um passo mais adequado que a ultrassonografia isolada neste cenário inicial de bócio difuso assintomático, embora a ultrassonografia seja frequentemente o primeiro exame de imagem. No entanto, comparando as opções, o diagnóstico mais provável é Bócio (A), e a TC é um exame de imagem relevante para caracterização inicial, enquanto as outras opções (B, C, D) sugerem diagnósticos mais específicos (Hashimoto, Cisto, Câncer) ou exames mais avançados/invasivos que não são a primeira linha para um bócio difuso assintomático com TSH normal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b8b86622-16b2-4a1e-85f6-d38c0934a45a",
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 378,
+    "total_tokens": 671,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:53.759049+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ba326e9cee0a680a00e0168873343db3853e7459548dc10aa58459abe51c46a2",
+  "elapsed_seconds": 2.82,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta poliúria, polidipsia e desidratação leve após gastroenterite, com densidade urinária baixa e ausência de infecção. O sintoma principal relatado é a incapacidade de urinar espontaneamente (anúria/oligúria funcional ou retenção urinária transitória), mas o exame físico não revela sinais de obstrução (ausência de dor, globo vesical palpável, trauma). A desidratação leve e a baixa densidade urinária sugerem um estado de hipovolemia relativa ou poliúria dilucional pós-gastroenterite. A conduta inicial mais segura e adequada é a correção da desidratação leve através de hidratação venosa (D), monitorando a diurese. A passagem de sonda (A) ou cistostomia (B) é invasiva e desnecessária sem evidência clara de obstrução ou retenção significativa. O uso de diuréticos (C) seria contraindicado em um paciente desidratado, pois aumentaria a perda de volume e eletrólitos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta poliúria, polidipsia e desidratação leve após gastroenterite, com densidade urinária baixa e ausência de infecção. O sintoma principal relatado é a incapacidade de urinar espontaneamente (anúria/oligúria funcional ou retenção urinária transitória), mas o exame físico não revela sinais de obstrução (ausência de dor, globo vesical palpável, trauma). A desidratação leve e a baixa densidade urinária sugerem um estado de hipovolemia relativa ou poliúria dilucional pós-gastroenterite. A conduta inicial mais segura e adequada é a correção da desidratação leve através de hidratação venosa (D), monitorando a diurese. A passagem de sonda (A) ou cistostomia (B) é invasiva e desnecessária sem evidência clara de obstrução ou retenção significativa. O uso de diuréticos (C) seria contraindicado em um paciente desidratado, pois aumentaria a perda de volume e eletrólitos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9ee65626-3a07-4e2a-ba9f-a0368a19f837",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 339,
+    "total_tokens": 579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:11.979755+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "79e483f23acc1e2eef91f01d48f99a53abcb6e4591983ec1e9bdf9e96e8cbae5",
+  "elapsed_seconds": 3.325,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está assintomático, com boa aderência ao tratamento do HIV e carga viral indetectável, o que sugere controle da infecção. O achado de bacilo álcool ácido resistente (BAAR) em escarro, embora positivo, em um paciente assintomático, requer confirmação laboratorial (cultura) para definir a necessidade e o tipo de tratamento antituberculose. A suspensão do tratamento antirretroviral (TARV) não é indicada apenas com base em um exame de escarro (BAAR), pois a interrupção do TARV pode levar à reativação viral e piora do quadro imunológico. A conduta correta é manter o tratamento do HIV e aguardar o resultado da cultura para confirmar a tuberculose e iniciar o tratamento específico, evitando tratamentos desnecessários ou iatrogênicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está assintomático, com boa aderência ao tratamento do HIV e carga viral indetectável, o que sugere controle da infecção. O achado de bacilo álcool ácido resistente (BAAR) em escarro, embora positivo, em um paciente assintomático, requer confirmação laboratorial (cultura) para definir a necessidade e o tipo de tratamento antituberculose. A suspensão do tratamento antirretroviral (TARV) não é indicada apenas com base em um exame de escarro (BAAR), pois a interrupção do TARV pode levar à reativação viral e piora do quadro imunológico. A conduta correta é manter o tratamento do HIV e aguardar o resultado da cultura para confirmar a tuberculose e iniciar o tratamento específico, evitando tratamentos desnecessários ou iatrogênicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-680066cb-4c87-48ce-91c4-17bd99f64210",
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 398,
+    "total_tokens": 591,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 160
+    }
+  }
+}

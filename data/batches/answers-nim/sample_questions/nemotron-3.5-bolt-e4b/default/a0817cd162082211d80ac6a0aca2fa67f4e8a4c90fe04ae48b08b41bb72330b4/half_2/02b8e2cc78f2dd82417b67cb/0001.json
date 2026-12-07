@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:46.049479+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0bdf129df11a210bc5b6f55550ab7da9b5dfeda35c4ac730a661553754f5c403",
+  "elapsed_seconds": 4.265,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor lombar intensa súbita à direita irradiando para a região inguinal, náuseas/vômitos, Giordano positivo) é altamente sugestivo de cólica renal (litíase renal). Os exames laboratoriais (urina turva, piúria significativa - 10.000 leucócitos/mL, hematúria significativa - 50.000 hemácias/mL, ausência de nitritos) confirmam a irritação do trato urinário, mas a ausência de febre e a natureza autolimitada dos episódios anteriores sugerem um quadro não complicado por infecção (pielonefrite). O tratamento inicial para cólica renal não complicada é sintomático, focado em analgesia (para dor) e hidratação (para auxiliar a eliminação do cálculo). A cirurgia de urgência (A) é reservada para complicações (ex: obstrução com infecção, choque). A infecção urinária (B e D) não é o diagnóstico primário, pois não há sinais sistêmicos de infecção (ausência de febre) e a principal queixa é a cólica. A urocultura (D) é útil, mas o manejo inicial prioritário é sintomático, não apenas diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor lombar intensa súbita à direita irradiando para a região inguinal, náuseas/vômitos, Giordano positivo) é altamente sugestivo de cólica renal (litíase renal). Os exames laboratoriais (urina turva, piúria significativa - 10.000 leucócitos/mL, hematúria significativa - 50.000 hemácias/mL, ausência de nitritos) confirmam a irritação do trato urinário, mas a ausência de febre e a natureza autolimitada dos episódios anteriores sugerem um quadro não complicado por infecção (pielonefrite). O tratamento inicial para cólica renal não complicada é sintomático, focado em analgesia (para dor) e hidratação (para auxiliar a eliminação do cálculo). A cirurgia de urgência (A) é reservada para complicações (ex: obstrução com infecção, choque). A infecção urinária (B e D) não é o diagnóstico primário, pois não há sinais sistêmicos de infecção (ausência de febre) e a principal queixa é a cólica. A urocultura (D) é útil, mas o manejo inicial prioritário é sintomático, não apenas diagnóstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8b97b610-9bef-4442-8eb2-1e9f6ae35d35",
+  "usage": {
+    "completion_tokens": 287,
+    "prompt_tokens": 494,
+    "total_tokens": 781,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:08:10.188911+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_28",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5a0cc255dd8f13e9ac570ae4f8410cc3751e64d13408c315e4911a44d9522662",
+  "elapsed_seconds": 0.925,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B está correta porque o score z > +2 para peso por idade indica que a criança tem peso elevado para a idade (sobrepeso ou obesidade), conforme as curvas de crescimento do Ministério da Saúde. A mãe relata alimentação predominantemente de alimentos ultraprocessados e grande consumo de leite integral, fatores de risco para ganho de peso excessivo. O estado geral ativo e a ausência de sinais de doença aguda são consistentes com o diagnóstico de sobrepeso, e não com desnutrição ou patologia aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B está correta porque o score z > +2 para peso por idade indica que a criança tem peso elevado para a idade (sobrepeso ou obesidade), conforme as curvas de crescimento do Ministério da Saúde. A mãe relata alimentação predominantemente de alimentos ultraprocessados e grande consumo de leite integral, fatores de risco para ganho de peso excessivo. O estado geral ativo e a ausência de sinais de doença aguda são consistentes com o diagnóstico de sobrepeso, e não com desnutrição ou patologia aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b14dee31-189b-4999-ba9e-4988bd81c337",
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 339,
+    "total_tokens": 471,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

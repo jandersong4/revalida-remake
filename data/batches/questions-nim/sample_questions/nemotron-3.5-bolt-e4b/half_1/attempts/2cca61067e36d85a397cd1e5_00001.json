@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_42",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "bd9ba648d75bbabeb4a8794faf40022397ca7648623cce786700c2692f5e1f42",
+  "timestamp": "2026-11-27T13:53:03.236963+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c6b317ad-60d0-49b8-9740-935029cc4c3d",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente do sexo masculino, 65 anos, foi atendido no serviço de urgência de um hospital com queixa de dor em flanco e fossa ilíaca esquerdos, com início há cerca de 48 horas e piora nas últimas 12 horas. Neste período, apresentou episódio febril de 38 °C, aferido em seu domicílio. Relatou apresentar divertículos do cólon há cerca de 12 anos, e que foi submetido a uma gastrectomia parcial há 1 ano por adenocarcinoma gástrico em antro, estágio IB. Apresentou relatório médico relativo a esse procedimento, no qual constava endoscopia digestiva alta com biópsia confirmando o diagnóstico histológico, tomografia computadorizada de abdome e tórax, que revelava doença diverticular em sigmoide, e colonoscopia confirmando doença diverticular em sigmoide. Considerando o quadro clínico agudizado e a necessidade de avaliação diagnóstica inicial para diverticulite aguda, qual modalidade de imagem é a mais adequada para identificar e mensurar complicações dessa condição?\\nA) Colonoscopia, que poderá diagnosticar diverticulite aguda ou neoplasia maligna do cólon.\\nB) Tomografia por emissão de pósitrons acoplada à tomografia computadorizada (PET-TC), que poderá identificar recidiva da neoplasia maligna.\\nC) Tomografia computadorizada de abdome com contraste venoso, que poderá identificar e mensurar complicações da diverticulite aguda do cólon.\\nD) Radiografia de abdome em decúbito dorsal e posição ortostática e radiografia de tórax em incidência ântero-posterior, que poderão diagnosticar diverticulite aguda do cólon.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787584,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 374,
+      "prompt_tokens": 566,
+      "total_tokens": 940,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c6b317ad-60d0-49b8-9740-935029cc4c3d",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente do sexo masculino, 65 anos, foi atendido no serviço de urgência de um hospital com queixa de dor em flanco e fossa ilíaca esquerdos, com início há cerca de 48 horas e piora nas últimas 12 horas. Neste período, apresentou episódio febril de 38 °C, aferido em seu domicílio. Relatou apresentar divertículos do cólon há cerca de 12 anos, e que foi submetido a uma gastrectomia parcial há 1 ano por adenocarcinoma gástrico em antro, estágio IB. Apresentou relatório médico relativo a esse procedimento, no qual constava endoscopia digestiva alta com biópsia confirmando o diagnóstico histológico, tomografia computadorizada de abdome e tórax, que revelava doença diverticular em sigmoide, e colonoscopia confirmando doença diverticular em sigmoide. Considerando o quadro clínico agudizado e a necessidade de avaliação diagnóstica inicial para diverticulite aguda, qual modalidade de imagem é a mais adequada para identificar e mensurar complicações dessa condição?\\nA) Colonoscopia, que poderá diagnosticar diverticulite aguda ou neoplasia maligna do cólon.\\nB) Tomografia por emissão de pósitrons acoplada à tomografia computadorizada (PET-TC), que poderá identificar recidiva da neoplasia maligna.\\nC) Tomografia computadorizada de abdome com contraste venoso, que poderá identificar e mensurar complicações da diverticulite aguda do cólon.\\nD) Radiografia de abdome em decúbito dorsal e posição ortostática e radiografia de tórax em incidência ântero-posterior, que poderão diagnosticar diverticulite aguda do cólon.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 566,
+    "total_tokens": 940,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

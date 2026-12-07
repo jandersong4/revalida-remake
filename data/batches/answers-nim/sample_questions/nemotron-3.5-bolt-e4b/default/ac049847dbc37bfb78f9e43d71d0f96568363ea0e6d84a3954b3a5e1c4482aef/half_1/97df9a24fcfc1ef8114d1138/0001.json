@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:22.473616+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_54",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9cf1c29875506892a4c7ffada9b5e6b702d18981e3359859d7b84ad1b7feb642",
+  "elapsed_seconds": 3.911,
+  "text": "{\"answer\": \"C\", \"justification\": \"A infecção urinária (ITU) é um fator de risco conhecido para parto prematuro. No entanto, a antibioticoterapia não é indicada para toda gestante com bacteriúria assintomática; o tratamento é reservado para casos sintomáticos ou em situações de alto risco, pois o uso desnecessário de antibióticos tem riscos. Analisando as outras opções: A) O uso de progesterona não é eficaz em *toda* gestante; sua indicação é específica para gestantes com fatores de risco estabelecidos (ex: histórico de parto prematuro, colo curto). B) O estágio 3 na Classificação de Risco de Hobel indica alto risco, exigindo acompanhamento mais rigoroso, frequentemente hospitalar ou em centros de referência, e não apenas ambulatorial simples. D) Os bloqueadores de canal de cálcio (como nifedipino) são frequentemente utilizados na tocolise (inibição de trabalhos de parto) sob monitoramento, e seu uso adequado não é contraindicado por hipotensão ou baixo fluxo placentário, desde que monitorada a pressão arterial materna.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A infecção urinária (ITU) é um fator de risco conhecido para parto prematuro. No entanto, a antibioticoterapia não é indicada para toda gestante com bacteriúria assintomática; o tratamento é reservado para casos sintomáticos ou em situações de alto risco, pois o uso desnecessário de antibióticos tem riscos. Analisando as outras opções: A) O uso de progesterona não é eficaz em *toda* gestante; sua indicação é específica para gestantes com fatores de risco estabelecidos (ex: histórico de parto prematuro, colo curto). B) O estágio 3 na Classificação de Risco de Hobel indica alto risco, exigindo acompanhamento mais rigoroso, frequentemente hospitalar ou em centros de referência, e não apenas ambulatorial simples. D) Os bloqueadores de canal de cálcio (como nifedipino) são frequentemente utilizados na tocolise (inibição de trabalhos de parto) sob monitoramento, e seu uso adequado não é contraindicado por hipotensão ou baixo fluxo placentário, desde que monitorada a pressão arterial materna.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2f7389fb-4cd1-4a1b-bf99-6d0f93be0547",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 354,
+    "total_tokens": 596,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:48:06.058014+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_90",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "060add8b2142bba2d8b191761b8fe9c62eb994ee0fbd2b1486c1d2a9c20ba4da",
+  "elapsed_seconds": 3.094,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta hemoglobina de 12,1 g/dL, que está dentro da faixa de normalidade estabelecida pela OMS (≥ 12 g%) para adolescentes. Portanto, ela não apresenta anemia. No entanto, os parâmetros hematimétricos (VCM ≤ 75 fL e CHCM ≤ 26,5 g/dL) indicam um VCM baixo (microcitose) e CHCM baixo (hipocromia), que são características de anemia ferropriva. Como a hemoglobina está normal, não há anemia, mas os índices sugerem uma deficiência de ferro subclínica ou em fase inicial. A conduta correta é não tratar a anemia (pois não há), mas sim orientar a dieta para prevenir a deficiência de ferro, sem iniciar suplementação sem mais exames (como ferritina). A alternativa D reflete corretamente que não há anemia, mas os índices sugerem deficiência de ferro, necessitando de orientação dietética.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta hemoglobina de 12,1 g/dL, que está dentro da faixa de normalidade estabelecida pela OMS (≥ 12 g%) para adolescentes. Portanto, ela não apresenta anemia. No entanto, os parâmetros hematimétricos (VCM ≤ 75 fL e CHCM ≤ 26,5 g/dL) indicam um VCM baixo (microcitose) e CHCM baixo (hipocromia), que são características de anemia ferropriva. Como a hemoglobina está normal, não há anemia, mas os índices sugerem uma deficiência de ferro subclínica ou em fase inicial. A conduta correta é não tratar a anemia (pois não há), mas sim orientar a dieta para prevenir a deficiência de ferro, sem iniciar suplementação sem mais exames (como ferritina). A alternativa D reflete corretamente que não há anemia, mas os índices sugerem deficiência de ferro, necessitando de orientação dietética.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a9760e06-8c6b-4db8-8eff-5de5d04f451a",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 434,
+    "total_tokens": 654,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

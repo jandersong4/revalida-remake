@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:29:14.532312+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "618356b268512754cb1f1abea3bfcc9b4e43d290a813238cf0844353f89cdf77",
+  "elapsed_seconds": 2.98,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta fibrilação atrial (FA) com resposta ventricular rápida (FC 160 bpm), causando instabilidade hemodinâmica (palpitações, dispneia, tontura, apesar da PA estável em 110/70 mmHg, a instabilidade clínica é o fator determinante). Em casos de FA com instabilidade hemodinâmica (hipotensão, choque, isquemia miocárdica aguda, insuficiência cardíaca aguda), a cardioversão elétrica sincronizada é a conduta imediata de escolha para restaurar o ritmo sinusal e estabilizar o paciente. As outras opções não são a conduta imediata: A e B são procedimentos diagnósticos/terapêuticos invasivos para doença coronariana, não sendo a prioridade imediata na instabilidade por FA; C é indicado para bradicardias ou bloqueios atrioventriculares, não para FA com resposta rápida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta fibrilação atrial (FA) com resposta ventricular rápida (FC 160 bpm), causando instabilidade hemodinâmica (palpitações, dispneia, tontura, apesar da PA estável em 110/70 mmHg, a instabilidade clínica é o fator determinante). Em casos de FA com instabilidade hemodinâmica (hipotensão, choque, isquemia miocárdica aguda, insuficiência cardíaca aguda), a cardioversão elétrica sincronizada é a conduta imediata de escolha para restaurar o ritmo sinusal e estabilizar o paciente. As outras opções não são a conduta imediata: A e B são procedimentos diagnósticos/terapêuticos invasivos para doença coronariana, não sendo a prioridade imediata na instabilidade por FA; C é indicado para bradicardias ou bloqueios atrioventriculares, não para FA com resposta rápida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-34788af9-a702-445c-8164-b8119683f4f4",
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 320,
+    "total_tokens": 527,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

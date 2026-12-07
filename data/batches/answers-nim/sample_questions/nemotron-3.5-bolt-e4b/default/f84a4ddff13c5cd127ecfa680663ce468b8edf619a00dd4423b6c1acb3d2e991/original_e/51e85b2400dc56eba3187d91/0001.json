@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:25.122357+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9fb50be6efe5dfab0bbfc10bc25061381e5a6d7362626e28004d0336f74455f5",
+  "elapsed_seconds": 3.441,
+  "text": "{\"answer\": \"E\", \"justification\": \"A decisão de transferir para uma Unidade de Tratamento de Queimaduras (UTQ) não se baseia apenas em um critério isolado listado nas opções. Embora a paciente tenha lesões (queimadura de 1º grau em grande área e lesão profunda/esbranquiçada de 1cm no calcâneo), o fator mais relevante em choques elétricos é a **natureza da lesão elétrica** (que pode causar lesões internas graves, como arritmias, lesão miocárdica, e danos neurológicos, mesmo sem perda de consciência) e a **localização da lesão profunda** (calcâneo), que sugere maior penetração de corrente. As opções A e B tratam apenas de critérios de extensão/profundidade de queimaduras térmicas, não abordando a especificidade elétrica. A opção C é muito restritiva, pois a lesão profunda no calcâneo sugere mais do que apenas \"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "A decisão de transferir para uma Unidade de Tratamento de Queimaduras (UTQ) não se baseia apenas em um critério isolado listado nas opções. Embora a paciente tenha lesões (queimadura de 1º grau em grande área e lesão profunda/esbranquiçada de 1cm no calcâneo), o fator mais relevante em choques elétricos é a **natureza da lesão elétrica** (que pode causar lesões internas graves, como arritmias, lesão miocárdica, e danos neurológicos, mesmo sem perda de consciência) e a **localização da lesão profunda** (calcâneo), que sugere maior penetração de corrente. As opções A e B tratam apenas de critérios de extensão/profundidade de queimaduras térmicas, não abordando a especificidade elétrica. A opção C é muito restritiva, pois a lesão profunda no calcâneo sugere mais do que apenas ",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-20f08bbe-df43-4b5b-b5b2-c82014e161fd",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 418,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

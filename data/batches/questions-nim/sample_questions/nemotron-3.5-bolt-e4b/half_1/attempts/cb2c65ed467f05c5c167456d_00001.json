@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_40",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "da28c4a0bb6c598ec0bc6a7d5aeac73fe06b601f6e51caf651a81008d7e1ae4e",
+  "timestamp": "2026-11-27T13:48:05.319162+00:00",
+  "raw_response": {
+    "id": "chatcmpl-3e9fa1f4-9fa6-45e9-a342-ab46ea546943",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma comunidade ribeirinha vive próxima de uma barragem que está sendo construída em um rio. Uma das consequências ambientais desse represamento das águas é a redução do nível do rio, o que prolonga o período de águas baixas (vazante) na região. Essa alteração hidrológica expõe leitos e margens, facilitando a movimentação e a exposição de organismos bentônicos, como arraias, que se tornam mais acessíveis aos moradores locais.\\nA) Acidentes ofídicos.\\nB) Acidentes com arraia.\\nC) acidentes escorpiônicos.\\nD) Intoxicação por mercúrio.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787286,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 148,
+      "prompt_tokens": 338,
+      "total_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-3e9fa1f4-9fa6-45e9-a342-ab46ea546943",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma comunidade ribeirinha vive próxima de uma barragem que está sendo construída em um rio. Uma das consequências ambientais desse represamento das águas é a redução do nível do rio, o que prolonga o período de águas baixas (vazante) na região. Essa alteração hidrológica expõe leitos e margens, facilitando a movimentação e a exposição de organismos bentônicos, como arraias, que se tornam mais acessíveis aos moradores locais.\\nA) Acidentes ofídicos.\\nB) Acidentes com arraia.\\nC) acidentes escorpiônicos.\\nD) Intoxicação por mercúrio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 148,
+    "prompt_tokens": 338,
+    "total_tokens": 486,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

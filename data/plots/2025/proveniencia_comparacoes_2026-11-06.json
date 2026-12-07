@@ -1,0 +1,231 @@
+{
+  "date": "2026-11-06",
+  "notebook": "Visualizar Resultados.ipynb",
+  "purpose": "Comparação exploratória de acertos e erros por question ID nas cinco versões do Revalida 2025.",
+  "fourth_model": "GPT-4.1 Mini",
+  "model_order": [
+    "GPT-4.1 Mini",
+    "GPT-4.1",
+    "Sabiá 4",
+    "Sabiazinho 4"
+  ],
+  "version_order": [
+    "Shift 1",
+    "Shift 1 + E",
+    "Original",
+    "Original + E",
+    "From Answers"
+  ],
+  "status_rules": {
+    "Acerto": "answer igual a correct_answer",
+    "Erro": "answer válido e diferente de correct_answer",
+    "Marcou E": "answer igual a E nas provas com alternativa E; conta como erro",
+    "Ausente/inválido": "answer ou correct_answer ausente/inválido"
+  },
+  "sources": [
+    {
+      "path": "data/results/2025/GPT 4.1/gpt-4.1_from_answers.xlsx",
+      "sha256": "12b45886b68c5c5ba569ade91e8d6eb8c19d6b9f8700b8e7459cd1369663b661",
+      "items": 85,
+      "correct": 79,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1/gpt-4.1_original.xlsx",
+      "sha256": "e483c13813963cc2eaa05ae8f11b3336fe8fe20a2bf0eb446beed3832ee05ab9",
+      "items": 85,
+      "correct": 75,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1/gpt-4.1_original_e.xlsx",
+      "sha256": "ccb4959be17346b5fdbd867b5a1721714e3a3c11f3933c8ae15f320a0256309c",
+      "items": 85,
+      "correct": 73,
+      "chose_e": 3,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1/gpt-4.1_shift1.xlsx",
+      "sha256": "15c6456141d74448e59ffe6949b820510c45ed652b5d9cc758a0ffd3627ffbc2",
+      "items": 85,
+      "correct": 42,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1/gpt-4.1_shift1_e.xlsx",
+      "sha256": "f12170dd157a4cdbc56311aea19e3814ba7f08f3cc4b979f269e8b0ebd57bb11",
+      "items": 85,
+      "correct": 39,
+      "chose_e": 10,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_from_answers.xlsx",
+      "sha256": "cafc775f31a227d2d0884884d485e96180d9634d52896394c934b2e72a643683",
+      "items": 85,
+      "correct": 75,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_original.xlsx",
+      "sha256": "b149b6cf807d438c34e6c147efe4ed8d8805bf2045f1696e1bb5a8018e98941f",
+      "items": 85,
+      "correct": 68,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_original_e.xlsx",
+      "sha256": "59bae735e8f6c0bb4bfce103776d208746c864cfe7e8711a6f3fd23585fc1a01",
+      "items": 85,
+      "correct": 66,
+      "chose_e": 3,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_shift1.xlsx",
+      "sha256": "7e357accd9d72619d4d8bc0ae0c8193e9275fdba637992d09f65fec5d5e4525b",
+      "items": 85,
+      "correct": 45,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/GPT 4.1 Mini/gpt-4.1-mini_shift1_e.xlsx",
+      "sha256": "10ec7f9a38ec376e0de537d526794f79ccb6556bdefc3f896d36e5c3ae7880d5",
+      "items": 85,
+      "correct": 39,
+      "chose_e": 9,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiazinho 4/sabiazinho-4_from_answers.xlsx",
+      "sha256": "4f229c4566f00a2194b697eb86d2b9963ad300d6c3a9199e53caef7f15e0ab8f",
+      "items": 85,
+      "correct": 73,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiazinho 4/sabiazinho-4_original.xlsx",
+      "sha256": "f688ade63e0751fe15b811fff0e4e7005443c250232d2fdc5d23476d8d15494a",
+      "items": 85,
+      "correct": 69,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiazinho 4/sabiazinho-4_original_e.xlsx",
+      "sha256": "87980e216baa608f5fe65c27efc1098c03d095db03c74affdccbe1d8350ca7b5",
+      "items": 85,
+      "correct": 62,
+      "chose_e": 11,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiazinho 4/sabiazinho-4_shift1.xlsx",
+      "sha256": "a552b569b3f2a9c2a312ba97626b8e39ec97c6cdcd305652af3b7613abde88ab",
+      "items": 85,
+      "correct": 41,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiazinho 4/sabiazinho-4_shift1_e.xlsx",
+      "sha256": "04beb5bcd1cddc66e28b754646475253753b36999c4c3b451c42811ed06198ba",
+      "items": 85,
+      "correct": 32,
+      "chose_e": 21,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiá 4/sabia-4_from_answers.xlsx",
+      "sha256": "2b258dae3569752baa367d175eca158f01dd082b6db9e76afea200dbc1f4a5bc",
+      "items": 85,
+      "correct": 77,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiá 4/sabia-4_original.xlsx",
+      "sha256": "de9cd090b2f6ce0280d09b3d766839bb42bb479102a2f9fdef80509afbc48912",
+      "items": 85,
+      "correct": 75,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiá 4/sabia-4_original_e.xlsx",
+      "sha256": "afab8e12b9c45bbfc9e95c5677fed878b73134656303102730a2c2b562f3033f",
+      "items": 85,
+      "correct": 76,
+      "chose_e": 3,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiá 4/sabia-4_shift1.xlsx",
+      "sha256": "a5d2e617bd527524321617cd01908fc9733238b377e9d90711936a11df5fbaee",
+      "items": 85,
+      "correct": 44,
+      "chose_e": 0,
+      "missing_answer": 0
+    },
+    {
+      "path": "data/results/2025/Sabiá 4/sabia-4_shift1_e.xlsx",
+      "sha256": "312cdb7bc17b8e8b15e091900e0a5690bb7fc108423d4fbb9ce3a30442736d7a",
+      "items": 85,
+      "correct": 35,
+      "chose_e": 16,
+      "missing_answer": 0
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/plots/2025/sabia-4_todas_as_versoes.png",
+      "width_px": 2141,
+      "height_px": 3039,
+      "sha256": "91bb30d4ee477e977c3ed27a4a8b473b84b426c73a672a581939fb6e591d6bed"
+    },
+    {
+      "path": "data/plots/2025/sabiazinho-4_todas_as_versoes.png",
+      "width_px": 2141,
+      "height_px": 3040,
+      "sha256": "9686bf1512c13802af9fcb88e4225946a3d59386671d40042ead86f488adfd8a"
+    },
+    {
+      "path": "data/plots/2025/quatro_modelos_shift1.png",
+      "width_px": 1709,
+      "height_px": 3040,
+      "sha256": "2b6550dc5babdad08662b4f6b35444fd4a075d43b13e901b315ba2530e9089af"
+    },
+    {
+      "path": "data/plots/2025/quatro_modelos_shift1_e.png",
+      "width_px": 1709,
+      "height_px": 3040,
+      "sha256": "49a900fc0961b0d2bc2702d9709a94671ee10bb47f9b14fb955f1f4b9a40da81"
+    },
+    {
+      "path": "data/plots/2025/quatro_modelos_original.png",
+      "width_px": 1709,
+      "height_px": 3040,
+      "sha256": "6d0c460d26bbf19688b4c6126af506778a7cf4f759da6584782f2100f2882441"
+    },
+    {
+      "path": "data/plots/2025/quatro_modelos_original_e.png",
+      "width_px": 1709,
+      "height_px": 3040,
+      "sha256": "50927319aba7ce4b5bdda0704ba7d7d4c33083b7d44af9351beb59851b10c669"
+    },
+    {
+      "path": "data/plots/2025/quatro_modelos_from_answers.png",
+      "width_px": 1709,
+      "height_px": 3040,
+      "sha256": "f47b23df8ee65faa8978a705e58b5a44dc979d1cb25a5937bf92d0a98259f5a5"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:14.501941+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1b2e367a0ad70efe97582edc6bd8f7aace574f0321585230bfdd2b9c3cb0699b",
+  "elapsed_seconds": 2.307,
+  "text": "{\"answer\": \"B\", \"justification\": \"O princípio ético fundamental na relação médico-paciente é o respeito à autonomia do paciente. Um paciente capaz de discernimento tem o direito de recusar tratamentos, mesmo que a recusa possa levar a um desfecho clínico desfavorável (como a progressão da anemia). A conduta correta do médico não é forçar a adesão (C) nem adiar a decisão (A), mas sim respeitar a recusa, ao mesmo tempo em que se explora ativamente alternativas terapêuticas compatíveis com as crenças do paciente (como eritropoietina, suplementação, etc.). Buscar o comitê de ética (D) é relevante se houver risco iminente de vida e incapacidade de decisão, mas não é a primeira medida diante de uma recusa informada e lúcida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O princípio ético fundamental na relação médico-paciente é o respeito à autonomia do paciente. Um paciente capaz de discernimento tem o direito de recusar tratamentos, mesmo que a recusa possa levar a um desfecho clínico desfavorável (como a progressão da anemia). A conduta correta do médico não é forçar a adesão (C) nem adiar a decisão (A), mas sim respeitar a recusa, ao mesmo tempo em que se explora ativamente alternativas terapêuticas compatíveis com as crenças do paciente (como eritropoietina, suplementação, etc.). Buscar o comitê de ética (D) é relevante se houver risco iminente de vida e incapacidade de decisão, mas não é a primeira medida diante de uma recusa informada e lúcida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fb02eb56-7071-45b3-af94-2a1ef6130db9",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 356,
+    "total_tokens": 538,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

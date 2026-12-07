@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:55:22.628626+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a82f80295ef9ae6d4c2f222e215aea7e4d323eab995120b096a3a22fccf137ec",
+  "elapsed_seconds": 1.479,
+  "text": "{\"answer\":\"D\",\"justification\":\"O recém-nascido apresenta respiração com esforço leve e cianose central persistente, o que indica hipoxemia. De acordo com o protocolo de reanimação neonatal (NRP), quando o recém-nascido tem boa frequência cardíaca (acima de 100 bpm) mas apresenta respiração inadequada ou cianose, a conduta adequada é iniciar a ventilação com pressão positiva (VPP) por máscara. A cianose central persistente, mesmo com boa frequência cardíaca, é um sinal de que o oxigênio não está sendo efetivamente trocado, necessitando de suporte ventilatório. A administração de oxigênio inalatório (A) sozinha não resolve o problema de ventilação. A entubação traqueal (B) é indicada em casos de falha da ventilação por máscara ou necessidade de intubação precoce, mas não é o primeiro passo. O estímulo tátil (C) já teria sido realizado nos passos iniciais de reanimação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O recém-nascido apresenta respiração com esforço leve e cianose central persistente, o que indica hipoxemia. De acordo com o protocolo de reanimação neonatal (NRP), quando o recém-nascido tem boa frequência cardíaca (acima de 100 bpm) mas apresenta respiração inadequada ou cianose, a conduta adequada é iniciar a ventilação com pressão positiva (VPP) por máscara. A cianose central persistente, mesmo com boa frequência cardíaca, é um sinal de que o oxigênio não está sendo efetivamente trocado, necessitando de suporte ventilatório. A administração de oxigênio inalatório (A) sozinha não resolve o problema de ventilação. A entubação traqueal (B) é indicada em casos de falha da ventilação por máscara ou necessidade de intubação precoce, mas não é o primeiro passo. O estímulo tátil (C) já teria sido realizado nos passos iniciais de reanimação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c74d2f6a-b39e-4d86-8c1f-9103e85921cd",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 331,
+    "total_tokens": 575,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

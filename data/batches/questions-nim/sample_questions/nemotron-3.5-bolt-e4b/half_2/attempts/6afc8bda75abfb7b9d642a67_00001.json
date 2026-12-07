@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_96",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "52b8a149aa1e5c88347cd7d84b34297358b7cc9cfc54f179346fffc1e574d604",
+  "timestamp": "2026-11-27T14:12:54.509915+00:00",
+  "raw_response": {
+    "id": "chatcmpl-5d65a80b-c53f-44e3-9f91-e53d56a16def",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Considerando um paciente crítico com necessidade de ventilação mecânica invasiva, e visando otimizar o desmame ventilatório e prevenir complicações associadas à intubação prolongada, de acordo com as diretrizes mais recentes da Associação de Medicina Intensiva Brasileira (AMIB) – Diretrizes Brasileiras de Ventilação Mecânica, o manejo da via aérea deve ser guiado por critérios clínicos e fisiológicos, e não apenas pelo tempo de entubação. A radiografia de tórax mostra imagens sugestivas de consolidações difusas em pulmão direito e esquerdo, típicas de SARA, com infiltrado intersticial difuso. A tomografia de crânio demonstra imagem compatível com hematoma subdural à direita. O paciente apresenta, ainda, pH: 7,35 (valor de referência [VR]: 7,35-7,45); pressão parcial de CO₂: 45 mmHg (VR: 35- 45 mmHg); pressão parcial de O₂: 85 mmHg (VR: 80 a 100 mmHg); bicarbonato: 24 mmol (VR: 22 a 26 mmol). Nesse caso, de acordo com a Associação de Medicina Intensiva Brasileira (AMIB) – Diretrizes Brasileiras de Ventilação Mecânica, recomenda-se\\nA) realizar traqueostomia após 14 dias de entubação orotraqueal.\\nB) realizar traqueostomia precoce até 7 dias de entubação orotraqueal.\\nC) realizar cricotireoidostomia de demora até 7 dias de entubação orotraqueal.\\nD) extubar e iniciar ventilação não invasiva após 14 dias de entubação orotraqueal.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788774,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 385,
+      "prompt_tokens": 518,
+      "total_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-5d65a80b-c53f-44e3-9f91-e53d56a16def",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Considerando um paciente crítico com necessidade de ventilação mecânica invasiva, e visando otimizar o desmame ventilatório e prevenir complicações associadas à intubação prolongada, de acordo com as diretrizes mais recentes da Associação de Medicina Intensiva Brasileira (AMIB) – Diretrizes Brasileiras de Ventilação Mecânica, o manejo da via aérea deve ser guiado por critérios clínicos e fisiológicos, e não apenas pelo tempo de entubação. A radiografia de tórax mostra imagens sugestivas de consolidações difusas em pulmão direito e esquerdo, típicas de SARA, com infiltrado intersticial difuso. A tomografia de crânio demonstra imagem compatível com hematoma subdural à direita. O paciente apresenta, ainda, pH: 7,35 (valor de referência [VR]: 7,35-7,45); pressão parcial de CO₂: 45 mmHg (VR: 35- 45 mmHg); pressão parcial de O₂: 85 mmHg (VR: 80 a 100 mmHg); bicarbonato: 24 mmol (VR: 22 a 26 mmol). Nesse caso, de acordo com a Associação de Medicina Intensiva Brasileira (AMIB) – Diretrizes Brasileiras de Ventilação Mecânica, recomenda-se\\nA) realizar traqueostomia após 14 dias de entubação orotraqueal.\\nB) realizar traqueostomia precoce até 7 dias de entubação orotraqueal.\\nC) realizar cricotireoidostomia de demora até 7 dias de entubação orotraqueal.\\nD) extubar e iniciar ventilação não invasiva após 14 dias de entubação orotraqueal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 385,
+    "prompt_tokens": 518,
+    "total_tokens": 903,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

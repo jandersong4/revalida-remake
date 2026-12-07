@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_83",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 8,
+  "attempt_in_pass": 8,
+  "max_tokens": 1200,
+  "prompt_sha256": "e6ad0fb470e0af36560f8423f4b714fce57b074b5a46ab32e9eeffc07ad814fc",
+  "timestamp": "2026-11-27T05:09:10.269256+00:00",
+  "raw_response": {
+    "id": "chatcmpl-f0da6a98-51ef-4b42-a9b3-1a8055068074",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Qual dos analgésicos listados é classificado como um antipirético não seletivo, com perfil de segurança geralmente favorável em doses terapêuticas, sendo frequentemente a primeira escolha para febre em adultos sem contraindicações hepáticas graves?\\nA) Ácido acetilsalicílico\\nB) Paracetamol\\nC) Ibuprofeno\\nD) Dipirona\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756150,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 87,
+      "prompt_tokens": 261,
+      "total_tokens": 348,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 256
+      }
+    }
+  },
+  "response_id": "chatcmpl-f0da6a98-51ef-4b42-a9b3-1a8055068074",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Qual dos analgésicos listados é classificado como um antipirético não seletivo, com perfil de segurança geralmente favorável em doses terapêuticas, sendo frequentemente a primeira escolha para febre em adultos sem contraindicações hepáticas graves?\\nA) Ácido acetilsalicílico\\nB) Paracetamol\\nC) Ibuprofeno\\nD) Dipirona\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 261,
+    "total_tokens": 348,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

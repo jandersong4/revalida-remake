@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:53:27.749193+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_87",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a28f6cd49428d6302c52fd592f8c5e198379bad87f96d41feb628283e41cfd4e",
+  "elapsed_seconds": 1.483,
+  "text": "{\"answer\":\"C\",\"justification\":\"O quadro clínico descreve um paciente com insuficiência coronariana aguda que desenvolveu dor abdominal súbita com sinais de isquemia intestinal (gás venoso portal e pneumatose intestinal na ultrassonografia). A presença de gás venoso portal é um marcador de isquemia mesentérica, que é uma emergência vascular. O padrão de imagem (distensão gasosa com edema de parede e gás venoso portal) sem pneumoperitôneo sugere isquemia sem perfuração. A abordagem diagnóstica e terapêutica correta para suspeita de isquemia mesentérica é a angiotomografia mesentérica para confirmar o diagnóstico e encaminhamento imediato para laparotomia exploradora, pois o tratamento é cirúrgico urgente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descreve um paciente com insuficiência coronariana aguda que desenvolveu dor abdominal súbita com sinais de isquemia intestinal (gás venoso portal e pneumatose intestinal na ultrassonografia). A presença de gás venoso portal é um marcador de isquemia mesentérica, que é uma emergência vascular. O padrão de imagem (distensão gasosa com edema de parede e gás venoso portal) sem pneumoperitôneo sugere isquemia sem perfuração. A abordagem diagnóstica e terapêutica correta para suspeita de isquemia mesentérica é a angiotomografia mesentérica para confirmar o diagnóstico e encaminhamento imediato para laparotomia exploradora, pois o tratamento é cirúrgico urgente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-eb57850b-6592-45b1-ba06-709fb243e2f4",
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 462,
+    "total_tokens": 645,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

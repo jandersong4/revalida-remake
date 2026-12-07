@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:15.578413+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0e6992975051de9ec11894d0a461de9520edef4712d4594fe056911377846f04",
+  "elapsed_seconds": 3.375,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente falhou em esquemas contendo claritromicina e amoxicilina, e possui alergia a tetraciclinas (doxiciclina). O tratamento de escolha para falha terapêutica em H. pylori, considerando a resistência e as alergias, deve evitar claritromicina e tetraciclinas. O esquema A (pantoprazol, amoxicilina e levofloxacino por 7 dias) é uma opção de terapia tripla que utiliza um antibiótico de segunda linha (levofloxacino) e evita as classes aos quais o paciente é alérgico ou que já falhou (claritromicina, metronidazol). Embora a duração ideal possa variar, este esquema é clinicamente mais seguro e apropriado dadas as restrições do paciente. As opções B e C são contraindicadas (B usa claritromicina; C usa doxiciclina, que é tetraciclina). A opção D usa furazolidona, que não é um tratamento padrão para H. pylori e a combinação é inadequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente falhou em esquemas contendo claritromicina e amoxicilina, e possui alergia a tetraciclinas (doxiciclina). O tratamento de escolha para falha terapêutica em H. pylori, considerando a resistência e as alergias, deve evitar claritromicina e tetraciclinas. O esquema A (pantoprazol, amoxicilina e levofloxacino por 7 dias) é uma opção de terapia tripla que utiliza um antibiótico de segunda linha (levofloxacino) e evita as classes aos quais o paciente é alérgico ou que já falhou (claritromicina, metronidazol). Embora a duração ideal possa variar, este esquema é clinicamente mais seguro e apropriado dadas as restrições do paciente. As opções B e C são contraindicadas (B usa claritromicina; C usa doxiciclina, que é tetraciclina). A opção D usa furazolidona, que não é um tratamento padrão para H. pylori e a combinação é inadequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c630db17-d874-4fbd-ab77-55dc91971dc3",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 396,
+    "total_tokens": 633,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

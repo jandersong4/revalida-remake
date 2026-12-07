@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:25.091239+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_21",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "aca1e17be89c3a79bbb9b9067060913ddce34dd2089f20f548d913eec8628f4c",
+  "elapsed_seconds": 3.391,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (febre baixa, mal-estar, mialgia, tosse seca evoluindo para produtiva, dispneia leve e dor torácica difusa) associado aos achados radiológicos (infiltrado intersticial bilateral sem consolidação ou derrame) e ao exame físico (crepitações finas difusas) é altamente sugestivo de uma infecção de vias aéreas superiores ou inferiores de etiologia viral (ex: influenza, COVID-19, VRS), caracterizando uma pneumonia viral. As outras opções são menos prováveis: B) Neoplasia geralmente não se apresenta com quadro agudo infeccioso; C) Tuberculose costuma ter um curso mais crônico e, se complicada, o pneumotórax não é o achado primário esperado; D) Pneumonia bacteriana típica geralmente cursa com consolidação lobar na radiografia e pode evoluir com derrame pleural, o que não é o caso aqui (infiltrado intersticial).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (febre baixa, mal-estar, mialgia, tosse seca evoluindo para produtiva, dispneia leve e dor torácica difusa) associado aos achados radiológicos (infiltrado intersticial bilateral sem consolidação ou derrame) e ao exame físico (crepitações finas difusas) é altamente sugestivo de uma infecção de vias aéreas superiores ou inferiores de etiologia viral (ex: influenza, COVID-19, VRS), caracterizando uma pneumonia viral. As outras opções são menos prováveis: B) Neoplasia geralmente não se apresenta com quadro agudo infeccioso; C) Tuberculose costuma ter um curso mais crônico e, se complicada, o pneumotórax não é o achado primário esperado; D) Pneumonia bacteriana típica geralmente cursa com consolidação lobar na radiografia e pode evoluir com derrame pleural, o que não é o caso aqui (infiltrado intersticial).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4a5111d0-c960-4bb2-a326-54ec0120f2d7",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 350,
+    "total_tokens": 570,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

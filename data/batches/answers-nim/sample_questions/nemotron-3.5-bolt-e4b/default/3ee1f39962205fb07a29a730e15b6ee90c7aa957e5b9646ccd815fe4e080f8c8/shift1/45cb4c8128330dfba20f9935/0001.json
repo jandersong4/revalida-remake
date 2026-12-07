@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:15.963180+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0b71697918f387a8a3ff3166fd5099c8188fb8675d57c35d256e53630aa44cba",
+  "elapsed_seconds": 3.865,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta choque hipovolêmico grave (PA 70/40 mmHg, FC 138 bpm, sinais de má perfusão) secundário a trauma de alta energia com instabilidade pélvica e suspeita de hemorragia volumosa (pélvica/retroperitoneal). A prioridade imediata no trauma é o controle de hemorragias potencialmente fatais e a ressuscitação volêmica adequada. A estabilização pélvica (com cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a perda sanguínea externa/interna. Além disso, em choque refratário a cristaloides, a reposição com hemocomponentes (concentrado de hemácias, plasma, plaquetas) deve ser iniciada precocemente, seguindo protocolos de controle de danos (Damage Control Resuscitation). A radiografia (A) é secundária à estabilização imediata; o tratamento operatório (C) é reservado após a estabilização inicial e avaliação de danos; e a manutenção apenas de cristaloides (D) é insuficiente para um choque grave com perda sanguínea maciça.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta choque hipovolêmico grave (PA 70/40 mmHg, FC 138 bpm, sinais de má perfusão) secundário a trauma de alta energia com instabilidade pélvica e suspeita de hemorragia volumosa (pélvica/retroperitoneal). A prioridade imediata no trauma é o controle de hemorragias potencialmente fatais e a ressuscitação volêmica adequada. A estabilização pélvica (com cinta ou lençol) é crucial para prevenir lesões adicionais e controlar a perda sanguínea externa/interna. Além disso, em choque refratário a cristaloides, a reposição com hemocomponentes (concentrado de hemácias, plasma, plaquetas) deve ser iniciada precocemente, seguindo protocolos de controle de danos (Damage Control Resuscitation). A radiografia (A) é secundária à estabilização imediata; o tratamento operatório (C) é reservado após a estabilização inicial e avaliação de danos; e a manutenção apenas de cristaloides (D) é insuficiente para um choque grave com perda sanguínea maciça.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e45be838-269f-4f2c-b3c7-786758842908",
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 405,
+    "total_tokens": 661,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

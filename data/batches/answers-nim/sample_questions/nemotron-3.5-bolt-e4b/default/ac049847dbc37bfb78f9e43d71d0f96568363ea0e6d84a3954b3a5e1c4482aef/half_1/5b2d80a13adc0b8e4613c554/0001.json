@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:30.711291+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0f5560de74dd8839bdaa80c495fe6684c23eaa1e9bea648fb46fd43b4f4f71cc",
+  "elapsed_seconds": 3.964,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta quadro clínico altamente sugestivo de gravidez ectópica rota: dor abdominal intensa em baixo ventre, sangramento vaginal escasso, teste de gravidez positivo, e sinais de instabilidade hemodinâmica (hipotensão 90/60 mmHg e taquicardia 112 bpm), indicando choque hipovolêmico. O histórico de atividade sexual sem contracepção eficaz e a dor súbita são fatores de risco. O sinal de Blumberg positivo e a palidez/sudorese reforçam a irritação peritoneal secundária à ruptura. A gestação ectópica rota é uma emergência obstétrica/cirúrgica que requer intervenção imediata, geralmente cirúrgica (laparoscopia), para controle da hemorragia e remoção da ectópica. As outras opções são menos prováveis: Apendicite não explica o teste de gravidez positivo e o sangramento vaginal. DIP é menos provável dado o quadro agudo de instabilidade hemodinâmica e a positividade gestacional. Aborto/ameaça de aborto não explica a instabilidade hemodinâmica e a suspeita de ruptura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro clínico altamente sugestivo de gravidez ectópica rota: dor abdominal intensa em baixo ventre, sangramento vaginal escasso, teste de gravidez positivo, e sinais de instabilidade hemodinâmica (hipotensão 90/60 mmHg e taquicardia 112 bpm), indicando choque hipovolêmico. O histórico de atividade sexual sem contracepção eficaz e a dor súbita são fatores de risco. O sinal de Blumberg positivo e a palidez/sudorese reforçam a irritação peritoneal secundária à ruptura. A gestação ectópica rota é uma emergência obstétrica/cirúrgica que requer intervenção imediata, geralmente cirúrgica (laparoscopia), para controle da hemorragia e remoção da ectópica. As outras opções são menos prováveis: Apendicite não explica o teste de gravidez positivo e o sangramento vaginal. DIP é menos provável dado o quadro agudo de instabilidade hemodinâmica e a positividade gestacional. Aborto/ameaça de aborto não explica a instabilidade hemodinâmica e a suspeita de ruptura.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ac6d3afc-7f39-46c7-8697-dc73a3356b8e",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 447,
+    "total_tokens": 702,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

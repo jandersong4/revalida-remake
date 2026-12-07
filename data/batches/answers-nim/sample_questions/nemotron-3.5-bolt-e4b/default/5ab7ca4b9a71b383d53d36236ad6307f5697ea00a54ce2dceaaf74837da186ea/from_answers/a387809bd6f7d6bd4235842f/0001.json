@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:38.057858+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "217b44d5221f504807f58f55be277d08977e2f6140cd9346693462a4628947cb",
+  "elapsed_seconds": 2.817,
+  "text": "{\"answer\": \"D\", \"justification\": \"Em um paciente com dor abdominal intensa no quadrante inferior direito, febre alta e sinais de irritação peritoneal, a diferenciação entre apendicite complicada e diverticulite perfurada é crucial. A Tomografia Computadorizada (TC) do abdome é o exame de imagem padrão-ouro para diagnosticar e caracterizar inflamações abdominais agudas, como apendicite (identificando espessamento, apendicolito, abscesso) e diverticulite (identificando inflamação pericólica ou perfuração). Radiografias (A) são pouco sensíveis para diferenciar essas condições. A conduta terapêutica (B e C) deve ser guiada pelo diagnóstico preciso, e esperar 24 horas (C) pode atrasar o tratamento de uma emergência cirúrgica (como apendicite perfurada ou diverticulite perfurada).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Em um paciente com dor abdominal intensa no quadrante inferior direito, febre alta e sinais de irritação peritoneal, a diferenciação entre apendicite complicada e diverticulite perfurada é crucial. A Tomografia Computadorizada (TC) do abdome é o exame de imagem padrão-ouro para diagnosticar e caracterizar inflamações abdominais agudas, como apendicite (identificando espessamento, apendicolito, abscesso) e diverticulite (identificando inflamação pericólica ou perfuração). Radiografias (A) são pouco sensíveis para diferenciar essas condições. A conduta terapêutica (B e C) deve ser guiada pelo diagnóstico preciso, e esperar 24 horas (C) pode atrasar o tratamento de uma emergência cirúrgica (como apendicite perfurada ou diverticulite perfurada).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b62680df-991f-4e31-a81b-f27cda199cca",
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 294,
+    "total_tokens": 490,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

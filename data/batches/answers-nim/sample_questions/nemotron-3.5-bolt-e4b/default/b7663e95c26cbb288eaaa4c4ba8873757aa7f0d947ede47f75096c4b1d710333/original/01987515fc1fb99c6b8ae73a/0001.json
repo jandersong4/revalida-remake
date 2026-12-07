@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:26.548206+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e356e2ab3c04a0a5e679fdd36e4ee34e3ccd52913d815e1b70ddf472b2993cda",
+  "elapsed_seconds": 3.604,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta um diagnóstico de adenocarcinoma de próstata agressivo (Gleason 8, padrão 5+3) com PSA muito elevado (17 U/L). Embora o paciente esteja assintomático e seja idoso, a presença de um tumor de alto risco exige uma avaliação estadiamento completo para definir a melhor conduta terapêutica (vigilância ativa, cirurgia ou radioterapia). A tomografia de pelve e abdome (geralmente associada a exames de imagem mais amplos, como ressonância magnética multiparamétrica da próstata e, dependendo do protocolo, TC de tórax/ossos) é essencial para estadiamento local e busca de metástases (TNM), o que não pode ser feito apenas com os dados clínicos e laboratoriais apresentados. As opções B, C e D sugerem adiamento ou repetição de exames diagnósticos sem um propósito claro de reavaliação, sendo inadequados diante de um diagnóstico confirmado de câncer agressivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta um diagnóstico de adenocarcinoma de próstata agressivo (Gleason 8, padrão 5+3) com PSA muito elevado (17 U/L). Embora o paciente esteja assintomático e seja idoso, a presença de um tumor de alto risco exige uma avaliação estadiamento completo para definir a melhor conduta terapêutica (vigilância ativa, cirurgia ou radioterapia). A tomografia de pelve e abdome (geralmente associada a exames de imagem mais amplos, como ressonância magnética multiparamétrica da próstata e, dependendo do protocolo, TC de tórax/ossos) é essencial para estadiamento local e busca de metástases (TNM), o que não pode ser feito apenas com os dados clínicos e laboratoriais apresentados. As opções B, C e D sugerem adiamento ou repetição de exames diagnósticos sem um propósito claro de reavaliação, sendo inadequados diante de um diagnóstico confirmado de câncer agressivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-68cf02cc-3730-46bc-b8af-058f4ae98fbb",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 392,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

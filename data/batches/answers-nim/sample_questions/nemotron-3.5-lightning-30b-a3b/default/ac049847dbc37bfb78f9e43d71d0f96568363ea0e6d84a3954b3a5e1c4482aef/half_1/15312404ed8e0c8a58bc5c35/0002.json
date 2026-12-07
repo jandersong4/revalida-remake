@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:56:13.612967+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_39",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8122502b925488c6da0f2f2a9c56a8062105b3d171718606566062dbd205d716",
+  "elapsed_seconds": 1.246,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta sinais de início de trabalho de parto (colo amolecido, centrado e 1 cm de dilatação) e já está no final da gestação (40 semanas). A presença de colo uterino alterado, aliada à idade gestacional completa e ao bom controle da hipertensão gestacional, indica que a indução de trabalho de parto é a conduta mais adequada para evitar complicações e respeitar o termo gestacional. As outras opções são menos indicadas: a ecografia Doppler já foi realizada recentemente e não há indicação de nova rotina; a amnioscopia não é necessária sem sinais de ruptura prematura ou infecção; e o retorno em 3 dias atrasaria o processo de parto em uma paciente já com colo dilatado. Portanto, a indução de trabalho de parto é a conduta correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais de início de trabalho de parto (colo amolecido, centrado e 1 cm de dilatação) e já está no final da gestação (40 semanas). A presença de colo uterino alterado, aliada à idade gestacional completa e ao bom controle da hipertensão gestacional, indica que a indução de trabalho de parto é a conduta mais adequada para evitar complicações e respeitar o termo gestacional. As outras opções são menos indicadas: a ecografia Doppler já foi realizada recentemente e não há indicação de nova rotina; a amnioscopia não é necessária sem sinais de ruptura prematura ou infecção; e o retorno em 3 dias atrasaria o processo de parto em uma paciente já com colo dilatado. Portanto, a indução de trabalho de parto é a conduta correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bee26e42-0e3b-4802-9a3a-2f7121564b0a",
+  "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 521,
+    "total_tokens": 719,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

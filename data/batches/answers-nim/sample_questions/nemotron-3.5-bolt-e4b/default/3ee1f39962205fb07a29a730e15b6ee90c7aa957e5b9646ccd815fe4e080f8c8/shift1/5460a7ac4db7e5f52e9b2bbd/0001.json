@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:59.806951+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f07f8c4ca1f0884d679100be98fa1f7d420c4bc1d6f6feeb743154dd61ea69d1",
+  "elapsed_seconds": 2.723,
+  "text": "{\"answer\": \"A\", \"justification\": \"O recém-nascido apresenta boa frequência cardíaca, o que indica que as necessidades de reanimação avançada (como ventilação com pressão positiva ou intubação) não são prioritárias neste momento. A cianose central persistente, mesmo com boa FC, sugere hipoxemia leve a moderada. A primeira linha de tratamento para hipoxemia em recém-nascidos estáveis (boa FC) é a suplementação de oxigênio inalatório, ajustando a concentração conforme a saturação de oxigênio, antes de se progredir para ventilação com pressão positiva (VPP) ou intubação, que são indicadas em falha respiratória mais grave ou instabilidade hemodinâmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O recém-nascido apresenta boa frequência cardíaca, o que indica que as necessidades de reanimação avançada (como ventilação com pressão positiva ou intubação) não são prioritárias neste momento. A cianose central persistente, mesmo com boa FC, sugere hipoxemia leve a moderada. A primeira linha de tratamento para hipoxemia em recém-nascidos estáveis (boa FC) é a suplementação de oxigênio inalatório, ajustando a concentração conforme a saturação de oxigênio, antes de se progredir para ventilação com pressão positiva (VPP) ou intubação, que são indicadas em falha respiratória mais grave ou instabilidade hemodinâmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6a31dcf9-687b-4a85-97fb-860e1e3ff75a",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 292,
+    "total_tokens": 459,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

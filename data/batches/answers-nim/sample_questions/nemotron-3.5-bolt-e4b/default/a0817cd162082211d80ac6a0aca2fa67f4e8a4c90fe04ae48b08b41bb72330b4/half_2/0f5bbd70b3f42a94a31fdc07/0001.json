@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:21.084687+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a02070f81a514d41955f4c5c77c7e2387efb484854ac84a02b322201174e415a",
+  "elapsed_seconds": 3.029,
+  "text": "{\"answer\": \"C\", \"justification\": \"As diretrizes brasileiras (e internacionais, como as do Ministério da Saúde) para rastreamento de câncer colorretal em indivíduos assintomáticos sem histórico familiar de alto risco (como múltiplos casos precoces ou síndromes genéticas conhecidas) classificam o paciente como de risco baixo. Para este grupo, a estratégia de rastreamento recomendada é a pesquisa anual de sangue oculto nas fezes (PSOF), geralmente a pesquisa imunocroquímica fecal (FIT), em vez da colonoscopia anual, que é mais indicada para grupos de risco moderado/alto ou em casos de rastreamento mais intensivo. O histórico paterno aos 68 anos não configura risco aumentado que justifique a colonoscopia anual imediata, mantendo-o na categoria de risco baixo para rastreamento primário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "As diretrizes brasileiras (e internacionais, como as do Ministério da Saúde) para rastreamento de câncer colorretal em indivíduos assintomáticos sem histórico familiar de alto risco (como múltiplos casos precoces ou síndromes genéticas conhecidas) classificam o paciente como de risco baixo. Para este grupo, a estratégia de rastreamento recomendada é a pesquisa anual de sangue oculto nas fezes (PSOF), geralmente a pesquisa imunocroquímica fecal (FIT), em vez da colonoscopia anual, que é mais indicada para grupos de risco moderado/alto ou em casos de rastreamento mais intensivo. O histórico paterno aos 68 anos não configura risco aumentado que justifique a colonoscopia anual imediata, mantendo-o na categoria de risco baixo para rastreamento primário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ca1c7355-1947-4ec9-97a9-b33ca48b3925",
+  "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 325,
+    "total_tokens": 508,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

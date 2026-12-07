@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_48",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "7a40adf3bfd4fae65e9a028a6bcdc9b6fffd37180adfb23badc7e4fe2223ce2b",
+  "timestamp": "2026-11-27T14:36:24.657466+00:00",
+  "raw_response": {
+    "id": "chatcmpl-2b9515ff-c697-4f43-869c-e2edd1a8fafd",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário epidemiológico brasileiro, onde as doenças crônicas não transmissíveis (DCNT) representam a principal causa de morbimortalidade na população idosa, e considerando as causas sensíveis e o perfil de mortalidade por causa da população brasileira, aquelas estratégias com maior impacto para a redução dessas causas de morte na população de 50 anos e mais são ações de\\nA) controle da hipertensão arterial e do diabetes mellitus.\\nB) educação no trânsito e de denúncia e prevenção de violência.\\nC) orientação aos trabalhadores, visando reduzir acidentes de trabalho e doenças ocupacionais.\\nD) rastreamento de câncer de mama e câncer de próstata.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790184,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 150,
+      "prompt_tokens": 345,
+      "total_tokens": 495,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-2b9515ff-c697-4f43-869c-e2edd1a8fafd",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário epidemiológico brasileiro, onde as doenças crônicas não transmissíveis (DCNT) representam a principal causa de morbimortalidade na população idosa, e considerando as causas sensíveis e o perfil de mortalidade por causa da população brasileira, aquelas estratégias com maior impacto para a redução dessas causas de morte na população de 50 anos e mais são ações de\\nA) controle da hipertensão arterial e do diabetes mellitus.\\nB) educação no trânsito e de denúncia e prevenção de violência.\\nC) orientação aos trabalhadores, visando reduzir acidentes de trabalho e doenças ocupacionais.\\nD) rastreamento de câncer de mama e câncer de próstata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 345,
+    "total_tokens": 495,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

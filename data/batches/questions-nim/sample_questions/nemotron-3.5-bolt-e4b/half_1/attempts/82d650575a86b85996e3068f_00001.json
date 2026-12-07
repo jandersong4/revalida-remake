@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_44",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "9c5c6b908943faa2b5d69e4b09803c5ce5dcf5ac7c1df5af426a722cb6eb9f3e",
+  "timestamp": "2026-11-27T13:48:13.845187+00:00",
+  "raw_response": {
+    "id": "chatcmpl-0f438e4c-8147-402a-8763-8a70838a40e2",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher com 25 anos de idade, casada, atendida em uma Unidade Básica de Saúde, queixa-se de sangramentos intermenstruais nos últimos meses. A paciente relata que mudou de contraceptivo hormonal oral (CHO) por sua própria iniciativa há 3 meses: usava CHO composto por etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg e mudou para CHO composto por etinilestradiol 20 mcg em associação com gestodeno 75 mcg. **No entanto, a paciente possui histórico de trombose venosa profunda (TVP) prévia, o que configura uma contraindicação absoluta ao uso de contraceptivos hormonais estroprogestativos por via oral.**\\nA) usar fármacos que reduzam o sangramento na fase dos sangramentos intermenstruais, por exemplo, anti-inflamatórios e/ou antifibrinolíticos.\\nB) voltar a fazer uso de CHO de dose maior, podendo ser o mesmo que usava antes (etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg).\\nC) inserir o Dispositivo Intrauterino (DIU), pois existe contraindicação ao uso de métodos hormonais estroprogestativos por via oral.\\nD) usar outro CHO com o progestógeno acetato de ciproterona, pois o gestodeno frequentemente se associa com maior risco de sangramentos intermenstruais.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787295,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 513,
+      "total_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-0f438e4c-8147-402a-8763-8a70838a40e2",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher com 25 anos de idade, casada, atendida em uma Unidade Básica de Saúde, queixa-se de sangramentos intermenstruais nos últimos meses. A paciente relata que mudou de contraceptivo hormonal oral (CHO) por sua própria iniciativa há 3 meses: usava CHO composto por etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg e mudou para CHO composto por etinilestradiol 20 mcg em associação com gestodeno 75 mcg. **No entanto, a paciente possui histórico de trombose venosa profunda (TVP) prévia, o que configura uma contraindicação absoluta ao uso de contraceptivos hormonais estroprogestativos por via oral.**\\nA) usar fármacos que reduzam o sangramento na fase dos sangramentos intermenstruais, por exemplo, anti-inflamatórios e/ou antifibrinolíticos.\\nB) voltar a fazer uso de CHO de dose maior, podendo ser o mesmo que usava antes (etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg).\\nC) inserir o Dispositivo Intrauterino (DIU), pois existe contraindicação ao uso de métodos hormonais estroprogestativos por via oral.\\nD) usar outro CHO com o progestógeno acetato de ciproterona, pois o gestodeno frequentemente se associa com maior risco de sangramentos intermenstruais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 327,
+    "prompt_tokens": 513,
+    "total_tokens": 840,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:55.803946+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9bb065eeba5aa03851d1cc4579f804714468c360524412a769e52e6866f9d7ac",
+  "elapsed_seconds": 2.656,
+  "text": "{\"answer\": \"A\", \"justification\": \"Os escores Z (Z-scores) são utilizados em curvas de crescimento pediátrico para classificar o estado nutricional. Um escore Z entre -3 e -2 (ou seja, $\\text{-3} \\text{ ≤ } \\text{Z} < \\text{-2}$) indica desvio padrão abaixo do valor de referência, caracterizando baixo peso para a idade. O termo 'Peso baixo para a idade' (Opção A) é a classificação correta para essa faixa, enquanto 'Peso muito baixo para a idade' (Opção D) geralmente corresponde a escores Z $\\text{≤ } \\text{-3}$.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Os escores Z (Z-scores) são utilizados em curvas de crescimento pediátrico para classificar o estado nutricional. Um escore Z entre -3 e -2 (ou seja, $\text{-3} \text{ ≤ } \text{Z} < \text{-2}$) indica desvio padrão abaixo do valor de referência, caracterizando baixo peso para a idade. O termo 'Peso baixo para a idade' (Opção A) é a classificação correta para essa faixa, enquanto 'Peso muito baixo para a idade' (Opção D) geralmente corresponde a escores Z $\text{≤ } \text{-3}$.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cc28d831-2bb8-4f41-b030-b0cd3a33bd17",
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 310,
+    "total_tokens": 456,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

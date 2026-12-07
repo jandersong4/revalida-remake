@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:50.463499+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_69",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "283c5eb975842499555cdeb967ad312fea5d17a719d53f38507b53cbce10aa18",
+  "elapsed_seconds": 3.439,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes atuais do Ministério da Saúde do Brasil recomendam o rastreamento para Diabetes Gestacional (DG) entre 24 e 28 semanas de gestação, utilizando o Teste Oral de Tolerância à Glicose (TOTG) com carga de 75g. O diagnóstico de DG é estabelecido com pelo menos um valor alterado (glicemia de jejum $\\\\ge 92 \\\\text{ mg/dL}$, 1 hora $\\\\ge 180 \\\\text{ mg/dL}$ ou 2 horas $\\\\ge 153 \\\\text{ mg/dL}$), conforme os limites fornecidos na questão. A paciente está na 26ª semana, dentro da janela de rastreamento recomendada (24-28 semanas). As alternativas A e D utilizam carga de 100g e janelas de tempo incorretas para o protocolo brasileiro atual, e a alternativa C utiliza uma janela de tempo mais restrita (22-28 semanas) e exige dois valores alterados, o que diverge das diretrizes vigentes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes atuais do Ministério da Saúde do Brasil recomendam o rastreamento para Diabetes Gestacional (DG) entre 24 e 28 semanas de gestação, utilizando o Teste Oral de Tolerância à Glicose (TOTG) com carga de 75g. O diagnóstico de DG é estabelecido com pelo menos um valor alterado (glicemia de jejum $\\ge 92 \\text{ mg/dL}$, 1 hora $\\ge 180 \\text{ mg/dL}$ ou 2 horas $\\ge 153 \\text{ mg/dL}$), conforme os limites fornecidos na questão. A paciente está na 26ª semana, dentro da janela de rastreamento recomendada (24-28 semanas). As alternativas A e D utilizam carga de 100g e janelas de tempo incorretas para o protocolo brasileiro atual, e a alternativa C utiliza uma janela de tempo mais restrita (22-28 semanas) e exige dois valores alterados, o que diverge das diretrizes vigentes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dcca0de3-a142-4c85-a739-7b8d5108b6be",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 453,
+    "total_tokens": 695,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

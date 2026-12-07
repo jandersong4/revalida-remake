@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_52",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "d243e6ab5fed0ca6dcd518db8996e870bdda2fc25e7b11b2638ef3d19d59cc43",
+  "timestamp": "2026-11-27T13:34:04.667094+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d96d2e5f-b897-4fbd-beac-cee0fa534400",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Mulher de 47 anos apresenta dor abdominal no quadrante superior direito iniciada há 3 dias, associada a náuseas e vômitos. Ela relata que a dor, inicialmente intermitente, tornou-se constante e irradia para o dorso. O exame físico mostra icterícia leve, dor à palpação do quadrante superior direito e sinal de Murphy ausente. **Adicionalmente, os exames laboratoriais revelam elevação significativa de bilirrubina total e fosfatase alcalina, além de evidência de obstrução biliar em ultrassonografia abdominal.**\\nA) prescrever antibióticos e acompanhar a paciente clinicamente até a resolução dos sintomas.\\nB) solicitar tomografia computadorizada, antes de qualquer intervenção, para avaliar o estado da via biliar.\\nC) realizar colecistectomia laparoscópica imediatamente, sem necessidade de outros exames ou intervenções.\\nD) indicar colangiopancreatografia retrógrada endoscópica (CPRE) para remoção dos cálculos na via biliar principal.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786445,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 232,
+      "prompt_tokens": 422,
+      "total_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-d96d2e5f-b897-4fbd-beac-cee0fa534400",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Mulher de 47 anos apresenta dor abdominal no quadrante superior direito iniciada há 3 dias, associada a náuseas e vômitos. Ela relata que a dor, inicialmente intermitente, tornou-se constante e irradia para o dorso. O exame físico mostra icterícia leve, dor à palpação do quadrante superior direito e sinal de Murphy ausente. **Adicionalmente, os exames laboratoriais revelam elevação significativa de bilirrubina total e fosfatase alcalina, além de evidência de obstrução biliar em ultrassonografia abdominal.**\\nA) prescrever antibióticos e acompanhar a paciente clinicamente até a resolução dos sintomas.\\nB) solicitar tomografia computadorizada, antes de qualquer intervenção, para avaliar o estado da via biliar.\\nC) realizar colecistectomia laparoscópica imediatamente, sem necessidade de outros exames ou intervenções.\\nD) indicar colangiopancreatografia retrógrada endoscópica (CPRE) para remoção dos cálculos na via biliar principal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 422,
+    "total_tokens": 654,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

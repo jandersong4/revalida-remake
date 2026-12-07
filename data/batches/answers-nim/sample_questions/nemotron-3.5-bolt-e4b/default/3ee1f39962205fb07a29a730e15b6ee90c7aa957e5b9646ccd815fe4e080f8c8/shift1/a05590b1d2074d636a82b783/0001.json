@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:02.921400+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "16a014fb534960a6254291f1d2b6d5c24a981d23d04afef56072612ee70d1db9",
+  "elapsed_seconds": 4.391,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor abdominal súbita difusa, distensão progressiva, náuseas/vômitos, ausência de evacuação/gases há 48h) é altamente sugestivo de íleo/obstrução intestinal. O exame físico (abdome distendido, timpanismo, ruídos hidroaéreos aumentados e dor difusa, sem sinais de irritação peritoneal) corrobora a obstrução mecânica ou funcional. Os exames laboratoriais (leucocitose leve, PCR discreta) não apontam especificamente para pancreatite ou perfuração. A pancreatite aguda (B) geralmente apresenta dor epigástrica intensa irradiando para dorso e marcadores elevados de amilase/lipase (não elevados aqui). A perfuração (A) tipicamente causa sinais de irritação peritoneal (defesa, rigidez) e piora clínica mais rápida. A isquemia mesentérica (D) costuma ser mais grave, com sinais de choque e dor desproporcional aos achados iniciais, e frequentemente apresenta alterações mais significativas em exames laboratoriais (ex: lactato elevado, embora não fornecido). Portanto, a obstrução intestinal (C) é a principal hipótese diagnóstica neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor abdominal súbita difusa, distensão progressiva, náuseas/vômitos, ausência de evacuação/gases há 48h) é altamente sugestivo de íleo/obstrução intestinal. O exame físico (abdome distendido, timpanismo, ruídos hidroaéreos aumentados e dor difusa, sem sinais de irritação peritoneal) corrobora a obstrução mecânica ou funcional. Os exames laboratoriais (leucocitose leve, PCR discreta) não apontam especificamente para pancreatite ou perfuração. A pancreatite aguda (B) geralmente apresenta dor epigástrica intensa irradiando para dorso e marcadores elevados de amilase/lipase (não elevados aqui). A perfuração (A) tipicamente causa sinais de irritação peritoneal (defesa, rigidez) e piora clínica mais rápida. A isquemia mesentérica (D) costuma ser mais grave, com sinais de choque e dor desproporcional aos achados iniciais, e frequentemente apresenta alterações mais significativas em exames laboratoriais (ex: lactato elevado, embora não fornecido). Portanto, a obstrução intestinal (C) é a principal hipótese diagnóstica neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f752b68f-628c-4f1c-b662-6a5450e2fc39",
+  "usage": {
+    "completion_tokens": 278,
+    "prompt_tokens": 477,
+    "total_tokens": 755,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

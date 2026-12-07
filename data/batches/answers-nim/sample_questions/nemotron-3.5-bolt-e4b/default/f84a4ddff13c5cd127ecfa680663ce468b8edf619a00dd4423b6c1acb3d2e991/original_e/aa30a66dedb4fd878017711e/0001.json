@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:06.261776+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c4929cf217648f706e1cc6bf7b78fc5dbd600555f16f96b7b82c56d300c2efed",
+  "elapsed_seconds": 5.218,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro de exacerbação de asma moderada a grave, caracterizada por dispneia (FR=22 irpm, preferência por sentar), taquicardia (FC=102 bpm), sibilos expiratórios e uso de broncodilatador de curta ação (salbutamol) sem melhora. A presença de sintomas significativos e a falha do tratamento domiciliar indicam necessidade de intervenção imediata em emergência. O tratamento inicial padrão para exacerbação moderada/grave inclui broncodilatadores de curta ação (SABA, como salbutamol) em doses repetidas (ex: 4 jatos a cada 20 minutos) e corticosteroides sistêmicos (geralmente prednisona oral ou hidrocortisona IV) para controle inflamatório. A opção B (4 jatos de salbutamol a cada 20 minutos e 40 mg de prednisona oral, reavaliar após 1 hora) representa o manejo inicial adequado para estabilização em emergência, visando reavaliação rápida. As opções A e D são inadequadas pois liberam a paciente sem controle inflamatório sistêmico adequado para uma exacerbação sintomática. A opção C utiliza dose alta de hidrocortisona IV, mas o esquema de reavaliação de 24h é muito longo para uma crise aguda. A opção E é incorreta, pois a alternativa B é o manejo mais apropriado para estabilização inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de exacerbação de asma moderada a grave, caracterizada por dispneia (FR=22 irpm, preferência por sentar), taquicardia (FC=102 bpm), sibilos expiratórios e uso de broncodilatador de curta ação (salbutamol) sem melhora. A presença de sintomas significativos e a falha do tratamento domiciliar indicam necessidade de intervenção imediata em emergência. O tratamento inicial padrão para exacerbação moderada/grave inclui broncodilatadores de curta ação (SABA, como salbutamol) em doses repetidas (ex: 4 jatos a cada 20 minutos) e corticosteroides sistêmicos (geralmente prednisona oral ou hidrocortisona IV) para controle inflamatório. A opção B (4 jatos de salbutamol a cada 20 minutos e 40 mg de prednisona oral, reavaliar após 1 hora) representa o manejo inicial adequado para estabilização em emergência, visando reavaliação rápida. As opções A e D são inadequadas pois liberam a paciente sem controle inflamatório sistêmico adequado para uma exacerbação sintomática. A opção C utiliza dose alta de hidrocortisona IV, mas o esquema de reavaliação de 24h é muito longo para uma crise aguda. A opção E é incorreta, pois a alternativa B é o manejo mais apropriado para estabilização inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-741341be-be7e-4e38-b067-f62cc0d7095b",
+  "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 555,
+    "total_tokens": 893,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 448
+    }
+  }
+}

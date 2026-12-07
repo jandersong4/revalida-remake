@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:26.889620+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_41",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "49ab7c96bf812e1c0ff3bc3af72ac6151071758ba73233d1ee434a8534f793ac",
+  "elapsed_seconds": 1.887,
+  "text": "{\"answer\":\"D\",\"justification\":\"Neste caso clínico específico, a tireoidectomia total é a modalidade mais indicada. A paciente apresenta bócio volumoso com sintomas compressivos cervicais importantes, o que já justifica a abordagem cirúrgica para alívio dos sintomas mecânicos. Além disso, ela tem intolerância aos antitireoidianos (como o metimazol) devido a efeitos adversos graves, descartando a terapia medicamentosa (opção B). A terapia com iodo radioativo (opção A) é contraindicada neste cenário pois, além de não proporcionar alívio imediato dos sintomas compressivos (levando semanas ou meses para agir), também pode causar aumento inicial do bócio (efito de Wolff-Chaikoff), piorando a compressão cervical. Embora a tireoidectomia subtotal (opção C) seja uma opção em alguns casos, a tireoidectomia total é a abordagem cirúrgica de escolha quando há indicação de remoção completa da glândula, especialmente em casos de bócio multinodular grande ou quando se deseja evitar recidivas e a necessidade de reintervenção. Portanto, a tireoidectomia total é a alternativa mais adequada para controlar o hipertireoidismo e resolver o quadro compressivo desta paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Neste caso clínico específico, a tireoidectomia total é a modalidade mais indicada. A paciente apresenta bócio volumoso com sintomas compressivos cervicais importantes, o que já justifica a abordagem cirúrgica para alívio dos sintomas mecânicos. Além disso, ela tem intolerância aos antitireoidianos (como o metimazol) devido a efeitos adversos graves, descartando a terapia medicamentosa (opção B). A terapia com iodo radioativo (opção A) é contraindicada neste cenário pois, além de não proporcionar alívio imediato dos sintomas compressivos (levando semanas ou meses para agir), também pode causar aumento inicial do bócio (efito de Wolff-Chaikoff), piorando a compressão cervical. Embora a tireoidectomia subtotal (opção C) seja uma opção em alguns casos, a tireoidectomia total é a abordagem cirúrgica de escolha quando há indicação de remoção completa da glândula, especialmente em casos de bócio multinodular grande ou quando se deseja evitar recidivas e a necessidade de reintervenção. Portanto, a tireoidectomia total é a alternativa mais adequada para controlar o hipertireoidismo e resolver o quadro compressivo desta paciente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7638d08f-f490-41c5-8708-940ee2301f7a",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 295,
+    "total_tokens": 583,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

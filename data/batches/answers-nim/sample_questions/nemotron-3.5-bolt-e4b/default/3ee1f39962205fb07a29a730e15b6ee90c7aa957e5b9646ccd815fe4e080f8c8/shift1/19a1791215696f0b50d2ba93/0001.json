@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:06.347919+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "906ab5cdbb463fc623c9d93bcd029099e51e7d048bdd2ab927fe6e0e60235596",
+  "elapsed_seconds": 2.778,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sintomas clássicos de parkinsonismo (rigidez muscular, tremores, lentidão dos movimentos, sinal da roda dentada e bradicinesia) após iniciar metoclopramida. A metoclopramida é um antagonista dopaminérgico (bloqueia receptores de dopamina), e o bloqueio dopaminérgico é uma causa bem conhecida de parkinsonismo induzido por medicamentos. Portanto, a evolução do quadro é mais provável ser um parkinsonismo secundário ao uso do fármaco, e não uma manifestação primária de doença de Parkinson (que geralmente não é induzida por medicamentos) ou um quadro infeccioso/neurodegenerativo primário sem causa medicamentosa aparente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sintomas clássicos de parkinsonismo (rigidez muscular, tremores, lentidão dos movimentos, sinal da roda dentada e bradicinesia) após iniciar metoclopramida. A metoclopramida é um antagonista dopaminérgico (bloqueia receptores de dopamina), e o bloqueio dopaminérgico é uma causa bem conhecida de parkinsonismo induzido por medicamentos. Portanto, a evolução do quadro é mais provável ser um parkinsonismo secundário ao uso do fármaco, e não uma manifestação primária de doença de Parkinson (que geralmente não é induzida por medicamentos) ou um quadro infeccioso/neurodegenerativo primário sem causa medicamentosa aparente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c14f6041-ad12-46a5-880c-96c8f701667a",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 328,
+    "total_tokens": 495,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

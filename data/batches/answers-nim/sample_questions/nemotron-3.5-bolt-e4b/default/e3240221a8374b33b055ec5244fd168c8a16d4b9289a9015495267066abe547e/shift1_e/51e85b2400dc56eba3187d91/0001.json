@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:49.730985+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "acc1b5c223a2afaf69036bab1f4e52ff7b49c334dfa5598f01105b55efdfd400",
+  "elapsed_seconds": 3.95,
+  "text": "{\"answer\": \"E\", \"justification\": \"A indicação de transferência para uma Unidade de Tratamento de Queimaduras (UTQ) não se baseia primariamente apenas na profundidade ou porcentagem da superfície corporal em casos de queimadura elétrica de baixa voltagem e superficial, como descrito. O fator mais relevante em acidentes elétricos, mesmo de baixa voltagem, é o potencial de lesão sistêmica (cardíaca, neurológica, muscular) devido à passagem de corrente, e não apenas a lesão cutânea superficial. As opções A e B tratam de critérios gerais de queimaduras térmicas, não específicas para eletricidade. A opção C é incorreta, pois a lesão descrita é superficial e não há menção a passagem de corrente significativa ou lesão em extremidade que justifique *necessariamente* a UTQ apenas por isso. A opção D é incorreta, pois arco voltaico implica alta energia, diferente de baixa voltagem. Dado que o paciente está estável, a lesão é superficial e não há sinais sistêmicos, a transferência imediata para UTQ não é um critério obrigatório baseado apenas na descrição fornecida; o manejo inicial ambulatorial ou em unidade de emergência padrão é suficiente, tornando a alternativa E a mais correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "A indicação de transferência para uma Unidade de Tratamento de Queimaduras (UTQ) não se baseia primariamente apenas na profundidade ou porcentagem da superfície corporal em casos de queimadura elétrica de baixa voltagem e superficial, como descrito. O fator mais relevante em acidentes elétricos, mesmo de baixa voltagem, é o potencial de lesão sistêmica (cardíaca, neurológica, muscular) devido à passagem de corrente, e não apenas a lesão cutânea superficial. As opções A e B tratam de critérios gerais de queimaduras térmicas, não específicas para eletricidade. A opção C é incorreta, pois a lesão descrita é superficial e não há menção a passagem de corrente significativa ou lesão em extremidade que justifique *necessariamente* a UTQ apenas por isso. A opção D é incorreta, pois arco voltaico implica alta energia, diferente de baixa voltagem. Dado que o paciente está estável, a lesão é superficial e não há sinais sistêmicos, a transferência imediata para UTQ não é um critério obrigatório baseado apenas na descrição fornecida; o manejo inicial ambulatorial ou em unidade de emergência padrão é suficiente, tornando a alternativa E a mais correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c8fda4ae-9c09-4515-87e2-40d05bb8b1f6",
+  "usage": {
+    "completion_tokens": 274,
+    "prompt_tokens": 332,
+    "total_tokens": 606,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

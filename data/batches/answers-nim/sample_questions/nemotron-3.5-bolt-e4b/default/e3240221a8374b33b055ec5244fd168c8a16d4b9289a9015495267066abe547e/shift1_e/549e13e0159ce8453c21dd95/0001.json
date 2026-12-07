@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:54.742341+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_2",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fccfa1435911bf40184b41c1d79d1ef81e6f63036cb4f48b7231f7a4368be151",
+  "elapsed_seconds": 3.018,
+  "text": "{\"answer\": \"C\", \"justification\": \"Os sinais clínicos apresentados (hipoatividade, dificuldade respiratória, taquipneia, petéquias em membros inferiores, saturação reduzida) em um recém-nascido de 20 dias, após um evento traumático (queda da cama), juntamente com achados de imagem (múltiplos focos hipodensos no crânio sem fratura) e laboratoriais (anemia e plaquetopenia), são altamente sugestivos de Síndrome de Shaken Baby (bebê sacudido). Esta síndrome é causada por maus-tratos e não por um trauma acidental simples (A). O AVC (B) não explica o quadro hemorrágico/petequial e a história de trauma. O tromboembolismo gorduroso (D) não se encaixa no quadro de lesões intracranianas múltiplas e petéquias associadas a violência. A apresentação clínica e radiológica é clássica de negligência/abuso, e não apenas de um acidente doméstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Os sinais clínicos apresentados (hipoatividade, dificuldade respiratória, taquipneia, petéquias em membros inferiores, saturação reduzida) em um recém-nascido de 20 dias, após um evento traumático (queda da cama), juntamente com achados de imagem (múltiplos focos hipodensos no crânio sem fratura) e laboratoriais (anemia e plaquetopenia), são altamente sugestivos de Síndrome de Shaken Baby (bebê sacudido). Esta síndrome é causada por maus-tratos e não por um trauma acidental simples (A). O AVC (B) não explica o quadro hemorrágico/petequial e a história de trauma. O tromboembolismo gorduroso (D) não se encaixa no quadro de lesões intracranianas múltiplas e petéquias associadas a violência. A apresentação clínica e radiológica é clássica de negligência/abuso, e não apenas de um acidente doméstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e0581c9c-70d3-46e5-8d95-db87aaad0aa1",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 358,
+    "total_tokens": 582,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

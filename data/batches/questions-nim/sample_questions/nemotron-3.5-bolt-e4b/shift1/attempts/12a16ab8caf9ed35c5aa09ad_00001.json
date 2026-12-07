@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_33",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "217c7049e26935394bfb7b06820597dacb8360fde87cf86c9c91494e0054bc2b",
+  "timestamp": "2026-11-27T04:31:46.602281+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c67d54d8-484e-423a-bd0b-3570944bb1de",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma criança de 6 anos, há 30 dias, é notada uma tumoração cervical na linha média, móvel à deglutição e indolor, localizada acima da cartilagem cricoide. O exame físico revela uma lesão arredondada, móvel e de consistência fibroelástica, sem sinais flogísticos. Qual o diagnóstico mais provável e a conduta cirúrgica adequada?\\nA) Higroma cístico cervical ou linfangioma. Deve ser tratado com aspiração e injeção de bleomicina ou OK 432 na lesão.\\nB) Câncer primário de tireoide. Encaminhamento ao oncologista para mapeamento com medicina nuclear.\\nC) Cisto do conduto tireoglosso. Ressecção cirúrgica englobando parte do osso hiode, que evita a recidiva da doença.\\nD) Cisto do 3.º arco branquial. Ressecção cirúrgica incluindo a secção do ramo clavicuar do músculo esternocleidomastoídeo.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753906,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 232,
+      "prompt_tokens": 518,
+      "total_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c67d54d8-484e-423a-bd0b-3570944bb1de",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma criança de 6 anos, há 30 dias, é notada uma tumoração cervical na linha média, móvel à deglutição e indolor, localizada acima da cartilagem cricoide. O exame físico revela uma lesão arredondada, móvel e de consistência fibroelástica, sem sinais flogísticos. Qual o diagnóstico mais provável e a conduta cirúrgica adequada?\\nA) Higroma cístico cervical ou linfangioma. Deve ser tratado com aspiração e injeção de bleomicina ou OK 432 na lesão.\\nB) Câncer primário de tireoide. Encaminhamento ao oncologista para mapeamento com medicina nuclear.\\nC) Cisto do conduto tireoglosso. Ressecção cirúrgica englobando parte do osso hiode, que evita a recidiva da doença.\\nD) Cisto do 3.º arco branquial. Ressecção cirúrgica incluindo a secção do ramo clavicuar do músculo esternocleidomastoídeo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 518,
+    "total_tokens": 750,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

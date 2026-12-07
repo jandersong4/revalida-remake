@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:41.062691+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "20e5cde0996abc87638ac556e29319666902a2818198992a49bf3aa9e9132b27",
+  "elapsed_seconds": 3.247,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está afebril, sem sinais de infecção ativa, e com exames laboratoriais normais, indicando que a colonização por bacilo gram-negativo resistente a carbapenêmico (como KPC, por exemplo) não representa uma infecção clínica no momento. O manejo inicial de colonização assintomática é a observação clínica, enquanto a principal medida de controle de infecção é a implementação de precauções de contato para prevenir a transmissão a outros pacientes e profissionais de saúde. Iniciar antibiótico (B) em colonização assintomática não é recomendado, pois pode promover resistência. Encaminhamento (A) não é necessário, pois a evolução pós-trauma é boa. Precaução de gotículas (D) é inadequada, pois a transmissão por este tipo de bacilo é primariamente por contato, não por gotículas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está afebril, sem sinais de infecção ativa, e com exames laboratoriais normais, indicando que a colonização por bacilo gram-negativo resistente a carbapenêmico (como KPC, por exemplo) não representa uma infecção clínica no momento. O manejo inicial de colonização assintomática é a observação clínica, enquanto a principal medida de controle de infecção é a implementação de precauções de contato para prevenir a transmissão a outros pacientes e profissionais de saúde. Iniciar antibiótico (B) em colonização assintomática não é recomendado, pois pode promover resistência. Encaminhamento (A) não é necessário, pois a evolução pós-trauma é boa. Precaução de gotículas (D) é inadequada, pois a transmissão por este tipo de bacilo é primariamente por contato, não por gotículas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4fe995ab-6b9d-4af9-b94a-d8d1b3fc49bf",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 304,
+    "total_tokens": 498,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

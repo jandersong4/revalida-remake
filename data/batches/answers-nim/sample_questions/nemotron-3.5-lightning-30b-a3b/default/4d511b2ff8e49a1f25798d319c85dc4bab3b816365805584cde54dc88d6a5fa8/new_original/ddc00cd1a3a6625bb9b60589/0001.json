@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:56:55.634712+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8d4a62660b54dc83ad379a8490b6f9fb0cf481ef06b42ffdbcee6c702b0ff840",
+  "elapsed_seconds": 2.168,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta glicemia de jejum de 132 mg/dL, que está acima do limite normal (geralmente < 95 mg/dL) para o diagnóstico de diabetes gestacional segundo os critérios da OMS e do Consenso Brasileiro. Embora o diagnóstico definitivo de diabetes gestacional exija a realização do Teste de Tolerância à Glicose Oral (TTGO) com 75g, a glicemia de jejum alterada já justifica a solicitação imediata do exame para confirmar o diagnóstico e iniciar o manejo adequado, especialmente considerando que a paciente já tem 13 semanas de gestação e histórico de partos normais, mas agora necessita de avaliação para risco metabólico. A conduta de solicitar o TTGO imediatamente (com 75g) é a mais adequada para elucidar o diagnóstico e avaliar a necessidade de encaminhamento ao ambulatório especializado, diferentemente da alternativa D que atrasa o diagnóstico desnecessariamente. A alternativa A é incorreta porque o encaminhamento para alto risco não é automático apenas pelo resultado da glicemia de jejum sem o diagnóstico confirmado pelo TTGO. A alternativa B é incorreta pois existe conduta adequada. Portanto, a alternativa C é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta glicemia de jejum de 132 mg/dL, que está acima do limite normal (geralmente < 95 mg/dL) para o diagnóstico de diabetes gestacional segundo os critérios da OMS e do Consenso Brasileiro. Embora o diagnóstico definitivo de diabetes gestacional exija a realização do Teste de Tolerância à Glicose Oral (TTGO) com 75g, a glicemia de jejum alterada já justifica a solicitação imediata do exame para confirmar o diagnóstico e iniciar o manejo adequado, especialmente considerando que a paciente já tem 13 semanas de gestação e histórico de partos normais, mas agora necessita de avaliação para risco metabólico. A conduta de solicitar o TTGO imediatamente (com 75g) é a mais adequada para elucidar o diagnóstico e avaliar a necessidade de encaminhamento ao ambulatório especializado, diferentemente da alternativa D que atrasa o diagnóstico desnecessariamente. A alternativa A é incorreta porque o encaminhamento para alto risco não é automático apenas pelo resultado da glicemia de jejum sem o diagnóstico confirmado pelo TTGO. A alternativa B é incorreta pois existe conduta adequada. Portanto, a alternativa C é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1ada8b72-7e1a-4f50-b24c-6db068098630",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 444,
+    "total_tokens": 732,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

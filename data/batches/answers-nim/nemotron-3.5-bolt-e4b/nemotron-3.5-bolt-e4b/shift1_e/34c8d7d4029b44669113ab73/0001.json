@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:19.265107+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_11",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "65cfe85496cfb90830d9f3f3c6576e049dcc7c08413b7ac0766554fc85e1f900",
+  "elapsed_seconds": 3.68,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente relata estar decidido a parar de fumar imediatamente e não apresenta sintomas de abstinência no momento da consulta. A cessação imediata (abstinência abrupta) é uma estratégia válida, especialmente quando há forte motivação do paciente e ausência de sintomas agudos. A terapia comportamental (aconselhamento, suporte, estratégias de enfrentamento) é o pilar fundamental do tratamento do tabagismo, independentemente da estratégia de cessação (imediata ou gradual). As opções A e B sugerem o uso de reposição de nicotina, que é útil, mas não é a única ou a mais indicada se o paciente está motivado para parar imediatamente sem sintomas agudos. A opção D é inadequada, pois benzodiazepínicos não são tratamento de primeira linha para dependência nicotínica e a redução gradual não é necessária se a cessação imediata é o objetivo e é viável. Portanto, a combinação de terapia comportamental com cessação imediata é o plano mais adequado neste cenário específico de alta motivação e ausência de sintomas agudos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente relata estar decidido a parar de fumar imediatamente e não apresenta sintomas de abstinência no momento da consulta. A cessação imediata (abstinência abrupta) é uma estratégia válida, especialmente quando há forte motivação do paciente e ausência de sintomas agudos. A terapia comportamental (aconselhamento, suporte, estratégias de enfrentamento) é o pilar fundamental do tratamento do tabagismo, independentemente da estratégia de cessação (imediata ou gradual). As opções A e B sugerem o uso de reposição de nicotina, que é útil, mas não é a única ou a mais indicada se o paciente está motivado para parar imediatamente sem sintomas agudos. A opção D é inadequada, pois benzodiazepínicos não são tratamento de primeira linha para dependência nicotínica e a redução gradual não é necessária se a cessação imediata é o objetivo e é viável. Portanto, a combinação de terapia comportamental com cessação imediata é o plano mais adequado neste cenário específico de alta motivação e ausência de sintomas agudos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a80b7cd6-1e2a-40c3-96c5-894ca3f447a4",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 324,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

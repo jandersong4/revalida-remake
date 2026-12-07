@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:31.127200+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4b73fcd4cc364376652adfcb533126738f74fe8d4de025fbcbb29b49455bbce0",
+  "elapsed_seconds": 2.49,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes brasileiras de ventilação mecânica (AMIB) recomendam a avaliação para traqueostomia precoce, idealmente até 7 dias de entubação orotraqueal, visando prevenir complicações associadas à ventilação invasiva prolongada (como pneumonia associada à ventilação mecânica e dificuldades de manejo da via aérea). As outras opções estão incorretas: A e D sugerem tempos muito longos (14 dias) para a decisão de traqueostomia ou extubação, o que contraria a abordagem precoce. A cricotireoidostomia (C) é um procedimento de emergência para falha de via aérea, não uma conduta de rotina para desmame ou manejo prolongado de ventilação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes brasileiras de ventilação mecânica (AMIB) recomendam a avaliação para traqueostomia precoce, idealmente até 7 dias de entubação orotraqueal, visando prevenir complicações associadas à ventilação invasiva prolongada (como pneumonia associada à ventilação mecânica e dificuldades de manejo da via aérea). As outras opções estão incorretas: A e D sugerem tempos muito longos (14 dias) para a decisão de traqueostomia ou extubação, o que contraria a abordagem precoce. A cricotireoidostomia (C) é um procedimento de emergência para falha de via aérea, não uma conduta de rotina para desmame ou manejo prolongado de ventilação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8a31781d-a4b2-48a3-aeed-64e50a894821",
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 537,
+    "total_tokens": 714,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

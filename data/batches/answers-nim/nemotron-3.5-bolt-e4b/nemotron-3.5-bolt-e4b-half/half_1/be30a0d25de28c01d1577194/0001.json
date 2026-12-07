@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:19.183749+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7ac26030b7dd15a68b781878b1f8de97248d9fdc5587ada5015af4e60111e794",
+  "elapsed_seconds": 3.042,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (tosse produtiva > 3 semanas, febre vespertina e perda de peso) é altamente sugestivo de tuberculose pulmonar, mesmo com TRM negativo (que não é 100% sensível). O TRM negativo não exclui a doença. A baciloscopia no escarro é um exame fundamental e deve ser solicitada, pois é um método rápido e essencial para triagem e acompanhamento. No entanto, o encaminhamento para o centro especializado é adequado e deve ser mantido, pois o diagnóstico definitivo e o manejo de casos suspeitos de TB requerem avaliação e confirmação por serviços especializados (como o DOTS/Centros de referência), e não apenas a espera de um único exame laboratorial inicial. A combinação de solicitação de baciloscopia e manutenção do encaminhamento especializado é a conduta mais segura e adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (tosse produtiva > 3 semanas, febre vespertina e perda de peso) é altamente sugestivo de tuberculose pulmonar, mesmo com TRM negativo (que não é 100% sensível). O TRM negativo não exclui a doença. A baciloscopia no escarro é um exame fundamental e deve ser solicitada, pois é um método rápido e essencial para triagem e acompanhamento. No entanto, o encaminhamento para o centro especializado é adequado e deve ser mantido, pois o diagnóstico definitivo e o manejo de casos suspeitos de TB requerem avaliação e confirmação por serviços especializados (como o DOTS/Centros de referência), e não apenas a espera de um único exame laboratorial inicial. A combinação de solicitação de baciloscopia e manutenção do encaminhamento especializado é a conduta mais segura e adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2ccb7ab7-46fb-4843-bc20-0efbf752231c",
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 408,
+    "total_tokens": 603,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

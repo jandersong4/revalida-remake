@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:04.277328+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d9e6cd1755cf125da6a56e7f1eba507197adc8fb564304586c10b696d9a6fb33",
+  "elapsed_seconds": 2.454,
+  "text": "{\"answer\": \"B\", \"justification\": \"O modelo de mudança de comportamento (como o Transtheoretical Model - TTM) descreve estágios: Pré-contemplação (não vê problema), Contemplação (reconhece o problema, mas está ambivalente e não planeja mudar), Preparação (planeja mudar em breve), Ação (está ativamente mudando) e Manutenção. O paciente relata que o hábito interfere em responsabilidades e causa conflitos (reconhece o impacto), mas afirma 'não acreditar que seja um problema grave' e 'não demonstra intenção de mudar'. Essa ambivalência entre reconhecer o impacto negativo e não se comprometer com a mudança o coloca no estágio de Contemplação, e não na Pré-contemplação (que seria negar totalmente o problema) ou em estágios mais avançados como Preparação ou Ação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O modelo de mudança de comportamento (como o Transtheoretical Model - TTM) descreve estágios: Pré-contemplação (não vê problema), Contemplação (reconhece o problema, mas está ambivalente e não planeja mudar), Preparação (planeja mudar em breve), Ação (está ativamente mudando) e Manutenção. O paciente relata que o hábito interfere em responsabilidades e causa conflitos (reconhece o impacto), mas afirma 'não acreditar que seja um problema grave' e 'não demonstra intenção de mudar'. Essa ambivalência entre reconhecer o impacto negativo e não se comprometer com a mudança o coloca no estágio de Contemplação, e não na Pré-contemplação (que seria negar totalmente o problema) ou em estágios mais avançados como Preparação ou Ação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dae75697-f595-40ec-b0cf-18fe3cbd3351",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 368,
+    "total_tokens": 557,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

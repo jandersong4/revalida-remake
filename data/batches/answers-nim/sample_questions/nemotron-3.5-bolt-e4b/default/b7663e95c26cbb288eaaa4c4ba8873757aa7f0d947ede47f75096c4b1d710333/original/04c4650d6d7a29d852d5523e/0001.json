@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:10.076031+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5b8f91408c1f4db4a6d289a215dffc035d28bb00e81568f3f1e9c5746a00309a",
+  "elapsed_seconds": 4.345,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é Rh negativo (O negativo) e está gestando um parceiro Rh positivo (A positivo), o que a coloca em risco de desenvolver anticorpos anti-D (isoimunização) se houver exposição fetal (como em sangramento, mesmo que mínimo, ou procedimentos obstétricos). A profilaxia com imunoglobulina anti-D (RhoGAM) deve ser administrada **antes** da detecção de anticorpos irregulares, idealmente na gestação (geralmente entre 28 e 32 semanas, ou no momento do risco, como neste caso de sangramento), para prevenir a sensibilização. Após a administração da imunoglobulina, é fundamental iniciar o acompanhamento pré-natal e realizar a dosagem dos anticorpos irregulares para monitorar se houve sensibilização prévia ou se a profilaxia foi eficaz. As opções A e B sugerem testar antes de tratar ou tratar sem o acompanhamento laboratorial inicial adequado. A opção D sugere administração semanal, o que não é o protocolo padrão; a imunoglobulina é administrada uma única vez na prevenção, e não semanalmente, a menos que haja indicação específica de re-profilaxia após um evento de risco não coberto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é Rh negativo (O negativo) e está gestando um parceiro Rh positivo (A positivo), o que a coloca em risco de desenvolver anticorpos anti-D (isoimunização) se houver exposição fetal (como em sangramento, mesmo que mínimo, ou procedimentos obstétricos). A profilaxia com imunoglobulina anti-D (RhoGAM) deve ser administrada **antes** da detecção de anticorpos irregulares, idealmente na gestação (geralmente entre 28 e 32 semanas, ou no momento do risco, como neste caso de sangramento), para prevenir a sensibilização. Após a administração da imunoglobulina, é fundamental iniciar o acompanhamento pré-natal e realizar a dosagem dos anticorpos irregulares para monitorar se houve sensibilização prévia ou se a profilaxia foi eficaz. As opções A e B sugerem testar antes de tratar ou tratar sem o acompanhamento laboratorial inicial adequado. A opção D sugere administração semanal, o que não é o protocolo padrão; a imunoglobulina é administrada uma única vez na prevenção, e não semanalmente, a menos que haja indicação específica de re-profilaxia após um evento de risco não coberto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-98432863-c783-4dbd-aeae-6770e8c3d2c3",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 384,
+    "total_tokens": 649,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:21.473481+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_57",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d6500f7727a9216e91f406e7762369c4cc08928d56dcd9549fa3a67dae9dc4ec",
+  "elapsed_seconds": 2.724,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta neoplasia de esôfago médio, estadiada como ressecável (localizada, sem invasão adjacente ou metástases à distância). O tratamento padrão-ouro para tumores esofágicos ressecáveis é a ressecção cirúrgica, sendo a esofagectomia trans-hiatal a técnica mais indicada para garantir margens oncológicas adequadas e tratar a lesão primária. As outras opções são inadequadas: tunelização cirúrgica é para estenoses benignas, esofagostomia é um procedimento de bypass/reconstrução, mas não o tratamento primário para câncer ressecável, e gastrostomia é um procedimento de suporte nutricional, não curativo para o tumor esofágico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta neoplasia de esôfago médio, estadiada como ressecável (localizada, sem invasão adjacente ou metástases à distância). O tratamento padrão-ouro para tumores esofágicos ressecáveis é a ressecção cirúrgica, sendo a esofagectomia trans-hiatal a técnica mais indicada para garantir margens oncológicas adequadas e tratar a lesão primária. As outras opções são inadequadas: tunelização cirúrgica é para estenoses benignas, esofagostomia é um procedimento de bypass/reconstrução, mas não o tratamento primário para câncer ressecável, e gastrostomia é um procedimento de suporte nutricional, não curativo para o tumor esofágico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e57a16a3-b23d-4243-8094-37ffc44b7073",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 308,
+    "total_tokens": 484,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

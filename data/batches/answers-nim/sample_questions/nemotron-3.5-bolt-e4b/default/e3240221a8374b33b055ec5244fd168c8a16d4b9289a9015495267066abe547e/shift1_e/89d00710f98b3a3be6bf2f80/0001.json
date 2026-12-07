@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:19.930897+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fabaa42d622db65f442c5ecb2377d4f5c0d99587bf3e3120bac0028fe0d65601",
+  "elapsed_seconds": 3.818,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresentou um episódio agudo de dor em hipocôndrio direito associado a náuseas e vômitos, compatível com cólica biliar, que se resolveu espontaneamente. A ultrassonografia confirmou a presença de cálculos na vesícula biliar (colelitíase), mas não há sinais de inflamação aguda (colecistite). Os exames laboratoriais e o exame físico atual são normais. A colelitíase assintomática ou com episódios esporádicos e autolimitados, sem complicações (como colecistite, pancreatite ou obstrução biliar), geralmente não requer intervenção cirúrgica imediata. A conduta padrão é o manejo clínico sintomático (analgésicos, etc.) e o acompanhamento periódico com ultrassonografia (geralmente anual ou conforme risco) para monitorar a evolução e identificar sinais de complicação. As opções A, C e D sugerem intervenção cirúrgica desnecessária neste momento, e a opção D foca em glicemia, que está normal (95 mg/dL).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresentou um episódio agudo de dor em hipocôndrio direito associado a náuseas e vômitos, compatível com cólica biliar, que se resolveu espontaneamente. A ultrassonografia confirmou a presença de cálculos na vesícula biliar (colelitíase), mas não há sinais de inflamação aguda (colecistite). Os exames laboratoriais e o exame físico atual são normais. A colelitíase assintomática ou com episódios esporádicos e autolimitados, sem complicações (como colecistite, pancreatite ou obstrução biliar), geralmente não requer intervenção cirúrgica imediata. A conduta padrão é o manejo clínico sintomático (analgésicos, etc.) e o acompanhamento periódico com ultrassonografia (geralmente anual ou conforme risco) para monitorar a evolução e identificar sinais de complicação. As opções A, C e D sugerem intervenção cirúrgica desnecessária neste momento, e a opção D foca em glicemia, que está normal (95 mg/dL).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ef2cafca-fdab-4f1c-8dd0-51f6a616fa6d",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 392,
+    "total_tokens": 640,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

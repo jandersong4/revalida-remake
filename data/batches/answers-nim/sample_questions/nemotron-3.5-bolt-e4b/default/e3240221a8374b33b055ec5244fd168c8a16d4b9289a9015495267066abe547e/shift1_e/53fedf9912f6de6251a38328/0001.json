@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:09.708812+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "585744ae225d3e2f898e0a6a152cbe08a636fef0955c5a3edb6d20e332109e52",
+  "elapsed_seconds": 3.646,
+  "text": "{\"answer\": \"C\", \"justification\": \"Nódulos pulmonares sólidos periféricos menores que 30 mm, como este de 22 mm, em pacientes de baixo risco (sem sintomas, sem histórico de tabagismo significativo, previamente saudáveis), geralmente requerem melhor caracterização antes de procedimentos invasivos. A tomografia de tórax com contraste (TC com contraste) é essencial para avaliar a vascularização do nódulo, a presença de realce (que pode sugerir malignidade) e para melhor delimitar as margens, auxiliando na estratificação de risco (por exemplo, usando critérios como o Lung-RADS). O controle anual (A) é mais apropriado para nódulos muito pequenos ou de baixo risco. A broncoscopia (B) e a biópsia guiada (D) são procedimentos invasivos, geralmente reservados para nódulos maiores, suspeitos clinicamente ou que não mudam após a melhor caracterização por TC com contraste. Portanto, a TC com contraste é o passo diagnóstico intermediário mais adequado para confirmar a natureza do nódulo antes de decidir sobre vigilância ou intervenção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Nódulos pulmonares sólidos periféricos menores que 30 mm, como este de 22 mm, em pacientes de baixo risco (sem sintomas, sem histórico de tabagismo significativo, previamente saudáveis), geralmente requerem melhor caracterização antes de procedimentos invasivos. A tomografia de tórax com contraste (TC com contraste) é essencial para avaliar a vascularização do nódulo, a presença de realce (que pode sugerir malignidade) e para melhor delimitar as margens, auxiliando na estratificação de risco (por exemplo, usando critérios como o Lung-RADS). O controle anual (A) é mais apropriado para nódulos muito pequenos ou de baixo risco. A broncoscopia (B) e a biópsia guiada (D) são procedimentos invasivos, geralmente reservados para nódulos maiores, suspeitos clinicamente ou que não mudam após a melhor caracterização por TC com contraste. Portanto, a TC com contraste é o passo diagnóstico intermediário mais adequado para confirmar a natureza do nódulo antes de decidir sobre vigilância ou intervenção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9aae0033-6d58-403a-867e-c9fb56eed644",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 340,
+    "total_tokens": 579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

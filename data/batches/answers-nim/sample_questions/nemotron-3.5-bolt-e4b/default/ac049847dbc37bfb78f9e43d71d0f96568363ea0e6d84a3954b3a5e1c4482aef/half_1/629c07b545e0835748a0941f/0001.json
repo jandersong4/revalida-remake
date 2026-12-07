@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:49.758139+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "48e0bc4ceb54dc0c0c5a99dbebe7d668f3f34314cc59b5294b8796bbd17c3585",
+  "elapsed_seconds": 8.03,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (cianose progressiva, saturação baixa mesmo com O2 suplementar, sopro cardíaco e precórdio hiperdinâmico em recém-nascido a termo com fatores de risco como diabetes materno) sugere uma cardiopatia congênita cianótica dependente de canal arterial (ex: Transposição das Grandes Artérias - TGA, ou persistência do ducto arterioso - PDA, em contexto de má perfusão). Em cardiopatias cianóticas dependentes do canal arterial, a manutenção da perfusão sistêmica adequada e a oxigenação são cruciais. A administração de prostaglandina (geralmente PGE1) é o tratamento de escolha inicial para manter a permeabilidade do ducto arterioso, permitindo o shunt da artéria pulmonar para a aorta descendente, o que melhora a oxigenação sistêmica e estabiliza o paciente, antes de procedimentos mais invasivos como atriosseptostomia ou cirurgia corretiva. A opção D (FiO entre 80-100%) é inadequada, pois a hipoxemia em cianose dependente de canal arterial não é primariamente corrigida apenas com altas concentrações de O2, mas sim com a correção da hemodinâmica (mantendo o shunt). A atriosseptostomia (A) e a cirurgia corretiva (C) são procedimentos definitivos, realizados após estabilização hemodinâmica com suporte farmacológico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (cianose progressiva, saturação baixa mesmo com O2 suplementar, sopro cardíaco e precórdio hiperdinâmico em recém-nascido a termo com fatores de risco como diabetes materno) sugere uma cardiopatia congênita cianótica dependente de canal arterial (ex: Transposição das Grandes Artérias - TGA, ou persistência do ducto arterioso - PDA, em contexto de má perfusão). Em cardiopatias cianóticas dependentes do canal arterial, a manutenção da perfusão sistêmica adequada e a oxigenação são cruciais. A administração de prostaglandina (geralmente PGE1) é o tratamento de escolha inicial para manter a permeabilidade do ducto arterioso, permitindo o shunt da artéria pulmonar para a aorta descendente, o que melhora a oxigenação sistêmica e estabiliza o paciente, antes de procedimentos mais invasivos como atriosseptostomia ou cirurgia corretiva. A opção D (FiO entre 80-100%) é inadequada, pois a hipoxemia em cianose dependente de canal arterial não é primariamente corrigida apenas com altas concentrações de O2, mas sim com a correção da hemodinâmica (mantendo o shunt). A atriosseptostomia (A) e a cirurgia corretiva (C) são procedimentos definitivos, realizados após estabilização hemodinâmica com suporte farmacológico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-51b58307-bf74-479f-9a82-0d9f12ff2102",
+  "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 353,
+    "total_tokens": 675,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

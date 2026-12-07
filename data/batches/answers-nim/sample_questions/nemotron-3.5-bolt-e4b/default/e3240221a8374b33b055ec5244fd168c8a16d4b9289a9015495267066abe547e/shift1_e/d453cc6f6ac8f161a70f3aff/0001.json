@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:09.647516+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9be900d500ffe20d088086717866f39d1557b69bb807350db15f114c9a42f7a6",
+  "elapsed_seconds": 3.557,
+  "text": "{\"answer\": \"E\", \"justification\": \"O paciente não apresenta sintomas respiratórios e a espirometria mostrou que todos os parâmetros estavam dentro dos valores de referência. As opções A, B, C e D descrevem achados patológicos ou alterados: A (FEF25-75 > 100% do previsto) pode indicar hiperreatividade ou obstrução leve, mas não é um achado normal; B (REB com aumento do VEF1 > 200 mL) é um achado quantitativo que não define normalidade; C (VEF1 < 80% do previsto) é um critério de obstrução ou restrição significativa; D (VEF1/CVF < 0,7 mesmo após broncodilatador) é o critério clássico de obstrução persistente. Como o enunciado afirma que 'todos os parâmetros avaliados estavam dentro dos valores de referência', nenhuma das alternativas patológicas (A, B, C ou D) é compatível com o quadro clínico e laboratorial descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente não apresenta sintomas respiratórios e a espirometria mostrou que todos os parâmetros estavam dentro dos valores de referência. As opções A, B, C e D descrevem achados patológicos ou alterados: A (FEF25-75 > 100% do previsto) pode indicar hiperreatividade ou obstrução leve, mas não é um achado normal; B (REB com aumento do VEF1 > 200 mL) é um achado quantitativo que não define normalidade; C (VEF1 < 80% do previsto) é um critério de obstrução ou restrição significativa; D (VEF1/CVF < 0,7 mesmo após broncodilatador) é o critério clássico de obstrução persistente. Como o enunciado afirma que 'todos os parâmetros avaliados estavam dentro dos valores de referência', nenhuma das alternativas patológicas (A, B, C ou D) é compatível com o quadro clínico e laboratorial descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c7e835ff-f726-4b66-b6bd-93c2fb81f64b",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 348,
+    "total_tokens": 572,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

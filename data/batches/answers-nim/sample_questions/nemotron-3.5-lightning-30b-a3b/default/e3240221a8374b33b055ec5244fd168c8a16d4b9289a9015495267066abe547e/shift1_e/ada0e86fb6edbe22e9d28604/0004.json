@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:41.669142+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "54437d2f91bc0a5a2b9ee6a48d22983b1496153a8558083c8ff963e66b302f18",
+  "elapsed_seconds": 2.581,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sinais de toxicidade aguda do sulfato de magnésio (insuficiência respiratória com dispneia, crepitações pulmonares e oligúria). O tratamento imediato para a toxicidade do magnésio é a administração de gluconato de cálcio, que antagoniza os efeitos do mineral. A dose de 1 g via intravenosa lenta é o protocolo padrão para reverter os sintomas. As outras opções são inadequadas: aumentar a dose de magnésio (A) agravaria a toxicidade; diuréticos (C) não são o tratamento de escolha para esta emergência; e hidralazina (D) não reverte os efeitos do magnésio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais de toxicidade aguda do sulfato de magnésio (insuficiência respiratória com dispneia, crepitações pulmonares e oligúria). O tratamento imediato para a toxicidade do magnésio é a administração de gluconato de cálcio, que antagoniza os efeitos do mineral. A dose de 1 g via intravenosa lenta é o protocolo padrão para reverter os sintomas. As outras opções são inadequadas: aumentar a dose de magnésio (A) agravaria a toxicidade; diuréticos (C) não são o tratamento de escolha para esta emergência; e hidralazina (D) não reverte os efeitos do magnésio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2bab2d16-03ac-4900-b614-b3a2ec164bab",
+  "usage": {
+    "completion_tokens": 165,
+    "prompt_tokens": 406,
+    "total_tokens": 571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

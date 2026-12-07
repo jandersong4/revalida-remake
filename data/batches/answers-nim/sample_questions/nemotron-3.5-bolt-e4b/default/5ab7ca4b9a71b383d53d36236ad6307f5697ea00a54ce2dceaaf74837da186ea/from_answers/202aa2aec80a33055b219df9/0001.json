@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:22.824895+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d5f13ac7b288212dd23a7f6bb2518d6c174787c87232e178e4e05479c4c24c60",
+  "elapsed_seconds": 3.353,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (cefaleia, febre, vômitos, confusão mental, rigidez de nuca, paralisia de nervos cranianos e sinais de hipertensão intracraniana) é sugestivo de meningite/meningoencefalite. A análise do líquor é crucial: pleocitose linfocitária, aumento de proteínas e diminuição da glicose são achados comuns em meningites crônicas/tuberculose. O achado mais determinante é a presença de bacilos álcool-ácido resistentes (BAAR) na coloração de Ziehl-Neelsen, o que confirma a infecção por *Mycobacterium tuberculosis*, caracterizando a meningite tuberculosa. A meningite bacteriana tipicamente apresenta pleocitose neutrofílica e glicose mais baixa, mas não apresenta BAAR. A neurocriptococose (C) é linfocítica, mas não apresenta BAAR. A meningite viral (D) é tipicamente linfocítica, mas não apresenta BAAR e geralmente não causa hipoglicorraquia tão acentuada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (cefaleia, febre, vômitos, confusão mental, rigidez de nuca, paralisia de nervos cranianos e sinais de hipertensão intracraniana) é sugestivo de meningite/meningoencefalite. A análise do líquor é crucial: pleocitose linfocitária, aumento de proteínas e diminuição da glicose são achados comuns em meningites crônicas/tuberculose. O achado mais determinante é a presença de bacilos álcool-ácido resistentes (BAAR) na coloração de Ziehl-Neelsen, o que confirma a infecção por *Mycobacterium tuberculosis*, caracterizando a meningite tuberculosa. A meningite bacteriana tipicamente apresenta pleocitose neutrofílica e glicose mais baixa, mas não apresenta BAAR. A neurocriptococose (C) é linfocítica, mas não apresenta BAAR. A meningite viral (D) é tipicamente linfocítica, mas não apresenta BAAR e geralmente não causa hipoglicorraquia tão acentuada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9ca520e1-f884-4d6f-a352-19234816e09a",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 297,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

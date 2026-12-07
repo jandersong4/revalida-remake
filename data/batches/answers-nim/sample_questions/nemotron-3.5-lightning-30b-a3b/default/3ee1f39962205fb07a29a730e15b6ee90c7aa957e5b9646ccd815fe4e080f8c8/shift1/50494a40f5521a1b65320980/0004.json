@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:39:12.462701+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_34",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e852bb5382b99c7cdb86ce0b7f84fda87bd9e06e60357cdc904f75191789f9f8",
+  "elapsed_seconds": 1.111,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sangramento vaginal pós-coital e lesão suspeita no colo uterino. O teste de Schiller positivo indica áreas de queratinização, sugerindo displasia ou lesão neoplásica. Nesse cenário, a conduta adequada é a biópsia dirigida, pois o exame citológico (Papanicolau) mostrou ASCUS (indeterminado) e a lesão visualizada requer confirmação histológica para definir o grau de displasia e o tratamento adequado. A repetição do exame em 6 meses (A) não é suficiente diante de lesão visível e sintomas. O encaminhamento para serviço terciário (C) ou conização (D) pode ser necessário após o diagnóstico histopatológico, mas a conduta imediata e específica é a biópsia dirigida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sangramento vaginal pós-coital e lesão suspeita no colo uterino. O teste de Schiller positivo indica áreas de queratinização, sugerindo displasia ou lesão neoplásica. Nesse cenário, a conduta adequada é a biópsia dirigida, pois o exame citológico (Papanicolau) mostrou ASCUS (indeterminado) e a lesão visualizada requer confirmação histológica para definir o grau de displasia e o tratamento adequado. A repetição do exame em 6 meses (A) não é suficiente diante de lesão visível e sintomas. O encaminhamento para serviço terciário (C) ou conização (D) pode ser necessário após o diagnóstico histopatológico, mas a conduta imediata e específica é a biópsia dirigida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3b257362-8261-4fc7-af4f-3b73b4a05de2",
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 306,
+    "total_tokens": 492,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

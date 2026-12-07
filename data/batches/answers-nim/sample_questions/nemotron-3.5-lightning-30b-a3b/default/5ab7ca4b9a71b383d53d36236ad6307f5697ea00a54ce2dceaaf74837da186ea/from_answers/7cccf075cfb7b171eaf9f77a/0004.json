@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:00:30.213346+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f8fa2d15cf4f80f37b842471691d2579972bcaff4fa7d0d4145744c515970861",
+  "elapsed_seconds": 2.352,
+  "text": "{\"answer\":\"C\",\"justification\":\"Os valores da glicemia em 1 hora (185 mg/dL) e em 2 horas (162 mg/dL) do TOTG da paciente atendem aos critérios da OMS para o diagnóstico de diabetes mellitus gestacional (glicemia em 1 hora ≥ 180 mg/dL ou em 2 horas ≥ 150 mg/dL). Embora a glicemia de jejum (98 mg/dL) esteja dentro do normal, a elevação das glicemias pós-carregamento é suficiente para o diagnóstico. A paciente não apresenta fatores de risco adicionais mencionados, mas o diagnóstico de DMG justifica o encaminhamento para pré-natal de alto risco devido ao aumento de complicações materno-fetais, mantendo o acompanhamento longitudinal na USF. A insulinoterapia (opção B) não é a conduta inicial padrão sem tentativa de controle glicêmico com dieta e exercícios, e a opção A subestima o diagnóstico. A opção D incorretamente classifica como diabetes mellitus tipo 2 e suspende o pré-natal habitual de forma inadequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Os valores da glicemia em 1 hora (185 mg/dL) e em 2 horas (162 mg/dL) do TOTG da paciente atendem aos critérios da OMS para o diagnóstico de diabetes mellitus gestacional (glicemia em 1 hora ≥ 180 mg/dL ou em 2 horas ≥ 150 mg/dL). Embora a glicemia de jejum (98 mg/dL) esteja dentro do normal, a elevação das glicemias pós-carregamento é suficiente para o diagnóstico. A paciente não apresenta fatores de risco adicionais mencionados, mas o diagnóstico de DMG justifica o encaminhamento para pré-natal de alto risco devido ao aumento de complicações materno-fetais, mantendo o acompanhamento longitudinal na USF. A insulinoterapia (opção B) não é a conduta inicial padrão sem tentativa de controle glicêmico com dieta e exercícios, e a opção A subestima o diagnóstico. A opção D incorretamente classifica como diabetes mellitus tipo 2 e suspende o pré-natal habitual de forma inadequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f61429b4-22b7-482b-89fa-6fd359f31187",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 415,
+    "total_tokens": 673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

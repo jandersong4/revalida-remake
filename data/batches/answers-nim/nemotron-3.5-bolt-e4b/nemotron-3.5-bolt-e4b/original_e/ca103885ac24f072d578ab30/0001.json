@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:44.297676+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ec2493e4ba2567b39196344d47b940ab399ce0cc631507f1b2c51a982f6caaa9",
+  "elapsed_seconds": 3.678,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta disfagia progressiva e perda de peso, secundária a estenose esofágica no terço distal, associada a esofagite crônica e histórico de pirose/regurgitação (sugestivo de Doença do Refluxo Gastroesofágico - DRGE). Como as biópsias não mostraram malignidade, a estenose é provavelmente secundária à inflamação crônica por refluxo. A conduta inicial mais apropriada é tratar a causa subjacente (DRGE) com terapia medicamentosa (IBP) e, simultaneamente, aliviar o sintoma obstrutivo (disfagia) através da dilatação endoscópica. A esofagectomia (A) é um tratamento definitivo para malignidade ou estenoses refratárias/obstrutivas graves, não sendo a primeira linha em estenose benigna por refluxo. A toxina botulínica (B) é usada para esofagoespasmo, não primariamente para estenose por refluxo. A fundoplicatura (C) é um tratamento cirúrgico para DRGE, mas a prioridade inicial é a desobstrução e controle inflamatório endoscópico/medicamentoso. Portanto, dilatação endoscópica + IBP é o manejo inicial padrão para estenose benigna por refluxo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta disfagia progressiva e perda de peso, secundária a estenose esofágica no terço distal, associada a esofagite crônica e histórico de pirose/regurgitação (sugestivo de Doença do Refluxo Gastroesofágico - DRGE). Como as biópsias não mostraram malignidade, a estenose é provavelmente secundária à inflamação crônica por refluxo. A conduta inicial mais apropriada é tratar a causa subjacente (DRGE) com terapia medicamentosa (IBP) e, simultaneamente, aliviar o sintoma obstrutivo (disfagia) através da dilatação endoscópica. A esofagectomia (A) é um tratamento definitivo para malignidade ou estenoses refratárias/obstrutivas graves, não sendo a primeira linha em estenose benigna por refluxo. A toxina botulínica (B) é usada para esofagoespasmo, não primariamente para estenose por refluxo. A fundoplicatura (C) é um tratamento cirúrgico para DRGE, mas a prioridade inicial é a desobstrução e controle inflamatório endoscópico/medicamentoso. Portanto, dilatação endoscópica + IBP é o manejo inicial padrão para estenose benigna por refluxo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4ff82e11-8aa0-4701-a412-92b516795f37",
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 371,
+    "total_tokens": 679,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

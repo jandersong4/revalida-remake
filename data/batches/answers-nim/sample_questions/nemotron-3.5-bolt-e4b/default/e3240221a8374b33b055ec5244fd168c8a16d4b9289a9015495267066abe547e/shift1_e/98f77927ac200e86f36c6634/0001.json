@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:39.456281+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "810305d614eab5e6764eec651e01ce48711fb03b5626511a718089390475d7c3",
+  "elapsed_seconds": 3.502,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta anemia macrocítica (VCM 112 fL) com hipersegmentação de neutrófilos, quadro compatível com deficiência de vitamina B12 ou ácido fólico. O histórico de dieta restrita em vegetais verdes e leguminosas sugere deficiência de ácido fólico (que é abundante nesses grupos). Embora a anemia perniciosa (C) cause deficiência de B12, a história dietética aponta mais diretamente para deficiência de ácido fólico (D). A anemia perniciosa geralmente não é associada a restrição dietética específica de vegetais verdes/leguminosas. A hipotireoidismo (A) e a anemia hemolítica autoimune (B) não explicam a macrocitose e a hipersegmentação. A plaquetopenia leve (140.000/mcL) pode ocorrer em ambas as deficiências, mas o quadro clínico e dietético favorece a deficiência de ácido fólico (D) como etiologia mais provável neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta anemia macrocítica (VCM 112 fL) com hipersegmentação de neutrófilos, quadro compatível com deficiência de vitamina B12 ou ácido fólico. O histórico de dieta restrita em vegetais verdes e leguminosas sugere deficiência de ácido fólico (que é abundante nesses grupos). Embora a anemia perniciosa (C) cause deficiência de B12, a história dietética aponta mais diretamente para deficiência de ácido fólico (D). A anemia perniciosa geralmente não é associada a restrição dietética específica de vegetais verdes/leguminosas. A hipotireoidismo (A) e a anemia hemolítica autoimune (B) não explicam a macrocitose e a hipersegmentação. A plaquetopenia leve (140.000/mcL) pode ocorrer em ambas as deficiências, mas o quadro clínico e dietético favorece a deficiência de ácido fólico (D) como etiologia mais provável neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8e117714-ca0a-46bc-bbf3-f46634f26774",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 468,
+    "total_tokens": 700,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_59",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "fe57d08c820829837cc23bea7fd8479801e1a7dfce7c98923bdf73cf2670936e",
+  "timestamp": "2026-11-27T04:27:12.237645+00:00",
+  "raw_response": {
+    "id": "chatcmpl-89858caf-58b0-4e30-8855-a24c678d88ab",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma adolescente de 12 anos, sem histórico de atividade sexual, apresenta sangramento uterino anormal (menarca há 6 meses, terceira menstruação nesse período). O exame físico ginecológico é normal, com hímen íntegro. Qual condição hematológica deve ser prioritariamente investigada neste quadro de sangramento abundante em menarca precoce?\\nA) anovulação.\\nB) doença von Willebrand.\\nC) hipogonadismo hipogonadotrófico.\\nD) púrpura trombocitopênica idiopática.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753632,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 369,
+      "total_tokens": 489,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-89858caf-58b0-4e30-8855-a24c678d88ab",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma adolescente de 12 anos, sem histórico de atividade sexual, apresenta sangramento uterino anormal (menarca há 6 meses, terceira menstruação nesse período). O exame físico ginecológico é normal, com hímen íntegro. Qual condição hematológica deve ser prioritariamente investigada neste quadro de sangramento abundante em menarca precoce?\\nA) anovulação.\\nB) doença von Willebrand.\\nC) hipogonadismo hipogonadotrófico.\\nD) púrpura trombocitopênica idiopática.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 369,
+    "total_tokens": 489,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

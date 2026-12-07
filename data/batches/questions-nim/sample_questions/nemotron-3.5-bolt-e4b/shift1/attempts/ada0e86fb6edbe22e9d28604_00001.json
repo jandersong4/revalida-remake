@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_1",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "75a7634a40adf8d353d9ac6c90b64a3058852b66de855c86d21eecd2cf23df4f",
+  "timestamp": "2026-11-27T04:29:57.076243+00:00",
+  "raw_response": {
+    "id": "chatcmpl-cb487374-051b-4043-8503-23941026ee0e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente gestante, 32 semanas, em tratamento para pré-eclâmpsia com sulfato de magnésio (infusão contínua de 1 g/hora). Após 6 horas de uso, apresenta oligúria (diurese total de 50 mL nas últimas 4 horas) e sinais de hipovolemia leve (PA 110x70 mmHg, taquicardia leve). Qual conduta terapêutica é prioritária neste cenário?\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753797,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 189,
+      "prompt_tokens": 504,
+      "total_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-cb487374-051b-4043-8503-23941026ee0e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente gestante, 32 semanas, em tratamento para pré-eclâmpsia com sulfato de magnésio (infusão contínua de 1 g/hora). Após 6 horas de uso, apresenta oligúria (diurese total de 50 mL nas últimas 4 horas) e sinais de hipovolemia leve (PA 110x70 mmHg, taquicardia leve). Qual conduta terapêutica é prioritária neste cenário?\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 504,
+    "total_tokens": 693,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

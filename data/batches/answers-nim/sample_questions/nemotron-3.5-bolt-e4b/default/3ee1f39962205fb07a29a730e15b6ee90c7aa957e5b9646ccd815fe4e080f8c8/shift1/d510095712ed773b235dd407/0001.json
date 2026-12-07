@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:27.595606+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_21",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "757b843ea5026999aa07b31593f50eea711a096d37a4bfd0fcc075813c5f8569",
+  "elapsed_seconds": 3.874,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta dor lombar intensa e súbita após esforço físico (levantar peso), limitação de mobilidade e histórico de osteoporose e quedas. Este quadro é altamente sugestivo de fratura vertebral por compressão, que é uma complicação comum da osteoporose. A tomografia computadorizada (TC) é o exame de imagem de escolha inicial para confirmar a presença e a gravidade de fraturas vertebrais em pacientes com osteoporose, sendo mais rápida e eficaz para avaliar a estrutura óssea do que a ressonância magnética (RM) neste contexto agudo de suspeita de fratura. As outras opções são menos prováveis: A) Hiperparatireoidismo causa osteoporose, mas não explica a fratura aguda pós-trauma; B) Anemia falciforme não se manifesta primariamente com dor lombar súbita pós-esforço; D) Espondilite anquilosante é uma doença inflamatória crônica, e embora possa causar dor lombar, o gatilho agudo após esforço em paciente osteoporótico aponta mais para fratura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta dor lombar intensa e súbita após esforço físico (levantar peso), limitação de mobilidade e histórico de osteoporose e quedas. Este quadro é altamente sugestivo de fratura vertebral por compressão, que é uma complicação comum da osteoporose. A tomografia computadorizada (TC) é o exame de imagem de escolha inicial para confirmar a presença e a gravidade de fraturas vertebrais em pacientes com osteoporose, sendo mais rápida e eficaz para avaliar a estrutura óssea do que a ressonância magnética (RM) neste contexto agudo de suspeita de fratura. As outras opções são menos prováveis: A) Hiperparatireoidismo causa osteoporose, mas não explica a fratura aguda pós-trauma; B) Anemia falciforme não se manifesta primariamente com dor lombar súbita pós-esforço; D) Espondilite anquilosante é uma doença inflamatória crônica, e embora possa causar dor lombar, o gatilho agudo após esforço em paciente osteoporótico aponta mais para fratura.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-66a324c8-a079-4559-b2d4-a8fe52b236d0",
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 356,
+    "total_tokens": 606,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:56.347795+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b7c619d22302c8196e16fc73d5931c62f88730df60c7717e7e077f16d19082d2",
+  "elapsed_seconds": 3.058,
+  "text": "{\"answer\":\"C\",\"justification\":\"De acordo com a Diretriz Brasileira de Hipertensão (2023), para pacientes com hipertensão arterial sistêmica e sem comorbidades associadas (como diabetes, doença renal crônica ou insuficiência cardíaca), a conduta inicial recomendada é o uso de inibidor da enzima de conversão (IEC) ou antagonista do receptor de angiotensina II (ARA-II). Nesse caso, o paciente apresenta função renal preservada e ausência de proteinúria, sendo o IEC a classe de fármacos de primeira escolha para o controle da pressão arterial nesse perfil clínico. As outras alternativas (betabloqueador, diurético e bloqueador de canal de cálcio) são consideradas como opções adicionais ou de segunda linha, dependendo da resposta ao tratamento e da presença de outras indicações.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com a Diretriz Brasileira de Hipertensão (2023), para pacientes com hipertensão arterial sistêmica e sem comorbidades associadas (como diabetes, doença renal crônica ou insuficiência cardíaca), a conduta inicial recomendada é o uso de inibidor da enzima de conversão (IEC) ou antagonista do receptor de angiotensina II (ARA-II). Nesse caso, o paciente apresenta função renal preservada e ausência de proteinúria, sendo o IEC a classe de fármacos de primeira escolha para o controle da pressão arterial nesse perfil clínico. As outras alternativas (betabloqueador, diurético e bloqueador de canal de cálcio) são consideradas como opções adicionais ou de segunda linha, dependendo da resposta ao tratamento e da presença de outras indicações.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9a6bc1fa-ee49-4e2e-a03f-f87236efab26",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 348,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:18:36.471767+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1475b613460e58b02253bded5a7d835c6cafc4ed2d03ce017f574a02667d673c",
+  "elapsed_seconds": 6.492,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta amenorreia primária, ausência de canal vaginal e ausência de útero, com cariótipo 46XX. Este quadro é altamente sugestivo de Síndrome de Mayer-Rokitansky-Küster-Hauser (MRKH), uma anomalia congênita cromossomicamente normal. Na MRKH, há ausência ou hipoplasia do útero e da vagina, mas os ovários e as gônadas são tipicamente normais e funcionais. A ausência de ovários (B) não é característica da MRKH. Gônadas em fita (C) e hipertrofia clitoridiana (D) são achados mais associados a outras condições, como a Síndrome de Insensibilidade a Androgênios (SIA), que geralmente apresenta cariótipo 46XY ou 46XX com virilização, o que não é o caso aqui (46XX sem outras queixas de virilização). Portanto, o achado esperado é a preservação dos ovários, e a ausência de ovários (B) é o achado incorreto esperado, tornando a alternativa B a mais provável se a questão busca um achado *esperado* que não se encaixa no quadro clássico, mas considerando as opções, a ausência de ovários é o oposto do esperado na MRKH. No entanto, se a questão pede um achado *esperado* na MRKH, nenhuma das opções B, C ou D é tipicamente esperada (espera-se ovários normais). Dado que a MRKH é a principal hipótese, a ausência de ovários (B) é o achado *inesperado* e clinicamente incorreto para este diagnóstico. Se a questão implica que um dos achados listados *deve* estar presente, e a MRKH é o diagnóstico, a ausência de ovários é o erro. Assumindo que a questão busca o achado *mais* incorreto ou o que *não* é esperado, B é o mais claro erro diagnóstico. Contudo, se a questão for mal formulada e esperar um achado *esperado*, a resposta correta seria que nenhuma das opções B, C ou D é esperada, levando à alternativa A. Reavaliando: MRKH = Útero/Vagina ausentes, Ovários presentes e funcionais. Portanto, a ausência de ovários (B) é o achado *inesperado*. Se a questão pede um achado *esperado*, a resposta correta seria A. Opto por A, pois B, C e D descrevem patologias que não se encaixam na MRKH (46XX sem virilização).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta amenorreia primária, ausência de canal vaginal e ausência de útero, com cariótipo 46XX. Este quadro é altamente sugestivo de Síndrome de Mayer-Rokitansky-Küster-Hauser (MRKH), uma anomalia congênita cromossomicamente normal. Na MRKH, há ausência ou hipoplasia do útero e da vagina, mas os ovários e as gônadas são tipicamente normais e funcionais. A ausência de ovários (B) não é característica da MRKH. Gônadas em fita (C) e hipertrofia clitoridiana (D) são achados mais associados a outras condições, como a Síndrome de Insensibilidade a Androgênios (SIA), que geralmente apresenta cariótipo 46XY ou 46XX com virilização, o que não é o caso aqui (46XX sem outras queixas de virilização). Portanto, o achado esperado é a preservação dos ovários, e a ausência de ovários (B) é o achado incorreto esperado, tornando a alternativa B a mais provável se a questão busca um achado *esperado* que não se encaixa no quadro clássico, mas considerando as opções, a ausência de ovários é o oposto do esperado na MRKH. No entanto, se a questão pede um achado *esperado* na MRKH, nenhuma das opções B, C ou D é tipicamente esperada (espera-se ovários normais). Dado que a MRKH é a principal hipótese, a ausência de ovários (B) é o achado *inesperado* e clinicamente incorreto para este diagnóstico. Se a questão implica que um dos achados listados *deve* estar presente, e a MRKH é o diagnóstico, a ausência de ovários é o erro. Assumindo que a questão busca o achado *mais* incorreto ou o que *não* é esperado, B é o mais claro erro diagnóstico. Contudo, se a questão for mal formulada e esperar um achado *esperado*, a resposta correta seria que nenhuma das opções B, C ou D é esperada, levando à alternativa A. Reavaliando: MRKH = Útero/Vagina ausentes, Ovários presentes e funcionais. Portanto, a ausência de ovários (B) é o achado *inesperado*. Se a questão pede um achado *esperado*, a resposta correta seria A. Opto por A, pois B, C e D descrevem patologias que não se encaixam na MRKH (46XX sem virilização).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bdd640d9-d82d-492c-bc7d-cc88ba31bc65",
+  "usage": {
+    "completion_tokens": 585,
+    "prompt_tokens": 260,
+    "total_tokens": 845,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

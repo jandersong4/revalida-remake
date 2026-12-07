@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:49.954496+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_40",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "df81dbcf5c80eb069bea0fb7e10d044f08fa95b047b85391324108b180a3d71e",
+  "elapsed_seconds": 3.367,
+  "text": "{\"answer\": \"D\", \"justification\": \"O caso descreve uma dor lombar inespecífica de 7 dias, sem sinais de alarme (febre, perda de peso, incontinência, trauma, etc.) e com exame físico completamente normal (sem radiculopatia, reflexos e força preservados, Lasègue negativo). Nesses cenários, a abordagem inicial deve ser conservadora, sem necessidade de exames de imagem (RM ou Raio-X) de rotina, pois estes não alteram o manejo inicial. O tratamento primário inclui medidas não farmacológicas (orientação para atividade física gradual, evitando repouso prolongado) e farmacológicas com AINEs (anti-inflamatórios não esteroides) e relaxantes musculares, conforme diretrizes clínicas para lombalgia inespecífica. As alternativas A e B estão incorretas porque solicitam exames desnecessários (RM/Raio-X) baseados em achados ausentes (irradiação). A alternativa C está incorreta por prescrever corticoide sistêmico (uso restrito e não de primeira linha para dor lombar inespecífica) e orientar repouso prolongado (desaconselhado).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O caso descreve uma dor lombar inespecífica de 7 dias, sem sinais de alarme (febre, perda de peso, incontinência, trauma, etc.) e com exame físico completamente normal (sem radiculopatia, reflexos e força preservados, Lasègue negativo). Nesses cenários, a abordagem inicial deve ser conservadora, sem necessidade de exames de imagem (RM ou Raio-X) de rotina, pois estes não alteram o manejo inicial. O tratamento primário inclui medidas não farmacológicas (orientação para atividade física gradual, evitando repouso prolongado) e farmacológicas com AINEs (anti-inflamatórios não esteroides) e relaxantes musculares, conforme diretrizes clínicas para lombalgia inespecífica. As alternativas A e B estão incorretas porque solicitam exames desnecessários (RM/Raio-X) baseados em achados ausentes (irradiação). A alternativa C está incorreta por prescrever corticoide sistêmico (uso restrito e não de primeira linha para dor lombar inespecífica) e orientar repouso prolongado (desaconselhado).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b3d14157-6cf9-4a30-930e-de3b58b44675",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 465,
+    "total_tokens": 723,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

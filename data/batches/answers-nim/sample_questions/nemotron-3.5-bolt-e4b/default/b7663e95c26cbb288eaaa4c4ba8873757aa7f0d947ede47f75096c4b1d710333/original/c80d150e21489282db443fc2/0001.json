@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:22.845596+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2eeb4ac47b0de70a19c55694f8b2d6f92926ca9bb83c6bf934a8520ed8cdad25",
+  "elapsed_seconds": 4.84,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente teve um trauma craniano (queda com perda de consciência e vômito). O exame físico inicial mostra que ela está responsiva (abertura ocular espontânea, responde de forma confusa, obedece ordens, movimentos corretos) e com pupilas normais. A Escala de Coma de Glasgow (ECG) neste momento é de 15 (4+5+6), indicando um estado neurológico estável no momento da avaliação. No entanto, a presença de perda de consciência e vômito após trauma exige investigação, mas a conduta inicial não é necessariamente a TC imediata, a menos que haja sinais de gravidade (ECG < 15, déficits focais, etc.). A conduta padrão para TCE leve/moderado sem sinais de gravidade imediata é a observação clínica seriada. A TC de crânio é indicada se houver piora neurológica (ex: ECG < 15) ou sinais de alarme após o período de observação (geralmente 2-4 horas). As opções A e B sugerem TC imediata sem critério de gravidade, o que pode ser excessivo. A opção C reflete o manejo atual baseado em protocolos de TCE: estabilização, avaliação inicial (ECG=15), observação clínica seriada, e TC se houver deterioração neurológica (ECG < 15) após o período de observação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente teve um trauma craniano (queda com perda de consciência e vômito). O exame físico inicial mostra que ela está responsiva (abertura ocular espontânea, responde de forma confusa, obedece ordens, movimentos corretos) e com pupilas normais. A Escala de Coma de Glasgow (ECG) neste momento é de 15 (4+5+6), indicando um estado neurológico estável no momento da avaliação. No entanto, a presença de perda de consciência e vômito após trauma exige investigação, mas a conduta inicial não é necessariamente a TC imediata, a menos que haja sinais de gravidade (ECG < 15, déficits focais, etc.). A conduta padrão para TCE leve/moderado sem sinais de gravidade imediata é a observação clínica seriada. A TC de crânio é indicada se houver piora neurológica (ex: ECG < 15) ou sinais de alarme após o período de observação (geralmente 2-4 horas). As opções A e B sugerem TC imediata sem critério de gravidade, o que pode ser excessivo. A opção C reflete o manejo atual baseado em protocolos de TCE: estabilização, avaliação inicial (ECG=15), observação clínica seriada, e TC se houver deterioração neurológica (ECG < 15) após o período de observação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7a96c0c3-f91d-4fb5-923c-99dfae56b120",
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 434,
+    "total_tokens": 750,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

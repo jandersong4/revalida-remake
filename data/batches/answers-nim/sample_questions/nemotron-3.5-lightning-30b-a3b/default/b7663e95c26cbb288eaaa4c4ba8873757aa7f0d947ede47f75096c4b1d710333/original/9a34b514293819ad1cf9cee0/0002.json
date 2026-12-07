@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:53:24.011229+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_83",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7d1e157a07b6e3874769591075ca30f70a905f7134b6a52c5faeee73efb13793",
+  "elapsed_seconds": 1.029,
+  "text": "{\"answer\":\"B\",\"justification\":\"A N-acetilcisteína é o antídoto específico para a intoxicação por paracetamol (acetaminofeno). Ela atua repondo as reservas de glutationa no fígado, neutralizando o metabólito tóxico (IMQ) gerado pelo excesso de paracetamol. Embora o ácido acetilsalicílico (A) e o ibuprofeno (C) também possam causar toxicidade em crianças, a N-acetilcisteína não é o antídoto padrão para esses fármacos. A dipirona (D) raramente causa toxicidade hepática grave necessitando desse antídoto específico. Portanto, a prescrição de N-acetilcisteína indica claramente o paracetamol como o medicamento ingerido em dose elevada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A N-acetilcisteína é o antídoto específico para a intoxicação por paracetamol (acetaminofeno). Ela atua repondo as reservas de glutationa no fígado, neutralizando o metabólito tóxico (IMQ) gerado pelo excesso de paracetamol. Embora o ácido acetilsalicílico (A) e o ibuprofeno (C) também possam causar toxicidade em crianças, a N-acetilcisteína não é o antídoto padrão para esses fármacos. A dipirona (D) raramente causa toxicidade hepática grave necessitando desse antídoto específico. Portanto, a prescrição de N-acetilcisteína indica claramente o paracetamol como o medicamento ingerido em dose elevada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-992a169c-8c1c-41a0-87ad-af2226795899",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 297,
+    "total_tokens": 484,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:52:35.785008+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2024_43",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0e357ab59a3024dd6ca77c74d459b2077c50051c16daf627761783f99320ba1f",
+  "elapsed_seconds": 1.573,
+  "text": "{\"answer\":\"A\",\"justification\":\"O pai é heterozigoto para anemia falciforme (traço falciforme), o que significa que ele possui um gene normal (HbA) e um gene alterado (HbS). A mãe é homozigota normal (HbAA). Nesse cenário, o recém-nascido tem 25% de chance de herdar o gene HbS do pai e o gene HbA da mãe, resultando no traço falciforme (heterozigoto HbAS). As outras alternativas estão incorretas: a chance de desenvolver anemia falciforme (HbSS) é de 0% neste caso, pois a mãe não possui o gene alterado para transmitir; e a anemia falciforme é herança autossômica recessiva, não ligada ao sexo. Portanto, a alternativa A é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O pai é heterozigoto para anemia falciforme (traço falciforme), o que significa que ele possui um gene normal (HbA) e um gene alterado (HbS). A mãe é homozigota normal (HbAA). Nesse cenário, o recém-nascido tem 25% de chance de herdar o gene HbS do pai e o gene HbA da mãe, resultando no traço falciforme (heterozigoto HbAS). As outras alternativas estão incorretas: a chance de desenvolver anemia falciforme (HbSS) é de 0% neste caso, pois a mãe não possui o gene alterado para transmitir; e a anemia falciforme é herança autossômica recessiva, não ligada ao sexo. Portanto, a alternativa A é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-71b5b7da-e772-4312-8bc9-40d2ba73ba35",
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 365,
+    "total_tokens": 553,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

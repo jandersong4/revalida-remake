@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_50",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "a63e6d4ca2b93853e54e8e31aff130e660f748a5f4ff13d39b012d24635632f5",
+  "timestamp": "2026-11-27T04:32:27.492217+00:00",
+  "raw_response": {
+    "id": "chatcmpl-98acf3fc-58d0-4b24-8ad3-d0695de8d1ca",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 35 anos, com histórico de SOP (Síndrome do Ovário Policístico) diagnosticada há 5 anos, apresenta queixa de amenorreia secundária há 8 meses e desejo de engravidar. Em uma consulta de rotina na atenção primária, o médico deve solicitar primeiramente\\nA) histeroscopia.\\nB) ultrassonografia transvaginal/pélvica.\\nC) exames hormonais (FSH, LH, prolactina e TSH).\\nD) histerossalpingografia.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753947,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 122,
+      "prompt_tokens": 445,
+      "total_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-98acf3fc-58d0-4b24-8ad3-d0695de8d1ca",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 35 anos, com histórico de SOP (Síndrome do Ovário Policístico) diagnosticada há 5 anos, apresenta queixa de amenorreia secundária há 8 meses e desejo de engravidar. Em uma consulta de rotina na atenção primária, o médico deve solicitar primeiramente\\nA) histeroscopia.\\nB) ultrassonografia transvaginal/pélvica.\\nC) exames hormonais (FSH, LH, prolactina e TSH).\\nD) histerossalpingografia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 445,
+    "total_tokens": 567,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

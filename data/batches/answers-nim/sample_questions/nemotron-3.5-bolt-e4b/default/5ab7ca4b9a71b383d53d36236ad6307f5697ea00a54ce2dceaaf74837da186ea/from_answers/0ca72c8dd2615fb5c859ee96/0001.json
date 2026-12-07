@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:01.539439+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4795e1740a4e7338b03e6e02db33999261f127fbefa8211c4d83574e162c27b5",
+  "elapsed_seconds": 6.336,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (déficit motor súbito em hemicorpo direito e afasia) em um paciente de 62 anos com início agudo (1 hora) e tomografia sem hemorragia é altamente sugestivo de Acidente Vascular Cerebral Isquêmico Agudo (AVCI). Dentro da janela terapêutica de 4,5 horas (ou até 6 horas em alguns protocolos, dependendo da trombólise), a administração de Alteplase (tPA) é o tratamento padrão-ouro para reperfusão, visando a dissolução do trombo e a recuperação neurológica. A opção A (tratamento endovascular) é indicada se a trombólise intravenosa for contraindicada ou falhar, mas não é a conduta *inicial* mais adequada sem mais exames (como angiografia). A opção B (UTI) é excessiva como conduta *inicial* sem estabilização de outras condições graves. A opção D (AAS e observação) é inadequada, pois perde a janela terapêutica para a trombólise, que é crucial para reduzir a morbimortalidade em AVCI isquêmico agudo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (déficit motor súbito em hemicorpo direito e afasia) em um paciente de 62 anos com início agudo (1 hora) e tomografia sem hemorragia é altamente sugestivo de Acidente Vascular Cerebral Isquêmico Agudo (AVCI). Dentro da janela terapêutica de 4,5 horas (ou até 6 horas em alguns protocolos, dependendo da trombólise), a administração de Alteplase (tPA) é o tratamento padrão-ouro para reperfusão, visando a dissolução do trombo e a recuperação neurológica. A opção A (tratamento endovascular) é indicada se a trombólise intravenosa for contraindicada ou falhar, mas não é a conduta *inicial* mais adequada sem mais exames (como angiografia). A opção B (UTI) é excessiva como conduta *inicial* sem estabilização de outras condições graves. A opção D (AAS e observação) é inadequada, pois perde a janela terapêutica para a trombólise, que é crucial para reduzir a morbimortalidade em AVCI isquêmico agudo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3c674962-bcbd-41bc-bb07-3595c5e82de2",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 272,
+    "total_tokens": 530,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:00.148953+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b355de5ea1c05cf6cd5a993e2052c29ec5ded425cce5eda646ebc76aa5abbc58",
+  "elapsed_seconds": 4.573,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta hipotireoidismo subclínico (TSH elevado: 5,0 mcU/L; T4 livre baixo: 0,6 ng/L) em gestação, com sintomas sugestivos (fadiga, pele seca, queda de cabelo, obstipação). O tratamento com levotiroxina visa normalizar o TSH. Em gestantes, o monitoramento primário e mais importante para guiar a dose de reposição é o TSH, pois a meta terapêutica para gestantes é geralmente TSH < 2,5 mUI/L (ou < 3,0 mUI/L, dependendo do protocolo, mas o foco é a normalização do TSH). O acompanhamento mensal do TSH é crucial até atingir a meta, pois a titulação da dose é guiada por ele. Embora a tireoidopatia não tratada aumente o risco de parto prematuro, o monitoramento do TSH é o padrão ouro para ajuste terapêutico, e não apenas para prever um desfecho específico como feto grande (A), abortamento (B) ou pré-eclâmpsia (C). O TSH é o parâmetro mais sensível e utilizado para ajuste de dose em gestação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta hipotireoidismo subclínico (TSH elevado: 5,0 mcU/L; T4 livre baixo: 0,6 ng/L) em gestação, com sintomas sugestivos (fadiga, pele seca, queda de cabelo, obstipação). O tratamento com levotiroxina visa normalizar o TSH. Em gestantes, o monitoramento primário e mais importante para guiar a dose de reposição é o TSH, pois a meta terapêutica para gestantes é geralmente TSH < 2,5 mUI/L (ou < 3,0 mUI/L, dependendo do protocolo, mas o foco é a normalização do TSH). O acompanhamento mensal do TSH é crucial até atingir a meta, pois a titulação da dose é guiada por ele. Embora a tireoidopatia não tratada aumente o risco de parto prematuro, o monitoramento do TSH é o padrão ouro para ajuste terapêutico, e não apenas para prever um desfecho específico como feto grande (A), abortamento (B) ou pré-eclâmpsia (C). O TSH é o parâmetro mais sensível e utilizado para ajuste de dose em gestação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b737ed2f-0a26-4dd6-904f-c6c07367f3d0",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 460,
+    "total_tokens": 736,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:09.739146+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fafe5e1a646160add1cf456b6a3ef4f78dd7952cf56d0764e42fd76681d6ca22",
+  "elapsed_seconds": 2.82,
+  "text": "{\"answer\": \"A\", \"justification\": \"A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). É calculada pela fórmula: Sensibilidade = (Verdadeiros Positivos) / (Verdadeiros Positivos + Falsos Negativos). No cenário apresentado: - Total de pessoas com hanseníase (Doentes Reais) = 100. - Pessoas com hanseníase que deram resultado positivo (Verdadeiros Positivos) = 90. - Pessoas com hanseníase que deram resultado negativo (Falsos Negativos) = 100 - 90 = 10. Portanto, Sensibilidade = 90 / 100 = 0,90 ou 90%. Os outros dados (98% de negativos em não doentes) seriam usados para calcular a especificidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). É calculada pela fórmula: Sensibilidade = (Verdadeiros Positivos) / (Verdadeiros Positivos + Falsos Negativos). No cenário apresentado: - Total de pessoas com hanseníase (Doentes Reais) = 100. - Pessoas com hanseníase que deram resultado positivo (Verdadeiros Positivos) = 90. - Pessoas com hanseníase que deram resultado negativo (Falsos Negativos) = 100 - 90 = 10. Portanto, Sensibilidade = 90 / 100 = 0,90 ou 90%. Os outros dados (98% de negativos em não doentes) seriam usados para calcular a especificidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9e0c9493-def3-4b66-af12-e230c9243ebb",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 266,
+    "total_tokens": 465,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

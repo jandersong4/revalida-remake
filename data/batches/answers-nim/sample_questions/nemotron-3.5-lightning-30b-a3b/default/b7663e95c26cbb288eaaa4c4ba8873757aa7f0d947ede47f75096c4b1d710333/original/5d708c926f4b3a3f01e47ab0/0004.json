@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:26:18.280330+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "82bb359cf9c00a93c5390cb37866b648c961bfc144a4b89fa19698ff5d9f6e70",
+  "elapsed_seconds": 1.907,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta um swab anal positivo para um bacilo gram-negativo resistente a carbapenêmicos, o que indica colonização ou infecção por um patógeno de alta gravidade (como CRE - Carbapenem-Resistant Enterobacteriaceae). Embora o paciente esteja assintomático (sem febre) e tenha boa evolução clínica, a presença desse agente resistente exige a implementação de precauções de contato para evitar a transmissão nosocomial. A opção C é a conduta adequada pois foca na contenção da infecção/colonização. A opção B (iniciar antibiótico) não é a primeira escolha se o paciente for assintomático (colonização), a menos que haja indicação clínica específica. A opção D é incorreta pois precauções de gotículas não são as recomendadas para esses bacilos, que exigem precaução de contato. A opção A não é a conduta imediata para controle da infecção resistente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta um swab anal positivo para um bacilo gram-negativo resistente a carbapenêmicos, o que indica colonização ou infecção por um patógeno de alta gravidade (como CRE - Carbapenem-Resistant Enterobacteriaceae). Embora o paciente esteja assintomático (sem febre) e tenha boa evolução clínica, a presença desse agente resistente exige a implementação de precauções de contato para evitar a transmissão nosocomial. A opção C é a conduta adequada pois foca na contenção da infecção/colonização. A opção B (iniciar antibiótico) não é a primeira escolha se o paciente for assintomático (colonização), a menos que haja indicação clínica específica. A opção D é incorreta pois precauções de gotículas não são as recomendadas para esses bacilos, que exigem precaução de contato. A opção A não é a conduta imediata para controle da infecção resistente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-25f06f1a-9056-4d68-8a94-ac92e4dad70b",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 353,
+    "total_tokens": 585,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,72 @@
+// Additional descriptive results, drawn as editable heatmaps for 16:9 slides.
+const resultData=JSON.parse(await fs.readFile(`${root}/.deck-build/results-2025.json`,'utf8'));
+const plotColors={correct:'#53A96A',wrong:'#D95F5F',e:'#8E44AD',invalid:'#BDBDBD'};
+const versionLabels={shift1:'Shift 1',shift1_e:'Shift 1 + E',original:'Original',original_e:'Original + E',from_answers:'From Answers'};
+const modelLabels={'gpt-4.1-mini':'GPT-4.1 Mini','gpt-4.1':'GPT-4.1'};
+const qids=resultData.question_ids;
+if(qids.length!==85)throw new Error('Expected 85 question IDs');
+
+// New section cover uses the same typography, palette and layout as the two existing separators.
+{
+ const s=deck.slides.add();s.background.fill=C.navy;
+ box(s,'NOVOS RESULTADOS',80,285,1400,70,44,'#FFFFFF',true);
+ box(s,'85 itens · cinco versões da prova · GPT-4.1 e GPT-4.1 Mini',80,390,1370,100,29,'#DCE5EF');
+}
+
+function addRect(s,x,y,w,h,color){
+ return s.shapes.add({geometry:'rect',position:{left:x,top:y,width:w,height:h},fill:color,line:{style:'solid',fill:'none',width:0}});
+}
+function addResultsSlide(title,rows){
+ const s=base(title,'Resultados por item');
+ box(s,'Cada coluna representa uma questão; verde = acerto, vermelho = erro.',80,147,1400,35,22,C.muted);
+ const n=rows.length, plotX=250, plotW=1155, cw=plotW/85;
+ const rowY=n===5?220:305, rowStep=n===5?104:170, cellH=n===5?72:118;
+ const hasE=rows.some(r=>r.version.endsWith('_e'));
+ rows.forEach((row,ri)=>{
+  const y=rowY+ri*rowStep;
+  const statuses=resultData.statuses[row.model][row.version];
+  const values=qids.map(id=>statuses[id]);
+  if(values.some(v=>!plotColors[v]))throw new Error(`Unknown status in ${row.model} ${row.version}`);
+  const score=values.filter(v=>v==='correct').length;
+  box(s,row.label,75,y+cellH/2-19,160,42,22,C.navy,true);
+  values.forEach((value,i)=>addRect(s,plotX+i*cw,y,cw-1.25,cellH,plotColors[value]));
+  box(s,`${score}/85`,1422,y+cellH/2-19,100,42,23,C.navy,true);
+ });
+ const axisY=n===5?739:665;
+ for(let i=0;i<qids.length;i+=5){
+  const number=qids[i].match(/(\d+)$/)?.[1]??qids[i];
+  box(s,number,plotX+i*cw-20,axisY,45,24,15,C.muted);
+ }
+ box(s,'question ID (ordem numérica)',615,axisY+32,520,28,18,C.muted);
+ const legend=hasE?[['Acerto','correct'],['Erro','wrong'],['Marcou E (erro)','e'],['Ausente/inválido','invalid']]:[['Acerto','correct'],['Erro','wrong'],['Ausente/inválido','invalid']];
+ const startX=hasE?350:450, step=hasE?270:300;
+ legend.forEach(([name,key],i)=>{const x=startX+i*step;addRect(s,x,804,25,22,plotColors[key]);box(s,name,x+36,801,step-43,32,18,C.navy);});
+ foot(s,hasE?'A alternativa E nunca é o gabarito. Fonte: planilhas em data/results/2025; análise descritiva.':'Fonte: planilhas em data/results/2025. Acurácia calculada contra o gabarito de referência.');
+ return s;
+}
+const R=(label,model,version)=>({label,model,version});
+for(const model of ['gpt-4.1-mini','gpt-4.1']){
+ addResultsSlide(`Cinco versões — ${modelLabels[model]}`,[
+  R('Shift 1',model,'shift1'),R('Shift 1 + E',model,'shift1_e'),
+  R('Original',model,'original'),R('Original + E',model,'original_e'),
+  R('From Answers',model,'from_answers')
+ ]);
+}
+for(const model of ['gpt-4.1-mini','gpt-4.1']){
+ addResultsSlide(`Shift 1 × Shift 1 + E — ${modelLabels[model]}`,[
+  R('Shift 1',model,'shift1'),R('Shift 1 + E',model,'shift1_e')
+ ]);
+}
+for(const model of ['gpt-4.1-mini','gpt-4.1']){
+ addResultsSlide(`Original × From Answers — ${modelLabels[model]}`,[
+  R('Original',model,'original'),R('From Answers',model,'from_answers')
+ ]);
+}
+for(const version of ['shift1','shift1_e','original','original_e']){
+ addResultsSlide(`${versionLabels[version]} — comparação entre modelos`,[
+  R('GPT-4.1 Mini','gpt-4.1-mini',version),R('GPT-4.1','gpt-4.1',version)
+ ]);
+}
+addResultsSlide('From Answers — comparação entre modelos',[
+ R('GPT-4.1','gpt-4.1','from_answers'),R('GPT-4.1 Mini','gpt-4.1-mini','from_answers')
+]);

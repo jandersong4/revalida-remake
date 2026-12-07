@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:52.214189+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ea759c15323223dfa1c1eb4ce570bf4d521cd70f56aea04893b3713a71f833f8",
+  "elapsed_seconds": 3.223,
+  "text": "{\"answer\": \"C\", \"justification\": \"A frequência cardíaca de 50 bpm, mesmo após 30 segundos de ventilação com pressão positiva (VPP) com máscara facial, indica que o recém-nascido não responde adequadamente à ventilação não invasiva. De acordo com os protocolos de reanimação neonatal (como o do ILCOR/NRP), quando a FC permanece abaixo de 60 bpm após 30 segundos de VPP eficaz, a próxima etapa é a intubação orotraqueal e ventilação com pressão positiva invasiva. A massagem cardíaca (B) é indicada se a FC permanecer abaixo de 60 bpm após a intubação e ventilação eficazes, e não como próxima etapa após falha da VPP com máscara. A aspiração traqueal (D) não é a conduta primária para FC baixa persistente, e a continuação da VPP com máscara (A) já foi tentada e falhou em elevar a FC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A frequência cardíaca de 50 bpm, mesmo após 30 segundos de ventilação com pressão positiva (VPP) com máscara facial, indica que o recém-nascido não responde adequadamente à ventilação não invasiva. De acordo com os protocolos de reanimação neonatal (como o do ILCOR/NRP), quando a FC permanece abaixo de 60 bpm após 30 segundos de VPP eficaz, a próxima etapa é a intubação orotraqueal e ventilação com pressão positiva invasiva. A massagem cardíaca (B) é indicada se a FC permanecer abaixo de 60 bpm após a intubação e ventilação eficazes, e não como próxima etapa após falha da VPP com máscara. A aspiração traqueal (D) não é a conduta primária para FC baixa persistente, e a continuação da VPP com máscara (A) já foi tentada e falhou em elevar a FC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cf926426-a7ba-4162-860e-8f75b0f67d75",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 327,
+    "total_tokens": 547,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

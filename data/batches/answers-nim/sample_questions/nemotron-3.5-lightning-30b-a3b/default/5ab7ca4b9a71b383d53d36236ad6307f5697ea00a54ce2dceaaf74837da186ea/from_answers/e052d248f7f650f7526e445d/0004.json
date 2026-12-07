@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:56:26.172563+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_54",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "41709d45485e3e9f74640c5e8f0b578740eb667f09d5ad6993283af2688b1050",
+  "elapsed_seconds": 3.771,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta glicemia em jejum de 96 mg/dL, que está dentro do limite de normalidade para o diagnóstico de diabetes gestacional (que exige glicemia de jejum ≥ 92 mg/dL segundo os critérios da OMS/ADA, mas o protocolo brasileiro costuma considerar ≥ 95 mg/dL ou o diagnóstico é baseado na glicemia em 1h ou 2h). No entanto, as glicemias em 1 hora (185 mg/dL) e em 2 horas (162 mg/dL) estão claramente acima dos limiares diagnósticos de diabetes gestacional (1h ≥ 180 mg/dL e 2h ≥ 155 mg/dL). Portanto, o diagnóstico de diabetes gestacional já está estabelecido com base nos valores de 1h e 2h. A conduta inicial correta para o diagnóstico já confirmado é o monitoramento e tratamento, mas a alternativa B é a única que aborda a confirmação diagnóstica de forma estruturada no contexto da questão, embora o diagnóstico já seja forte. Reavaliando os critérios: se a glicemia em 1h for ≥ 180 mg/dL ou em 2h ≥ 155 mg/dL, o diagnóstico já é positivo. A alternativa B sugere um teste de glicemia de jejum entre 28 e 30 semanas, o que pode ser uma estratégia de confirmação ou monitoramento, mas a presença de glicemias alteradas em 1h e 2h já confirma o diabetes gestacional. Contudo, entre as opções, B é a mais adequada para o início do acompanhamento específico, evitando o tratamento farmacológico imediato (C) ou o diagnóstico errado de pré-diabetes (A). A alternativa D ignora a necessidade de confirmação diagnóstica formal ou monitoramento médico imediato baseado nos valores apresentados. Portanto, B é a conduta inicial mais adequada entre as choices para confirmar e iniciar o manejo, embora o diagnóstico já seja suspeito/confirmado pelos valores de 1h e 2h.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta glicemia em jejum de 96 mg/dL, que está dentro do limite de normalidade para o diagnóstico de diabetes gestacional (que exige glicemia de jejum ≥ 92 mg/dL segundo os critérios da OMS/ADA, mas o protocolo brasileiro costuma considerar ≥ 95 mg/dL ou o diagnóstico é baseado na glicemia em 1h ou 2h). No entanto, as glicemias em 1 hora (185 mg/dL) e em 2 horas (162 mg/dL) estão claramente acima dos limiares diagnósticos de diabetes gestacional (1h ≥ 180 mg/dL e 2h ≥ 155 mg/dL). Portanto, o diagnóstico de diabetes gestacional já está estabelecido com base nos valores de 1h e 2h. A conduta inicial correta para o diagnóstico já confirmado é o monitoramento e tratamento, mas a alternativa B é a única que aborda a confirmação diagnóstica de forma estruturada no contexto da questão, embora o diagnóstico já seja forte. Reavaliando os critérios: se a glicemia em 1h for ≥ 180 mg/dL ou em 2h ≥ 155 mg/dL, o diagnóstico já é positivo. A alternativa B sugere um teste de glicemia de jejum entre 28 e 30 semanas, o que pode ser uma estratégia de confirmação ou monitoramento, mas a presença de glicemias alteradas em 1h e 2h já confirma o diabetes gestacional. Contudo, entre as opções, B é a mais adequada para o início do acompanhamento específico, evitando o tratamento farmacológico imediato (C) ou o diagnóstico errado de pré-diabetes (A). A alternativa D ignora a necessidade de confirmação diagnóstica formal ou monitoramento médico imediato baseado nos valores apresentados. Portanto, B é a conduta inicial mais adequada entre as choices para confirmar e iniciar o manejo, embora o diagnóstico já seja suspeito/confirmado pelos valores de 1h e 2h.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3cc69632-5052-4298-bdef-fdfc302942f6",
+  "usage": {
+    "completion_tokens": 482,
+    "prompt_tokens": 430,
+    "total_tokens": 912,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

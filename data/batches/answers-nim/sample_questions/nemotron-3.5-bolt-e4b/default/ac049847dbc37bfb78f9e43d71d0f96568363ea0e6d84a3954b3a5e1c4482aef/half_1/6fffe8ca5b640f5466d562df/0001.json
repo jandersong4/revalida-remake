@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:36.074750+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "dd2adbe536283c4542d7fad9ca3bf6066fd42811d2954f3eaeb4b34e74ea9ba3",
+  "elapsed_seconds": 3.261,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais de infecção pélvica aguda grave (provavelmente doença inflamatória pélvica - DIP) complicada por sinais de irritação peritoneal (dor intensa à descompressão brusca em fossas ilíacas) e instabilidade hemodinâmica leve (PA 100x60 mmHg) associada a febre alta (39,1°C). A presença de sinais de peritonite (irritação peritoneal) indica um processo infeccioso que requer manejo hospitalar imediato, não sendo seguro o tratamento ambulatorial (C). A prioridade é estabilizar e tratar a infecção grave com antibioticoterapia intravenosa (injetável), e não apenas identificar o agente etiológico primeiro (A) ou pular diretamente para cirurgia sem estabilização inicial (D). O manejo inicial deve ser hospitalar com antibióticos IV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais de infecção pélvica aguda grave (provavelmente doença inflamatória pélvica - DIP) complicada por sinais de irritação peritoneal (dor intensa à descompressão brusca em fossas ilíacas) e instabilidade hemodinâmica leve (PA 100x60 mmHg) associada a febre alta (39,1°C). A presença de sinais de peritonite (irritação peritoneal) indica um processo infeccioso que requer manejo hospitalar imediato, não sendo seguro o tratamento ambulatorial (C). A prioridade é estabilizar e tratar a infecção grave com antibioticoterapia intravenosa (injetável), e não apenas identificar o agente etiológico primeiro (A) ou pular diretamente para cirurgia sem estabilização inicial (D). O manejo inicial deve ser hospitalar com antibióticos IV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a1955306-08f5-4471-8f50-bc7f8bc39044",
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 409,
+    "total_tokens": 605,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

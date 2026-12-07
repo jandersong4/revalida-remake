@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:52.187679+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "659c2709cdc54169425429f1c60621dadc853247a8698237ae053ed2ff8807df",
+  "elapsed_seconds": 1.816,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico mais provável é neoplasia de cabeça de pâncreas. A apresentação clássica inclui icterícia progressiva, emagrecimento e prurido (sintomas de obstrução biliar). O exame físico revela a vesícula biliar palpável e indolora (sinal de Courvoisier-Terrier), que é altamente sugestivo de obstrução distal das vias biliares por um tumor, diferentemente da colecistite aguda (onde a vesícula é dolorosa). A ultrassonografia mostra dilatação das vias biliares intra e extra-hepáticas sem cálculos, descartando causas litiasicas. A associação de obstrução biliar indolor em paciente idoso com histórico de tabagismo aumenta a suspeita de neoplasia maligna, sendo o câncer de cabeça de pâncreas a causa mais comum nesse cenário. As outras opções são menos prováveis: pancreatite aguda geralmente apresenta dor severa e sinais de inflamação aguda; colangite associa febre e sinais de infecção; e abscesso hepático raramente se apresenta isoladamente com esse quadro de obstrução biliar progressiva sem febre alta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico mais provável é neoplasia de cabeça de pâncreas. A apresentação clássica inclui icterícia progressiva, emagrecimento e prurido (sintomas de obstrução biliar). O exame físico revela a vesícula biliar palpável e indolora (sinal de Courvoisier-Terrier), que é altamente sugestivo de obstrução distal das vias biliares por um tumor, diferentemente da colecistite aguda (onde a vesícula é dolorosa). A ultrassonografia mostra dilatação das vias biliares intra e extra-hepáticas sem cálculos, descartando causas litiasicas. A associação de obstrução biliar indolor em paciente idoso com histórico de tabagismo aumenta a suspeita de neoplasia maligna, sendo o câncer de cabeça de pâncreas a causa mais comum nesse cenário. As outras opções são menos prováveis: pancreatite aguda geralmente apresenta dor severa e sinais de inflamação aguda; colangite associa febre e sinais de infecção; e abscesso hepático raramente se apresenta isoladamente com esse quadro de obstrução biliar progressiva sem febre alta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5e59e75f-9813-4120-83d6-26ea5cc6f040",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 296,
+    "total_tokens": 572,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

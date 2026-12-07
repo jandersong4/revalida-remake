@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_62",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "a5f1ce23cc164bb75a7af70fad6c482c037d868445b1a0ad894a8909eeb49e0c",
+  "timestamp": "2026-11-27T13:54:01.696905+00:00",
+  "raw_response": {
+    "id": "chatcmpl-f884c39a-fb05-4ad6-b5d5-76c5dcb1285e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um homem de 27 anos de idade, homoafetivo, com atividade sexual ativa e passiva com múltiplos parceiros, ocasionalmente sem uso de preservativo, procura a Unidade Básica de Saúde com quadro arrastado de dor anorretal e tenesmo retal, associado à descarga anal mucopio-sanguinolenta, além de febre, calafrios, cefaleia, mal-estar, mialgias e \\\"íngua\\\" à direita. Segundo informa, o quadro iniciou-se há cerca de 7 dias. Nega infecções sexualmente transmissíveis recentes, tendo sua última relação sexual não protegida ocorrida 4 semanas antes. Nega ter observado qualquer lesão ulcerada genital ou anal no período. Suas vacinações estão em dia, mas nunca recebeu vacina contra o HPV. **Ao exame físico, nota-se linfonodos inguinais aumentados, dolorosos e com aspecto nodular, em região inguinal direita, correlacionados com o início dos sintomas sistêmicos.**\\nA) carcinoma escamoso de ânus; pesquisa de HPV à biópsia por retossigmoidoscopia.\\nB) linfogranuloma venéro; pesquisa por teste de amplificação de ácidos nucleicos no material da lesão inguinal.\\nC) doença de Crohn; colonoscopia com biópsia das lesões e pesquisa de anticorpo anti-Saccharomyces cerevisiae.\\nD) sarcoma de Kaposi anorretal; sorologia no sangue com pesquisa anticorpos anti-HHV8.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787643,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 334,
+      "prompt_tokens": 525,
+      "total_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-f884c39a-fb05-4ad6-b5d5-76c5dcb1285e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um homem de 27 anos de idade, homoafetivo, com atividade sexual ativa e passiva com múltiplos parceiros, ocasionalmente sem uso de preservativo, procura a Unidade Básica de Saúde com quadro arrastado de dor anorretal e tenesmo retal, associado à descarga anal mucopio-sanguinolenta, além de febre, calafrios, cefaleia, mal-estar, mialgias e \\\"íngua\\\" à direita. Segundo informa, o quadro iniciou-se há cerca de 7 dias. Nega infecções sexualmente transmissíveis recentes, tendo sua última relação sexual não protegida ocorrida 4 semanas antes. Nega ter observado qualquer lesão ulcerada genital ou anal no período. Suas vacinações estão em dia, mas nunca recebeu vacina contra o HPV. **Ao exame físico, nota-se linfonodos inguinais aumentados, dolorosos e com aspecto nodular, em região inguinal direita, correlacionados com o início dos sintomas sistêmicos.**\\nA) carcinoma escamoso de ânus; pesquisa de HPV à biópsia por retossigmoidoscopia.\\nB) linfogranuloma venéro; pesquisa por teste de amplificação de ácidos nucleicos no material da lesão inguinal.\\nC) doença de Crohn; colonoscopia com biópsia das lesões e pesquisa de anticorpo anti-Saccharomyces cerevisiae.\\nD) sarcoma de Kaposi anorretal; sorologia no sangue com pesquisa anticorpos anti-HHV8.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 334,
+    "prompt_tokens": 525,
+    "total_tokens": 859,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

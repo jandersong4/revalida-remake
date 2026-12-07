@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:33:46.423902+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "63e87f0f7bec1c39c409b883904c3c45f187519c90c02155db771cabb7158da0",
+  "elapsed_seconds": 1.468,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com as diretrizes de reanimação neonatal, quando o recém-nascido continua em apneia após a realização dos passos iniciais (posição, via aérea e estimulação) em até 30 segundos, a conduta adequada é iniciar imediatamente a ventilação com pressão positiva (VPP) por máscara. A entubação traqueal (B) é indicada apenas se a ventilação por máscara falhar ou for inadequada. O estímulo tátil (C) já foi realizado como parte dos passos iniciais. Oferecer oxigênio inalatório (A) sem ventilação é contraindicado, pois pode causar lesão pulmonar e não resolve a apneia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes de reanimação neonatal, quando o recém-nascido continua em apneia após a realização dos passos iniciais (posição, via aérea e estimulação) em até 30 segundos, a conduta adequada é iniciar imediatamente a ventilação com pressão positiva (VPP) por máscara. A entubação traqueal (B) é indicada apenas se a ventilação por máscara falhar ou for inadequada. O estímulo tátil (C) já foi realizado como parte dos passos iniciais. Oferecer oxigênio inalatório (A) sem ventilação é contraindicado, pois pode causar lesão pulmonar e não resolve a apneia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a61caa03-2c47-44ba-8ef3-4c53346aed54",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 354,
+    "total_tokens": 524,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:50.026312+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cc3808221bfb38acae06780750a07db19daa617fcd53d011fd9fa7a438325f35",
+  "elapsed_seconds": 3.012,
+  "text": "{\"answer\": \"A\", \"justification\": \"Em recém-nascidos de mães com diabetes gestacional, o risco de hipoglicemia neonatal é elevado, mas a apresentação inicial pode ser assintomática. A conduta inicial correta não é a intervenção imediata (como a reposição venosa), mas sim a vigilância. O monitoramento da glicemia capilar é o método padrão para identificar precocemente a hipoglicemia. A reposição de glicose (opções C e D) só deve ser iniciada se houver hipoglicemia confirmada (geralmente < 45-60 mg/dL, dependendo do protocolo institucional) ou sinais clínicos de hipoglicemia (letargia, convulsão). A administração complementar de fórmula (opção B) não é a conduta primária de prevenção, pois o aleitamento materno é suficiente se a glicemia estiver normal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Em recém-nascidos de mães com diabetes gestacional, o risco de hipoglicemia neonatal é elevado, mas a apresentação inicial pode ser assintomática. A conduta inicial correta não é a intervenção imediata (como a reposição venosa), mas sim a vigilância. O monitoramento da glicemia capilar é o método padrão para identificar precocemente a hipoglicemia. A reposição de glicose (opções C e D) só deve ser iniciada se houver hipoglicemia confirmada (geralmente < 45-60 mg/dL, dependendo do protocolo institucional) ou sinais clínicos de hipoglicemia (letargia, convulsão). A administração complementar de fórmula (opção B) não é a conduta primária de prevenção, pois o aleitamento materno é suficiente se a glicemia estiver normal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-13d7653d-3377-4644-a586-8b34612cfc7c",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 331,
+    "total_tokens": 530,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

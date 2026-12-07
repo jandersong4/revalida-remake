@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:33.883582+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "50abd48bfa443750596950b6909b6a3ecf9895517862b9c2f975a067c7d95ebc",
+  "elapsed_seconds": 3.935,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta um quadro clínico de instabilidade hemodinâmica (PA 80/50 mmHg, FC 120 bpm, sudorese fria, palidez) associado a dor pélvica intensa e sinais de irritação peritoneal, em contexto de gestação ectópica (beta-hCG de 3.500 mUI/mL, ausência de saco gestacional intrauterino e massa anexial com conteúdo embrionário). A instabilidade hemodinâmica e os sinais de irritação peritoneal indicam ruptura tubária e hemoperitônio ativo, configurando uma emergência cirúrgica. A conduta imediata deve ser a intervenção cirúrgica (laparoscopia, preferencialmente, por ser minimamente invasiva) para controle da hemorragia e remoção da gestação ectópica. As opções B e D são inadequadas devido à instabilidade clínica. A laparotomia (C) é mais invasiva que a laparoscopia, que é o padrão atual para este tipo de emergência, e a menção a 'níveis em ascensão' não é o fator determinante da urgência, mas sim a instabilidade clínica e a presença de hemoperitônio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta um quadro clínico de instabilidade hemodinâmica (PA 80/50 mmHg, FC 120 bpm, sudorese fria, palidez) associado a dor pélvica intensa e sinais de irritação peritoneal, em contexto de gestação ectópica (beta-hCG de 3.500 mUI/mL, ausência de saco gestacional intrauterino e massa anexial com conteúdo embrionário). A instabilidade hemodinâmica e os sinais de irritação peritoneal indicam ruptura tubária e hemoperitônio ativo, configurando uma emergência cirúrgica. A conduta imediata deve ser a intervenção cirúrgica (laparoscopia, preferencialmente, por ser minimamente invasiva) para controle da hemorragia e remoção da gestação ectópica. As opções B e D são inadequadas devido à instabilidade clínica. A laparotomia (C) é mais invasiva que a laparoscopia, que é o padrão atual para este tipo de emergência, e a menção a 'níveis em ascensão' não é o fator determinante da urgência, mas sim a instabilidade clínica e a presença de hemoperitônio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-549cef54-8a17-4038-9230-38723fd590c1",
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 536,
+    "total_tokens": 807,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 448
+    }
+  }
+}

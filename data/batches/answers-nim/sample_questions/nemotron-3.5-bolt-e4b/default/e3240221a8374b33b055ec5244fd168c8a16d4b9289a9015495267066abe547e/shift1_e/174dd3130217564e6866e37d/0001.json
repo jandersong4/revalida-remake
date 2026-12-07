@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:56.180488+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0b4273bac40c919c743e65ccf5fe27df273e552bffde26d82a09445b8ace448d",
+  "elapsed_seconds": 3.291,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sinais clássicos de pneumotórax hipertensivo: instabilidade hemodinâmica (PA 90/60 mmHg, FC 120 bpm), hipoxemia (SatO2 88%), e ausência de murmúrio vesicular em um hemitórax (direito, conforme o enunciado, mas a conduta é a mesma para ambos). O pneumotórax hipertensivo é uma emergência de risco de vida que causa colapso circulatório por desvio de mediastino e compressão vascular. A conduta imediata e salvadora é a descompressão imediata, que é realizada pela drenagem fechada de tórax (ou agulha de descompressão, se for o caso inicial), e não pela toracocentese (que é para líquido) ou apenas pela radiografia (que é diagnóstica, não terapêutica imediata). Portanto, a drenagem fechada de tórax à esquerda (assumindo que o achado de ausência de MV seja no lado afetado, e corrigindo a possível inconsistência do enunciado, a prioridade é a descompressão imediata no lado afetado) é a primeira medida terapêutica vital.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais clássicos de pneumotórax hipertensivo: instabilidade hemodinâmica (PA 90/60 mmHg, FC 120 bpm), hipoxemia (SatO2 88%), e ausência de murmúrio vesicular em um hemitórax (direito, conforme o enunciado, mas a conduta é a mesma para ambos). O pneumotórax hipertensivo é uma emergência de risco de vida que causa colapso circulatório por desvio de mediastino e compressão vascular. A conduta imediata e salvadora é a descompressão imediata, que é realizada pela drenagem fechada de tórax (ou agulha de descompressão, se for o caso inicial), e não pela toracocentese (que é para líquido) ou apenas pela radiografia (que é diagnóstica, não terapêutica imediata). Portanto, a drenagem fechada de tórax à esquerda (assumindo que o achado de ausência de MV seja no lado afetado, e corrigindo a possível inconsistência do enunciado, a prioridade é a descompressão imediata no lado afetado) é a primeira medida terapêutica vital.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-432ddff7-eee2-4159-bdad-9d05595858ae",
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 357,
+    "total_tokens": 623,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

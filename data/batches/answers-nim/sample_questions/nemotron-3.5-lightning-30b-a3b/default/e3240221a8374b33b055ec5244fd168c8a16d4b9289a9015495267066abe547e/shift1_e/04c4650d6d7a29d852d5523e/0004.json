@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:37.414073+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b9e0e6ad9fddf306173e95a511032843fe837b91e78f3e87d2cf9c614f0a223b",
+  "elapsed_seconds": 1.278,
+  "text": "{\"answer\":\"A\",\"justification\":\"A conduta correta é solicitar a dosagem de anticorpos irregulares e, caso negativa, aplicar a imunoglobulina anti-D. Na gestante Rh negativa com trauma abdominal, o risco de fetomaterno-hemorragia existe, o que pode sensibilizar a mãe. O primeiro passo é investigar se ela já possui anticorpos irregulares (sensibilização prévia). Se o exame for negativo, a administração da imunoglobulina anti-D (Rho(D) Immune Globulin) é indicada para prevenir a sensibilização Rh, devendo ser preferencialmente administrada dentro de 72 horas do evento traumático. As outras alternativas são incorretas por sugerirem aplicação sem confirmação sorológica (B, C, D) ou por não seguirem o protocolo padrão de investigação prévia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A conduta correta é solicitar a dosagem de anticorpos irregulares e, caso negativa, aplicar a imunoglobulina anti-D. Na gestante Rh negativa com trauma abdominal, o risco de fetomaterno-hemorragia existe, o que pode sensibilizar a mãe. O primeiro passo é investigar se ela já possui anticorpos irregulares (sensibilização prévia). Se o exame for negativo, a administração da imunoglobulina anti-D (Rho(D) Immune Globulin) é indicada para prevenir a sensibilização Rh, devendo ser preferencialmente administrada dentro de 72 horas do evento traumático. As outras alternativas são incorretas por sugerirem aplicação sem confirmação sorológica (B, C, D) ou por não seguirem o protocolo padrão de investigação prévia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-80fa6005-00ad-45a5-910c-8bb01c004b2e",
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 417,
+    "total_tokens": 610,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:51.730078+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b65e0aeface93d984ae6c244d98c3adc2553de8710abb27bd3a865ecb9dcea13",
+  "elapsed_seconds": 2.376,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está em quimioterapia paliativa para câncer gástrico avançado, com quadro de piora respiratória secundária à linfangite carcinomatosa e derrame pleural, mas possui uma diretiva antecipada de vontade clara de não ser submetido a procedimentos invasivos. Em cuidados paliativos, o foco é o conforto e o controle sintomático, e não a cura ou a prolongação da vida a qualquer custo. A dispneia deve ser manejada primariamente com opioides (como a morfina) por via parenteral, visando o alívio sintomático, respeitando a autonomia do paciente expressa na diretiva antecipada de vontade. As opções A e D (intubação/VM invasiva) e C (toracocentese terapêutica, que é um procedimento invasivo) violam a vontade expressa do paciente, sendo inadequadas neste contexto paliativo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está em quimioterapia paliativa para câncer gástrico avançado, com quadro de piora respiratória secundária à linfangite carcinomatosa e derrame pleural, mas possui uma diretiva antecipada de vontade clara de não ser submetido a procedimentos invasivos. Em cuidados paliativos, o foco é o conforto e o controle sintomático, e não a cura ou a prolongação da vida a qualquer custo. A dispneia deve ser manejada primariamente com opioides (como a morfina) por via parenteral, visando o alívio sintomático, respeitando a autonomia do paciente expressa na diretiva antecipada de vontade. As opções A e D (intubação/VM invasiva) e C (toracocentese terapêutica, que é um procedimento invasivo) violam a vontade expressa do paciente, sendo inadequadas neste contexto paliativo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2a389683-baa0-4e67-85e3-ddd4cad4ec9e",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 363,
+    "total_tokens": 567,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

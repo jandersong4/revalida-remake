@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:04:18.591894+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5c08da65659454ed8bf6ba3da277599dfbc57da03f01988de59626faace2d982",
+  "elapsed_seconds": 2.333,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta diabetes mellitus e hipertensão arterial. Segundo as diretrizes atuais (como as da Sociedade Brasileira de Hipertensão e Diretrizes Brasileiras de Hipertensão), o tratamento de primeira escolha para hipertensão em pacientes diabéticos deve ser com inibidores da enzima de conversão (IECA) ou bloqueadores dos receptores da angiotensina II (BRA). Esses fármacos não apenas controlam a pressão arterial, mas também oferecem proteção renal (efetor renoprotetor) e reduzem a progressão da nefropatia diabética, que é uma complicação comum nestes pacientes. Portanto, o inibidor da enzima de conversão é a classe de escolha inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta diabetes mellitus e hipertensão arterial. Segundo as diretrizes atuais (como as da Sociedade Brasileira de Hipertensão e Diretrizes Brasileiras de Hipertensão), o tratamento de primeira escolha para hipertensão em pacientes diabéticos deve ser com inibidores da enzima de conversão (IECA) ou bloqueadores dos receptores da angiotensina II (BRA). Esses fármacos não apenas controlam a pressão arterial, mas também oferecem proteção renal (efetor renoprotetor) e reduzem a progressão da nefropatia diabética, que é uma complicação comum nestes pacientes. Portanto, o inibidor da enzima de conversão é a classe de escolha inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-22bfec85-86c5-47de-8671-4359074907fa",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 332,
+    "total_tokens": 502,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:12.042683+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "66082634b892fb458ba3969dd763f77b9f21cc58364af59367a6b71ee257844c",
+  "elapsed_seconds": 4.753,
+  "text": "{\"answer\": \"C\", \"justification\": \"À admissão, o paciente estava completamente orientado, consciente e mobilizando os quatro membros, caracterizando um Traumatismo Cranioencefálico (TCE) leve (Glasgow 15). A TC revelou um pequeno hematoma extradural à direita, sem sinais de desvio de linha média inicialmente. Duas horas depois, houve deterioração neurológica (rebaixamento do nível de consciência, resposta à dor, fala incoerente, vômitos). Este quadro é altamente sugestivo de progressão do TCE, levando a sinais de aumento da Pressão Intracraniana (PIC), como vômitos e alteração do nível de consciência. Embora a descrição não mencione sinais clássicos de herniação (como midríase ou déficits focais graves), a deterioração rápida após um hematoma extradural (que pode expandir) exige manejo agressivo para Hipertensão Intracraniana (HIC). A conduta correta diante de deterioração neurológica em TCE com lesão identificada é a avaliação neurocirúrgica imediata para controle da HIC e prevenção de herniação. As outras opções estão incorretas: A) Não houve choque hipovolêmico (PA está estável); B) Não há indicação imediata de FAST, pois a TC de abdome foi normal; D) A deterioração neurológica não é apenas 'choque de origem indeterminada', mas sim progressão de lesão intracraniana, e repetir a TC imediatamente sem manejo inicial é inadequado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "À admissão, o paciente estava completamente orientado, consciente e mobilizando os quatro membros, caracterizando um Traumatismo Cranioencefálico (TCE) leve (Glasgow 15). A TC revelou um pequeno hematoma extradural à direita, sem sinais de desvio de linha média inicialmente. Duas horas depois, houve deterioração neurológica (rebaixamento do nível de consciência, resposta à dor, fala incoerente, vômitos). Este quadro é altamente sugestivo de progressão do TCE, levando a sinais de aumento da Pressão Intracraniana (PIC), como vômitos e alteração do nível de consciência. Embora a descrição não mencione sinais clássicos de herniação (como midríase ou déficits focais graves), a deterioração rápida após um hematoma extradural (que pode expandir) exige manejo agressivo para Hipertensão Intracraniana (HIC). A conduta correta diante de deterioração neurológica em TCE com lesão identificada é a avaliação neurocirúrgica imediata para controle da HIC e prevenção de herniação. As outras opções estão incorretas: A) Não houve choque hipovolêmico (PA está estável); B) Não há indicação imediata de FAST, pois a TC de abdome foi normal; D) A deterioração neurológica não é apenas 'choque de origem indeterminada', mas sim progressão de lesão intracraniana, e repetir a TC imediatamente sem manejo inicial é inadequado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-22b6e641-090a-41cc-b52e-093d3f233759",
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 734,
+    "total_tokens": 1063,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:53:44.179053+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_43",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "95c53de63e1f23f79085ea6d1f78ccd80bbc6755c659c694eef4dd470c25057d",
+  "elapsed_seconds": 1.496,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro clássico de ascariase: dor abdominal difusa, distensão, vômitos e eliminação de vermes nas fezes (sinais de expulsão do parasita). O exame físico mostra sinais de suboclusão intestinal, complicação conhecida da ascariase quando os vermes obstruem o píloro ou a luz intestinal. O agente etiológico mais provável é *Ascaris lumbricoides*. O tratamento de escolha para infecções por helmintos como a ascariase é o pamoato de pirantel, que paralisa o parasita, facilitando sua eliminação fecal. As alternativas com *Trichiuris trichiura* (B e D) estão incorretas, pois esse parasita causa tricuríase, que se manifesta principalmente com dor retal e proctite, e não com suboclusão intestinal e eliminação de vermes adultos. A metronidazol (C) é indicada para protozoários e algumas bactérias anaeróbias, não para helmintos. Portanto, a alternativa A é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro clássico de ascariase: dor abdominal difusa, distensão, vômitos e eliminação de vermes nas fezes (sinais de expulsão do parasita). O exame físico mostra sinais de suboclusão intestinal, complicação conhecida da ascariase quando os vermes obstruem o píloro ou a luz intestinal. O agente etiológico mais provável é *Ascaris lumbricoides*. O tratamento de escolha para infecções por helmintos como a ascariase é o pamoato de pirantel, que paralisa o parasita, facilitando sua eliminação fecal. As alternativas com *Trichiuris trichiura* (B e D) estão incorretas, pois esse parasita causa tricuríase, que se manifesta principalmente com dor retal e proctite, e não com suboclusão intestinal e eliminação de vermes adultos. A metronidazol (C) é indicada para protozoários e algumas bactérias anaeróbias, não para helmintos. Portanto, a alternativa A é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2d31202d-a590-41b2-9d9e-559b9db78221",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 356,
+    "total_tokens": 604,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

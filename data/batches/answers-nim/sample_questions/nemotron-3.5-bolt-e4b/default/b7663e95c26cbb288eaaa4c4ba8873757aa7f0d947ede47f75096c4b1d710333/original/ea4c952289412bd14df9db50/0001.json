@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:42.992684+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "373254bcc73ec19b22c0dfbd032e5f0605bf5f6c1f25bf5b4195949497371d50",
+  "elapsed_seconds": 3.398,
+  "text": "{\"answer\": \"B\", \"justification\": \"A primeira etapa na investigação de um nódulo tireoidiano palpável, como o descrito (3 cm, móvel e elástico), é a ultrassonografia de tireoide. Este exame é essencial para caracterizar o nódulo (tamanho exato, margens, ecogenicidade, presença de microcalcificações ou vascularização interna), o que ajuda a determinar o risco de malignidade e a guiar a necessidade de biópsia (PAAF). A cintilografia (A) é útil para diferenciar nódulos funcionantes de não funcionantes, mas não substitui a caracterização morfológica da USG. A cirurgia (C) é reservada para casos selecionados após avaliação completa. A PAAF (D) só deve ser indicada após a USG, seguindo critérios de risco (ex: nódulo >1 cm com características suspeitas ou >1.5 cm, dependendo do protocolo local), e não como primeira conduta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A primeira etapa na investigação de um nódulo tireoidiano palpável, como o descrito (3 cm, móvel e elástico), é a ultrassonografia de tireoide. Este exame é essencial para caracterizar o nódulo (tamanho exato, margens, ecogenicidade, presença de microcalcificações ou vascularização interna), o que ajuda a determinar o risco de malignidade e a guiar a necessidade de biópsia (PAAF). A cintilografia (A) é útil para diferenciar nódulos funcionantes de não funcionantes, mas não substitui a caracterização morfológica da USG. A cirurgia (C) é reservada para casos selecionados após avaliação completa. A PAAF (D) só deve ser indicada após a USG, seguindo critérios de risco (ex: nódulo >1 cm com características suspeitas ou >1.5 cm, dependendo do protocolo local), e não como primeira conduta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c3407a40-2853-4a91-8350-17778352776a",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 340,
+    "total_tokens": 556,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

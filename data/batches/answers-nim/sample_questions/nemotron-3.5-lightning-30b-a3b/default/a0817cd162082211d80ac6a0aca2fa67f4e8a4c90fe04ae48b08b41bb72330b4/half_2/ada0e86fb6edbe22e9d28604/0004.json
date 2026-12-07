@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:19:46.087389+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2596d8ab0dfd41c6ee37576646323f512ab0ff8318f5678b72c915fe311a4348",
+  "elapsed_seconds": 1.664,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sinais de intoxicação pelo magnésio (sonolência, reflexo patelar ausente, oligúria) após 4 horas de infusão. A oligúria (diurese de apenas 70 mL nas últimas 4 horas) indica comprometimento da função renal, o que reduz a eliminação do magnésio e aumenta o risco de toxicidade. O tratamento da escolha para reverter os efeitos do sulfato de magnésio é a administração de gluconato de cálcio via intravenosa, lentamente, pois o cálcio antagoniza os efeitos do magnésio no sistema nervoso e cardiovascular. As outras alternativas são inadequadas: aumentar a dose (A) ou a infusão de cristaloides/furosemida (C) poderia piorar a situação ou não reverter a toxicidade de forma eficaz; a hidralazina (D) é um vasodilatador e não trata a intoxicação por magnésio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais de intoxicação pelo magnésio (sonolência, reflexo patelar ausente, oligúria) após 4 horas de infusão. A oligúria (diurese de apenas 70 mL nas últimas 4 horas) indica comprometimento da função renal, o que reduz a eliminação do magnésio e aumenta o risco de toxicidade. O tratamento da escolha para reverter os efeitos do sulfato de magnésio é a administração de gluconato de cálcio via intravenosa, lentamente, pois o cálcio antagoniza os efeitos do magnésio no sistema nervoso e cardiovascular. As outras alternativas são inadequadas: aumentar a dose (A) ou a infusão de cristaloides/furosemida (C) poderia piorar a situação ou não reverter a toxicidade de forma eficaz; a hidralazina (D) é um vasodilatador e não trata a intoxicação por magnésio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9a2fb4ae-c83a-4a86-8312-5b3ee12e7908",
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 417,
+    "total_tokens": 634,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

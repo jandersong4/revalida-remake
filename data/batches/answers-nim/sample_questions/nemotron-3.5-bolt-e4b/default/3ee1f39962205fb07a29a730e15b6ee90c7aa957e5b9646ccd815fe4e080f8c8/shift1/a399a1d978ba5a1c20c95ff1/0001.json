@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:41.073229+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e603ab956a8fb27f5524758ba0272345510f4a645381b772f79629473d16c225",
+  "elapsed_seconds": 3.933,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sangramento menstrual intenso (menorragia) com coágulos, associado a um tempo de coagulação prolongado e anemia ferropriva. O objetivo imediato é a redução aguda do sangramento. O ácido tranexâmico é um antifibrinolítico que atua estabilizando o coágulo de fibrina, sendo a terapia de primeira linha recomendada para controle agudo de sangramento menstrual excessivo, especialmente quando não há indicação imediata de correção de distúrbio de coagulação primário (que exigiria reposição de fatores ou hemostasia específica). Os AINEs (B) podem ser usados, mas o tranexâmico é mais específico para o sangramento menstrual. Anticoncepcionais orais (C) e SIU (D) são métodos contraceptivos e tratamentos de longo prazo para amenorreia/menorragia, não sendo a terapia de escolha para controle *agudo* do sangramento em um contexto de coagulopatia leve/moderada e anemia. Dado o quadro agudo de sangramento, o antifibrinolítico é o mais indicado inicialmente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sangramento menstrual intenso (menorragia) com coágulos, associado a um tempo de coagulação prolongado e anemia ferropriva. O objetivo imediato é a redução aguda do sangramento. O ácido tranexâmico é um antifibrinolítico que atua estabilizando o coágulo de fibrina, sendo a terapia de primeira linha recomendada para controle agudo de sangramento menstrual excessivo, especialmente quando não há indicação imediata de correção de distúrbio de coagulação primário (que exigiria reposição de fatores ou hemostasia específica). Os AINEs (B) podem ser usados, mas o tranexâmico é mais específico para o sangramento menstrual. Anticoncepcionais orais (C) e SIU (D) são métodos contraceptivos e tratamentos de longo prazo para amenorreia/menorragia, não sendo a terapia de escolha para controle *agudo* do sangramento em um contexto de coagulopatia leve/moderada e anemia. Dado o quadro agudo de sangramento, o antifibrinolítico é o mais indicado inicialmente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5c1eb76c-b30e-49d1-898f-07e19fd9f6bf",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 370,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

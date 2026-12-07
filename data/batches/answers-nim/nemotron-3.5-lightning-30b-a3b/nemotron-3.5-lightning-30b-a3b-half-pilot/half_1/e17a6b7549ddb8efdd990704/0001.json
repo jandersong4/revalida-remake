@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:03:21.654119+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "90a3294261cf472c73cfec362ead05238ea768d712a08c37d1d3b0fd51664d0d",
+  "elapsed_seconds": 4.743,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro de ameaça de aborto. O sangramento vaginal em pequena quantidade, o colo uterino fechado e a presença de saco gestacional intrauterino compatível com início de gestação na ultrassonografia são os principais critérios diagnósticos. A beta-hCG de 10.000 mIU/mL, embora alta, não descarta a gestação viável quando há saco intrauterino. O diagnóstico de gestação ectópica (A) é improbável pela visualização do saco intrauterino. O aborto incompleto (C) e o aborto em evolução (D) são caracterizados, respectivamente, por colo uterino dilatado e/ou passage de tecido, o que não ocorre neste caso. O manejo inicial para ameaça de aborto é o repouso relativo e acompanhamento clínico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro de ameaça de aborto. O sangramento vaginal em pequena quantidade, o colo uterino fechado e a presença de saco gestacional intrauterino compatível com início de gestação na ultrassonografia são os principais critérios diagnósticos. A beta-hCG de 10.000 mIU/mL, embora alta, não descarta a gestação viável quando há saco intrauterino. O diagnóstico de gestação ectópica (A) é improbável pela visualização do saco intrauterino. O aborto incompleto (C) e o aborto em evolução (D) são caracterizados, respectivamente, por colo uterino dilatado e/ou passage de tecido, o que não ocorre neste caso. O manejo inicial para ameaça de aborto é o repouso relativo e acompanhamento clínico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a54f0405-5818-4450-9b07-bed77d5c4e57",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 368,
+    "total_tokens": 568,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

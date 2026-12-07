@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:44.074235+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "af96fd4e4e1fa743a05bc298c72a9a0fdef97b009d8ee93242cc50f6a09abc95",
+  "elapsed_seconds": 2.037,
+  "text": "{\"answer\":\"D\",\"justification\":\"O quadro clínico descreve uma puerperal com sinais de infecção puerperal (febre alta, dor abdominal, útero subinvoluído, loquiação fétida). A ausência de restos ovulares no ultrassom descarta retenção de fragmentos placentares. O tratamento da infecção puerperal grave ou moderada com sinais sistêmicos (febre alta) e local (útero subinvoluído, loquios fétidos) requer antibioticoterapia intravenosa ampla (geralmente clindamicina e gentamicina). A amamentação pode e deve ser mantida, pois os antibióticos utilizados (clindamicina e gentamicina) são compatíveis com o aleitamento e a interrupção desnecessária pode prejudicar a produção de leite e o vínculo mãe-bebê. A conduta ambulatorial (opções A e B) é inadequada pela gravidade dos sintomas e pela necessidade de administração intravenosa. A curetagem (opção C) não é indicada sem evidência de retenção de restos ovulares.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico descreve uma puerperal com sinais de infecção puerperal (febre alta, dor abdominal, útero subinvoluído, loquiação fétida). A ausência de restos ovulares no ultrassom descarta retenção de fragmentos placentares. O tratamento da infecção puerperal grave ou moderada com sinais sistêmicos (febre alta) e local (útero subinvoluído, loquios fétidos) requer antibioticoterapia intravenosa ampla (geralmente clindamicina e gentamicina). A amamentação pode e deve ser mantida, pois os antibióticos utilizados (clindamicina e gentamicina) são compatíveis com o aleitamento e a interrupção desnecessária pode prejudicar a produção de leite e o vínculo mãe-bebê. A conduta ambulatorial (opções A e B) é inadequada pela gravidade dos sintomas e pela necessidade de administração intravenosa. A curetagem (opção C) não é indicada sem evidência de retenção de restos ovulares.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9f8d46cc-5c19-4987-981a-712d3931c1cc",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 363,
+    "total_tokens": 621,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

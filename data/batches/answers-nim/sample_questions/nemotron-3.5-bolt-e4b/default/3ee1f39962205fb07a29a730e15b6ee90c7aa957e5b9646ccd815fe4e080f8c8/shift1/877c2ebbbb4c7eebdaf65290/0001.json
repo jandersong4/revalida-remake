@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:37.081513+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "85bab5e5615dd33823d72e0ca27404ed72bd84b1d487cd4f527b7057b430dfa7",
+  "elapsed_seconds": 4.553,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta exacerbação de asma moderada, com sinais de limitação do fluxo aéreo (Peak Flow 60% do previsto) e dispneia leve/moderada (FR 22 irpm, SpO2 95% em ar ambiente, melhorando com O2). O tratamento inicial (Salbutamol + Prednisona) foi administrado, mas os sintomas persistem (sibilos persistentes, Peak Flow 60%). O próximo passo não é apenas observação (A e B), pois a resposta ao broncodilatador de curta ação foi incompleta, e a intubação (D) é desnecessária, pois ela está estável e não apresenta sinais de insuficiência respiratória iminente (ex: fadiga, SpO2 muito baixa, piora da FR). A adição de um anticolinérgico (Ipratrópio) ao broncodilatador beta-2 agonista (Salbutamol) é o padrão ouro para exacerbações moderadas/graves que não respondem adequadamente ao SABA isolado. A internação em enfermaria (C) permite monitorização contínua e a administração de terapia inalatória combinada (Salbutamol + Ipratrópio) em intervalos mais curtos (1/1 hora) até atingir a estabilização clínica (melhora do Peak Flow e resolução dos sibilos), o que é mais adequado do que apenas observação ambulatorial ou espera de 1 hora (B).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta exacerbação de asma moderada, com sinais de limitação do fluxo aéreo (Peak Flow 60% do previsto) e dispneia leve/moderada (FR 22 irpm, SpO2 95% em ar ambiente, melhorando com O2). O tratamento inicial (Salbutamol + Prednisona) foi administrado, mas os sintomas persistem (sibilos persistentes, Peak Flow 60%). O próximo passo não é apenas observação (A e B), pois a resposta ao broncodilatador de curta ação foi incompleta, e a intubação (D) é desnecessária, pois ela está estável e não apresenta sinais de insuficiência respiratória iminente (ex: fadiga, SpO2 muito baixa, piora da FR). A adição de um anticolinérgico (Ipratrópio) ao broncodilatador beta-2 agonista (Salbutamol) é o padrão ouro para exacerbações moderadas/graves que não respondem adequadamente ao SABA isolado. A internação em enfermaria (C) permite monitorização contínua e a administração de terapia inalatória combinada (Salbutamol + Ipratrópio) em intervalos mais curtos (1/1 hora) até atingir a estabilização clínica (melhora do Peak Flow e resolução dos sibilos), o que é mais adequado do que apenas observação ambulatorial ou espera de 1 hora (B).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e7ec82bb-69e1-456f-a9d3-a8bbade1e030",
+  "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 600,
+    "total_tokens": 933,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

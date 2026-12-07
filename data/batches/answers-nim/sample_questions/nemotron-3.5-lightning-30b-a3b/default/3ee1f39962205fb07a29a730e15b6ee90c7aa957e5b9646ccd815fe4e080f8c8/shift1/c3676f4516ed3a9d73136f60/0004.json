@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:38:59.869395+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_25",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e2fbc9799f84e07fc0ad63be4a122af8c037b6f3013695d062c06b7c0f566f93",
+  "elapsed_seconds": 1.902,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque, segundo a legislação brasileira (Instrução Normativa nº 01/2013 do Ministério da Saúde), o atestado de óbito em casos de morte em domicílio, sem suspeita de crime ou causa externa, deve ser preenchido pelo médico assistente, neste caso o médico de família. Quanto às causas: a pneumonia (infecção respiratória) é a causa básica direta da morte. O DPOC é a causa antecedente, pois contribuiu para a instalação e gravidade da pneumonia. A HAS, a hemiplegia (sequela do AVC) e o próprio AVC são causas contribuintes, pois favoreceram o estado de imobilidade e a descompensação clínica do paciente. As outras alternativas estão incorretas pois atribuem a preenchimento do atestado ao legista (inadequado para morte natural em domicílio) ou classificam erroneamente a causa básica (ex: sepse ou parada cardiorrespiratória como causa primária, quando a pneumonia é o evento terminal direto).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque, segundo a legislação brasileira (Instrução Normativa nº 01/2013 do Ministério da Saúde), o atestado de óbito em casos de morte em domicílio, sem suspeita de crime ou causa externa, deve ser preenchido pelo médico assistente, neste caso o médico de família. Quanto às causas: a pneumonia (infecção respiratória) é a causa básica direta da morte. O DPOC é a causa antecedente, pois contribuiu para a instalação e gravidade da pneumonia. A HAS, a hemiplegia (sequela do AVC) e o próprio AVC são causas contribuintes, pois favoreceram o estado de imobilidade e a descompensação clínica do paciente. As outras alternativas estão incorretas pois atribuem a preenchimento do atestado ao legista (inadequado para morte natural em domicílio) ou classificam erroneamente a causa básica (ex: sepse ou parada cardiorrespiratória como causa primária, quando a pneumonia é o evento terminal direto).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4193cf19-7ec7-4e12-9997-12ca1e54ad17",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 609,
+    "total_tokens": 856,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

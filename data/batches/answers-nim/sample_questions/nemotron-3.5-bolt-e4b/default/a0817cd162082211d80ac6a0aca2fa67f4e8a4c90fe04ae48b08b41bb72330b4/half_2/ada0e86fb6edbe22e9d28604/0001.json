@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:20.190007+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2596d8ab0dfd41c6ee37576646323f512ab0ff8318f5678b72c915fe311a4348",
+  "elapsed_seconds": 2.92,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais clínicos de intoxicação por sulfato de magnésio (sonolência, reflexo patelar ausente, oligúria/diurese baixa, mal-estar). O tratamento de escolha para a intoxicação por magnésio é a administração de cálcio intravenoso (gluconato de cálcio), pois o cálcio antagoniza os efeitos cardiotóxicos e neuromusculares do excesso de magnésio, revertendo rapidamente a hiperexcitabilidade neuromuscular e a depressão. Aumentar a dose (A) agravaria a intoxicação; aumentar diuréticos/cristaloides (C) é insuficiente e pode ser tardio; hidralazina (D) é um anti-hipertensivo e não trata a intoxicação por magnésio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais clínicos de intoxicação por sulfato de magnésio (sonolência, reflexo patelar ausente, oligúria/diurese baixa, mal-estar). O tratamento de escolha para a intoxicação por magnésio é a administração de cálcio intravenoso (gluconato de cálcio), pois o cálcio antagoniza os efeitos cardiotóxicos e neuromusculares do excesso de magnésio, revertendo rapidamente a hiperexcitabilidade neuromuscular e a depressão. Aumentar a dose (A) agravaria a intoxicação; aumentar diuréticos/cristaloides (C) é insuficiente e pode ser tardio; hidralazina (D) é um anti-hipertensivo e não trata a intoxicação por magnésio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-681ee29a-ace8-464f-816c-4c67a50d4538",
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 388,
+    "total_tokens": 569,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:06:32.617732+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "99d72212cdc2b104c35b0ae5ea01ee20cb33163e99ba55470fcf65c755c5f020",
+  "elapsed_seconds": 4.881,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sinais de infecção (tumoração, hiperemia, celulite retroauricular) associados a sintomas auditivos (redução da acuidade auditiva) e um quadro inflamatório/infeccioso persistente (5 semanas de dor). A celulite retroauricular, especialmente se associada a sintomas neurológicos ou auditivos, requer avaliação médica aprofundada. Embora não haja sinais de abscesso franco (sem secreção ou ponto de flutuação), a extensão e a cronicidade (5 semanas) sugerem um processo infeccioso mais significativo que não pode ser tratado apenas em nível ambulatorial simples (D). A presença de celulite de moderado volume e a alteração auditiva justificam a internação hospitalar inicial para monitoramento e início de antibioticoterapia sistêmica (C), enquanto se aguarda a avaliação especializada (Otorrinolaringologia) para definir o manejo definitivo (cirúrgico ou conservador). As opções A (cirurgia de urgência sem avaliação) e B (tratamento eletivo sem manejo inicial adequado para infecção estabelecida) são inadequadas. A opção C oferece o equilíbrio entre manejo agudo (internação e antibiótico sistêmico) e investigação especializada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais de infecção (tumoração, hiperemia, celulite retroauricular) associados a sintomas auditivos (redução da acuidade auditiva) e um quadro inflamatório/infeccioso persistente (5 semanas de dor). A celulite retroauricular, especialmente se associada a sintomas neurológicos ou auditivos, requer avaliação médica aprofundada. Embora não haja sinais de abscesso franco (sem secreção ou ponto de flutuação), a extensão e a cronicidade (5 semanas) sugerem um processo infeccioso mais significativo que não pode ser tratado apenas em nível ambulatorial simples (D). A presença de celulite de moderado volume e a alteração auditiva justificam a internação hospitalar inicial para monitoramento e início de antibioticoterapia sistêmica (C), enquanto se aguarda a avaliação especializada (Otorrinolaringologia) para definir o manejo definitivo (cirúrgico ou conservador). As opções A (cirurgia de urgência sem avaliação) e B (tratamento eletivo sem manejo inicial adequado para infecção estabelecida) são inadequadas. A opção C oferece o equilíbrio entre manejo agudo (internação e antibiótico sistêmico) e investigação especializada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-aacfc709-3532-471a-a683-09f7d1d4e1f9",
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 374,
+    "total_tokens": 649,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:19.636043+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "430dc8327422919e676469387b6fe192375ce168a1e26ce96d20072bd6df6582",
+  "elapsed_seconds": 6.078,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta um hematoma subcapsular hepático após trauma, mas está hemodinamicamente estável (PA 100x60 mmHg, FC 88 bpm) e sem sinais de irritação peritoneal. A presença de hematoma subcapsular, sem sangramento ativo ou instabilidade hemodinâmica, geralmente não requer intervenção cirúrgica imediata (eliminando A e B). A monitorização em UTI com hematócrito seriado é crucial para detectar sinais de sangramento progressivo. A tomografia de abdome seriada (a cada 24-48 horas, dependendo do protocolo local, mas a opção D sugere monitoramento seriado) é o método de imagem padrão para avaliar a evolução do hematoma e a necessidade de intervenção, sendo mais conservadora e segura do que a cirurgia imediata ou apenas monitorização sem imagem de acompanhamento (eliminando C, que é incompleta sem o seguimento por imagem).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta um hematoma subcapsular hepático após trauma, mas está hemodinamicamente estável (PA 100x60 mmHg, FC 88 bpm) e sem sinais de irritação peritoneal. A presença de hematoma subcapsular, sem sangramento ativo ou instabilidade hemodinâmica, geralmente não requer intervenção cirúrgica imediata (eliminando A e B). A monitorização em UTI com hematócrito seriado é crucial para detectar sinais de sangramento progressivo. A tomografia de abdome seriada (a cada 24-48 horas, dependendo do protocolo local, mas a opção D sugere monitoramento seriado) é o método de imagem padrão para avaliar a evolução do hematoma e a necessidade de intervenção, sendo mais conservadora e segura do que a cirurgia imediata ou apenas monitorização sem imagem de acompanhamento (eliminando C, que é incompleta sem o seguimento por imagem).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fd869ed9-06ab-40aa-9328-78baa0fbfd0a",
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 437,
+    "total_tokens": 650,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:46.480841+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e3a1e4f0090428ebc27d63ec1b520042afc9f0244d351c9aa8b061ab502f2763",
+  "elapsed_seconds": 3.015,
+  "text": "{\"answer\": \"C\", \"justification\": \"O exame considerado padrão-ouro moderno para o diagnóstico definitivo de tuberculose pulmonar, especialmente em pacientes imunocomprometidos (como portadores de HIV/AIDS), é a amplificação automatizada de ácido nucleico (como o Xpert MTB/RIF). Este método oferece alta sensibilidade e especificidade, além de detectar simultaneamente a resistência à rifampicina, permitindo o início imediato do tratamento adequado. Embora a cultura (D) seja o padrão-ouro tradicional para confirmação bacteriológica, ela é lenta. A pesquisa de bacilo (A) é menos sensível, e o IGRA (B) é útil para infecção latente, mas não para diagnóstico ativo e resistência bacteriana. O Xpert combina rapidez, sensibilidade e informação crucial sobre resistência, sendo o exame de escolha atual na prática clínica e diretrizes do Ministério da Saúde.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O exame considerado padrão-ouro moderno para o diagnóstico definitivo de tuberculose pulmonar, especialmente em pacientes imunocomprometidos (como portadores de HIV/AIDS), é a amplificação automatizada de ácido nucleico (como o Xpert MTB/RIF). Este método oferece alta sensibilidade e especificidade, além de detectar simultaneamente a resistência à rifampicina, permitindo o início imediato do tratamento adequado. Embora a cultura (D) seja o padrão-ouro tradicional para confirmação bacteriológica, ela é lenta. A pesquisa de bacilo (A) é menos sensível, e o IGRA (B) é útil para infecção latente, mas não para diagnóstico ativo e resistência bacteriana. O Xpert combina rapidez, sensibilidade e informação crucial sobre resistência, sendo o exame de escolha atual na prática clínica e diretrizes do Ministério da Saúde.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-895cb470-d038-4d33-ad99-410379109b5b",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 329,
+    "total_tokens": 520,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

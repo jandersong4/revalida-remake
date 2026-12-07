@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:15.467304+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "375eb2c5afba56cef112596bc07f73f83f7086e0f67c8df779062b54cbade2ff",
+  "elapsed_seconds": 3.688,
+  "text": "{\"answer\": \"D\", \"justification\": \"O teste rápido molecular (TRM) positivo indica infecção por tuberculose (TB). Como a resistência à rifampicina foi negativa, o paciente se enquadra no perfil de TB sensível aos fármacos de primeira linha. O tratamento padrão inicial para TB sensível é o esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE). O início do tratamento não deve ser postergado aguardando a cultura de escarro, pois isso atrasa o controle da doença e o tratamento do paciente. No entanto, a cultura de escarro e o teste de sensibilidade (que confirmam a sensibilidade e monitoram a resposta) devem ser realizados concomitantemente ao início do tratamento para acompanhamento e confirmação laboratorial, conforme diretrizes do Ministério da Saúde. Portanto, a conduta correta é iniciar o tratamento imediatamente e reavaliar com os resultados laboratoriais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O teste rápido molecular (TRM) positivo indica infecção por tuberculose (TB). Como a resistência à rifampicina foi negativa, o paciente se enquadra no perfil de TB sensível aos fármacos de primeira linha. O tratamento padrão inicial para TB sensível é o esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE). O início do tratamento não deve ser postergado aguardando a cultura de escarro, pois isso atrasa o controle da doença e o tratamento do paciente. No entanto, a cultura de escarro e o teste de sensibilidade (que confirmam a sensibilidade e monitoram a resposta) devem ser realizados concomitantemente ao início do tratamento para acompanhamento e confirmação laboratorial, conforme diretrizes do Ministério da Saúde. Portanto, a conduta correta é iniciar o tratamento imediatamente e reavaliar com os resultados laboratoriais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6e3690f3-0393-4426-b6f5-f98a7f4b90e8",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 490,
+    "total_tokens": 694,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

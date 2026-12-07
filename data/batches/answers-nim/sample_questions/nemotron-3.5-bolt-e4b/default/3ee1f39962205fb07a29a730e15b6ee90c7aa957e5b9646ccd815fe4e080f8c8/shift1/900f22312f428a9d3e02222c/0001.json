@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:31.849257+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1f8ca82d7b0a8effac1612a60c4b71eeceb1338c39c2c5d50a8a97c83d0581fc",
+  "elapsed_seconds": 3.648,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico descrito (compulsão alimentar recorrente, culpa/vergonha, ansiedade associada, sem sinais de purgação, perda de peso ou IMC muito elevado) é sugestivo de Transtorno da Compulsão Alimentar Periódica (TCAP), e não de Anorexia Nervosa ou Bulimia Nervosa (que envolvem purgação ou perda de peso significativa). O IMC de 27 kg/m² indica sobrepeso, não obesidade grave que exija internação imediata (A). O topiramato (B) não é o tratamento de primeira linha para TCAP; antidepressivos tricíclicos como a amitriptilina (C) são frequentemente usados para tratar a compulsão e a ansiedade associada, em conjunto com psicoterapia. A sonda nasoentérica (D) é um procedimento de suporte nutricional para desnutrição grave, o que não é o caso, visto que não há perda de peso significativa e o IMC está em sobrepeso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descrito (compulsão alimentar recorrente, culpa/vergonha, ansiedade associada, sem sinais de purgação, perda de peso ou IMC muito elevado) é sugestivo de Transtorno da Compulsão Alimentar Periódica (TCAP), e não de Anorexia Nervosa ou Bulimia Nervosa (que envolvem purgação ou perda de peso significativa). O IMC de 27 kg/m² indica sobrepeso, não obesidade grave que exija internação imediata (A). O topiramato (B) não é o tratamento de primeira linha para TCAP; antidepressivos tricíclicos como a amitriptilina (C) são frequentemente usados para tratar a compulsão e a ansiedade associada, em conjunto com psicoterapia. A sonda nasoentérica (D) é um procedimento de suporte nutricional para desnutrição grave, o que não é o caso, visto que não há perda de peso significativa e o IMC está em sobrepeso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9133d683-2cb5-4628-83d9-224791cbd5bc",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 370,
+    "total_tokens": 591,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

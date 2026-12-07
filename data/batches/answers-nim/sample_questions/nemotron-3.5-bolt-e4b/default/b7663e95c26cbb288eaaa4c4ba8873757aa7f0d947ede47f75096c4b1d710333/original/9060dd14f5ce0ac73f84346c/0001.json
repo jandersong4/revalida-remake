@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:56.961220+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fc045ad55d2e0ac4ce6db8386b9a411ac87726b1a7b3667a4510e761db86ee23",
+  "elapsed_seconds": 6.709,
+  "text": "{\"answer\": \"C\", \"justification\": \"À admissão, o paciente apresentava Glasgow 15 (conversava, frases ordenadas, mobiliza 4 membros), o que configura um Traumatismo Cranioencefálico (TCE) leve. O achado de hematoma extradural (HED) à direita na TC é uma lesão grave. A piora clínica 2 horas depois (Glasgow alterado - abertura ocular apenas ao estímulo doloroso, fala inapropriada, vômitos, pupila direita em midríase, hemiparesia esquerda) indica deterioração neurológica grave, compatível com aumento da Pressão Intracraniana (PIC) e progressão para herniação transtentorial (herniação do úncus), manifestada pela tríade clássica (midríase, hemiparesia, alteração do nível de consciência). A conduta correta diante de sinais de herniação iminente ou estabelecida é a avaliação neurocirúrgica imediata para descompressão (ex: craniotomia de emergência), e não apenas repetição de TC ou investigação de choque (que não é o quadro primário).\\n\\n*Análise das outras opções:\\nA) Incorreta. Não há sinais de choque hipovolêmico (PA 180/110 mmHg é hipertensivo, não hipotensivo). Repetir TC sem indicação clínica urgente não é a prioridade.\\nB) Incorreta. O quadro é primariamente neurológico (TCE com HED evoluindo para herniação), não choque neurogênico (que cursa com hipotensão e bradicardia, o paciente está hipertensivo e taquicárdico inicialmente, e depois com FC 62 bpm, mas a PA é muito alta). FAST é para trauma abdominal/torácico, não para manejo de herniação.\\nD) Incorreta. O TCE inicial era leve. A piora clínica é grave e indica herniação, não apenas uma alteração do hematoma. A conduta deve ser neurocirúrgica imediata, não apenas nova TC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "À admissão, o paciente apresentava Glasgow 15 (conversava, frases ordenadas, mobiliza 4 membros), o que configura um Traumatismo Cranioencefálico (TCE) leve. O achado de hematoma extradural (HED) à direita na TC é uma lesão grave. A piora clínica 2 horas depois (Glasgow alterado - abertura ocular apenas ao estímulo doloroso, fala inapropriada, vômitos, pupila direita em midríase, hemiparesia esquerda) indica deterioração neurológica grave, compatível com aumento da Pressão Intracraniana (PIC) e progressão para herniação transtentorial (herniação do úncus), manifestada pela tríade clássica (midríase, hemiparesia, alteração do nível de consciência). A conduta correta diante de sinais de herniação iminente ou estabelecida é a avaliação neurocirúrgica imediata para descompressão (ex: craniotomia de emergência), e não apenas repetição de TC ou investigação de choque (que não é o quadro primário).\n\n*Análise das outras opções:\nA) Incorreta. Não há sinais de choque hipovolêmico (PA 180/110 mmHg é hipertensivo, não hipotensivo). Repetir TC sem indicação clínica urgente não é a prioridade.\nB) Incorreta. O quadro é primariamente neurológico (TCE com HED evoluindo para herniação), não choque neurogênico (que cursa com hipotensão e bradicardia, o paciente está hipertensivo e taquicárdico inicialmente, e depois com FC 62 bpm, mas a PA é muito alta). FAST é para trauma abdominal/torácico, não para manejo de herniação.\nD) Incorreta. O TCE inicial era leve. A piora clínica é grave e indica herniação, não apenas uma alteração do hematoma. A conduta deve ser neurocirúrgica imediata, não apenas nova TC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-77a30385-c01c-4b19-8d14-10126b7e05c0",
+  "usage": {
+    "completion_tokens": 453,
+    "prompt_tokens": 833,
+    "total_tokens": 1286,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

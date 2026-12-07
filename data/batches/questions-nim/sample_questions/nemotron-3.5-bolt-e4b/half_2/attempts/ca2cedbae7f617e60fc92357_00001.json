@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_72",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "65419e303718e0655885c9ac8ca10d0dccb9aae48b07636a483f472002c00cab",
+  "timestamp": "2026-11-27T14:21:13.400092+00:00",
+  "raw_response": {
+    "id": "chatcmpl-f2dc959e-63ae-4039-9d76-0aebd7ac9e5f",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"De acordo com a legislação brasileira vigente sobre prontuário médico, que abrange tanto os aspectos clínicos quanto os burocráticos relacionados ao cuidado em ambiente hospitalar, \\nTodas essas informações devem ficar armazenadas no prontuário médico, nos diversos formulários que o compõem.\\nConsiderando as informações apresentadas, é correto afirmar\\nA) documentos referentes aos procedimentos administrativos, que são de guarda, responsabilidade e propriedade do hospital.\\nB) documentos técnicos e administrativos referentes à internação, que são de responsabilidade, guarda e propriedade do hospital.\\nC) documentos técnicos e administrativos referentes à internação hospitalar, que são de guarda e responsabilidade do hospital, mas de propriedade do paciente.\\nD) documentos técnicos referentes somente aos atos médicos executados, que são de guarda e responsabilidade do hospital, mas de propriedade do paciente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789273,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 179,
+      "prompt_tokens": 385,
+      "total_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-f2dc959e-63ae-4039-9d76-0aebd7ac9e5f",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"De acordo com a legislação brasileira vigente sobre prontuário médico, que abrange tanto os aspectos clínicos quanto os burocráticos relacionados ao cuidado em ambiente hospitalar, \\nTodas essas informações devem ficar armazenadas no prontuário médico, nos diversos formulários que o compõem.\\nConsiderando as informações apresentadas, é correto afirmar\\nA) documentos referentes aos procedimentos administrativos, que são de guarda, responsabilidade e propriedade do hospital.\\nB) documentos técnicos e administrativos referentes à internação, que são de responsabilidade, guarda e propriedade do hospital.\\nC) documentos técnicos e administrativos referentes à internação hospitalar, que são de guarda e responsabilidade do hospital, mas de propriedade do paciente.\\nD) documentos técnicos referentes somente aos atos médicos executados, que são de guarda e responsabilidade do hospital, mas de propriedade do paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 385,
+    "total_tokens": 564,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

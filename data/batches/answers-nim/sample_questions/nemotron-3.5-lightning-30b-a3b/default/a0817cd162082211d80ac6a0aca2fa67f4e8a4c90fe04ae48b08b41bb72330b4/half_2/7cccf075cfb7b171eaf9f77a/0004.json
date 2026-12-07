@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:17:34.058130+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "aa082bf45e554885f08c8ab71b74774e82859860369635ed464115d65f81485f",
+  "elapsed_seconds": 2.894,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta glicemia de jejum normal (85 mg/dL), mas valores de glicemia pós-carga de 192 mg/dL (1 hora) e 180 mg/dL (2 horas). De acordo com os critérios da OMS e do protocolo do teste oral de tolerância à glicose (TOGT) para gestação, o diagnóstico de diabetes mellitus gestacional é estabelecido quando há glicemia de jejum ≥ 92 mg/dL ou glicemia ≥ 180 mg/dL após 1 hora, ou ≥ 153 mg/dL após 2 horas. Embora a glicemia de jejum seja normal, o valor de 180 mg/dL após 2 horas configura o diagnóstico. Portanto, a alternativa correta é a C, que prevê o diagnóstico de diabetes mellitus gestacional, o acompanhamento longitudinal na USF e o encaminhamento para pré-natal de alto risco, conforme a necessidade de manejo especializado nestes casos. As alternativas A e B são incorretas pois ignoram ou mal tratam o diagnóstico. A alternativa D é incorreta pois o diagnóstico é de gestacional, e não diabetes mellitus comum, e o encaminhamento para alto risco já é adequado na alternativa C sem a necessidade de suspender o acompanhamento habitual da USF de forma abrupta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta glicemia de jejum normal (85 mg/dL), mas valores de glicemia pós-carga de 192 mg/dL (1 hora) e 180 mg/dL (2 horas). De acordo com os critérios da OMS e do protocolo do teste oral de tolerância à glicose (TOGT) para gestação, o diagnóstico de diabetes mellitus gestacional é estabelecido quando há glicemia de jejum ≥ 92 mg/dL ou glicemia ≥ 180 mg/dL após 1 hora, ou ≥ 153 mg/dL após 2 horas. Embora a glicemia de jejum seja normal, o valor de 180 mg/dL após 2 horas configura o diagnóstico. Portanto, a alternativa correta é a C, que prevê o diagnóstico de diabetes mellitus gestacional, o acompanhamento longitudinal na USF e o encaminhamento para pré-natal de alto risco, conforme a necessidade de manejo especializado nestes casos. As alternativas A e B são incorretas pois ignoram ou mal tratam o diagnóstico. A alternativa D é incorreta pois o diagnóstico é de gestacional, e não diabetes mellitus comum, e o encaminhamento para alto risco já é adequado na alternativa C sem a necessidade de suspender o acompanhamento habitual da USF de forma abrupta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-96b780bc-f463-4691-b9db-b21045f63612",
+  "usage": {
+    "completion_tokens": 310,
+    "prompt_tokens": 461,
+    "total_tokens": 771,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

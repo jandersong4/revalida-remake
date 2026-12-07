@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:07:05.456604+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_67",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b82bfff84a1416c65bd3aff68af55c6fc0a12cb06022d7c26416eaff87e4cba6",
+  "elapsed_seconds": 2.044,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta bócio difuso, homogêneo, indolor e sem nódulos palpáveis, com função tireoidiana eutireóide (exames normais). A ausência de sintomas como disfagia, perda de peso, sudorese noturna ou febre, aliada ao exame físico de glândula aumentada sem sinais de inflamação ou nódulos, torna o diagnóstico de tireoidite de Hashimoto (que geralmente apresenta nódularidade, consistência irregular e alterações hormonais) ou cisto de conduto tireoglosso (que geralmente se manifesta como nódulo unilateral e pode ter história de infecção) menos prováveis. O câncer de tireoide também é menos provável na ausência de nódulos sólidos, calcificações ou linfonodomegalia. O bócio é o diagnóstico mais provável. A tomografia computadorizada de pescoço com contraste é o exame inicial adequado para avaliar o volume, a extensão e a relação com estruturas vizinhas do bócio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta bócio difuso, homogêneo, indolor e sem nódulos palpáveis, com função tireoidiana eutireóide (exames normais). A ausência de sintomas como disfagia, perda de peso, sudorese noturna ou febre, aliada ao exame físico de glândula aumentada sem sinais de inflamação ou nódulos, torna o diagnóstico de tireoidite de Hashimoto (que geralmente apresenta nódularidade, consistência irregular e alterações hormonais) ou cisto de conduto tireoglosso (que geralmente se manifesta como nódulo unilateral e pode ter história de infecção) menos prováveis. O câncer de tireoide também é menos provável na ausência de nódulos sólidos, calcificações ou linfonodomegalia. O bócio é o diagnóstico mais provável. A tomografia computadorizada de pescoço com contraste é o exame inicial adequado para avaliar o volume, a extensão e a relação com estruturas vizinhas do bócio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9512778e-92de-4049-bacd-c8e3c8c49f38",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 400,
+    "total_tokens": 639,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

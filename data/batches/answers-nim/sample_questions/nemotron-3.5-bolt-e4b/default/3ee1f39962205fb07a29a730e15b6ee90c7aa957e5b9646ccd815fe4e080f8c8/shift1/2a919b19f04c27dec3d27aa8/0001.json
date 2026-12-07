@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:36.692193+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cb00595e53199cebe204384fe54716b32f394cb0507b862c014c06c8a4d0650c",
+  "elapsed_seconds": 3.539,
+  "text": "{\"answer\": \"D\", \"justification\": \"Os sintomas apresentados (febre, dor lombar intensa, dor torácica, dispneia, taquicardia, hipotensão, urina escura e hemoglobinúria) em um paciente com anemia falciforme e durante a transfusão são altamente sugestivos de hemólise aguda. A hemoglobinúria e a urina escura indicam destruição de hemácias, e a anemia falciforme torna o paciente mais suscetível a complicações hemolíticas. TRALI (B) tipicamente causa hipoxemia e edema pulmonar sem hemoglobinúria proeminente. Reação febril não hemolítica (C) não cursa com sinais de hemólise (urina escura, hemoglobinúria). Sobrecarga circulatória (A) geralmente se manifesta com sinais de congestão (edema, estertores), e a hipotensão/choque neste contexto é mais compatível com choque hemolítico/séptico do que apenas sobrecarga.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Os sintomas apresentados (febre, dor lombar intensa, dor torácica, dispneia, taquicardia, hipotensão, urina escura e hemoglobinúria) em um paciente com anemia falciforme e durante a transfusão são altamente sugestivos de hemólise aguda. A hemoglobinúria e a urina escura indicam destruição de hemácias, e a anemia falciforme torna o paciente mais suscetível a complicações hemolíticas. TRALI (B) tipicamente causa hipoxemia e edema pulmonar sem hemoglobinúria proeminente. Reação febril não hemolítica (C) não cursa com sinais de hemólise (urina escura, hemoglobinúria). Sobrecarga circulatória (A) geralmente se manifesta com sinais de congestão (edema, estertores), e a hipotensão/choque neste contexto é mais compatível com choque hemolítico/séptico do que apenas sobrecarga.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-34d12850-8572-48a0-8e1d-4aa547b2a358",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 366,
+    "total_tokens": 588,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

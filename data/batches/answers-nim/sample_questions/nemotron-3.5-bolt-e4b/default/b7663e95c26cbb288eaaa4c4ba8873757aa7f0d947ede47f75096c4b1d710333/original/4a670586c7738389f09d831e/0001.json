@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:36.358953+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "00864ead3726a9ced32b22b0aea05a8f169467abec4f6ef7f3b6c74a67d74959",
+  "elapsed_seconds": 3.324,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta um quadro grave de peritonite difusa, choque (PA 90x50 mmHg, FC 116 bpm) e pneumoperitônio volumoso, indicando perfuração de víscera oca, muito provavelmente do trato gastrointestinal inferior, dado o histórico de sangramento retal vermelho-vivo, anorexia e perda ponderal (sugestivo de neoplasia colorretal). A laparotomia é indicada para controle da fonte de contaminação. Em casos de perfuração de cólon (mais provável dada a sintomatologia crônica e aguda), a ressecção do segmento doente (colectomia segmentar) é necessária. Devido à instabilidade hemodinâmica grave e à contaminação peritoneal extensa, a anastomose primária (como em B) é de alto risco e geralmente evitada inicialmente. A colostomia de Hartmann (ressecção do segmento doente com fechamento do reto distal e criação de estoma terminal) é o procedimento padrão em situações de sepse grave e instabilidade hemodinâmica, permitindo o controle da infecção e a estabilização do paciente antes de uma segunda cirurgia eletiva para anastomose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta um quadro grave de peritonite difusa, choque (PA 90x50 mmHg, FC 116 bpm) e pneumoperitônio volumoso, indicando perfuração de víscera oca, muito provavelmente do trato gastrointestinal inferior, dado o histórico de sangramento retal vermelho-vivo, anorexia e perda ponderal (sugestivo de neoplasia colorretal). A laparotomia é indicada para controle da fonte de contaminação. Em casos de perfuração de cólon (mais provável dada a sintomatologia crônica e aguda), a ressecção do segmento doente (colectomia segmentar) é necessária. Devido à instabilidade hemodinâmica grave e à contaminação peritoneal extensa, a anastomose primária (como em B) é de alto risco e geralmente evitada inicialmente. A colostomia de Hartmann (ressecção do segmento doente com fechamento do reto distal e criação de estoma terminal) é o procedimento padrão em situações de sepse grave e instabilidade hemodinâmica, permitindo o controle da infecção e a estabilização do paciente antes de uma segunda cirurgia eletiva para anastomose.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3e15a1a0-7509-4b02-9fb2-0de9f8ed3aa6",
+  "usage": {
+    "completion_tokens": 262,
+    "prompt_tokens": 420,
+    "total_tokens": 682,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

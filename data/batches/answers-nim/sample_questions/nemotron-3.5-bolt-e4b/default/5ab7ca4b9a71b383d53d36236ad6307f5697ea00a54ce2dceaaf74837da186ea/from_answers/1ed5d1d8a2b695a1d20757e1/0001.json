@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:22.648310+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a10d49883498391cb306126391e92f50f2b1fbc1c93fcdfea13b2803496a6d05",
+  "elapsed_seconds": 3.274,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico de icterícia e anemia aguda após uso de sulfa (medicamento conhecido por induzir hemólise em pacientes suscetíveis) é altamente sugestivo de hemólise induzida por fármacos. A presença de corpúsculos de Heinz no esfregaço de sangue periférico é um achado clássico de hemólise oxidativa. A deficiência de G6PD (Glicose-6-Fosfato Desidrogenase) é a causa enzimática mais comum de hemólise mediada por oxidantes, como sulfa, e leva à formação desses corpúsculos. A anemia normocítica com reticulocitose indica uma resposta medular à destruição eritrocitária (hemólise). As outras opções não se encaixam: deficiência de B12 causa anemia megaloblástica (macrocítica), aplasia óssea causa pancitopenia sem reticulocitose, e hipotireoidismo não causa hemólise aguda induzida por sulfa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico de icterícia e anemia aguda após uso de sulfa (medicamento conhecido por induzir hemólise em pacientes suscetíveis) é altamente sugestivo de hemólise induzida por fármacos. A presença de corpúsculos de Heinz no esfregaço de sangue periférico é um achado clássico de hemólise oxidativa. A deficiência de G6PD (Glicose-6-Fosfato Desidrogenase) é a causa enzimática mais comum de hemólise mediada por oxidantes, como sulfa, e leva à formação desses corpúsculos. A anemia normocítica com reticulocitose indica uma resposta medular à destruição eritrocitária (hemólise). As outras opções não se encaixam: deficiência de B12 causa anemia megaloblástica (macrocítica), aplasia óssea causa pancitopenia sem reticulocitose, e hipotireoidismo não causa hemólise aguda induzida por sulfa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b8d9b0cd-1321-4cdb-b716-fc2e0448ae96",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 269,
+    "total_tokens": 499,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

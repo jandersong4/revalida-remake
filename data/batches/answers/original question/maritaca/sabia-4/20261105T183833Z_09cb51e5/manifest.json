@@ -1,0 +1,78 @@
+{
+  "run_id": "20261105T183833Z_09cb51e5",
+  "retry_of": null,
+  "created_at": "2026-11-05T18:38:33.810083+00:00",
+  "project_root": "/home/janderson/Documentos/revalida-remake",
+  "input_path": "/home/janderson/Documentos/revalida-remake/data/tests/2025/original question.xlsx",
+  "input_sha256": "8e92cefe8c31e17da9f248217271e0b00bb2fbe83d82aae099fc40a09989d38f",
+  "sheet_name": "Questions",
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "question",
+    "correct_answer",
+    "prompt",
+    "model"
+  ],
+  "row_count": 85,
+  "selected_ids": [
+    "revalida_2025_3"
+  ],
+  "year": "2025",
+  "version": "original",
+  "replicate_id": "maritaca_smoke",
+  "provider": "maritaca",
+  "model": "sabia-4",
+  "temperature": 0,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "revalida_answer",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "justification": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "answer",
+          "justification"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "openai_sdk_version": "2.6.0",
+  "code_sha256": "8124f406864ad707da65efcfa05f85cf10cb378a5b8976f5639661d949b0e2f3",
+  "output_path": "/home/janderson/Documentos/revalida-remake/data/results/2025/sabia-4_original__maritaca_smoke.xlsx",
+  "status": "completed",
+  "input_file_id": "2975adbb-9dd4-4c03-a11c-e19fe373f7d6",
+  "batch_id": "d3204316-4f50-49a7-9b81-74835b628f6f",
+  "effective_models": [],
+  "jsonl_sha256": "470702c4ed7ce24a1690c80968c4eb5ca9dad3aca498568a32edfcb95e54f43a",
+  "jsonl_bytes": 2114,
+  "request_count": 1,
+  "raw_status": "completed",
+  "submitted_at": "2026-11-05T18:38:36.270324+00:00",
+  "output_file_id": "dc829050-366e-4f0f-a076-e5300b3ac714",
+  "error_file_id": null,
+  "checked_at": "2026-11-05T18:39:17.578130+00:00",
+  "request_counts": {
+    "completed": 1,
+    "failed": 0,
+    "total": 1
+  },
+  "downloaded_at": "2026-11-05T18:39:19.172558+00:00",
+  "output.jsonl_sha256": "02076fc0f283f42ab89d7e94c65d1ee53b262ee68c775884853e6b348c49f32c"
+}

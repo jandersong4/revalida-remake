@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:15:41.296937+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0d35484a3c8702a62aad738b7071a32065d01de7ceeefd5ee73c5dd7e65740b9",
+  "elapsed_seconds": 1.037,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta pH acidótico (7,22), PaCO₂ elevada (48 mmHg) indicando componente respiratório, e bicarbonato baixo (12,5 mEq/L) com BE negativo (-13) indicando componente metabólico. A combinação de acidose respiratória e metabólica é o diagnóstico correto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta pH acidótico (7,22), PaCO₂ elevada (48 mmHg) indicando componente respiratório, e bicarbonato baixo (12,5 mEq/L) com BE negativo (-13) indicando componente metabólico. A combinação de acidose respiratória e metabólica é o diagnóstico correto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5e0f1a1b-7e37-42ee-9dfa-363b8c91fe46",
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 425,
+    "total_tokens": 507,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:39.718313+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "44da52b4d6852d26350381f553a10cd0a98d85140da84715614219c0860d7898",
+  "elapsed_seconds": 2.057,
+  "text": "{\"answer\": \"C\", \"justification\": \"A cloroprocaína é conhecida por ter um dos inícios de ação mais rápidos entre os anestésicos locais, sendo ideal para procedimentos de curta duração. A lidocaína possui uma duração de ação intermediária, sendo mais previsível e com perfil de segurança bem estabelecido para essa finalidade. As outras opções apresentam combinações inadequadas: A e D colocam mepivacaína (duração intermediária/longa) como início rápido, o que não é o seu principal atributo; B coloca bupivacaína (duração longa) como duração intermediária, o que é incorreto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A cloroprocaína é conhecida por ter um dos inícios de ação mais rápidos entre os anestésicos locais, sendo ideal para procedimentos de curta duração. A lidocaína possui uma duração de ação intermediária, sendo mais previsível e com perfil de segurança bem estabelecido para essa finalidade. As outras opções apresentam combinações inadequadas: A e D colocam mepivacaína (duração intermediária/longa) como início rápido, o que não é o seu principal atributo; B coloca bupivacaína (duração longa) como duração intermediária, o que é incorreto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6b168b3b-18cc-4bbb-9dee-20cc948b587a",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 298,
+    "total_tokens": 437,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

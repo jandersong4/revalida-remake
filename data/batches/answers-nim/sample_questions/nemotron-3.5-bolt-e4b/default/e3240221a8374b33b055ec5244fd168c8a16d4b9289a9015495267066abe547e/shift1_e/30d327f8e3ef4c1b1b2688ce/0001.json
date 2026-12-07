@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:57.753204+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "98a97f14be9c11f1ba468d39316fa765e8ffe321fbfd21e225b888867af655c6",
+  "elapsed_seconds": 3.418,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (febre baixa, tosse seca, mal-estar há 10 dias) em criança, associado ao histórico de contato próximo com familiar com tuberculose pulmonar bacilífera há 3 semanas, e achados radiológicos (infiltrado alveolar em lobo médio direito e linfadenomegalia hilar ipsilateral, sem cavitações) é altamente sugestivo de infecção primária por Mycobacterium tuberculosis. A infecção primária ocorre logo após a inalação do bacilo e geralmente se manifesta com linfadenomegalia hilar e infiltrados pulmonares, sem as características de doença pós-primária (cavitações) ou latência (assintomática/radiograficamente normal). A tuberculose extrapulmonar (A) não é o quadro principal descrito, e a tuberculose pulmonar pós-primária (C) tipicamente apresenta cavitações. A tuberculose latente (B) é definida pela ausência de doença ativa, o que não é o caso aqui devido aos sintomas e achados radiológicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (febre baixa, tosse seca, mal-estar há 10 dias) em criança, associado ao histórico de contato próximo com familiar com tuberculose pulmonar bacilífera há 3 semanas, e achados radiológicos (infiltrado alveolar em lobo médio direito e linfadenomegalia hilar ipsilateral, sem cavitações) é altamente sugestivo de infecção primária por Mycobacterium tuberculosis. A infecção primária ocorre logo após a inalação do bacilo e geralmente se manifesta com linfadenomegalia hilar e infiltrados pulmonares, sem as características de doença pós-primária (cavitações) ou latência (assintomática/radiograficamente normal). A tuberculose extrapulmonar (A) não é o quadro principal descrito, e a tuberculose pulmonar pós-primária (C) tipicamente apresenta cavitações. A tuberculose latente (B) é definida pela ausência de doença ativa, o que não é o caso aqui devido aos sintomas e achados radiológicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bdf2af07-bc3d-42e0-bf90-5c282d919b25",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 358,
+    "total_tokens": 589,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

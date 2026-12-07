@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:35.602623+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "46de648a68238d8e528447aa9c732a7811b2f1c2a6d67e8ee0f260b4d8008340",
+  "elapsed_seconds": 7.099,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta exacerbação asmática moderada a grave, evidenciada por dispneia, taquipneia (FR=32, depois 28), taquicardia (FC=115, depois 100), hipoxemia (SpO2=91% em ar ambiente, 89% com O2) e baixo peak flow (<50%). O tratamento inicial (O2, Salbutamol, Prednisona) não foi suficiente para atingir a melhora clínica necessária (SpO2 > 92-94% e melhora do PEF). O próximo passo na terapia de resgate para exacerbações asmáticas moderadas a graves, após falha inicial, inclui a adição de anticolinérgicos (Ipratrópio) e, dependendo da gravidade e resposta, sulfato de magnésio IV. A alternativa A propõe a adição de Ipratrópio e Sulfato de Magnésio, que são componentes cruciais do manejo avançado de crise asmática, enquanto mantém a observação no pronto atendimento, que é o nível de cuidado adequado antes da internação definitiva, se a resposta for parcial. A alternativa B é insuficiente, pois a repetição isolada de SABA sem adicionar outros broncodilatadores ou anti-inflamatórios pode não ser eficaz. A alternativa C sugere internação imediata, mas a adição de Ipratrópio e Sulfato de Magnésio (como na A) é mais específica para o manejo da crise atual. A alternativa D (intubação) é reservada para insuficiência respiratória iminente ou refratária, o que ainda não é o caso, pois a paciente respondeu parcialmente ao O2 e broncodilatadores, e a FR está em 28, não em falência respiratória iminente. Portanto, a adição de Ipratrópio e Sulfato de Magnésio (Alternativa A) representa o próximo passo terapêutico mais adequado e escalonado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta exacerbação asmática moderada a grave, evidenciada por dispneia, taquipneia (FR=32, depois 28), taquicardia (FC=115, depois 100), hipoxemia (SpO2=91% em ar ambiente, 89% com O2) e baixo peak flow (<50%). O tratamento inicial (O2, Salbutamol, Prednisona) não foi suficiente para atingir a melhora clínica necessária (SpO2 > 92-94% e melhora do PEF). O próximo passo na terapia de resgate para exacerbações asmáticas moderadas a graves, após falha inicial, inclui a adição de anticolinérgicos (Ipratrópio) e, dependendo da gravidade e resposta, sulfato de magnésio IV. A alternativa A propõe a adição de Ipratrópio e Sulfato de Magnésio, que são componentes cruciais do manejo avançado de crise asmática, enquanto mantém a observação no pronto atendimento, que é o nível de cuidado adequado antes da internação definitiva, se a resposta for parcial. A alternativa B é insuficiente, pois a repetição isolada de SABA sem adicionar outros broncodilatadores ou anti-inflamatórios pode não ser eficaz. A alternativa C sugere internação imediata, mas a adição de Ipratrópio e Sulfato de Magnésio (como na A) é mais específica para o manejo da crise atual. A alternativa D (intubação) é reservada para insuficiência respiratória iminente ou refratária, o que ainda não é o caso, pois a paciente respondeu parcialmente ao O2 e broncodilatadores, e a FR está em 28, não em falência respiratória iminente. Portanto, a adição de Ipratrópio e Sulfato de Magnésio (Alternativa A) representa o próximo passo terapêutico mais adequado e escalonado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b3feb95a-17b1-4e0c-9b02-b4bcc1a07a51",
+  "usage": {
+    "completion_tokens": 445,
+    "prompt_tokens": 657,
+    "total_tokens": 1102,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 544
+    }
+  }
+}

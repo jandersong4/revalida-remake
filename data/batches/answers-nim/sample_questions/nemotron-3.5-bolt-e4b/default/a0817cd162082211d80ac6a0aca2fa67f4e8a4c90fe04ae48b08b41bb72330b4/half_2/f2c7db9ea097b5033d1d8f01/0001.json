@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:21.521375+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7dea6abd3a72b7953f941960ee0bb93f3acaecd06ce6ddf940d6f766c08d6c9f",
+  "elapsed_seconds": 3.633,
+  "text": "{\"answer\": \"B\", \"justification\": \"O diagnóstico e o tratamento da tuberculose (TB) em pacientes vivendo com HIV (PVHIV) devem ser iniciados prontamente, sem atrasos significativos, pois a TB é uma emergência médica com alta morbimortalidade. A avaliação de resistência antirretroviral (ARV) é importante, mas não deve postergar o início do tratamento antituberculoso. O tratamento da TB deve ser iniciado conforme os protocolos vigentes (ex: diretrizes do Ministério da Saúde), e a avaliação de resistência do HIV deve ser realizada paralelamente ou logo após o início do tratamento da TB, mas nunca como pré-requisito para iniciar o tratamento da TB. A carga viral de 98.000 cópias/mL indica falha terapêutica ou baixa adesão, mas não impede o tratamento da TB. A quantificação de CD4 é importante para estadiamento da imunossupressão, mas não substitui a avaliação de resistência para guiar a terapia antirretroviral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O diagnóstico e o tratamento da tuberculose (TB) em pacientes vivendo com HIV (PVHIV) devem ser iniciados prontamente, sem atrasos significativos, pois a TB é uma emergência médica com alta morbimortalidade. A avaliação de resistência antirretroviral (ARV) é importante, mas não deve postergar o início do tratamento antituberculoso. O tratamento da TB deve ser iniciado conforme os protocolos vigentes (ex: diretrizes do Ministério da Saúde), e a avaliação de resistência do HIV deve ser realizada paralelamente ou logo após o início do tratamento da TB, mas nunca como pré-requisito para iniciar o tratamento da TB. A carga viral de 98.000 cópias/mL indica falha terapêutica ou baixa adesão, mas não impede o tratamento da TB. A quantificação de CD4 é importante para estadiamento da imunossupressão, mas não substitui a avaliação de resistência para guiar a terapia antirretroviral.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4af2cbde-c737-4429-867a-930b74748c42",
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 337,
+    "total_tokens": 556,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

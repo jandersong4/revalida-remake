@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_87",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "287c50d536c80aee15deb569c3105d07846edb1bda93a95bd021e7b9d401b146",
+  "timestamp": "2026-11-27T13:50:20.130009+00:00",
+  "raw_response": {
+    "id": "chatcmpl-e2644184-c42e-4d5d-9277-8cbd8c09c1f7",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente com 58 anos de idade, branco, trabalhador rural, refere cansaço aos esforços, que estão ficando mais intensos, e dor abdominal esporádica, em cólica, localizada em flanco direito, há 1 mês. Refere apresentar sangramento esporádico nas fezes, tipo hematoquezia. Exames realizados na Unidade Básica de Saúde apresentaram: hemoglobina: 8,5 mg/dL (valor de referência [VR]: 13 a 16 mg/dL); hematócrito: 25% (VR: 38% a 52%). Adicionalmente, a tomografia computadorizada abdominal revelou uma lesão suspeita na parede do cólon direito, com sinais de invasão local e metástases linfonodais regionais.\\nA) tumor de cólon direito.\\nB) tuberculose intestinal.\\nC) doença diverticular do cólon.\\nD) doença inflamatória intestinal.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787421,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 214,
+      "prompt_tokens": 406,
+      "total_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-e2644184-c42e-4d5d-9277-8cbd8c09c1f7",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente com 58 anos de idade, branco, trabalhador rural, refere cansaço aos esforços, que estão ficando mais intensos, e dor abdominal esporádica, em cólica, localizada em flanco direito, há 1 mês. Refere apresentar sangramento esporádico nas fezes, tipo hematoquezia. Exames realizados na Unidade Básica de Saúde apresentaram: hemoglobina: 8,5 mg/dL (valor de referência [VR]: 13 a 16 mg/dL); hematócrito: 25% (VR: 38% a 52%). Adicionalmente, a tomografia computadorizada abdominal revelou uma lesão suspeita na parede do cólon direito, com sinais de invasão local e metástases linfonodais regionais.\\nA) tumor de cólon direito.\\nB) tuberculose intestinal.\\nC) doença diverticular do cólon.\\nD) doença inflamatória intestinal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 406,
+    "total_tokens": 620,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

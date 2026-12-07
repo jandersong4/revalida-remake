@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:10.873038+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_41",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f26d7eca7b3f0c9444105c51e9760d76703760b3b34c7a0f45d1d305b628005d",
+  "elapsed_seconds": 4.6,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, mal-estar, cefaleia intensa, rigidez de nuca) em uma jovem é altamente sugestivo de meningite. A abordagem diagnóstica inicial essencial é a punção lombar (coleta de líquor). A alternativa C está correta porque a análise bioquímica do líquor (contagem celular, glicose, proteínas) é fundamental para diferenciar meningite bacteriana (geralmente pleocitose com predomínio neutrofílico, glicorraquia baixa, proteínas altas) de meningite viral (pleocitose linfocítica, glicorraquia normal, proteínas levemente elevadas), o que direciona imediatamente a terapia (antibioticoterapia empírica imediata em suspeita bacteriana vs. manejo sintomático/antiviral em suspeita viral). A alternativa A está incorreta, pois a punção lombar (na região lombar) é o método padrão, e não há contraindicação absoluta para punção lombar apenas pela presença de rigidez de nuca. A alternativa B está incorreta, pois a coloração de Gram é apenas um exame rápido e não confirma o diagnóstico; a confirmação requer cultura e análise laboratorial completa. A alternativa D está incorreta, pois a realização de exame de imagem (TC) antes da punção lombar é indicada apenas em casos de sinais de hipertensão intracraniana (ex: papiledema, alteração do nível de consciência grave, déficits focais, história de trauma/neoplasia), os quais a paciente não apresenta (está lúcida e orientada, sem sinais de HIC). Portanto, a punção liquórica deve ser realizada precocemente, após avaliação clínica e, se necessário, TC, mas a análise bioquímica é o passo chave para a conduta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, mal-estar, cefaleia intensa, rigidez de nuca) em uma jovem é altamente sugestivo de meningite. A abordagem diagnóstica inicial essencial é a punção lombar (coleta de líquor). A alternativa C está correta porque a análise bioquímica do líquor (contagem celular, glicose, proteínas) é fundamental para diferenciar meningite bacteriana (geralmente pleocitose com predomínio neutrofílico, glicorraquia baixa, proteínas altas) de meningite viral (pleocitose linfocítica, glicorraquia normal, proteínas levemente elevadas), o que direciona imediatamente a terapia (antibioticoterapia empírica imediata em suspeita bacteriana vs. manejo sintomático/antiviral em suspeita viral). A alternativa A está incorreta, pois a punção lombar (na região lombar) é o método padrão, e não há contraindicação absoluta para punção lombar apenas pela presença de rigidez de nuca. A alternativa B está incorreta, pois a coloração de Gram é apenas um exame rápido e não confirma o diagnóstico; a confirmação requer cultura e análise laboratorial completa. A alternativa D está incorreta, pois a realização de exame de imagem (TC) antes da punção lombar é indicada apenas em casos de sinais de hipertensão intracraniana (ex: papiledema, alteração do nível de consciência grave, déficits focais, história de trauma/neoplasia), os quais a paciente não apresenta (está lúcida e orientada, sem sinais de HIC). Portanto, a punção liquórica deve ser realizada precocemente, após avaliação clínica e, se necessário, TC, mas a análise bioquímica é o passo chave para a conduta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ca76fecb-de63-41c6-bbbb-a5d8897698d6",
+  "usage": {
+    "completion_tokens": 384,
+    "prompt_tokens": 526,
+    "total_tokens": 910,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

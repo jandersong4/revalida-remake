@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:20:10.026036+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "86afac711850789cee16b2d9db75d769df7032d4f871c0b6eb53057c5d608c71",
+  "elapsed_seconds": 1.893,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque o paciente, inicialmente orientado e com sinais vitais estáveis, evoluiu para um estado de deterioração neurológica (abertura ocular apenas ao estímulo doloroso, fala inapropriada, pupila direita em midríase e hemiparesia esquerda) após as tomografias. Esse quadro é clássico de lesão cerebral grave com aumento da pressão intracraniana e risco de herniação (sinais de hérnia uncal: midríase ipsilateral e hemiparesia contralateral). A TC inicial pode ter mostrado um hematoma discreto, mas a evolução clínica indica hipertensão intracraniana progressiva. A conduta adequada é a avaliação neurocirúrgica imediata para descompressão, que pode incluir manometria da pressão intracraniana, hiperosmolaridade ou cirurgia de evacuacão do hematoma. As outras alternativas são incorretas: A e B sugerem choque (hipovolêmico ou neurogênico), mas os sinais vitais iniciais eram normais e a evolução foi neurológica; D sugere choque de origem indeterminada e repetição de TC, mas o quadro é de emergência neurocirúrgica, não apenas de monitoramento de hematoma.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque o paciente, inicialmente orientado e com sinais vitais estáveis, evoluiu para um estado de deterioração neurológica (abertura ocular apenas ao estímulo doloroso, fala inapropriada, pupila direita em midríase e hemiparesia esquerda) após as tomografias. Esse quadro é clássico de lesão cerebral grave com aumento da pressão intracraniana e risco de herniação (sinais de hérnia uncal: midríase ipsilateral e hemiparesia contralateral). A TC inicial pode ter mostrado um hematoma discreto, mas a evolução clínica indica hipertensão intracraniana progressiva. A conduta adequada é a avaliação neurocirúrgica imediata para descompressão, que pode incluir manometria da pressão intracraniana, hiperosmolaridade ou cirurgia de evacuacão do hematoma. As outras alternativas são incorretas: A e B sugerem choque (hipovolêmico ou neurogênico), mas os sinais vitais iniciais eram normais e a evolução foi neurológica; D sugere choque de origem indeterminada e repetição de TC, mas o quadro é de emergência neurocirúrgica, não apenas de monitoramento de hematoma.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5a844914-fecc-4ec2-8182-c0add2a9fe73",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 793,
+    "total_tokens": 1081,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:43:30.266198+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f15f66f282e62bb676c2e330c479d8805f8f459087896d9ba0c441425089a4ab",
+  "elapsed_seconds": 2.347,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve uma menina com história de infecção viral recente, apresentando petéquias, equimoses e sangramento gengival, associada a trombocitopenia severa (plaquetas 8.000/mm³) com coagulograma normal. O quadro é clássico para púrpura trombocitopênica idiopática (PTI) aguda, que é a principal hipótese diagnóstica. A PTI aguda em crianças, frequentemente desencadeada por infecções virais, tem curso autolimitado e boa prognóstico. A conduta inicial para casos assintomáticos ou com sangramento mucoso leve, como neste caso (sem febre, sem hepatossplenomegalia, bom estado geral), é a observação clínica, pois a maioria das crianças recupera-se espontaneamente sem necessidade de tratamento imunossupressor ou procedimentos invasivos. A administração de imunoglobulina ou corticosteróides geralmente é reservada para casos com sangramento grave ou risco alto de complicações, e a esplenectomia não é indicada como conduta inicial no PTI agudo pediátrico. Portanto, a observação clínica ambulatorial é a conduta mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve uma menina com história de infecção viral recente, apresentando petéquias, equimoses e sangramento gengival, associada a trombocitopenia severa (plaquetas 8.000/mm³) com coagulograma normal. O quadro é clássico para púrpura trombocitopênica idiopática (PTI) aguda, que é a principal hipótese diagnóstica. A PTI aguda em crianças, frequentemente desencadeada por infecções virais, tem curso autolimitado e boa prognóstico. A conduta inicial para casos assintomáticos ou com sangramento mucoso leve, como neste caso (sem febre, sem hepatossplenomegalia, bom estado geral), é a observação clínica, pois a maioria das crianças recupera-se espontaneamente sem necessidade de tratamento imunossupressor ou procedimentos invasivos. A administração de imunoglobulina ou corticosteróides geralmente é reservada para casos com sangramento grave ou risco alto de complicações, e a esplenectomia não é indicada como conduta inicial no PTI agudo pediátrico. Portanto, a observação clínica ambulatorial é a conduta mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1e8f99bb-60a6-4052-8391-a0e7817fe4c7",
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 388,
+    "total_tokens": 673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

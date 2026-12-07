@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_97",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "1fd4e41f7a9a87b2e3908fc92de09f3b8c4e5858c4f4c44cd77cd2f45ff79eac",
+  "timestamp": "2026-11-27T13:36:02.518120+00:00",
+  "raw_response": {
+    "id": "chatcmpl-54de95cf-acd4-4679-81c3-5d1fad6861e4",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Homem de 58 anos procura atendimento devido a queixa de disfagia progressiva para alimentos sólidos iniciada há 6 meses, associada a perda de peso não intencional. Além disso, apresenta episódios frequentes de pirose e regurgitação, há vários anos, sem tratamento adequado. **A investigação inicial por endoscopia digestiva alta revelou esofagite erosiva e estenose esofágica de baixo grau, sem sinais de malignidade, e o paciente não respondeu adequadamente ao uso prévio de IBP em dose padrão.**\\nA) esofagectomia subtotal por via videolaparoscópica.\\nB) aplicação de toxina botulínica em esôfago distal via endoscópica.\\nC) cirurgia de fundoplicatura imediata para correção do refluxo gastroesofágico.\\nD) dilatação endoscópica da estenose e prescrever inibidor de bomba de prótons.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786563,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 213,
+      "prompt_tokens": 389,
+      "total_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-54de95cf-acd4-4679-81c3-5d1fad6861e4",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Homem de 58 anos procura atendimento devido a queixa de disfagia progressiva para alimentos sólidos iniciada há 6 meses, associada a perda de peso não intencional. Além disso, apresenta episódios frequentes de pirose e regurgitação, há vários anos, sem tratamento adequado. **A investigação inicial por endoscopia digestiva alta revelou esofagite erosiva e estenose esofágica de baixo grau, sem sinais de malignidade, e o paciente não respondeu adequadamente ao uso prévio de IBP em dose padrão.**\\nA) esofagectomia subtotal por via videolaparoscópica.\\nB) aplicação de toxina botulínica em esôfago distal via endoscópica.\\nC) cirurgia de fundoplicatura imediata para correção do refluxo gastroesofágico.\\nD) dilatação endoscópica da estenose e prescrever inibidor de bomba de prótons.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 389,
+    "total_tokens": 602,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

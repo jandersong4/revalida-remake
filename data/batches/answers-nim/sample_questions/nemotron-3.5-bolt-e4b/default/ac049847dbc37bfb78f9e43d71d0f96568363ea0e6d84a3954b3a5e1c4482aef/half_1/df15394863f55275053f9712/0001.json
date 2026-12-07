@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:57.345133+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e43830ce3bd080d77a875cac089525706997c509a54f71aa6ec76d54a8d078ac",
+  "elapsed_seconds": 3.867,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta sinais de sepse puerperal (febre alta, taquicardia, hipotensão, estado geral regular, dor intensa, loquiação fétida) 8 dias pós-cesárea, caracterizando uma infecção grave. A presença de instabilidade hemodinâmica (PA 100x60 mmHg, FC 120 bpm) e sinais de toxemia exige internação e tratamento intravenoso imediato. A antibioticoterapia deve ser empírica e cobrir patógenos comuns (ex: clindamicina, que é eficaz contra anaeróbios, e gentamicina, um antibiótico de amplo espectro). O enunciado afirma que não há indicação de procedimento cirúrgico imediato (como curetagem), descartando a opção C. A amamentação não deve ser suspensa em casos de infecção puerperal, desde que a mãe esteja estável e não haja contraindicações específicas, como sepse grave descontrolada ou infecção mamária ativa, o que não é o caso aqui. Portanto, manter a amamentação e iniciar antibioticoterapia intravenosa é o manejo adequado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta sinais de sepse puerperal (febre alta, taquicardia, hipotensão, estado geral regular, dor intensa, loquiação fétida) 8 dias pós-cesárea, caracterizando uma infecção grave. A presença de instabilidade hemodinâmica (PA 100x60 mmHg, FC 120 bpm) e sinais de toxemia exige internação e tratamento intravenoso imediato. A antibioticoterapia deve ser empírica e cobrir patógenos comuns (ex: clindamicina, que é eficaz contra anaeróbios, e gentamicina, um antibiótico de amplo espectro). O enunciado afirma que não há indicação de procedimento cirúrgico imediato (como curetagem), descartando a opção C. A amamentação não deve ser suspensa em casos de infecção puerperal, desde que a mãe esteja estável e não haja contraindicações específicas, como sepse grave descontrolada ou infecção mamária ativa, o que não é o caso aqui. Portanto, manter a amamentação e iniciar antibioticoterapia intravenosa é o manejo adequado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fa332739-e0f5-4f95-b6f9-0c17ed7e099a",
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 444,
+    "total_tokens": 697,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:27:05.150739+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_63",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "828c2a8db18279557c8ede17a4e931da931764f2b4427055b0ce09a11a261e64",
+  "elapsed_seconds": 1.326,
+  "text": "{\"answer\":\"A\",\"justification\":\"O teste da oximetria de pulso neonatal deve ser realizado a partir da idade gestacional de 34 semanas. Como o recém-nascido tem 36 semanas, o exame está dentro do período preconizado. A diferença de saturação superior a 3% entre as medidas pré e pós-ductal é considerada alterada, indicando possível patologia cardíaca ou vascular, independentemente da saturação pós-ductal ser normalmente superior à pré-ductal em condições fisiológicas. Portanto, o resultado é alterado conforme a técnica preconizada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O teste da oximetria de pulso neonatal deve ser realizado a partir da idade gestacional de 34 semanas. Como o recém-nascido tem 36 semanas, o exame está dentro do período preconizado. A diferença de saturação superior a 3% entre as medidas pré e pós-ductal é considerada alterada, indicando possível patologia cardíaca ou vascular, independentemente da saturação pós-ductal ser normalmente superior à pré-ductal em condições fisiológicas. Portanto, o resultado é alterado conforme a técnica preconizada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bcae61a8-2246-4a77-b9b2-818742818144",
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 345,
+    "total_tokens": 477,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

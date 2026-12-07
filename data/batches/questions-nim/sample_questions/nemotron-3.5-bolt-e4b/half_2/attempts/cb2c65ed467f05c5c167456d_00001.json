@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_40",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "aa3e78e28c9a1d9906026a5283a67ae7d3302720e2e4f21ea33ebc8d4c764650",
+  "timestamp": "2026-11-27T14:15:09.250052+00:00",
+  "raw_response": {
+    "id": "chatcmpl-cdcc7dc2-629b-407d-9361-e4dd8835f539",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A implantação da barragem alterou o ecossistema local, promovendo a alteração do habitat aquático e a movimentação de espécies nativas, incluindo peixes venenosos. Em contrapartida à construção da barragem, a empreiteira e os entes públicos associados à sua implantação promoveram ações que eliminaram o desmatamento no entorno dessa comunidade, que é atendida por uma Equipe de Saúde da Família. O médico de Família e Comunidade da equipe pretende realizar uma ação educativa para alertar os moradores locais quanto aos impactos da mudança ambiental na saúde.\\n\\nNessa situação, que problema de saúde esse médico deverá abordar, considerando-se o provável aumento em sua frequência?\\nA) Acidentes ofídicos.\\nB) Acidentes com arraia.\\nC) acidentes escorpiônicos.\\nD) Intoxicação por mercúrio.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788909,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 199,
+      "prompt_tokens": 389,
+      "total_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-cdcc7dc2-629b-407d-9361-e4dd8835f539",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A implantação da barragem alterou o ecossistema local, promovendo a alteração do habitat aquático e a movimentação de espécies nativas, incluindo peixes venenosos. Em contrapartida à construção da barragem, a empreiteira e os entes públicos associados à sua implantação promoveram ações que eliminaram o desmatamento no entorno dessa comunidade, que é atendida por uma Equipe de Saúde da Família. O médico de Família e Comunidade da equipe pretende realizar uma ação educativa para alertar os moradores locais quanto aos impactos da mudança ambiental na saúde.\\n\\nNessa situação, que problema de saúde esse médico deverá abordar, considerando-se o provável aumento em sua frequência?\\nA) Acidentes ofídicos.\\nB) Acidentes com arraia.\\nC) acidentes escorpiônicos.\\nD) Intoxicação por mercúrio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 389,
+    "total_tokens": 588,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

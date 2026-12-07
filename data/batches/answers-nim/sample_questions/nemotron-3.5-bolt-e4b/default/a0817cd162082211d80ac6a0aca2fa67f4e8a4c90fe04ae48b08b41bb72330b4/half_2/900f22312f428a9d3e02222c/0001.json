@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:01.518000+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f39c96db66bdb8f5e72f267125f10dd092a446e172fe8b554a5ab51f1859968f",
+  "elapsed_seconds": 3.031,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sinais e sintomas graves de anorexia nervosa (perda de peso progressiva, restrição alimentar, medo de ganhar peso, distorção da imagem corporal) associados a complicações clínicas sérias, como IMC muito baixo (14,8 kg/m²), bradicardia (FC=42 bpm), hipotensão postural e desidratação. Estas condições representam risco iminente à vida e exigem monitoramento e suporte em ambiente hospitalar (terciário) para estabilização metabólica, eletrolítica e cardiovascular, antes de qualquer tratamento ambulatorial ou farmacológico específico (B e C). A opção D (sonda nasoentérica) é uma intervenção nutricional avançada que só seria considerada após a estabilização clínica hospitalar, e não como primeira conduta imediata em ambulatório.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sinais e sintomas graves de anorexia nervosa (perda de peso progressiva, restrição alimentar, medo de ganhar peso, distorção da imagem corporal) associados a complicações clínicas sérias, como IMC muito baixo (14,8 kg/m²), bradicardia (FC=42 bpm), hipotensão postural e desidratação. Estas condições representam risco iminente à vida e exigem monitoramento e suporte em ambiente hospitalar (terciário) para estabilização metabólica, eletrolítica e cardiovascular, antes de qualquer tratamento ambulatorial ou farmacológico específico (B e C). A opção D (sonda nasoentérica) é uma intervenção nutricional avançada que só seria considerada após a estabilização clínica hospitalar, e não como primeira conduta imediata em ambulatório.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-772f7d3c-e165-46f4-8503-8eea53012388",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 413,
+    "total_tokens": 602,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

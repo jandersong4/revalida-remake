@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:22.670332+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_88",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "92532c051fc6f09a08de5adedffec7c22e54f4bde9338a6b96a54e21518640aa",
+  "elapsed_seconds": 3.025,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (dor, abaulamento, equimose, pouco depressível 7 dias após sutura) é altamente sugestivo de seroma ou hematoma sob a sutura, e não necessariamente de infecção (ausência de febre). A conduta inicial não é remover todos os pontos (A), nem apenas prescrever antibiótico sem avaliar a coleção (B), nem focar em hemostasia (C), pois a hemostasia já ocorreu. A remoção seletiva de pontos (pontos mais distais ou aqueles sobre o abaulamento) permite a drenagem da coleção (seroma/hematoma) sob observação, aliviando a dor e prevenindo complicações, seguida de retorno para avaliação da cicatrização e necessidade de remoção dos demais pontos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (dor, abaulamento, equimose, pouco depressível 7 dias após sutura) é altamente sugestivo de seroma ou hematoma sob a sutura, e não necessariamente de infecção (ausência de febre). A conduta inicial não é remover todos os pontos (A), nem apenas prescrever antibiótico sem avaliar a coleção (B), nem focar em hemostasia (C), pois a hemostasia já ocorreu. A remoção seletiva de pontos (pontos mais distais ou aqueles sobre o abaulamento) permite a drenagem da coleção (seroma/hematoma) sob observação, aliviando a dor e prevenindo complicações, seguida de retorno para avaliação da cicatrização e necessidade de remoção dos demais pontos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-297b1155-b8b7-4686-9b95-d8916450cb7a",
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 381,
+    "total_tokens": 560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

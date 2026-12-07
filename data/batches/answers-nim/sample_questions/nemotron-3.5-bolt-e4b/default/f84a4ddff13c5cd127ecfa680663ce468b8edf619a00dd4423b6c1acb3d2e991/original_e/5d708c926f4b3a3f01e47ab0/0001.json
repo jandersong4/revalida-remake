@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:21.272976+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "81730ac54de5f7a36d0b1e41023fea5aecb520b318fbe0fffc41119505e8afaf",
+  "elapsed_seconds": 3.918,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está em boa evolução clínica (sem febre, leucograma estável/normal para o contexto, boa evolução pós-trauma) e o foco infeccioso é um swab anal positivo para bacilo Gram-negativo resistente a carbapenêmico (provavelmente *C. difficile* ou outro enterobactéria resistente). Em casos de infecção localizada (colite/proctite) sem sinais sistêmicos de sepse ou infecção grave, a conduta inicial prioritária é a vigilância clínica e a implementação de precauções de contato para evitar a transmissão hospitalar. Iniciar antibiótico (B) sem confirmação de infecção invasiva ou piora clínica pode ser desnecessário ou prejudicial (risco de resistência). Encaminhamento a centro especializado (A) não é a prioridade imediata, pois a evolução é boa. Precaução de gotículas (D) é inadequada, pois a transmissão fecal-oral/contato é a via principal. Portanto, observar o quadro e instituir precaução de contato é a conduta mais adequada neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está em boa evolução clínica (sem febre, leucograma estável/normal para o contexto, boa evolução pós-trauma) e o foco infeccioso é um swab anal positivo para bacilo Gram-negativo resistente a carbapenêmico (provavelmente *C. difficile* ou outro enterobactéria resistente). Em casos de infecção localizada (colite/proctite) sem sinais sistêmicos de sepse ou infecção grave, a conduta inicial prioritária é a vigilância clínica e a implementação de precauções de contato para evitar a transmissão hospitalar. Iniciar antibiótico (B) sem confirmação de infecção invasiva ou piora clínica pode ser desnecessário ou prejudicial (risco de resistência). Encaminhamento a centro especializado (A) não é a prioridade imediata, pois a evolução é boa. Precaução de gotículas (D) é inadequada, pois a transmissão fecal-oral/contato é a via principal. Portanto, observar o quadro e instituir precaução de contato é a conduta mais adequada neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c71a8c92-8d69-4e18-ab6d-57b65ac7fafc",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 346,
+    "total_tokens": 585,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

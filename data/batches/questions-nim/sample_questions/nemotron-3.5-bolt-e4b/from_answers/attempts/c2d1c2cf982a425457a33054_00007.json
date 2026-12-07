@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_40",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 7,
+  "attempt_in_pass": 7,
+  "max_tokens": 1200,
+  "prompt_sha256": "0bedafdee515e63cda731f9d30325c90c874c204034842ffd272e0c79fc4a118",
+  "timestamp": "2026-11-27T05:35:26.824880+00:00",
+  "raw_response": {
+    "id": "chatcmpl-8acdbb65-94a3-46c2-af23-2e323896c5a4",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Qual das seguintes doenças neurodegenerativas é caracterizada primariamente por bradicinesia, rigidez e tremor de repouso, sendo a mais comum entre as opções listadas?\\nA) tremor essencial.\\nB) paralisia supranuclear progressiva.\\nC) doença de Huntington.\\nD) doença de Parkinson.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795757727,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 73,
+      "prompt_tokens": 262,
+      "total_tokens": 335,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-8acdbb65-94a3-46c2-af23-2e323896c5a4",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Qual das seguintes doenças neurodegenerativas é caracterizada primariamente por bradicinesia, rigidez e tremor de repouso, sendo a mais comum entre as opções listadas?\\nA) tremor essencial.\\nB) paralisia supranuclear progressiva.\\nC) doença de Huntington.\\nD) doença de Parkinson.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 262,
+    "total_tokens": 335,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

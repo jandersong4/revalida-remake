@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:05.604412+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "18ed684af16f5661f084240befb82dac4b3b36cbfdf77a17be5fcecf325d52d3",
+  "elapsed_seconds": 5.397,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais de choque hemorrágico (hipotensão 80x40 mmHg, taquicardia 110 bpm, descorado) após sangramento digestivo alto refratário à hemostasia endoscópica inicial (Classificação Ia de Forrest). Este quadro é uma emergência médica grave que exige suporte hemodinâmico imediato em Terapia Intensiva. O tratamento deve ser multimodal: 1) Suporte hemodinâmico em UTI; 2) Terapia farmacológica agressiva (IBP IV em dose alta) para prevenir novas lesões e facilitar a cicatrização; 3) Avaliação para intervenção mais agressiva, que, neste caso de re-sangramento grave, pode incluir tratamento operatório (cirurgia) ou angiografia/embolização, mas a estabilização em UTI e a preparação para intervenção definitiva (cirúrgica ou endovascular) são prioritárias. A alternativa B engloba o manejo crítico (UTI), a terapia farmacológica essencial (IBP) e a necessidade de escalonamento para tratamento definitivo (operatório), sendo a mais completa e adequada para um paciente em choque refratário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de choque hemorrágico (hipotensão 80x40 mmHg, taquicardia 110 bpm, descorado) após sangramento digestivo alto refratário à hemostasia endoscópica inicial (Classificação Ia de Forrest). Este quadro é uma emergência médica grave que exige suporte hemodinâmico imediato em Terapia Intensiva. O tratamento deve ser multimodal: 1) Suporte hemodinâmico em UTI; 2) Terapia farmacológica agressiva (IBP IV em dose alta) para prevenir novas lesões e facilitar a cicatrização; 3) Avaliação para intervenção mais agressiva, que, neste caso de re-sangramento grave, pode incluir tratamento operatório (cirurgia) ou angiografia/embolização, mas a estabilização em UTI e a preparação para intervenção definitiva (cirúrgica ou endovascular) são prioritárias. A alternativa B engloba o manejo crítico (UTI), a terapia farmacológica essencial (IBP) e a necessidade de escalonamento para tratamento definitivo (operatório), sendo a mais completa e adequada para um paciente em choque refratário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3beec960-927a-4141-bb8e-16791f9170f0",
+  "usage": {
+    "completion_tokens": 262,
+    "prompt_tokens": 464,
+    "total_tokens": 726,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

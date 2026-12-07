@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_18",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "96851db28778019abc29fc87e443d283d3231df476ea23750aee96894b6c4624",
+  "timestamp": "2026-11-27T14:13:51.729587+00:00",
+  "raw_response": {
+    "id": "chatcmpl-6737f67f-d223-496c-b5fb-10019b1d7063",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A gestante foi diagnosticada com sífilis primária e iniciou tratamento adequado no terceiro trimestre da gestação. O recém-nascido, termo, capurro de 39 semanas e 4 dias, peso: 3.450 g, estatura: 49 cm e apgar: 9-10; ele está assintomático e com exame físico sem alterações. Houve a coleta de sorologias da mãe e do RN. Os resultados do VDRL mostram títulos maternos de 1:4 e títulos do RN de 1:32. Em relação ao recém-nascido, a conduta a ser adotada é\\nA) fazer seguimento ambulatorial com novas coletas de VRDL nas consultas de rotina.\\nB) solicitar radiografia de ossos longos e hemograma e notificar sífilis congênita se exames alterados.\\nC) notificar sífilis congênita, solicitar líquor, radiografia de ossos longos, hemograma e iniciar tratamento.\\nD) notificar sífilis congênita e iniciar tratamento com penicilina cristalina endovenosa por 10 dias.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788831,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 260,
+      "prompt_tokens": 465,
+      "total_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-6737f67f-d223-496c-b5fb-10019b1d7063",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A gestante foi diagnosticada com sífilis primária e iniciou tratamento adequado no terceiro trimestre da gestação. O recém-nascido, termo, capurro de 39 semanas e 4 dias, peso: 3.450 g, estatura: 49 cm e apgar: 9-10; ele está assintomático e com exame físico sem alterações. Houve a coleta de sorologias da mãe e do RN. Os resultados do VDRL mostram títulos maternos de 1:4 e títulos do RN de 1:32. Em relação ao recém-nascido, a conduta a ser adotada é\\nA) fazer seguimento ambulatorial com novas coletas de VRDL nas consultas de rotina.\\nB) solicitar radiografia de ossos longos e hemograma e notificar sífilis congênita se exames alterados.\\nC) notificar sífilis congênita, solicitar líquor, radiografia de ossos longos, hemograma e iniciar tratamento.\\nD) notificar sífilis congênita e iniciar tratamento com penicilina cristalina endovenosa por 10 dias.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 465,
+    "total_tokens": 725,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

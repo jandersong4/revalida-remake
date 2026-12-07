@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:10.901508+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "17665df4ab15420b51daa913dd7b9528707195775205bc5fbcbc1bc1f1cf0145",
+  "elapsed_seconds": 3.345,
+  "text": "{\"answer\": \"C\", \"justification\": \"Um nódulo pulmonar sólido único de 18 mm em um paciente de alto risco (tabagista pesado, 39 anos/maço) requer uma melhor caracterização antes de decidir sobre a biópsia. A tomografia de tórax com contraste (TC com contraste) é essencial para avaliar a vascularização do nódulo, a presença de invasão vascular ou linfonodal, e para melhor diferenciar lesões benignas de malignas, auxiliando na estratificação de risco (por exemplo, usando critérios como o Fleischner Society Guidelines, embora este nódulo já exija mais investigação). A broncoscopia (B) ou biópsia guiada (D) podem ser realizadas após a melhor caracterização por TC com contraste, ou se a TC for inconclusiva. O controle anual (A) é inadequado para um nódulo de 18 mm em alto risco. Portanto, a TC com contraste é o próximo passo diagnóstico mais adequado para otimizar a conduta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Um nódulo pulmonar sólido único de 18 mm em um paciente de alto risco (tabagista pesado, 39 anos/maço) requer uma melhor caracterização antes de decidir sobre a biópsia. A tomografia de tórax com contraste (TC com contraste) é essencial para avaliar a vascularização do nódulo, a presença de invasão vascular ou linfonodal, e para melhor diferenciar lesões benignas de malignas, auxiliando na estratificação de risco (por exemplo, usando critérios como o Fleischner Society Guidelines, embora este nódulo já exija mais investigação). A broncoscopia (B) ou biópsia guiada (D) podem ser realizadas após a melhor caracterização por TC com contraste, ou se a TC for inconclusiva. O controle anual (A) é inadequado para um nódulo de 18 mm em alto risco. Portanto, a TC com contraste é o próximo passo diagnóstico mais adequado para otimizar a conduta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7ab45fe6-dbde-4294-afb5-189e4f97c927",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 360,
+    "total_tokens": 582,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-13T20:07:34.692440+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e04c585340ba72693523fd31413f1abb885ae791701c685b82017daca092d786",
+  "elapsed_seconds": 2.438,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro clássico de ameaça de aborto. Os principais critérios são: sangramento vaginal no primeiro trimestre, ausência de coágulos ou tecidos expelidos, dor abdominal leve e intermitente, sinais vitais estáveis (sem choque), colo uterino fechado ao toque e beta-hCG positiva e em aumento (23.400 mIU/mL, consistente com gestação de aproximadamente 7 semanas). O diagnóstico de gestação ectópica (A) é menos provável devido ao colo uterino fechado e à ausência de sinais de alerta hemodinâmica. O aborto incompleto (C) seria caracterizado pela expulsão de tecidos ou coágulos, o que não ocorreu. O aborto em evolução (D) seria caracterizado por colo uterino aberto, o que não é o caso aqui. A conduta adequada para ameaça de aborto é o repouso relativo, observação clínica e controle dos sintomas, sem necessidade de intervenção cirúrgica imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro clássico de ameaça de aborto. Os principais critérios são: sangramento vaginal no primeiro trimestre, ausência de coágulos ou tecidos expelidos, dor abdominal leve e intermitente, sinais vitais estáveis (sem choque), colo uterino fechado ao toque e beta-hCG positiva e em aumento (23.400 mIU/mL, consistente com gestação de aproximadamente 7 semanas). O diagnóstico de gestação ectópica (A) é menos provável devido ao colo uterino fechado e à ausência de sinais de alerta hemodinâmica. O aborto incompleto (C) seria caracterizado pela expulsão de tecidos ou coágulos, o que não ocorreu. O aborto em evolução (D) seria caracterizado por colo uterino aberto, o que não é o caso aqui. A conduta adequada para ameaça de aborto é o repouso relativo, observação clínica e controle dos sintomas, sem necessidade de intervenção cirúrgica imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-43ec44fa-b5e5-45de-9101-5af89dde7116",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 415,
+    "total_tokens": 658,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

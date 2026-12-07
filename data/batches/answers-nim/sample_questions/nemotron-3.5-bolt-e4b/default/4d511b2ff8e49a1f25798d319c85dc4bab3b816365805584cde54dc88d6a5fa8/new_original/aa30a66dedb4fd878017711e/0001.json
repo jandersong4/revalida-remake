@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:18:37.085857+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ca958057d6a777db68e7da98e5a1b8595b36aadd0df120be2fcae0e887383b45",
+  "elapsed_seconds": 3.772,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sinais de exacerbação asmática moderada a grave (dispneia, taquipneia (22 irpm), taquicardia (102 bpm), sibilos expiratórios, e necessidade de intervenção em emergência, apesar de saturação de 95%). A interrupção da corticoide inalatória (beclometasona) e a recorrência de crises (1-2/semana antes do tratamento) indicam controle inadequado. O manejo inicial de exacerbações moderadas a graves em emergência deve incluir broncodilatador de curta ação (Salbutamol) em doses repetidas (ex: 4 jatos a cada 2 horas) e corticosteroide sistêmico (Hidrocortisona EV) para reduzir a inflamação. A opção C reflete este protocolo de estabilização aguda. As opções A e D são inadequadas porque liberam a paciente sem tratamento sistêmico adequado para a inflamação aguda (A não trata a inflamação sistemicamente; D usa prednisona oral, que é menos imediata que a EV em um quadro agudo, e a frequência de salbutamol é menos agressiva que o necessário inicialmente). A opção B é incorreta, pois há um manejo claro a ser feito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais de exacerbação asmática moderada a grave (dispneia, taquipneia (22 irpm), taquicardia (102 bpm), sibilos expiratórios, e necessidade de intervenção em emergência, apesar de saturação de 95%). A interrupção da corticoide inalatória (beclometasona) e a recorrência de crises (1-2/semana antes do tratamento) indicam controle inadequado. O manejo inicial de exacerbações moderadas a graves em emergência deve incluir broncodilatador de curta ação (Salbutamol) em doses repetidas (ex: 4 jatos a cada 2 horas) e corticosteroide sistêmico (Hidrocortisona EV) para reduzir a inflamação. A opção C reflete este protocolo de estabilização aguda. As opções A e D são inadequadas porque liberam a paciente sem tratamento sistêmico adequado para a inflamação aguda (A não trata a inflamação sistemicamente; D usa prednisona oral, que é menos imediata que a EV em um quadro agudo, e a frequência de salbutamol é menos agressiva que o necessário inicialmente). A opção B é incorreta, pois há um manejo claro a ser feito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f7b10f36-0bea-4062-82bc-eb952d7baba5",
+  "usage": {
+    "completion_tokens": 292,
+    "prompt_tokens": 509,
+    "total_tokens": 801,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

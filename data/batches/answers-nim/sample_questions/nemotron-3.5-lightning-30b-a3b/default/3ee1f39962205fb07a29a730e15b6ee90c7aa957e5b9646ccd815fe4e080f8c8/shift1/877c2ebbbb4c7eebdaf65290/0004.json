@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:53.849076+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "85bab5e5615dd33823d72e0ca27404ed72bd84b1d487cd4f527b7057b430dfa7",
+  "elapsed_seconds": 2.614,
+  "text": "{\"answer\":\"A\",\"justification\":\"A paciente apresenta um quadro de exacerbação de asma moderada/grave que não respondeu completamente ao tratamento inicial padrão (salbutamol e prednisona oral), mantendo sibilos persistentes e peak flow em 60% do previsto. Segundo as diretrizes de manejo de exacerbação de asma, quando há insuficiente resposta ao tratamento inicial com broncodilatadores e corticosteroides, o próximo passo é a administração de ipratrópio (antagonista muscarínico) e terapia com magnésio intravenoso (magnésio sulfato), que possuem efeito broncodilatador adjuvante e ajudam na reversão do obstrutivo brônquico. A alternativa A indica a associação desses fármacos e a manutenção em observação, sendo a conduta mais adequada para este cenário de quase-resposta ao tratamento inicial. As outras alternativas são inadequadas: B propõe repetir salbutamol sem adicionar classe farmacológica diferente; C, embora utilize ipratrópio, não inclui o magnésio intravenoso e a frequência de 1/1 hora pode ser menos eficaz que o esquema de 20/20 minutos em exacerbações mais significativas; D indica intubação imediata, que não é necessária pois a paciente está hemodinamicamente estável e com saturação adequada após o tratamento inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta um quadro de exacerbação de asma moderada/grave que não respondeu completamente ao tratamento inicial padrão (salbutamol e prednisona oral), mantendo sibilos persistentes e peak flow em 60% do previsto. Segundo as diretrizes de manejo de exacerbação de asma, quando há insuficiente resposta ao tratamento inicial com broncodilatadores e corticosteroides, o próximo passo é a administração de ipratrópio (antagonista muscarínico) e terapia com magnésio intravenoso (magnésio sulfato), que possuem efeito broncodilatador adjuvante e ajudam na reversão do obstrutivo brônquico. A alternativa A indica a associação desses fármacos e a manutenção em observação, sendo a conduta mais adequada para este cenário de quase-resposta ao tratamento inicial. As outras alternativas são inadequadas: B propõe repetir salbutamol sem adicionar classe farmacológica diferente; C, embora utilize ipratrópio, não inclui o magnésio intravenoso e a frequência de 1/1 hora pode ser menos eficaz que o esquema de 20/20 minutos em exacerbações mais significativas; D indica intubação imediata, que não é necessária pois a paciente está hemodinamicamente estável e com saturação adequada após o tratamento inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6bfbf2b1-94fd-4f99-9a07-68588b5be77a",
+  "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 633,
+    "total_tokens": 951,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

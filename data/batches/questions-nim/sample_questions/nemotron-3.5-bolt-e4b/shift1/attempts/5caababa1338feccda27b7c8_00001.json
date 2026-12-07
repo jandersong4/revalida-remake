@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_10",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "d9253894091f18320ae6dbe2f1d4bbf8f5055feb02326cec8e547d23c110f33f",
+  "timestamp": "2026-11-27T04:25:11.214045+00:00",
+  "raw_response": {
+    "id": "chatcmpl-de8cb7ac-8c24-4794-b5cf-3cb494a4dd1d",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário de vigilância epidemiológica de infecções respiratórias com suspeita de SARS-CoV-2, e considerando as diretrizes de biossegurança para coleta de material potencialmente gerador de aerossol, qual conjunto de Equipamentos de Proteção Individual (EPI) representa uma proteção adequada e recomendada para os profissionais de saúde, em um contexto de prevenção de aerossóis?\\nA) gorro descartável, protetor facial, máscara PFF2 e avental de pano.\\nB) óculos de proteção, máscara cirúrgica e avental de mangas compridas.\\nC) gorro descartável, óculos de proteção ou protetor facial, máscara PFF2 (N95 ou equivalente), avental de mangas compridas, luva de procedimento e calçados fechados.\\nD) gorro descartável, óculos de proteção ou protetor facial, máscara de pano/tecido (dupla camada), avental de mangas compridas, luva de procedimento e calçados fechados.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753511,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 220,
+      "prompt_tokens": 489,
+      "total_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-de8cb7ac-8c24-4794-b5cf-3cb494a4dd1d",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário de vigilância epidemiológica de infecções respiratórias com suspeita de SARS-CoV-2, e considerando as diretrizes de biossegurança para coleta de material potencialmente gerador de aerossol, qual conjunto de Equipamentos de Proteção Individual (EPI) representa uma proteção adequada e recomendada para os profissionais de saúde, em um contexto de prevenção de aerossóis?\\nA) gorro descartável, protetor facial, máscara PFF2 e avental de pano.\\nB) óculos de proteção, máscara cirúrgica e avental de mangas compridas.\\nC) gorro descartável, óculos de proteção ou protetor facial, máscara PFF2 (N95 ou equivalente), avental de mangas compridas, luva de procedimento e calçados fechados.\\nD) gorro descartável, óculos de proteção ou protetor facial, máscara de pano/tecido (dupla camada), avental de mangas compridas, luva de procedimento e calçados fechados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 489,
+    "total_tokens": 709,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:07:43.621547+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "63e87f0f7bec1c39c409b883904c3c45f187519c90c02155db771cabb7158da0",
+  "elapsed_seconds": 3.333,
+  "text": "{\"answer\": \"D\", \"justification\": \"De acordo com as diretrizes atuais de reanimação neonatal (como as do ILCOR/NRP), se os passos iniciais (secagem, estímulo tátil, posicionamento, e, se necessário, oxigênio inalatório) realizados em até 30 segundos não restaurarem a respiração (o RN permanece em apneia), a próxima etapa crucial é a ventilação com pressão positiva (VPP) por máscara. A opção A (oxigênio inalatório) é um passo inicial, mas se a apneia persiste após os primeiros 30 segundos, a VPP é necessária. A opção B (entubação) é reservada para falha da VPP ou necessidade de ventilação avançada; a opção C (estímulo tátil) já foi realizada nos passos iniciais. Portanto, a VPP é a conduta adequada neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes atuais de reanimação neonatal (como as do ILCOR/NRP), se os passos iniciais (secagem, estímulo tátil, posicionamento, e, se necessário, oxigênio inalatório) realizados em até 30 segundos não restaurarem a respiração (o RN permanece em apneia), a próxima etapa crucial é a ventilação com pressão positiva (VPP) por máscara. A opção A (oxigênio inalatório) é um passo inicial, mas se a apneia persiste após os primeiros 30 segundos, a VPP é necessária. A opção B (entubação) é reservada para falha da VPP ou necessidade de ventilação avançada; a opção C (estímulo tátil) já foi realizada nos passos iniciais. Portanto, a VPP é a conduta adequada neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-37d2a223-4a0f-48dc-bea0-9062492d892f",
+  "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 331,
+    "total_tokens": 529,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:00.670240+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f8150fc4bc2db44b1d814b0fe52fdf11c652584935837a1d4afcfbfc6964d062",
+  "elapsed_seconds": 3.589,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está hemodinamicamente estável, consciente, orientado, sem sinais de infecção ativa (ausência de febre e sinais locais) e com leucograma dentro da normalidade (6.500/mm³). Escoriações superficiais em um paciente estável não requerem encaminhamento imediato a um centro especializado de trauma (A) nem antibiótico profilático sem indicação clara de infecção ou alto risco (B). A precaução de contato (C) é a medida de controle de infecção mais apropriada para lesões de pele, visando prevenir a transmissão de microrganismos, mas o manejo inicial é a observação clínica, pois o quadro é leve. A precaução de gotículas (D) é inadequada para lesões de pele, e o banho com clorexidina é parte do cuidado local, mas a observação clínica é prioritária antes de medidas mais restritivas ou invasivas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está hemodinamicamente estável, consciente, orientado, sem sinais de infecção ativa (ausência de febre e sinais locais) e com leucograma dentro da normalidade (6.500/mm³). Escoriações superficiais em um paciente estável não requerem encaminhamento imediato a um centro especializado de trauma (A) nem antibiótico profilático sem indicação clara de infecção ou alto risco (B). A precaução de contato (C) é a medida de controle de infecção mais apropriada para lesões de pele, visando prevenir a transmissão de microrganismos, mas o manejo inicial é a observação clínica, pois o quadro é leve. A precaução de gotículas (D) é inadequada para lesões de pele, e o banho com clorexidina é parte do cuidado local, mas a observação clínica é prioritária antes de medidas mais restritivas ou invasivas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b6c0a8da-a210-46b2-b7a2-38f940a3597e",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 337,
+    "total_tokens": 547,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:21.271933+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "051b50f375c08b411dde4f1901109d0a76a9ae061db1d6976abf414108e07e22",
+  "elapsed_seconds": 3.008,
+  "text": "{\"answer\": \"B\", \"justification\": \"A questão pede um agente anestésico local com o menor tempo de latência e outro com o maior tempo de ação. A lidocaína é conhecida por ter um tempo de latência relativamente rápido entre os agentes comuns, enquanto a bupivacaína é um anestésico de ação prolongada (maior tempo de ação) devido à sua lipossolubilidade e metabolismo mais lento. As opções A, C e D envolvem mepivacaína e cloroprocaína, que geralmente não apresentam o perfil ideal de menor latência e maior ação em comparação com a combinação lidocaína/bupivacaína. Portanto, a combinação Lidocaína (menor latência) e Bupivacaína (maior tempo de ação) é a mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A questão pede um agente anestésico local com o menor tempo de latência e outro com o maior tempo de ação. A lidocaína é conhecida por ter um tempo de latência relativamente rápido entre os agentes comuns, enquanto a bupivacaína é um anestésico de ação prolongada (maior tempo de ação) devido à sua lipossolubilidade e metabolismo mais lento. As opções A, C e D envolvem mepivacaína e cloroprocaína, que geralmente não apresentam o perfil ideal de menor latência e maior ação em comparação com a combinação lidocaína/bupivacaína. Portanto, a combinação Lidocaína (menor latência) e Bupivacaína (maior tempo de ação) é a mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b618aa60-cf41-4b37-886b-aedf6b785cc8",
+  "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 284,
+    "total_tokens": 458,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

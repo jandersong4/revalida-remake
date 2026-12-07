@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:39.771056+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ed9d2086e4d68a46c904153b73af05bd36271f39f05b4ce7eb0a55facba4979f",
+  "elapsed_seconds": 2.331,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta insuficiência renal crônica, o que prejudica a excreção de potássio. Os achados clínicos (fraqueza muscular, palpitações, pulso irregular) e eletrocardiográficos (ondas T apiculadas e alargamento do complexo QRS) são clássicos de hipercalemia. A hipercalemia é a consequência mais provável em um paciente com DRC que apresenta esses sinais e sintomas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta insuficiência renal crônica, o que prejudica a excreção de potássio. Os achados clínicos (fraqueza muscular, palpitações, pulso irregular) e eletrocardiográficos (ondas T apiculadas e alargamento do complexo QRS) são clássicos de hipercalemia. A hipercalemia é a consequência mais provável em um paciente com DRC que apresenta esses sinais e sintomas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-07c49b5b-2a90-4ce3-ad0b-b446b479629f",
+  "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 288,
+    "total_tokens": 391,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:25.490919+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_25",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7003d6f5c612149d7a3babaa705e34bc1df2a40b374dc95908331c498b7d3ce2",
+  "elapsed_seconds": 3.113,
+  "text": "{\"answer\": \"C\", \"justification\": \"O atestado de óbito deve ser preenchido pelo médico que atestou o óbito, que neste caso é o médico de família, pois ele realizou a avaliação clínica e constatou o óbito, e não há suspeita de violência ou causas não naturais que exijam perícia legal (legista). A determinação das causas de morte segue uma hierarquia: a causa básica é a doença ou lesão que iniciou a sequência patológica que levou à morte (neste caso, a broncopneumonia/infecção respiratória aguda); as causas antecedentes são as condições crônicas que predisponham ou agravaram o quadro (DPOC); e as causas contribuintes são as condições prévias que influenciaram o curso da doença (HAS, hemiplegia e sequela de AVC). A alternativa C reflete corretamente o preenchimento pelo médico de família e a correta hierarquização das causas de morte.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O atestado de óbito deve ser preenchido pelo médico que atestou o óbito, que neste caso é o médico de família, pois ele realizou a avaliação clínica e constatou o óbito, e não há suspeita de violência ou causas não naturais que exijam perícia legal (legista). A determinação das causas de morte segue uma hierarquia: a causa básica é a doença ou lesão que iniciou a sequência patológica que levou à morte (neste caso, a broncopneumonia/infecção respiratória aguda); as causas antecedentes são as condições crônicas que predisponham ou agravaram o quadro (DPOC); e as causas contribuintes são as condições prévias que influenciaram o curso da doença (HAS, hemiplegia e sequela de AVC). A alternativa C reflete corretamente o preenchimento pelo médico de família e a correta hierarquização das causas de morte.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6d886669-b313-488f-b49e-86ccf84b8c6d",
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 682,
+    "total_tokens": 895,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

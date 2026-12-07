@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:27.933102+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "aa2c3c0cb8e88ec6534a1c3b90a4c054d72d9b794ffe04441a5dc1d3d5b7bc75",
+  "elapsed_seconds": 3.336,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta choque hemorrágico (hipotensão, taquicardia, descorado) secundário a úlcera gástrica sangrante refratária à hemostasia endoscópica. A prioridade imediata é a estabilização hemodinâmica em ambiente de terapia intensiva. Como a via endoscópica falhou, a próxima etapa mais definitiva e necessária para controle do sangramento refratário é a intervenção cirúrgica (tratamento operatório). O uso de inibidor de bomba de prótons (IBP) em dose adequada é padrão para controle da acidez e prevenção de recidiva, mas não é a conduta salvadora neste momento de instabilidade grave. A opção B abrange a necessidade de suporte avançado (TI), tratamento medicamentoso de suporte (IBP) e a intervenção definitiva (cirurgia), sendo a mais completa e adequada para um sangramento refratário e instável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta choque hemorrágico (hipotensão, taquicardia, descorado) secundário a úlcera gástrica sangrante refratária à hemostasia endoscópica. A prioridade imediata é a estabilização hemodinâmica em ambiente de terapia intensiva. Como a via endoscópica falhou, a próxima etapa mais definitiva e necessária para controle do sangramento refratário é a intervenção cirúrgica (tratamento operatório). O uso de inibidor de bomba de prótons (IBP) em dose adequada é padrão para controle da acidez e prevenção de recidiva, mas não é a conduta salvadora neste momento de instabilidade grave. A opção B abrange a necessidade de suporte avançado (TI), tratamento medicamentoso de suporte (IBP) e a intervenção definitiva (cirurgia), sendo a mais completa e adequada para um sangramento refratário e instável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-84c9b58c-f2e6-4c61-8739-7a5318ce4552",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 367,
+    "total_tokens": 581,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

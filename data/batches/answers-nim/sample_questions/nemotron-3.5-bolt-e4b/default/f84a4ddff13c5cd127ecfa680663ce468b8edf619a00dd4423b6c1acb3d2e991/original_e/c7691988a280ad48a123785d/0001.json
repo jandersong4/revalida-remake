@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:07:33.136053+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ebbdace37c842330fd8435a5cbcc710ca51f4c937dbf078fc9d1f3e94234ddd3",
+  "elapsed_seconds": 2.721,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta pH de 7,22 (acidemia). O pCO2 é 48 mmHg (elevado, indicando acidose respiratória), e o bicarbonato é 12,5 mEq/L (diminuído, indicando acidose metabólica). A acidose metabólica é evidente pelo baixo bicarbonato e BE negativo (-13). A acidose respiratória é evidente pelo pCO2 elevado. Como ambos os distúrbios estão presentes e contribuindo para a acidemia (pH baixo), o diagnóstico correto é acidose mista, respiratória e metabólica. A compensação esperada seria uma hiperventilação (pCO2 baixo) para a acidose metabólica, e uma retenção de CO2 (pCO2 alto) para a acidose respiratória. Neste caso, ambos os componentes estão presentes, caracterizando um distúrbio misto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta pH de 7,22 (acidemia). O pCO2 é 48 mmHg (elevado, indicando acidose respiratória), e o bicarbonato é 12,5 mEq/L (diminuído, indicando acidose metabólica). A acidose metabólica é evidente pelo baixo bicarbonato e BE negativo (-13). A acidose respiratória é evidente pelo pCO2 elevado. Como ambos os distúrbios estão presentes e contribuindo para a acidemia (pH baixo), o diagnóstico correto é acidose mista, respiratória e metabólica. A compensação esperada seria uma hiperventilação (pCO2 baixo) para a acidose metabólica, e uma retenção de CO2 (pCO2 alto) para a acidose respiratória. Neste caso, ambos os componentes estão presentes, caracterizando um distúrbio misto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6dfa351a-e55e-4f87-9f95-50bd2c1e2d42",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 410,
+    "total_tokens": 612,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

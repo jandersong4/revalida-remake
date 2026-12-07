@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:34.026332+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "694e90f378bd9f3b1fb2397972c6f8fe96a39d772262bad787928ad8878da05b",
+  "elapsed_seconds": 2.649,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro crônico (4 meses de secreção ocasional) de fístula perianal, sem sinais flogísticos agudos (infecção ativa ou abscesso). A drenagem em pronto-socorro (A) é indicada para abscessos agudos, não para fístulas crônicas. O manejo inicial de fístulas perianais crônicas, sem sinais de infecção aguda, deve ser feito em ambulatório especializado (coloproctologia) para avaliação completa, definição do tipo de fístula e planejamento do tratamento definitivo (que pode incluir cirurgia ou manejo conservador), e não apenas com antibioticoterapia empírica (C e D), que não resolve a causa estrutural da fístula.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro crônico (4 meses de secreção ocasional) de fístula perianal, sem sinais flogísticos agudos (infecção ativa ou abscesso). A drenagem em pronto-socorro (A) é indicada para abscessos agudos, não para fístulas crônicas. O manejo inicial de fístulas perianais crônicas, sem sinais de infecção aguda, deve ser feito em ambulatório especializado (coloproctologia) para avaliação completa, definição do tipo de fístula e planejamento do tratamento definitivo (que pode incluir cirurgia ou manejo conservador), e não apenas com antibioticoterapia empírica (C e D), que não resolve a causa estrutural da fístula.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a33d18d0-f55b-4367-8f5d-f0db64a56ed1",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 332,
+    "total_tokens": 499,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

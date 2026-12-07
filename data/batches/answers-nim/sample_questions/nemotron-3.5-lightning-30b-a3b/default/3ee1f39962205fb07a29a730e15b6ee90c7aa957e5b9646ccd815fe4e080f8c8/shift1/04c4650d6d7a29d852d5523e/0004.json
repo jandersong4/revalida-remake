@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:47:09.579006+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a733977285e437385fcbff81d27a7e4a5863ce9dc0105bc4012c33e3e503ce9a",
+  "elapsed_seconds": 1.673,
+  "text": "{\"answer\":\"A\",\"justification\":\"A conduta correta é solicitar a dosagem de anticorpos irregulares e, caso negativa, aplicar a imunoglobulina anti-D. A imunoglobulina anti-D deve ser administrada profilaticicamente após qualquer evento sensitizante (como trauma abdominal) em gestantes RhD-negativas, independentemente do tipo sanguíneo do parceiro. No entanto, a administração da imunoglobulina deve ser precedida ou acompanhada da verificação do status sorológico da gestante. Se a paciente já possuir anticorpos irregulares (já sensibilizada), a aplicação de anti-D não é indicada e pode mascarar o quadro. Portanto, o primeiro passo é investigar se há já existente imunização. Caso o teste seja negativo, procede-se com a profilaxia com anti-D. As outras alternativas são incorretas porque sugerem aplicação da imunoglobulina sem confirmação do status sorológico (B, C) ou esquema de aplicação inadequado (D).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A conduta correta é solicitar a dosagem de anticorpos irregulares e, caso negativa, aplicar a imunoglobulina anti-D. A imunoglobulina anti-D deve ser administrada profilaticicamente após qualquer evento sensitizante (como trauma abdominal) em gestantes RhD-negativas, independentemente do tipo sanguíneo do parceiro. No entanto, a administração da imunoglobulina deve ser precedida ou acompanhada da verificação do status sorológico da gestante. Se a paciente já possuir anticorpos irregulares (já sensibilizada), a aplicação de anti-D não é indicada e pode mascarar o quadro. Portanto, o primeiro passo é investigar se há já existente imunização. Caso o teste seja negativo, procede-se com a profilaxia com anti-D. As outras alternativas são incorretas porque sugerem aplicação da imunoglobulina sem confirmação do status sorológico (B, C) ou esquema de aplicação inadequado (D).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e2641e70-1dc9-46d8-9535-f1b7c72a8300",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 401,
+    "total_tokens": 625,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

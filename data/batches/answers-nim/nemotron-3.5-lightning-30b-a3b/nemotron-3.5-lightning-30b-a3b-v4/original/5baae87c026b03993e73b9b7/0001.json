@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:02:33.347072+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_94",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "143be96949b3d9ef0d1b9b0a90e63d18dd3021f6d68532974d14f5da9482e5cf",
+  "elapsed_seconds": 12.001,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais adequada porque o médico tem o dever de informar o paciente sobre o diagnóstico provável e a necessidade do exame, respeitando a autonomia da mesma, mas não pode omitir informações essenciais para a saúde. A paciente tem capacidade de decisão (lúcida e orientada), mas o profissional deve reforçar a importância da histeroscopia diante de um endométrio espesso e heterogêneo, que é um achado de risco para patologias como hiperplasia ou câncer. Omissão do diagnóstico (alternativa C) viola os princípios da ética médica e do consentimento informado. A alternativa A ignora a necessidade de orientação clínica, e a D é desnecessária, pois o médico pode e deve tentar convencer a paciente antes de buscar outro serviço, mantendo o vínculo assistencial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais adequada porque o médico tem o dever de informar o paciente sobre o diagnóstico provável e a necessidade do exame, respeitando a autonomia da mesma, mas não pode omitir informações essenciais para a saúde. A paciente tem capacidade de decisão (lúcida e orientada), mas o profissional deve reforçar a importância da histeroscopia diante de um endométrio espesso e heterogêneo, que é um achado de risco para patologias como hiperplasia ou câncer. Omissão do diagnóstico (alternativa C) viola os princípios da ética médica e do consentimento informado. A alternativa A ignora a necessidade de orientação clínica, e a D é desnecessária, pois o médico pode e deve tentar convencer a paciente antes de buscar outro serviço, mantendo o vínculo assistencial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f17fc6d9-2c2f-4362-a063-34420e5a1208",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 378,
+    "total_tokens": 570,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:07.603241+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e3d948031632c11e7946f80556f378805b1b0e9f29f8b31a41136f7e0bdf894a",
+  "elapsed_seconds": 3.558,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está em tratamento estável para HIV com carga viral indetectável, o que reduz significativamente o risco de tuberculose (TB) ativa, mas a presença de sintomas respiratórios leves e a solicitação de exame de escarro justificam a investigação de TB. No entanto, iniciar o tratamento antituberculose (ATT) sem confirmação laboratorial (cultura) pode levar a resistência medicamentosa, sendo imprudente. Contudo, diante de sintomas sugestivos, a conduta correta é manter o tratamento do HIV (que é estável e não deve ser suspenso desnecessariamente) e iniciar as medidas de investigação e, se houver alta suspeita clínica, iniciar a ATT sob monitoramento rigoroso, mas não suspender o tratamento do HIV. A opção B reflete a necessidade de manter o tratamento do HIV e iniciar a investigação/tratamento de TB de forma proativa, sem esperar apenas o resultado da cultura, mas sem suspender o tratamento antirretroviral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está em tratamento estável para HIV com carga viral indetectável, o que reduz significativamente o risco de tuberculose (TB) ativa, mas a presença de sintomas respiratórios leves e a solicitação de exame de escarro justificam a investigação de TB. No entanto, iniciar o tratamento antituberculose (ATT) sem confirmação laboratorial (cultura) pode levar a resistência medicamentosa, sendo imprudente. Contudo, diante de sintomas sugestivos, a conduta correta é manter o tratamento do HIV (que é estável e não deve ser suspenso desnecessariamente) e iniciar as medidas de investigação e, se houver alta suspeita clínica, iniciar a ATT sob monitoramento rigoroso, mas não suspender o tratamento do HIV. A opção B reflete a necessidade de manter o tratamento do HIV e iniciar a investigação/tratamento de TB de forma proativa, sem esperar apenas o resultado da cultura, mas sem suspender o tratamento antirretroviral.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1ba92976-5549-4c94-bd3d-603cee5a27b7",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 355,
+    "total_tokens": 575,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

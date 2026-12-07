@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:02.848388+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_55",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ed383be3f3549ceaae1812ae1d7ccc08a5fec305682bdee94ffa1b80c9a669f7",
+  "elapsed_seconds": 5.026,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente é imunocomprometido (HIV há 2 anos) e apresenta um quadro de meningoencefalite (cefaleia intensa, febre baixa, confusão mental, rigidez de nuca, vômitos). Em pacientes com HIV, as infecções oportunistas mais comuns que causam meningoencefalite são a criptococose, a toxoplasmose e a tuberculose. A questão lista criptococose, tuberculose, paracoccidioidomicose e toxoplasmose como relevantes na região. A toxoplasmose cerebral/meníngea é uma causa clássica de meningoencefalite em pacientes com AIDS. O diagnóstico de toxoplasmose é primariamente confirmado por métodos sorológicos (como ELISA e/ou imunoensaio) e, em alguns casos, por neuroimagem (tomografia/ressonância) para identificar lesões cerebrais. A alternativa C combina toxoplasmose com os exames sorológicos adequados (imunofluorescência indireta e ELISA), sendo a abordagem diagnóstica mais completa para essa etiologia em imunossuprimidos. As outras opções são menos prováveis ou incompletas: A (criptococose) é possível, mas a toxoplasmose é altamente prevalente. B (paracoccidioidomicose) é menos comum como causa primária de meningoencefalite aguda em HIV. D (tuberculose pulmonar) não explica o quadro meníngeo primário, e a toxoplasmose é mais típica de meningoencefalite em HIV do que a tuberculose pulmonar isolada. Portanto, a alternativa C representa o diagnóstico e os exames complementares mais adequados para a suspeita de toxoplasmose em paciente HIV positivo com meningoencefalite.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente é imunocomprometido (HIV há 2 anos) e apresenta um quadro de meningoencefalite (cefaleia intensa, febre baixa, confusão mental, rigidez de nuca, vômitos). Em pacientes com HIV, as infecções oportunistas mais comuns que causam meningoencefalite são a criptococose, a toxoplasmose e a tuberculose. A questão lista criptococose, tuberculose, paracoccidioidomicose e toxoplasmose como relevantes na região. A toxoplasmose cerebral/meníngea é uma causa clássica de meningoencefalite em pacientes com AIDS. O diagnóstico de toxoplasmose é primariamente confirmado por métodos sorológicos (como ELISA e/ou imunoensaio) e, em alguns casos, por neuroimagem (tomografia/ressonância) para identificar lesões cerebrais. A alternativa C combina toxoplasmose com os exames sorológicos adequados (imunofluorescência indireta e ELISA), sendo a abordagem diagnóstica mais completa para essa etiologia em imunossuprimidos. As outras opções são menos prováveis ou incompletas: A (criptococose) é possível, mas a toxoplasmose é altamente prevalente. B (paracoccidioidomicose) é menos comum como causa primária de meningoencefalite aguda em HIV. D (tuberculose pulmonar) não explica o quadro meníngeo primário, e a toxoplasmose é mais típica de meningoencefalite em HIV do que a tuberculose pulmonar isolada. Portanto, a alternativa C representa o diagnóstico e os exames complementares mais adequados para a suspeita de toxoplasmose em paciente HIV positivo com meningoencefalite.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c373668b-241a-4ca3-a42e-5a808dcb537c",
+  "usage": {
+    "completion_tokens": 382,
+    "prompt_tokens": 391,
+    "total_tokens": 773,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

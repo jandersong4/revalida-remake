@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:13:50.058544+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_70",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "487270c2a5bbf0b204f12505f27b0a01b2e8855aa080f0ac55b701a642749a12",
+  "elapsed_seconds": 2.314,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso descreve um paciente jovem, com história de viagem recente à região amazônica (foco endêmico para malária), início súbito de febre alta, calafrios, cefaleia, mialgia e sinais de comprometimento hepático (fígado e baço palpitáveis). A combinação de febre alta, hepatosplenomegalia e exposição à região amazônica torna a malária a hipótese diagnóstica mais provável. O exame laboratorial de escolha para diagnóstico rápido e direto da malária é a hematoscopia (esfregaço de sangue periférico), que permite a visualização dos parasitas. A conduta adequada inclui o uso de antimaláricos específicos e medidas de suporte, conforme o protocolo de tratamento. As outras alternativas são menos prováveis: Chikungunya geralmente apresenta exantema e dor articular predominante; Febre amarela costuma ter fase de melhora seguida de toxicidade hepática/renal mais grave; Doença de Chagas tem incubação mais longa e manifestações crônicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso descreve um paciente jovem, com história de viagem recente à região amazônica (foco endêmico para malária), início súbito de febre alta, calafrios, cefaleia, mialgia e sinais de comprometimento hepático (fígado e baço palpitáveis). A combinação de febre alta, hepatosplenomegalia e exposição à região amazônica torna a malária a hipótese diagnóstica mais provável. O exame laboratorial de escolha para diagnóstico rápido e direto da malária é a hematoscopia (esfregaço de sangue periférico), que permite a visualização dos parasitas. A conduta adequada inclui o uso de antimaláricos específicos e medidas de suporte, conforme o protocolo de tratamento. As outras alternativas são menos prováveis: Chikungunya geralmente apresenta exantema e dor articular predominante; Febre amarela costuma ter fase de melhora seguida de toxicidade hepática/renal mais grave; Doença de Chagas tem incubação mais longa e manifestações crônicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-24c2b958-5918-4a9f-94ec-939b631e211b",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 515,
+    "total_tokens": 757,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

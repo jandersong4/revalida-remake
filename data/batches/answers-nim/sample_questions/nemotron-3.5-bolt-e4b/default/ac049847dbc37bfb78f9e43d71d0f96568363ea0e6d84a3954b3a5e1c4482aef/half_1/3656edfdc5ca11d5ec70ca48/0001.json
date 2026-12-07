@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:53.743965+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f19e1e3f7c41b035bf9fdb0c4fc390c977eb29ee95825d5f6f17fbd6a3d5f650",
+  "elapsed_seconds": 3.024,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta quadro clínico, radiológico e laboratorial (BAAR positivo) altamente sugestivo de tuberculose pulmonar, em um contexto epidemiológico de alta incidência de TB resistente. Em casos de alta suspeita clínica e positividade bacilar (BAAR positivo), o tratamento não deve ser postergado aguardando culturas, que são demoradas. O tratamento da TB deve ser iniciado precocemente. O esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE) é o padrão inicial. No entanto, devido à alta incidência de TB resistente no município, é crucial coletar amostras para cultura e teste de sensibilidade (DST) *simultaneamente* ao início do tratamento. O tratamento inicial deve ser iniciado imediatamente, e o acompanhamento deve ser feito com reavaliação após a chegada dos resultados da cultura e DST para eventual ajuste do esquema, conforme as diretrizes do Ministério da Saúde (protocolo DOTS/TB).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro clínico, radiológico e laboratorial (BAAR positivo) altamente sugestivo de tuberculose pulmonar, em um contexto epidemiológico de alta incidência de TB resistente. Em casos de alta suspeita clínica e positividade bacilar (BAAR positivo), o tratamento não deve ser postergado aguardando culturas, que são demoradas. O tratamento da TB deve ser iniciado precocemente. O esquema básico (Rifampicina, Isoniazida, Pirazinamida e Etambutol - RIPE) é o padrão inicial. No entanto, devido à alta incidência de TB resistente no município, é crucial coletar amostras para cultura e teste de sensibilidade (DST) *simultaneamente* ao início do tratamento. O tratamento inicial deve ser iniciado imediatamente, e o acompanhamento deve ser feito com reavaliação após a chegada dos resultados da cultura e DST para eventual ajuste do esquema, conforme as diretrizes do Ministério da Saúde (protocolo DOTS/TB).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-45598b10-4706-4618-8896-972e95420815",
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 477,
+    "total_tokens": 696,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

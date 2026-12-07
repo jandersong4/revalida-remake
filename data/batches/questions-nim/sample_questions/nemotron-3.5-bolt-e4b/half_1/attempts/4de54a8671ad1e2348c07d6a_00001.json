@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_27",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "4cb7dc2dd2b5fb8d120b2c89efbe1df341b872fb15f27cd1ba8708b9f6a9b98b",
+  "timestamp": "2026-11-27T13:52:25.751226+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d67fbb7c-e76a-4ff7-ad95-5f02aaeae749",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um homem de 23 anos de idade, membro de um grupo de usuário de drogas ilícitas injetáveis, comparece à consulta no ambulatório de clínica médica com relato de \\\"olhos amarelos e urina cor de mate\\\". Segundo informa, seu quadro clínico iniciou-se há cerca de 12 dias com mal-estar, febre (cerca de 38 °C), coriza e mialgias. Dois dias após, observou disgeusia e anosmia, além de diarreia. Procurou unidade de pronto atendimento, sendo agendada pesquisa para COVID-19, que foi realizada no 5.º dia de evolução da doença, com resultado negativo. Passou a apresentar, também, dor abdominal (especialmente no hipocôndrio direito) e fadiga vespertina. Adicionalmente, o paciente relata uso injetável de substâncias por mais de 5 anos e exames laboratoriais iniciais mostram elevação de AST e ALT, além de bilirrubina total elevada, sem evidência de sorologia positiva para HCV ou HBV no momento da consulta inicial.\\n\\nA) hepatite viral pelo vírus da hepatite C, por ser a causa mais comum de hepatite viral de apresentação aguda.\\nB) hepatite autoimune do tipo 1, em função do gênero do paciente (sexo masculino) e do nível de transaminases.\\nC) hepatite viral aguda pelo vírus da hepatite B, em razão do paciente ser usuário de drogas ilícitas injetáveis.\\nD) leptospirose íctero-hemorrágica, em razão do leucograma e níveis séricos das aminotransferases.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787547,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 360,
+      "prompt_tokens": 529,
+      "total_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-d67fbb7c-e76a-4ff7-ad95-5f02aaeae749",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um homem de 23 anos de idade, membro de um grupo de usuário de drogas ilícitas injetáveis, comparece à consulta no ambulatório de clínica médica com relato de \\\"olhos amarelos e urina cor de mate\\\". Segundo informa, seu quadro clínico iniciou-se há cerca de 12 dias com mal-estar, febre (cerca de 38 °C), coriza e mialgias. Dois dias após, observou disgeusia e anosmia, além de diarreia. Procurou unidade de pronto atendimento, sendo agendada pesquisa para COVID-19, que foi realizada no 5.º dia de evolução da doença, com resultado negativo. Passou a apresentar, também, dor abdominal (especialmente no hipocôndrio direito) e fadiga vespertina. Adicionalmente, o paciente relata uso injetável de substâncias por mais de 5 anos e exames laboratoriais iniciais mostram elevação de AST e ALT, além de bilirrubina total elevada, sem evidência de sorologia positiva para HCV ou HBV no momento da consulta inicial.\\n\\nA) hepatite viral pelo vírus da hepatite C, por ser a causa mais comum de hepatite viral de apresentação aguda.\\nB) hepatite autoimune do tipo 1, em função do gênero do paciente (sexo masculino) e do nível de transaminases.\\nC) hepatite viral aguda pelo vírus da hepatite B, em razão do paciente ser usuário de drogas ilícitas injetáveis.\\nD) leptospirose íctero-hemorrágica, em razão do leucograma e níveis séricos das aminotransferases.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 360,
+    "prompt_tokens": 529,
+    "total_tokens": 889,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

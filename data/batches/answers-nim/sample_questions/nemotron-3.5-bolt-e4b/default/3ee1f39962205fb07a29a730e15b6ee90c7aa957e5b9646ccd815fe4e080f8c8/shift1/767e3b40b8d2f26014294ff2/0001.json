@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:02.069372+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6592703b8e0333c073499b7e6d4c2f8242c83eeafd47059465f83c43a92b66c1",
+  "elapsed_seconds": 3.963,
+  "text": "{\"answer\": \"B\", \"justification\": \"O neonato em questão (33 semanas, rotura de membranas > 18h, apneia, hipotonia, FC < 100 bpm) necessita de avaliação imediata, mas o manejo inicial segue as diretrizes de reanimação neonatal (ex: NRP/AHA). A opção B descreve corretamente o manejo de um recém-nascido que já demonstra sinais de boa vitalidade (começa a respirar/chorar e está ativo): secagem rápida, envolvimento em campo aquecido para prevenir hipotermia e contato térmico com a mãe (abdome/tórax materno) são medidas cruciais. A opção A está incorreta, pois o clampeamento não é imediato se houver necessidade de reanimação e não previne diretamente HIC ou NEC. A opção C está incorreta, pois o clampeamento imediato não é a conduta padrão em neonatos com má vitalidade; o foco inicial é a reanimação (ventilação, calor, via aérea). A opção D está incorreta, pois a aspiração de vias aéreas não é rotina em recém-nascidos saudáveis ou com boa vitalidade, e a aspiração sob alta pressão (100 mmHg) é contraindicada, sendo a aspiração suave e controlada a conduta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O neonato em questão (33 semanas, rotura de membranas > 18h, apneia, hipotonia, FC < 100 bpm) necessita de avaliação imediata, mas o manejo inicial segue as diretrizes de reanimação neonatal (ex: NRP/AHA). A opção B descreve corretamente o manejo de um recém-nascido que já demonstra sinais de boa vitalidade (começa a respirar/chorar e está ativo): secagem rápida, envolvimento em campo aquecido para prevenir hipotermia e contato térmico com a mãe (abdome/tórax materno) são medidas cruciais. A opção A está incorreta, pois o clampeamento não é imediato se houver necessidade de reanimação e não previne diretamente HIC ou NEC. A opção C está incorreta, pois o clampeamento imediato não é a conduta padrão em neonatos com má vitalidade; o foco inicial é a reanimação (ventilação, calor, via aérea). A opção D está incorreta, pois a aspiração de vias aéreas não é rotina em recém-nascidos saudáveis ou com boa vitalidade, e a aspiração sob alta pressão (100 mmHg) é contraindicada, sendo a aspiração suave e controlada a conduta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8beb3d67-588f-4b76-8ab6-c141953c28c3",
+  "usage": {
+    "completion_tokens": 295,
+    "prompt_tokens": 486,
+    "total_tokens": 781,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

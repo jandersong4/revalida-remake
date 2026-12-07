@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_17",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "d37acd5620b697aca02e909b85cc3dad0f1c421c5ca3d10e607a6135606a8f38",
+  "timestamp": "2026-11-27T14:30:18.127890+00:00",
+  "raw_response": {
+    "id": "chatcmpl-1e7e7c41-5ab9-4426-bd5a-007a497aed2c",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente em questão é um homem de 45 anos, vítima de queda de altura, trazido ao pronto-socorro após o evento traumático. Na avaliação secundária foi realizada tomografia computadorizada (TC) de crânio, pescoço, tórax e abdome. TC crânio sem contraste: discreto hematoma extradural à direita. TC pescoço, incluindo coluna cervical, com contraste venoso: sem alterações. TC de tórax e abdome com contraste venoso: sem alterações. Cerca de 2 horas após o exame de tomografia, o paciente apresentava-se com abertura ocular apenas ao estímulo doloroso e fala com palavras inapropriadas. Apresentou dois episódios de vômitos, FC = 62 bpm; PA = 180 x 110 mmHg. Pupila direita em midríase e hemiparesia esquerda. Foi realizada novamente a avaliação primária, sem outras alterações além das descritas. Com os dados apresentados, assinale a alternativa que contenha o diagnóstico, raciocínio e conduta corretos.\\nA) O paciente apresentava, à admissão, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque hipovolêmico. Devem ser repetidos os exames de tomografia para estabelecer local da hemorragia.\\nB) O paciente apresentava, pelo resultado das tomografias, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque neurogênico. Deve ser realizado FAST (ultrassonografia abdominal focada para o trauma) imediatamente para decidir sobre a necessidade de laparotomia exploradora.\\nC) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após as tomografias, evoluiu com hipertensão intracraniana e herniação do úncus. Deve ser realizada avaliação neurocirúrgica imediata para descompressão intracraniana.\\nD) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após tomografias, evoluiu com choque de origem indeterminada. Deve ser realizada nova tomografia do crânio para avaliar possível alteração do hematoma visualizado inicialmente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789818,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 478,
+      "prompt_tokens": 678,
+      "total_tokens": 1156,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-1e7e7c41-5ab9-4426-bd5a-007a497aed2c",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente em questão é um homem de 45 anos, vítima de queda de altura, trazido ao pronto-socorro após o evento traumático. Na avaliação secundária foi realizada tomografia computadorizada (TC) de crânio, pescoço, tórax e abdome. TC crânio sem contraste: discreto hematoma extradural à direita. TC pescoço, incluindo coluna cervical, com contraste venoso: sem alterações. TC de tórax e abdome com contraste venoso: sem alterações. Cerca de 2 horas após o exame de tomografia, o paciente apresentava-se com abertura ocular apenas ao estímulo doloroso e fala com palavras inapropriadas. Apresentou dois episódios de vômitos, FC = 62 bpm; PA = 180 x 110 mmHg. Pupila direita em midríase e hemiparesia esquerda. Foi realizada novamente a avaliação primária, sem outras alterações além das descritas. Com os dados apresentados, assinale a alternativa que contenha o diagnóstico, raciocínio e conduta corretos.\\nA) O paciente apresentava, à admissão, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque hipovolêmico. Devem ser repetidos os exames de tomografia para estabelecer local da hemorragia.\\nB) O paciente apresentava, pelo resultado das tomografias, trauma cranioencefálico moderado. Após as tomografias, evoluiu com choque neurogênico. Deve ser realizado FAST (ultrassonografia abdominal focada para o trauma) imediatamente para decidir sobre a necessidade de laparotomia exploradora.\\nC) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após as tomografias, evoluiu com hipertensão intracraniana e herniação do úncus. Deve ser realizada avaliação neurocirúrgica imediata para descompressão intracraniana.\\nD) O paciente apresentava, à admissão, trauma cranioencefálico leve. Após tomografias, evoluiu com choque de origem indeterminada. Deve ser realizada nova tomografia do crânio para avaliar possível alteração do hematoma visualizado inicialmente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 478,
+    "prompt_tokens": 678,
+    "total_tokens": 1156,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

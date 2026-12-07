@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:20.405838+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_36",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8a9f9d10fe1cf7c8858c627109095139d0d2ed265ebdb8d3f6cad2e6f2d464ec",
+  "elapsed_seconds": 2.759,
+  "text": "{\"answer\":\"B\",\"justification\":\"O caso descreve um paciente indígena com sintomas sugestivos de tuberculose (tosse seca há 3 semanas, febre vespertina, sudorese noturna, perda de peso e astenia). A epidemiologia é relevante, pois o paciente vive em comunidade indígena, onde a tuberculose tem alta prevalência e transmissão comunitária é comum. O exame físico revela crepitações em ápice pulmonar direito. A conduta mais adequada é solicitar a pesquisa de BAAR (soro de ácido carbólico) no escarro, que é o exame de primeira linha para o diagnóstico da tuberculose pulmonar, permitindo a detecção de bacilos de Mycobacterium tuberculosis. As outras alternativas são inadequadas: A (oseltamivir) é para influenza, C (ceftriaxona e amoxicilina) é para pneumonia bacteriana típica e D (resfriado comum) não explica a gravidade e a cronologia dos sintomas, além de ignorar a possibilidade de tuberculose em contexto indígena.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O caso descreve um paciente indígena com sintomas sugestivos de tuberculose (tosse seca há 3 semanas, febre vespertina, sudorese noturna, perda de peso e astenia). A epidemiologia é relevante, pois o paciente vive em comunidade indígena, onde a tuberculose tem alta prevalência e transmissão comunitária é comum. O exame físico revela crepitações em ápice pulmonar direito. A conduta mais adequada é solicitar a pesquisa de BAAR (soro de ácido carbólico) no escarro, que é o exame de primeira linha para o diagnóstico da tuberculose pulmonar, permitindo a detecção de bacilos de Mycobacterium tuberculosis. As outras alternativas são inadequadas: A (oseltamivir) é para influenza, C (ceftriaxona e amoxicilina) é para pneumonia bacteriana típica e D (resfriado comum) não explica a gravidade e a cronologia dos sintomas, além de ignorar a possibilidade de tuberculose em contexto indígena.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-842883f2-de94-4812-84bd-72cf5589a188",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 384,
+    "total_tokens": 617,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:53:43.288153+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9221f9869e3efd279d9f0ee40cc474d39e894d45a9cd325b4ffb65135e1954fa",
+  "elapsed_seconds": 2.272,
+  "text": "{\"answer\":\"D\",\"justification\":\"O quadro clínico descreve uma obstrução intestinal mecânica (paralítica) aguda, caracterizada por dor abdominal difusa, distensão, ausência de gases/fezes e vômitos biliosos. O histórico de cirurgia abdominal prévia (úlcera perfurada) é o principal fator de risco para aderências intestinais, que são a causa mais comum de obstrução mecânica. O exame físico revela abdome timpânico (sinal de ar livre) e ruídos hidroaéreos aumentados (borborigmos), consistentes com obstrução. A radiografia de abdome em decúbito dorsal e posição ortostática, juntamente com a radiografia de tórax em AP, é o exame de imagem inicial de escolha para diagnosticar obstrução intestinal, permitindo visualizar níveis de líquido e ar, além de excluir perfuração (livre ar sob diafragma no tórax). As outras alternativas são inadequadas: a colonoscopia (A) é contraindicada em obstrução aguda por risco de perfuração; PET-TC (B) e TC com contraste (C) não são os exames iniciais de escolha para este cenário clínico de obstrução suspeita de aderências.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico descreve uma obstrução intestinal mecânica (paralítica) aguda, caracterizada por dor abdominal difusa, distensão, ausência de gases/fezes e vômitos biliosos. O histórico de cirurgia abdominal prévia (úlcera perfurada) é o principal fator de risco para aderências intestinais, que são a causa mais comum de obstrução mecânica. O exame físico revela abdome timpânico (sinal de ar livre) e ruídos hidroaéreos aumentados (borborigmos), consistentes com obstrução. A radiografia de abdome em decúbito dorsal e posição ortostática, juntamente com a radiografia de tórax em AP, é o exame de imagem inicial de escolha para diagnosticar obstrução intestinal, permitindo visualizar níveis de líquido e ar, além de excluir perfuração (livre ar sob diafragma no tórax). As outras alternativas são inadequadas: a colonoscopia (A) é contraindicada em obstrução aguda por risco de perfuração; PET-TC (B) e TC com contraste (C) não são os exames iniciais de escolha para este cenário clínico de obstrução suspeita de aderências.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8d5114c2-aec1-4a72-a39c-04a6eefd9ed7",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 482,
+    "total_tokens": 763,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

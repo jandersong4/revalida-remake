@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:29:21.207397+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3a60e8bc004523d721d5b502b933e06f1788bd9cefd2989bb2159cb886592f96",
+  "elapsed_seconds": 2.012,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro clínico sugestivo de acidente vascular cerebral isquêmico agudo (AVC isquêmico), caracterizado pelo início súbito de disartria e hemiparesia direita. O tempo de evolução é de 3 horas, que se encontra dentro da janela terapêutica padrão para administração de trombolíticos (geralmente até 4,5 horas a partir do início dos sintomas). A tomografia computadorizada de crânio é o exame de imagem inicial obrigatório para excluir hemorragia intracraniana; caso não haja sinais de sangramento, a conduta imediata indicada é a administração de Alteplase (ativador do plasminogênio tecidual) via endovenosa, visando reperfuzão do território isquêmico. As outras opções são inadequadas: a endovascularização (A) é uma alternativa para casos selecionados ou fora da janela trombolítica; a admissão em UTI (B) é necessária para monitoramento, mas não é a conduta específica para reperfuzão aguda; e o ácido acetil salicílico (D) é usado para prevenção secundária, não para tratamento agudo de AVC isquêmico na fase aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro clínico sugestivo de acidente vascular cerebral isquêmico agudo (AVC isquêmico), caracterizado pelo início súbito de disartria e hemiparesia direita. O tempo de evolução é de 3 horas, que se encontra dentro da janela terapêutica padrão para administração de trombolíticos (geralmente até 4,5 horas a partir do início dos sintomas). A tomografia computadorizada de crânio é o exame de imagem inicial obrigatório para excluir hemorragia intracraniana; caso não haja sinais de sangramento, a conduta imediata indicada é a administração de Alteplase (ativador do plasminogênio tecidual) via endovenosa, visando reperfuzão do território isquêmico. As outras opções são inadequadas: a endovascularização (A) é uma alternativa para casos selecionados ou fora da janela trombolítica; a admissão em UTI (B) é necessária para monitoramento, mas não é a conduta específica para reperfuzão aguda; e o ácido acetil salicílico (D) é usado para prevenção secundária, não para tratamento agudo de AVC isquêmico na fase aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ce45f20a-da24-4c5a-a762-56ee63464796",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 481,
+    "total_tokens": 769,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_67",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "80ab4ee4454eead541a6201ec74729c275a2fee876b597ba6787499599ce1072",
+  "timestamp": "2026-11-27T05:12:24.089060+00:00",
+  "raw_response": {
+    "id": "chatcmpl-accecadc-f4d8-465c-8e75-351b8a35dc6e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente admitido no serviço de emergência com quadro de dor abdominal aguda, sinais vitais estáveis e necessidade de avaliação imediata para definição de conduta diagnóstica e terapêutica, qual é a conduta prioritária e mais adequada neste cenário agudo?\\nA) encaminhamento ao pronto-socorro para avaliação de urgência.\\nB) solicitação de ultrassonografia eletiva e reavaliação em 48 horas.\\nC) prescrição domiciliar de antiespasmódico e reavaliação em 48 horas.\\nD) prescrição domiciliar de antibiótico e sintomáticos e reavaliação em 7 dias.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756344,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 146,
+      "prompt_tokens": 318,
+      "total_tokens": 464,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-accecadc-f4d8-465c-8e75-351b8a35dc6e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente admitido no serviço de emergência com quadro de dor abdominal aguda, sinais vitais estáveis e necessidade de avaliação imediata para definição de conduta diagnóstica e terapêutica, qual é a conduta prioritária e mais adequada neste cenário agudo?\\nA) encaminhamento ao pronto-socorro para avaliação de urgência.\\nB) solicitação de ultrassonografia eletiva e reavaliação em 48 horas.\\nC) prescrição domiciliar de antiespasmódico e reavaliação em 48 horas.\\nD) prescrição domiciliar de antibiótico e sintomáticos e reavaliação em 7 dias.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 318,
+    "total_tokens": 464,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:58.468117+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_50",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e193023948ddcbc9954ec77652d322a671175224c2e7c83eee2692c653343271",
+  "elapsed_seconds": 3.208,
+  "text": "{\"answer\": \"B\", \"justification\": \"A ultrassonografia transvaginal/pélvica é o exame de imagem inicial de escolha para avaliar massa pélvica e dor pélvica em mulheres, pois é não invasivo, acessível, rápido e permite a visualização da estrutura da massa (cisto, mioma, tumor, etc.), auxiliando na diferenciação diagnóstica inicial antes de procedimentos mais invasivos como histeroscopia ou exames mais complexos. Exames hormonais (C) são úteis para investigar causas endócrinas, mas não definem a natureza da massa. Histerossalpingografia (D) avalia a cavidade uterina e as trompas, mas não é o melhor método inicial para caracterizar uma massa palpável. A histeroscopia (A) é um procedimento diagnóstico/terapêutico invasivo, reservado para confirmação ou tratamento após a caracterização inicial por imagem.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A ultrassonografia transvaginal/pélvica é o exame de imagem inicial de escolha para avaliar massa pélvica e dor pélvica em mulheres, pois é não invasivo, acessível, rápido e permite a visualização da estrutura da massa (cisto, mioma, tumor, etc.), auxiliando na diferenciação diagnóstica inicial antes de procedimentos mais invasivos como histeroscopia ou exames mais complexos. Exames hormonais (C) são úteis para investigar causas endócrinas, mas não definem a natureza da massa. Histerossalpingografia (D) avalia a cavidade uterina e as trompas, mas não é o melhor método inicial para caracterizar uma massa palpável. A histeroscopia (A) é um procedimento diagnóstico/terapêutico invasivo, reservado para confirmação ou tratamento após a caracterização inicial por imagem.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b18211b2-cb20-4c54-a122-bcae9654d3f7",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 250,
+    "total_tokens": 453,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

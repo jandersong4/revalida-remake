@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-13T20:07:30.646050+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b7f26f28536b7a0c690b2938a8346234ea5360406de00898756ac419dd878977",
+  "elapsed_seconds": 0.998,
+  "text": "{\"answer\":\"D\",\"justification\":\"A sensibilidade é calculada dividindo-se o número de verdadeiros positivos pelo total de doentes (pessoas com a doença). Neste caso, foram encontrados 98 verdadeiros positivos entre 100 pacientes com hanseníase. O cálculo é 98/100 = 0,98 ou 98%. Portanto, a alternativa correta é a D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A sensibilidade é calculada dividindo-se o número de verdadeiros positivos pelo total de doentes (pessoas com a doença). Neste caso, foram encontrados 98 verdadeiros positivos entre 100 pacientes com hanseníase. O cálculo é 98/100 = 0,98 ou 98%. Portanto, a alternativa correta é a D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-fcad1653-8010-4af2-bdfa-a6822e864345",
+  "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 359,
+    "total_tokens": 453,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

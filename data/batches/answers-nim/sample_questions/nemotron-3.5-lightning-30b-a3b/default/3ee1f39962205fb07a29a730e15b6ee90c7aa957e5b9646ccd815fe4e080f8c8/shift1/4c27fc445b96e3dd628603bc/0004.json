@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:23.653643+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_6",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2f13c7997c76e833f6d03c89f40eccb9fe7dbae8f1999466ddb304514c5ab1bb",
+  "elapsed_seconds": 2.327,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta um cariótipo 46XY com fenótipo feminino (genitália externa feminina, ausência de útero e vagina curta) e amenorreia primária. Esse quadro é característico da Síndrome de insensibilidade androgênica completa (SIAC). Nessa condição, há um defeito no receptor de andrógenos, impedindo a ação dos mesmos. Como resultado, as gônadas (testículos) não descem e permanecem intra-abdominais ou na região inguinal, apresentando formato alongado e escasso, conhecido como 'gônadas em fita'. As mamas estão desenvolvidas devido à conversão de andrógenos em estrogênios pelos testículos funcionais, e há ausência de útero e parte superior da vagina devido à ação dos anti-müllerianos produzidos pelos testículos. Portanto, o achado esperado é a presença de gônadas em fita. As outras alternativas estão incorretas: as mamas estão desenvolvidas (não normodesenvolvidas na ausência de estrogênio endógeno sem conversão adequada, mas na SIAC há desenvolvimento mamário); os ovários são substituídos por testículos (não há ovários); e a hipertrofia clitoridiana não é característica da SIAC completa, que apresenta genitália externa feminina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um cariótipo 46XY com fenótipo feminino (genitália externa feminina, ausência de útero e vagina curta) e amenorreia primária. Esse quadro é característico da Síndrome de insensibilidade androgênica completa (SIAC). Nessa condição, há um defeito no receptor de andrógenos, impedindo a ação dos mesmos. Como resultado, as gônadas (testículos) não descem e permanecem intra-abdominais ou na região inguinal, apresentando formato alongado e escasso, conhecido como 'gônadas em fita'. As mamas estão desenvolvidas devido à conversão de andrógenos em estrogênios pelos testículos funcionais, e há ausência de útero e parte superior da vagina devido à ação dos anti-müllerianos produzidos pelos testículos. Portanto, o achado esperado é a presença de gônadas em fita. As outras alternativas estão incorretas: as mamas estão desenvolvidas (não normodesenvolvidas na ausência de estrogênio endógeno sem conversão adequada, mas na SIAC há desenvolvimento mamário); os ovários são substituídos por testículos (não há ovários); e a hipertrofia clitoridiana não é característica da SIAC completa, que apresenta genitália externa feminina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-992fb4c4-c1a0-4ce9-b16a-284fc88e6bd9",
+  "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 285,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

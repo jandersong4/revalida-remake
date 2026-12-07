@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:54.479933+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "76645ff4cbaa775279af247e3297350776840ec7cc1beaf4c482a39794415a60",
+  "elapsed_seconds": 3.324,
+  "text": "{\"answer\": \"A\", \"justification\": \"O recém-nascido apresenta hipotonia, frequência cardíaca abaixo de 100 bpm e esforço respiratório ineficaz após aspiração inicial. A primeira linha de suporte respiratório para depressão respiratória neonatal (incluindo hipotonia e FC baixa) é a Ventilação com Pressão Positiva (VPP) com máscara facial, conforme as diretrizes atuais (ex: NRP/ACOG). A massagem cardíaca (B) é indicada se a FC permanecer < 60 bpm após 30 segundos de VPP eficaz. A intubação (C) e a aspiração traqueal sob visualização direta (D) são procedimentos mais invasivos e não são a primeira intervenção para depressão respiratória inicial, sendo reservados para falha da VPP ou vias aéreas obstruídas por secreções visíveis.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O recém-nascido apresenta hipotonia, frequência cardíaca abaixo de 100 bpm e esforço respiratório ineficaz após aspiração inicial. A primeira linha de suporte respiratório para depressão respiratória neonatal (incluindo hipotonia e FC baixa) é a Ventilação com Pressão Positiva (VPP) com máscara facial, conforme as diretrizes atuais (ex: NRP/ACOG). A massagem cardíaca (B) é indicada se a FC permanecer < 60 bpm após 30 segundos de VPP eficaz. A intubação (C) e a aspiração traqueal sob visualização direta (D) são procedimentos mais invasivos e não são a primeira intervenção para depressão respiratória inicial, sendo reservados para falha da VPP ou vias aéreas obstruídas por secreções visíveis.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c2ddca2d-d3f4-4a3c-91a6-40584f1ffb1f",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 314,
+    "total_tokens": 504,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_66",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 4,
+  "attempt": 40,
+  "attempt_in_pass": 7,
+  "max_tokens": 1200,
+  "prompt_sha256": "162c54cde820eec46cc57edd931230e18824f2bb5e003bfedd2e7ecde68b53d8",
+  "timestamp": "2026-11-27T10:53:46.545893+00:00",
+  "raw_response": {
+    "id": "chatcmpl-2343f575-cb46-426d-9121-d96cae62a5a5",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 26 anos apresenta lesões cutâneas eritematosas descamativas em anel, poupando o centro, em tronco, face e braços, com histórico de uso ineficaz de clotrimazol. O paciente relata que seu cachorro também apresenta lesões descamativas e alopecia. Qual a conduta terapêutica inicial mais adequada, considerando a alta suspeita clínica de dermatofitose?\\nA) O investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele; se o teste for positivo, tratar com terbinafina oral por 14 dias.\\nB) tratar com clotrimazol tópico por 3 semanas, visto que, pelas características das lesões de pele, muito sugestivas de lesão fúngica, não há necessidade de investigação adicional.\\nC) investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele; se teste for positivo, tratar com fluconazol 200 mg, dose única.\\nD) investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele; se teste for positivo, tratar com betametazona e cetoconazol tópicos por 14 dias.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795776826,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 294,
+      "prompt_tokens": 537,
+      "total_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 512
+      }
+    }
+  },
+  "response_id": "chatcmpl-2343f575-cb46-426d-9121-d96cae62a5a5",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 26 anos apresenta lesões cutâneas eritematosas descamativas em anel, poupando o centro, em tronco, face e braços, com histórico de uso ineficaz de clotrimazol. O paciente relata que seu cachorro também apresenta lesões descamativas e alopecia. Qual a conduta terapêutica inicial mais adequada, considerando a alta suspeita clínica de dermatofitose?\\nA) O investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele; se o teste for positivo, tratar com terbinafina oral por 14 dias.\\nB) tratar com clotrimazol tópico por 3 semanas, visto que, pelas características das lesões de pele, muito sugestivas de lesão fúngica, não há necessidade de investigação adicional.\\nC) investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele; se teste for positivo, tratar com fluconazol 200 mg, dose única.\\nD) investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele; se teste for positivo, tratar com betametazona e cetoconazol tópicos por 14 dias.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 537,
+    "total_tokens": 831,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 512
+    }
+  }
+}

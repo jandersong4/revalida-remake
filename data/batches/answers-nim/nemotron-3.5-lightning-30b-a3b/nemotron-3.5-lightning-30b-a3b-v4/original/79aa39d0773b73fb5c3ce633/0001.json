@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:01:54.400600+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "54979b0a72a7706cf0dd52a5f26eb87ab6cf1282397b6cfdda8f14bcde5976cd",
+  "elapsed_seconds": 7.423,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta hipertensão arterial sistêmica (HAS) com valores consistentemente acima de 140/90 mmHg e já tem diagnóstico de diabetes mellitus. De acordo com a Diretriz Brasileira de Hipertensão, o tratamento inicial para pacientes diabéticos com HAS deve ser com inibidor da enzima de conversão (IECA) ou antagonista do receptor de angiotensina (ARA-II), visando à proteção renal e ao controle glicêmico. Diante da presença de albuminúria (valor 50 mg/g, acima do limite de < 30 mg/g), que indica lesão renal diabética incipiente, o IECA é a conduta mais adequada, pois além de controlar a pressão arterial, reduz a progressão da nefropatia diabética. Portanto, a alternativa correta é o inibidor da enzima de conversão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta hipertensão arterial sistêmica (HAS) com valores consistentemente acima de 140/90 mmHg e já tem diagnóstico de diabetes mellitus. De acordo com a Diretriz Brasileira de Hipertensão, o tratamento inicial para pacientes diabéticos com HAS deve ser com inibidor da enzima de conversão (IECA) ou antagonista do receptor de angiotensina (ARA-II), visando à proteção renal e ao controle glicêmico. Diante da presença de albuminúria (valor 50 mg/g, acima do limite de < 30 mg/g), que indica lesão renal diabética incipiente, o IECA é a conduta mais adequada, pois além de controlar a pressão arterial, reduz a progressão da nefropatia diabética. Portanto, a alternativa correta é o inibidor da enzima de conversão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9ddbe38b-f7ad-4a4c-a535-8365082856c9",
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 419,
+    "total_tokens": 624,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

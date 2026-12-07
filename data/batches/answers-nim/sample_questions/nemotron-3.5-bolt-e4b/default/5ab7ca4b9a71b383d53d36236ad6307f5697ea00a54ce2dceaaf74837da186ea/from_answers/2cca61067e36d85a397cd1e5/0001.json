@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:53.247495+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "49339ded6644d1af205dce8ecf297ec7ae609c341e73c55f607a57d6416edfb6",
+  "elapsed_seconds": 3.018,
+  "text": "{\"answer\": \"C\", \"justification\": \"A Tomografia Computadorizada (TC) de abdome com contraste venoso é o exame de imagem de escolha no diagnóstico e manejo da diverticulite aguda. Ela permite confirmar a inflamação (espessamento da parede colônica, inflamação pericólica), identificar complicações (abscesso, fístula, perfuração) e avaliar a extensão da doença, sem ser invasiva. A colonoscopia (A) é geralmente contraindicada durante um quadro agudo de diverticulite, pois pode aumentar o risco de perfuração. O PET-TC (B) é excessivamente complexo e não é o padrão para diagnóstico agudo de diverticulite. As radiografias simples (D) são pouco sensíveis para o diagnóstico de diverticulite aguda, sendo mais úteis para identificar obstruções ou pneumoperitônio, mas não para caracterizar a inflamação ou complicações.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A Tomografia Computadorizada (TC) de abdome com contraste venoso é o exame de imagem de escolha no diagnóstico e manejo da diverticulite aguda. Ela permite confirmar a inflamação (espessamento da parede colônica, inflamação pericólica), identificar complicações (abscesso, fístula, perfuração) e avaliar a extensão da doença, sem ser invasiva. A colonoscopia (A) é geralmente contraindicada durante um quadro agudo de diverticulite, pois pode aumentar o risco de perfuração. O PET-TC (B) é excessivamente complexo e não é o padrão para diagnóstico agudo de diverticulite. As radiografias simples (D) são pouco sensíveis para o diagnóstico de diverticulite aguda, sendo mais úteis para identificar obstruções ou pneumoperitônio, mas não para caracterizar a inflamação ou complicações.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ebd4835e-8a37-4735-8758-29497ee2b6c4",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 359,
+    "total_tokens": 558,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

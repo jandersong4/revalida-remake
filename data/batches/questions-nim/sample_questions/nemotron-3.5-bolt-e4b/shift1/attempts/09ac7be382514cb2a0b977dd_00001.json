@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_33",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "a6fdab1ea9ab09abbff136f6a0563581052312044bf67415c309f53188d4c07a",
+  "timestamp": "2026-11-27T04:10:44.224730+00:00",
+  "raw_response": {
+    "id": "chatcmpl-0e77a731-8826-494f-a173-7a0932e16252",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma puérpera com lactante de 4 meses, que retornará ao trabalho em 15 dias, busca orientação sobre a manutenção do aleitamento materno e cuidados com o leite ordenhado. Qual das seguintes orientações está correta para o manejo do leite materno neste contexto?\\nA) Para o descongelamento do leite materno, pode-se realizar a fervura ou o aquecimento em micro-ondas.\\nB) Para a coleta de leite materno, pode-se realizar ordenha manual após higienização das mamas com álcool 70%.\\nC) Para a conservação do leite materno, pode-se mantê-lo em congelador por até 15 dias a partir da primeira retirada.\\nD) Para o favorecimento da continuidade do aleitamento materno, pode-se oferecer em mamadeira o leite ordenhado.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795752644,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 186,
+      "prompt_tokens": 421,
+      "total_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-0e77a731-8826-494f-a173-7a0932e16252",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma puérpera com lactante de 4 meses, que retornará ao trabalho em 15 dias, busca orientação sobre a manutenção do aleitamento materno e cuidados com o leite ordenhado. Qual das seguintes orientações está correta para o manejo do leite materno neste contexto?\\nA) Para o descongelamento do leite materno, pode-se realizar a fervura ou o aquecimento em micro-ondas.\\nB) Para a coleta de leite materno, pode-se realizar ordenha manual após higienização das mamas com álcool 70%.\\nC) Para a conservação do leite materno, pode-se mantê-lo em congelador por até 15 dias a partir da primeira retirada.\\nD) Para o favorecimento da continuidade do aleitamento materno, pode-se oferecer em mamadeira o leite ordenhado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 421,
+    "total_tokens": 607,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

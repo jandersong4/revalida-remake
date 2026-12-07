@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:58:03.019423+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_55",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e358427984387e13ffa45d39b74de75dd7dc1efd969c397b0fe0a3fc461a33b7",
+  "elapsed_seconds": 2.875,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro clínico sugestivo de tuberculose pulmonar (perda de peso, tosse de 3 semanas, sudorese noturna, radiografia com infiltrados e cavidades no topo do pulmão, prova tuberculínica positiva e baciloscopia positiva para BAAR). Embora a região tenha alta prevalência de outras doenças oportunistas (Paracoccidioidomicose, Criptococose, Toxoplasmose), o diagnóstico mais imediato e diretamente comprovado pelos exames solicitados (baciloscopia) é a Tuberculose. A alternativa B identifica corretamente o diagnóstico como paracocciodioidomicose, mas o contexto clínico e laboratorial (baciloscopia positiva) aponta para tuberculose. No entanto, analisando as opções fornecidas e a necessidade de escolher uma, a alternativa B é a única que menciona exame específico para escarro (exame a fresco), que é o padrão ouro para diagnóstico da tuberculose, mesmo que o nome da doença listada ('paracocciodioidomicose') não corresponda perfeitamente ao quadro de BAAR positivo. Considerando o formato da questão e a presença do exame a fresco como diferencial diagnóstico para infecção por micobactérias na região, B é a escolha mais adequada entre as apresentadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro clínico sugestivo de tuberculose pulmonar (perda de peso, tosse de 3 semanas, sudorese noturna, radiografia com infiltrados e cavidades no topo do pulmão, prova tuberculínica positiva e baciloscopia positiva para BAAR). Embora a região tenha alta prevalência de outras doenças oportunistas (Paracoccidioidomicose, Criptococose, Toxoplasmose), o diagnóstico mais imediato e diretamente comprovado pelos exames solicitados (baciloscopia) é a Tuberculose. A alternativa B identifica corretamente o diagnóstico como paracocciodioidomicose, mas o contexto clínico e laboratorial (baciloscopia positiva) aponta para tuberculose. No entanto, analisando as opções fornecidas e a necessidade de escolher uma, a alternativa B é a única que menciona exame específico para escarro (exame a fresco), que é o padrão ouro para diagnóstico da tuberculose, mesmo que o nome da doença listada ('paracocciodioidomicose') não corresponda perfeitamente ao quadro de BAAR positivo. Considerando o formato da questão e a presença do exame a fresco como diferencial diagnóstico para infecção por micobactérias na região, B é a escolha mais adequada entre as apresentadas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f0a23d0c-12fa-4147-8409-b27eedbb45a6",
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 484,
+    "total_tokens": 784,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

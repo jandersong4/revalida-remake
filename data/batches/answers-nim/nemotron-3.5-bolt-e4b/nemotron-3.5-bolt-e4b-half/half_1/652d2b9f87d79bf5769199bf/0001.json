@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:29.146307+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_44",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c9a12c31eb08dc923f6041d092a9f4cbeb22c92ce76e0a7693f5f5ddd7b5cb49",
+  "elapsed_seconds": 2.742,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente é Rh negativo (A-) e o exame de Coombs indireto inicial foi positivo, indicando sensibilização prévia (provavelmente por gestação anterior ou aborto). O histórico de não receber imunoglobulina anti-Rh após aborto espontâneo aumenta o risco de doença hemolítica do feto (DHF). O sangramento em 13 semanas deve ser investigado, mas a prioridade imediata, dado o risco de aloimunização, é o manejo obstétrico adequado. A conduta mais apropriada é encaminhar para pré-natal de alto risco para investigação completa do sangramento e iniciar o protocolo de monitoramento e, se indicado, aloimunização profilática (imunoglobulina anti-Rh) conforme protocolo, e não apenas administrar imediatamente (opção B), nem focar apenas em repetir exames sem plano terapêutico (opção C). A opção A é prematura, pois o sangramento não implica inviabilidade imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente é Rh negativo (A-) e o exame de Coombs indireto inicial foi positivo, indicando sensibilização prévia (provavelmente por gestação anterior ou aborto). O histórico de não receber imunoglobulina anti-Rh após aborto espontâneo aumenta o risco de doença hemolítica do feto (DHF). O sangramento em 13 semanas deve ser investigado, mas a prioridade imediata, dado o risco de aloimunização, é o manejo obstétrico adequado. A conduta mais apropriada é encaminhar para pré-natal de alto risco para investigação completa do sangramento e iniciar o protocolo de monitoramento e, se indicado, aloimunização profilática (imunoglobulina anti-Rh) conforme protocolo, e não apenas administrar imediatamente (opção B), nem focar apenas em repetir exames sem plano terapêutico (opção C). A opção A é prematura, pois o sangramento não implica inviabilidade imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bd4f4601-1982-4319-a052-cd241db05e23",
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 361,
+    "total_tokens": 578,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:03.177377+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2048fa4725f2735bdddca15f0161c1a26619975e5831f1d90fb52e2dc819536c",
+  "elapsed_seconds": 4.558,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre alta, tosse produtiva, dificuldade respiratória, taquipneia, tiragem subcostal, estertores crepitantes em base direita e condensação em base direita na radiografia) é altamente sugestivo de pneumonia adquirida na comunidade (PAC) em uma criança. Em pediatria, a escolha antibiótica inicial para PAC depende da idade, comorbidades e gravidade. Para um quadro moderado a grave em criança, as diretrizes recomendam cobertura para patógenos comuns como *Streptococcus pneumoniae*. A Ceftazidima (uma cefalosporina de terceira geração) é um antibiótico de amplo espectro eficaz contra *S. pneumoniae* e outros patógenos respiratórios comuns, sendo uma opção robusta para tratamento inicial hospitalar em pediatria, especialmente quando há sinais de comprometimento respiratório (tiragem, saturação 94%). Penicilina (A) pode ser usada, mas cefalosporinas oferecem melhor cobertura em casos mais graves. Gentamicina (B) é um aminoglicosídeo, geralmente reservado para infecções graves ou resistentes, e não é a primeira escolha empírica para PAC pediátrica. Vancomicina (D) é primariamente reservada para cobertura de MRSA, o que não é a suspeita primária neste cenário inicial sem sinais de sepse grave ou infecção por MRSA.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre alta, tosse produtiva, dificuldade respiratória, taquipneia, tiragem subcostal, estertores crepitantes em base direita e condensação em base direita na radiografia) é altamente sugestivo de pneumonia adquirida na comunidade (PAC) em uma criança. Em pediatria, a escolha antibiótica inicial para PAC depende da idade, comorbidades e gravidade. Para um quadro moderado a grave em criança, as diretrizes recomendam cobertura para patógenos comuns como *Streptococcus pneumoniae*. A Ceftazidima (uma cefalosporina de terceira geração) é um antibiótico de amplo espectro eficaz contra *S. pneumoniae* e outros patógenos respiratórios comuns, sendo uma opção robusta para tratamento inicial hospitalar em pediatria, especialmente quando há sinais de comprometimento respiratório (tiragem, saturação 94%). Penicilina (A) pode ser usada, mas cefalosporinas oferecem melhor cobertura em casos mais graves. Gentamicina (B) é um aminoglicosídeo, geralmente reservado para infecções graves ou resistentes, e não é a primeira escolha empírica para PAC pediátrica. Vancomicina (D) é primariamente reservada para cobertura de MRSA, o que não é a suspeita primária neste cenário inicial sem sinais de sepse grave ou infecção por MRSA.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-95b2392b-89cd-4aa7-8ec5-b0411a16f970",
+  "usage": {
+    "completion_tokens": 308,
+    "prompt_tokens": 304,
+    "total_tokens": 612,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

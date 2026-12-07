@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:36.993486+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f384823880ecea14fe156443f6d97eab1a80afdf1e7f5d07d114b3dadde6166e",
+  "elapsed_seconds": 4.249,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta sinais clínicos de endometrite pós-parto (febre alta, calafrios, dor intensa no abdome inferior, loquiação fétida, útero doloroso e aumentado no nível da cicatriz), associados a instabilidade hemodinâmica leve (taquicardia, hipotensão leve) e sinais laboratoriais de infecção (leucocitose com desvio à esquerda). Embora a cicatriz de cesariana esteja limpa e o ultrassom não mostre conteúdo anormal, a clínica é altamente sugestiva de infecção uterina (endometrite/sepse puerperal). A conduta deve ser hospitalar (internação) devido à febre alta e instabilidade hemodinâmica, e o tratamento inicial deve ser com antibióticos intravenosos de amplo espectro, como clindamicina (eficaz contra anaeróbios comuns em infecções uterinas) e gentamicina (para cobertura bacteriana mais ampla), mantendo-se a amamentação, pois não há contraindicação estabelecida para isso em casos de infecção puerperal controlada ou em tratamento inicial, a menos que haja sepse grave ou necessidade de procedimentos invasivos imediatos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta sinais clínicos de endometrite pós-parto (febre alta, calafrios, dor intensa no abdome inferior, loquiação fétida, útero doloroso e aumentado no nível da cicatriz), associados a instabilidade hemodinâmica leve (taquicardia, hipotensão leve) e sinais laboratoriais de infecção (leucocitose com desvio à esquerda). Embora a cicatriz de cesariana esteja limpa e o ultrassom não mostre conteúdo anormal, a clínica é altamente sugestiva de infecção uterina (endometrite/sepse puerperal). A conduta deve ser hospitalar (internação) devido à febre alta e instabilidade hemodinâmica, e o tratamento inicial deve ser com antibióticos intravenosos de amplo espectro, como clindamicina (eficaz contra anaeróbios comuns em infecções uterinas) e gentamicina (para cobertura bacteriana mais ampla), mantendo-se a amamentação, pois não há contraindicação estabelecida para isso em casos de infecção puerperal controlada ou em tratamento inicial, a menos que haja sepse grave ou necessidade de procedimentos invasivos imediatos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5465ce57-724d-48fe-8afd-c717b3c9c42f",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 473,
+    "total_tokens": 737,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

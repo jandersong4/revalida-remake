@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:20:10.179718+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "465e3b4d9851aade4104a69a400e7e2fa3279af57192879dd33698ce56085e68",
+  "elapsed_seconds": 3.026,
+  "text": "{\"answer\": \"C\", \"justification\": \"O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente confirmado por espirometria que demonstra obstrução do fluxo aéreo, caracterizada por uma relação VEF1/CVF < 0,70 (ou < 70%), ou um VEF1 < 80% do previsto, dependendo dos critérios utilizados (GOLD). A alternativa C afirma que o VEF1 inferior a 80% do previsto antes ou após broncodilatador é um achado relevante para a confirmação, embora a relação VEF1/CVF seja o critério mais específico de obstrução. As alternativas A e B descrevem achados que não são critérios diagnósticos obrigatórios para DPOC (FEF25-75 alto não é característico de obstrução, e REB > 200mL é um critério de reversibilidade, não de diagnóstico primário de DPOC). A alternativa C, ao focar em um VEF1 baixo, reflete um critério de limitação do fluxo aéreo, sendo a mais próxima de um critério diagnóstico essencial, embora a relação VEF1/CVF seja o padrão ouro para obstrução.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente confirmado por espirometria que demonstra obstrução do fluxo aéreo, caracterizada por uma relação VEF1/CVF < 0,70 (ou < 70%), ou um VEF1 < 80% do previsto, dependendo dos critérios utilizados (GOLD). A alternativa C afirma que o VEF1 inferior a 80% do previsto antes ou após broncodilatador é um achado relevante para a confirmação, embora a relação VEF1/CVF seja o critério mais específico de obstrução. As alternativas A e B descrevem achados que não são critérios diagnósticos obrigatórios para DPOC (FEF25-75 alto não é característico de obstrução, e REB > 200mL é um critério de reversibilidade, não de diagnóstico primário de DPOC). A alternativa C, ao focar em um VEF1 baixo, reflete um critério de limitação do fluxo aéreo, sendo a mais próxima de um critério diagnóstico essencial, embora a relação VEF1/CVF seja o padrão ouro para obstrução.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d125c0a7-1086-4e5b-a1b1-6e70e83e0df3",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 467,
+    "total_tokens": 731,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

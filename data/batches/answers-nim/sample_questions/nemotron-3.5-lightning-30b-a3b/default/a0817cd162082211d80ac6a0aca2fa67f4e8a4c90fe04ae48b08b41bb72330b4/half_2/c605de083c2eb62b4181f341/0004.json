@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:20:55.001818+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_79",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "32f91dd9b65ff43b75a6dcd42db9723546b9769af5792429801b62b2223c1a80",
+  "elapsed_seconds": 3.73,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro clínico e físico compatível com estenose mitral reumática. Os principais argumentos são: 1) História de febre reumática na infância, fator de risco para doença valvar reumática; 2) Sinais de estenose mitral: sopro diastólico holosistólico (2+/6+) em ponta, melhor audível em semi-decúbito esquerdo; ruído protodiastólico curto (ritmo de Carvallo) no foco mitral; e anicardiosfigmia; 3) Eletrocardiograma com ritmo de fibrilação atrial, comum em doenças valvares reumáticas crônicas; 4) Ausculta pulmonar com estertores crepitantes finos em bases, sugerindo congestão pulmonar precocemente; 5) Ausência de sinais de insuficiência cardíaca direita (sem congestão hepática ou edema). A pesquisa de ASLO e swab negativos são esperados em doença crônica, que não necessariamente tem infecção ativa. As outras alternativas são descartadas: insuficiência aórtica apresentaria sopro sistólico; cardite aguda teria sinais de inflamação sistêmica e VHS elevada; endocardite infecciosa não se encaixa no padrão crônico reumático e haveria sinais de infecção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro clínico e físico compatível com estenose mitral reumática. Os principais argumentos são: 1) História de febre reumática na infância, fator de risco para doença valvar reumática; 2) Sinais de estenose mitral: sopro diastólico holosistólico (2+/6+) em ponta, melhor audível em semi-decúbito esquerdo; ruído protodiastólico curto (ritmo de Carvallo) no foco mitral; e anicardiosfigmia; 3) Eletrocardiograma com ritmo de fibrilação atrial, comum em doenças valvares reumáticas crônicas; 4) Ausculta pulmonar com estertores crepitantes finos em bases, sugerindo congestão pulmonar precocemente; 5) Ausência de sinais de insuficiência cardíaca direita (sem congestão hepática ou edema). A pesquisa de ASLO e swab negativos são esperados em doença crônica, que não necessariamente tem infecção ativa. As outras alternativas são descartadas: insuficiência aórtica apresentaria sopro sistólico; cardite aguda teria sinais de inflamação sistêmica e VHS elevada; endocardite infecciosa não se encaixa no padrão crônico reumático e haveria sinais de infecção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f3c2d13e-e827-4a19-bd8f-fb0e47e6be18",
+  "usage": {
+    "completion_tokens": 312,
+    "prompt_tokens": 537,
+    "total_tokens": 849,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

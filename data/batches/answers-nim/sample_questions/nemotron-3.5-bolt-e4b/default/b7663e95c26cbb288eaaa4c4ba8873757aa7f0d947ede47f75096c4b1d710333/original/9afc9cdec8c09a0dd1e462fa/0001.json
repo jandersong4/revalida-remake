@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:50.087153+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "44e768d6a03572d50cba8e2fb338b02352ce38cc8418aadb944d253d3e38f5f1",
+  "elapsed_seconds": 4.228,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico da paciente (dor em hipocôndrio direito, febre, icterícia, colúria e acolia fecal) é altamente sugestivo de obstrução biliar com infecção ascendente. A icterícia, colúria e acolia fecal indicam obstrução do trato biliar comum (coledocolitíase). A febre e a dor, associadas à dilatação das vias biliares (colédoco 1 cm) na ultrassonografia, configuram a tríade clássica de Charcot (dor no quadrante superior direito, febre e icterícia), que é característica da Colangite Aguda. A colecistite aguda (A e C) é primariamente caracterizada por inflamação da vesícula, mas a presença de icterícia obstrutiva e dilatação biliar aponta para a colangite como complicação mais grave e principal diagnóstico. O tratamento inicial da colangite aguda é a antibioticoterapia intravenosa de amplo espectro, visando controlar a infecção, enquanto se planeja a desobstrução (geralmente por CPRE), e não a cirurgia imediata (C e D) ou apenas antibióticos para colecistite (A).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico da paciente (dor em hipocôndrio direito, febre, icterícia, colúria e acolia fecal) é altamente sugestivo de obstrução biliar com infecção ascendente. A icterícia, colúria e acolia fecal indicam obstrução do trato biliar comum (coledocolitíase). A febre e a dor, associadas à dilatação das vias biliares (colédoco 1 cm) na ultrassonografia, configuram a tríade clássica de Charcot (dor no quadrante superior direito, febre e icterícia), que é característica da Colangite Aguda. A colecistite aguda (A e C) é primariamente caracterizada por inflamação da vesícula, mas a presença de icterícia obstrutiva e dilatação biliar aponta para a colangite como complicação mais grave e principal diagnóstico. O tratamento inicial da colangite aguda é a antibioticoterapia intravenosa de amplo espectro, visando controlar a infecção, enquanto se planeja a desobstrução (geralmente por CPRE), e não a cirurgia imediata (C e D) ou apenas antibióticos para colecistite (A).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6a8dde44-562e-4730-85b2-9db81dc9fb6f",
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 399,
+    "total_tokens": 674,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

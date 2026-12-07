@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:41:13.396019+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_29",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6e78eef14e194856404778c07ed5c23eb9943125c2c30cff0e2d6bdc3e06cc58",
+  "elapsed_seconds": 3.343,
+  "text": "{\"answer\": \"C\", \"justification\": \"A avaliação da Restrição de Crescimento Fetal (RCF) utiliza múltiplos parâmetros antropométricos (como circunferência abdominal, comprimento do fêmur, diâmetro biparietal) e índices (como a razão circunferência abdominal/comprimento do fêmur) para estimar o peso fetal. A circunferência abdominal é um indicador mais sensível de RCF, especialmente em fetos com comprometimento placentário. O estudo com Doppler é crucial para avaliar a perfusão (circulação feto-placentária e fetal), não apenas a circulação materna. A alternativa C combina um parâmetro de alta sensibilidade (razão CA/CF) com a correta indicação clínica do Doppler (redução de morbimortalidade perinatal), sendo a mais completa e correta clinicamente. A alternativa A está incorreta pois o DP não é isoladamente o mais sensível; a B está incorreta ao focar apenas na circulação materna; a D está incorreta pois os parâmetros não são igualmente sensíveis e o Doppler avalia mais do que apenas os vasos listados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A avaliação da Restrição de Crescimento Fetal (RCF) utiliza múltiplos parâmetros antropométricos (como circunferência abdominal, comprimento do fêmur, diâmetro biparietal) e índices (como a razão circunferência abdominal/comprimento do fêmur) para estimar o peso fetal. A circunferência abdominal é um indicador mais sensível de RCF, especialmente em fetos com comprometimento placentário. O estudo com Doppler é crucial para avaliar a perfusão (circulação feto-placentária e fetal), não apenas a circulação materna. A alternativa C combina um parâmetro de alta sensibilidade (razão CA/CF) com a correta indicação clínica do Doppler (redução de morbimortalidade perinatal), sendo a mais completa e correta clinicamente. A alternativa A está incorreta pois o DP não é isoladamente o mais sensível; a B está incorreta ao focar apenas na circulação materna; a D está incorreta pois os parâmetros não são igualmente sensíveis e o Doppler avalia mais do que apenas os vasos listados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-789215ae-e43a-4888-8a1d-de1831b6485a",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 431,
+    "total_tokens": 666,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:07:00.991309+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7249f6602d73834f66e45dbb9892dd2a632942af70ef3984cc02149dff42ecc0",
+  "elapsed_seconds": 1.633,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta DKA (Diabetes Mellitus Descompensado) com acidose metabólica. O tratamento inicial inclui reposição volêmica e insulina, mas o paciente desenvolveu hipocalemia (potássio sérico < 3,5 mEq/L). A insulina promove o transporte intracelular de potássio, podendo causar queda perigosa dos níveis séricos. O manejo adequado da hipocalemia na DKA é a reposição de potássio na solução de infusão, geralmente visando manter 40 mEq de potássio por litro de solução intravenosa, desde que a diurese esteja estabelecida. As outras alternativas são incorretas: bicarbonato é reservado para acidose grave refratária; glicose seria contraindicada enquanto houver hiperglicemia; e manitol não é o tratamento padrão para hipocalemia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta DKA (Diabetes Mellitus Descompensado) com acidose metabólica. O tratamento inicial inclui reposição volêmica e insulina, mas o paciente desenvolveu hipocalemia (potássio sérico < 3,5 mEq/L). A insulina promove o transporte intracelular de potássio, podendo causar queda perigosa dos níveis séricos. O manejo adequado da hipocalemia na DKA é a reposição de potássio na solução de infusão, geralmente visando manter 40 mEq de potássio por litro de solução intravenosa, desde que a diurese esteja estabelecida. As outras alternativas são incorretas: bicarbonato é reservado para acidose grave refratária; glicose seria contraindicada enquanto houver hiperglicemia; e manitol não é o tratamento padrão para hipocalemia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-18a6537e-2fd5-4af2-942a-29a3c050b255",
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 432,
+    "total_tokens": 640,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

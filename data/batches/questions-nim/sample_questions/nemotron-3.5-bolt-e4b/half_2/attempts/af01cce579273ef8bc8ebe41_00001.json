@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_85",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "20755faf44a6dfd0fb0883d27c214e2f5b9a65352c4c63bf8ce721aa80caac4f",
+  "timestamp": "2026-11-27T13:59:17.506887+00:00",
+  "raw_response": {
+    "id": "chatcmpl-545c2bd1-1270-47d5-81ff-bfba82dcb4bb",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um contexto de cuidados geriátricos em uma Instituição de Longa Permanência para Idosos (ILPI), a equipe de enfermagem relata que a restrição de mobilidade no leito foi efetuada porque o paciente se encontrava agitado pela manhã. Adicionalmente, a equipe alega falta de profissionais para realizar as trocas de fraldas, impactando a higiene do idoso. Tendo em vista o que dispõe o Estatuto do Idoso, de que maneira a situação descrita pode ser qualificada?\\nA) A decisão dos familiares de manter o paciente em uma ILPI configura ato de violência contra o idoso.\\nB) A situação descrita é justificável do ponto de vista institucional por se tratar de paciente agitado e com demência.\\nC) A presença de negligência, caracterizada pela omissão na prestação de cuidados, configura-se como uma forma de violência institucional.\\nD) A situação caracteriza violência patrimonial, pois os recursos financeiros do idoso não estão sendo empregados para garantir os cuidados de que necessita.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787957,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 227,
+      "prompt_tokens": 432,
+      "total_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-545c2bd1-1270-47d5-81ff-bfba82dcb4bb",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um contexto de cuidados geriátricos em uma Instituição de Longa Permanência para Idosos (ILPI), a equipe de enfermagem relata que a restrição de mobilidade no leito foi efetuada porque o paciente se encontrava agitado pela manhã. Adicionalmente, a equipe alega falta de profissionais para realizar as trocas de fraldas, impactando a higiene do idoso. Tendo em vista o que dispõe o Estatuto do Idoso, de que maneira a situação descrita pode ser qualificada?\\nA) A decisão dos familiares de manter o paciente em uma ILPI configura ato de violência contra o idoso.\\nB) A situação descrita é justificável do ponto de vista institucional por se tratar de paciente agitado e com demência.\\nC) A presença de negligência, caracterizada pela omissão na prestação de cuidados, configura-se como uma forma de violência institucional.\\nD) A situação caracteriza violência patrimonial, pois os recursos financeiros do idoso não estão sendo empregados para garantir os cuidados de que necessita.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 432,
+    "total_tokens": 659,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

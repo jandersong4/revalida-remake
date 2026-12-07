@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:03:17.217302+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_26",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7243e3c969f3ebd700db617c1959d70ad187d9d1ecc5a5cd9f8b4ddc6602f829",
+  "elapsed_seconds": 3.68,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta quadro de DPOC grave com exacerbação aguda, evidenciada pela piora progressiva da dispneia, aumento da expectoração e mudança de cor (de amarelo para verde escuro) nos últimos 5 dias. O exame físico revela cianose (indicando hipoxemia grave), torpor e sibilos/estertores difusos. Esses sinais e sintomas, associados à história de tabagismo e DPOC de longa evolução, indicam uma infecção bacteriana grave (provavelmente pneumonia ou bronquite aguda superinfetada) com comprometimento respiratório significativo. A presença de cianose e torpor sugere hipoxemia e possivelmente hipercapnia, exigindo internação hospitalar para monitoramento e tratamento intensivo. A corticoterapia sistêmica é indicada em exacerbações agudas de DPOC, especialmente quando há evidência de infecção bacteriana e comprometimento gasoso, sendo a combinação de corticoterapia sistêmica e internação hospitalar a conduta obrigatória e mais segura para estabilizar o paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro de DPOC grave com exacerbação aguda, evidenciada pela piora progressiva da dispneia, aumento da expectoração e mudança de cor (de amarelo para verde escuro) nos últimos 5 dias. O exame físico revela cianose (indicando hipoxemia grave), torpor e sibilos/estertores difusos. Esses sinais e sintomas, associados à história de tabagismo e DPOC de longa evolução, indicam uma infecção bacteriana grave (provavelmente pneumonia ou bronquite aguda superinfetada) com comprometimento respiratório significativo. A presença de cianose e torpor sugere hipoxemia e possivelmente hipercapnia, exigindo internação hospitalar para monitoramento e tratamento intensivo. A corticoterapia sistêmica é indicada em exacerbações agudas de DPOC, especialmente quando há evidência de infecção bacteriana e comprometimento gasoso, sendo a combinação de corticoterapia sistêmica e internação hospitalar a conduta obrigatória e mais segura para estabilizar o paciente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5e5a1c4e-e656-4816-acd4-b4d82d95f292",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 397,
+    "total_tokens": 652,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

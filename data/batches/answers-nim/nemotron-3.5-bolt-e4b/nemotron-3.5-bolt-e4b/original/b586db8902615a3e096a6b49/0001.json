@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:28.464406+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ce2be396510061e8b3dcc75e142df685a7c45c1bec898dc0d3f700eb2210323b",
+  "elapsed_seconds": 2.61,
+  "text": "{\"answer\": \"D\", \"justification\": \"Em pacientes com histórico familiar de câncer de mama (parente de primeiro grau diagnosticado antes dos 50 anos, como no caso da mãe aos 45 anos), o rastreamento deve ser iniciado mais cedo do que na população geral. As diretrizes clínicas recomendam o início da mamografia entre 10 anos antes da idade do diagnóstico do parente mais jovem ou, no mínimo, a partir dos 35 anos, dependendo do protocolo local e da avaliação de risco individualizada. A opção D reflete essa necessidade de rastreamento precoce devido ao risco aumentado, priorizando a segurança da paciente sobre as diretrizes de população geral (B) ou a espera tardia (A e C). O exame clínico anual deve ser mantido em todos os casos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Em pacientes com histórico familiar de câncer de mama (parente de primeiro grau diagnosticado antes dos 50 anos, como no caso da mãe aos 45 anos), o rastreamento deve ser iniciado mais cedo do que na população geral. As diretrizes clínicas recomendam o início da mamografia entre 10 anos antes da idade do diagnóstico do parente mais jovem ou, no mínimo, a partir dos 35 anos, dependendo do protocolo local e da avaliação de risco individualizada. A opção D reflete essa necessidade de rastreamento precoce devido ao risco aumentado, priorizando a segurança da paciente sobre as diretrizes de população geral (B) ou a espera tardia (A e C). O exame clínico anual deve ser mantido em todos os casos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a73a7d85-91ab-4603-8b7f-ad7c2d283b30",
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 405,
+    "total_tokens": 577,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

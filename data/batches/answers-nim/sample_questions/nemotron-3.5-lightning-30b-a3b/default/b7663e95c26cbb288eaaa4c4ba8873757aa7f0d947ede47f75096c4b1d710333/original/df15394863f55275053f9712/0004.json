@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:28:18.225082+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f384823880ecea14fe156443f6d97eab1a80afdf1e7f5d07d114b3dadde6166e",
+  "elapsed_seconds": 2.539,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro de infecção puerperal pélvica (infecção do trato genital feminino após parto), caracterizada por febre alta, calafrios, dor abdominal inferior, loquios com odor fétdo e útero amolecido e doloroso. O diagnóstico é reforçado pelo hemograma com leucocitose e desvio à esquerda. Embora o ultrassom não tenha mostrado conteúdo anormal na cavidade uterina, a combinação de sintomas clínicos e exames de imagem incompatíveis com endometrite simples, somados ao quadro de fissura mamilar e ingurgitamento mamário (que podem facilitar a ascensão de patógenos), indicam infecção puerperal que requer tratamento hospitalar. A conduta correta é a internação para antibioticoterapia intravenosa (clindamicina e gentamicina, cobertura ampla contra anaeróbios e gram-negativos) e possível curetagem ou drenagem se houver acúmulo de pus, mantendo a amamentação, pois não é contraindicada e ajuda na imunidade do recém-nascido. As alternativas que sugerem tratamento ambulatorial (A e B) são inadequadas pela gravidade do quadro febril e dor intensa. A alternativa D mantém a amamentação, mas a via intravenosa e a necessidade de possível procedimento cirúrgico/drenagem tornam a internação necessária (C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro de infecção puerperal pélvica (infecção do trato genital feminino após parto), caracterizada por febre alta, calafrios, dor abdominal inferior, loquios com odor fétdo e útero amolecido e doloroso. O diagnóstico é reforçado pelo hemograma com leucocitose e desvio à esquerda. Embora o ultrassom não tenha mostrado conteúdo anormal na cavidade uterina, a combinação de sintomas clínicos e exames de imagem incompatíveis com endometrite simples, somados ao quadro de fissura mamilar e ingurgitamento mamário (que podem facilitar a ascensão de patógenos), indicam infecção puerperal que requer tratamento hospitalar. A conduta correta é a internação para antibioticoterapia intravenosa (clindamicina e gentamicina, cobertura ampla contra anaeróbios e gram-negativos) e possível curetagem ou drenagem se houver acúmulo de pus, mantendo a amamentação, pois não é contraindicada e ajuda na imunidade do recém-nascido. As alternativas que sugerem tratamento ambulatorial (A e B) são inadequadas pela gravidade do quadro febril e dor intensa. A alternativa D mantém a amamentação, mas a via intravenosa e a necessidade de possível procedimento cirúrgico/drenagem tornam a internação necessária (C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0a49610d-2d31-43cc-87cf-0e0c4d3a70d6",
+  "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 497,
+    "total_tokens": 822,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

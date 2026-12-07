@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:41.668877+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "db3dda50f39b362608f2369134393416ef4209d7d975ac0490525b6150fe3706",
+  "elapsed_seconds": 4.375,
+  "text": "{\"answer\": \"C\", \"justification\": \"Recém-nascidos de mães diabéticas (mesmo gestacional) têm risco aumentado de hipoglicemia neonatal. A conduta inicial correta não é apenas monitorar (A), nem suplementar rotineiramente (B), pois o aleitamento materno é a principal fonte de nutrição. A reposição de glicose venosa (C) deve ser iniciada de forma terapêutica, ou seja, quando a glicemia capilar for medida e estiver $\\\\le 60 \\\\text{ mg/dL}$ (ou conforme protocolos institucionais, que geralmente usam este limiar como gatilho para intervenção). A opção (D) é tardia, pois a hipoglicemia pode causar letargia ou convulsão, mas a intervenção deve ser guiada pela medição laboratorial (glicemia), e não apenas pelos sinais clínicos, que podem ser inespecíficos. Portanto, a monitorização seguida de intervenção baseada no valor de glicemia ($\\\\le 60 \\\\text{ mg/dL}$) é a conduta inicial correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Recém-nascidos de mães diabéticas (mesmo gestacional) têm risco aumentado de hipoglicemia neonatal. A conduta inicial correta não é apenas monitorar (A), nem suplementar rotineiramente (B), pois o aleitamento materno é a principal fonte de nutrição. A reposição de glicose venosa (C) deve ser iniciada de forma terapêutica, ou seja, quando a glicemia capilar for medida e estiver $\\le 60 \\text{ mg/dL}$ (ou conforme protocolos institucionais, que geralmente usam este limiar como gatilho para intervenção). A opção (D) é tardia, pois a hipoglicemia pode causar letargia ou convulsão, mas a intervenção deve ser guiada pela medição laboratorial (glicemia), e não apenas pelos sinais clínicos, que podem ser inespecíficos. Portanto, a monitorização seguida de intervenção baseada no valor de glicemia ($\\le 60 \\text{ mg/dL}$) é a conduta inicial correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-12ada734-3bf2-4f60-ade7-7567e9ffa27d",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 341,
+    "total_tokens": 582,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

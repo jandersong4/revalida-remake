@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:28.872597+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "33bc87b8d4d95726cdc7aa541dca0498ffd220d8eb613b44e0f2f1fb8a85fb38",
+  "elapsed_seconds": 3.336,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico apresentado (febre, calafrios, dor no local do acesso e nos flancos, epistaxe) em um paciente com anemia falciforme e em transfusão, sem sinais de choque, hipoxemia ou alterações pulmonares significativas na radiografia, é altamente sugestivo de uma reação febril não hemolítica (RFNH). A RFNH é comum em pacientes com doenças hematológicas crônicas e transfusões. A hemólise aguda (D) geralmente cursa com sinais de hemólise (ex: icterícia, urina escura, LDH elevado) e a TRALI (B) tipicamente causa insuficiência respiratória aguda, o que não é o caso. A sobrecarga circulatória (A) geralmente se manifesta com sinais de congestão (dispneia, edema pulmonar), ausentes neste caso. A RFNH é a complicação mais provável com este conjunto de sintomas agudos e febris durante a transfusão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico apresentado (febre, calafrios, dor no local do acesso e nos flancos, epistaxe) em um paciente com anemia falciforme e em transfusão, sem sinais de choque, hipoxemia ou alterações pulmonares significativas na radiografia, é altamente sugestivo de uma reação febril não hemolítica (RFNH). A RFNH é comum em pacientes com doenças hematológicas crônicas e transfusões. A hemólise aguda (D) geralmente cursa com sinais de hemólise (ex: icterícia, urina escura, LDH elevado) e a TRALI (B) tipicamente causa insuficiência respiratória aguda, o que não é o caso. A sobrecarga circulatória (A) geralmente se manifesta com sinais de congestão (dispneia, edema pulmonar), ausentes neste caso. A RFNH é a complicação mais provável com este conjunto de sintomas agudos e febris durante a transfusão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d1b90a24-ed26-4ed3-b1b4-77933d94d9b2",
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 401,
+    "total_tokens": 620,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

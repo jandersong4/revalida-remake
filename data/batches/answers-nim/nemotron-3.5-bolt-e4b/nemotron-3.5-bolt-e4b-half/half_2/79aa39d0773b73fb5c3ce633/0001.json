@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:12.115300+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3b7e33a8ab58bb238dca3e1763aea0c61bf26f9480c5cd7bb9da4808d22d28b7",
+  "elapsed_seconds": 3.607,
+  "text": "{\"answer\": \"C\", \"justification\": \"A diretriz brasileira de hipertensão recomenda o início da terapia farmacológica quando a pressão arterial permanece elevada (>140/90 mmHg) apesar da adesão às medidas não farmacológicas. Neste paciente, a PA está persistentemente elevada (150/92 mmHg) e há albuminúria (50 mg/g de creatinina, indicando microalbuminúria, >30 mg/g). Em pacientes com hipertensão e albuminúria (lesão renal/cardiovascular), os inibidores da enzima conversora (IECA) ou os bloqueadores do receptor de angiotensina II (BRA) são a primeira linha de tratamento preferencial, pois demonstram benefício renal e cardiovascular comprovado, além de serem eficazes no controle pressórico. Betabloqueadores, diuréticos e bloqueadores de canal de cálcio podem ser usados, mas os IECA/BRA são a escolha inicial mais indicada neste cenário de hipertensão com albuminúria.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A diretriz brasileira de hipertensão recomenda o início da terapia farmacológica quando a pressão arterial permanece elevada (>140/90 mmHg) apesar da adesão às medidas não farmacológicas. Neste paciente, a PA está persistentemente elevada (150/92 mmHg) e há albuminúria (50 mg/g de creatinina, indicando microalbuminúria, >30 mg/g). Em pacientes com hipertensão e albuminúria (lesão renal/cardiovascular), os inibidores da enzima conversora (IECA) ou os bloqueadores do receptor de angiotensina II (BRA) são a primeira linha de tratamento preferencial, pois demonstram benefício renal e cardiovascular comprovado, além de serem eficazes no controle pressórico. Betabloqueadores, diuréticos e bloqueadores de canal de cálcio podem ser usados, mas os IECA/BRA são a escolha inicial mais indicada neste cenário de hipertensão com albuminúria.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cf95be33-ae09-4018-ab53-3209ef9a4bdf",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 414,
+    "total_tokens": 632,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

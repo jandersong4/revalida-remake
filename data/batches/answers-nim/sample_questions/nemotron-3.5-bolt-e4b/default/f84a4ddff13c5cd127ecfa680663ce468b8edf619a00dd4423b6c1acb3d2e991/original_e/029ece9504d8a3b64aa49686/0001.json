@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:48.911236+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c93c9ddca1ce4f626832a2db918bb2689a9d76093ab05cf284aeed9b486b62e4",
+  "elapsed_seconds": 4.492,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta hipertensão gestacional (PA 150x100 mmHg em repouso, confirmada em duas medições) em gestação de 31 semanas, associada a proteinúria (350 mg em 24h). Embora a PA não atinja os critérios clássicos de pré-eclâmpsia grave (PA $\\\\ge$ 160/110 mmHg ou sinais de gravidade como cefaleia persistente, dor epigástrica, alterações hepáticas, etc.), a presença de hipertensão e proteinúria em gestação tardia exige monitoramento rigoroso. A cefaleia é um sintoma de alerta. A conduta inicial correta não é apenas medicar (B, C, D), pois o diagnóstico ainda precisa ser confirmado e a gravidade avaliada. A internação (A) é necessária para monitorização fetal e materna, avaliação laboratorial completa (função renal, hepática, plaquetas) e definição da necessidade de tratamento anti-hipertensivo ou sulfato de magnésio, conforme a evolução clínica e os critérios de gravidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta hipertensão gestacional (PA 150x100 mmHg em repouso, confirmada em duas medições) em gestação de 31 semanas, associada a proteinúria (350 mg em 24h). Embora a PA não atinja os critérios clássicos de pré-eclâmpsia grave (PA $\\ge$ 160/110 mmHg ou sinais de gravidade como cefaleia persistente, dor epigástrica, alterações hepáticas, etc.), a presença de hipertensão e proteinúria em gestação tardia exige monitoramento rigoroso. A cefaleia é um sintoma de alerta. A conduta inicial correta não é apenas medicar (B, C, D), pois o diagnóstico ainda precisa ser confirmado e a gravidade avaliada. A internação (A) é necessária para monitorização fetal e materna, avaliação laboratorial completa (função renal, hepática, plaquetas) e definição da necessidade de tratamento anti-hipertensivo ou sulfato de magnésio, conforme a evolução clínica e os critérios de gravidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3174cb35-2a58-444c-a86f-dc96ecdd24a0",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 389,
+    "total_tokens": 638,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

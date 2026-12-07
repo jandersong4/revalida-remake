@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:53.713386+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "57e763c826e97ee7a57dba8eb9e67d219282c6a0838ae106a1fc1bba291e0891",
+  "elapsed_seconds": 3.059,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta anemia grave (Hb 5,8 g/dL) em contexto de insuficiência renal crônica (Creatinina 3,2 mg/dL, Ureia 110 mg/dL) e sintomas de hipóxia/insuficiência cardíaca (dispneia, palpitações, taquicardia). A prioridade imediata em um paciente instável com anemia grave sintomática é a correção da anemia para otimizar o transporte de oxigênio. A hemotransfusão (2 concentrados de hemácias) é a intervenção mais urgente e direcionada para estabilizar a capacidade de oxigenação tecidual, enquanto a terapia renal (A) é uma conduta crônica/aguda para uremia, e a hidratação (B) deve ser cautelosa em pacientes com sobrecarga volêmica ou insuficiência cardíaca, e a suspeita de insuficiência adrenal (D) não é a prioridade diante da hipoxemia/anemia grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia grave (Hb 5,8 g/dL) em contexto de insuficiência renal crônica (Creatinina 3,2 mg/dL, Ureia 110 mg/dL) e sintomas de hipóxia/insuficiência cardíaca (dispneia, palpitações, taquicardia). A prioridade imediata em um paciente instável com anemia grave sintomática é a correção da anemia para otimizar o transporte de oxigênio. A hemotransfusão (2 concentrados de hemácias) é a intervenção mais urgente e direcionada para estabilizar a capacidade de oxigenação tecidual, enquanto a terapia renal (A) é uma conduta crônica/aguda para uremia, e a hidratação (B) deve ser cautelosa em pacientes com sobrecarga volêmica ou insuficiência cardíaca, e a suspeita de insuficiência adrenal (D) não é a prioridade diante da hipoxemia/anemia grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c2ece0d6-7e5f-4584-b00a-1a53cf94a835",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 447,
+    "total_tokens": 672,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

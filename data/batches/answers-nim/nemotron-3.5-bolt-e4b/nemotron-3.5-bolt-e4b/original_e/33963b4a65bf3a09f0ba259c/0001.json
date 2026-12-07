@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:42:58.906018+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cae1d2ee2800abbbba42009c262eb93f4ae39e9c4508fc62ae2873e6e67fc6fe",
+  "elapsed_seconds": 3.791,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta asma persistente (sintomas há 10 meses, piora com exercício, necessidade de medicação de resgate - salbutamol, e função pulmonar alterada com reversibilidade significativa: VEF1 de 70% e VEF1/CVF = 0,8, com aumento de 15% após broncodilatador). De acordo com as diretrizes atuais (GINA), a terapia de manutenção para asma persistente moderada a grave (que se enquadra neste quadro, dado o controle inadequado e as crises) deve incluir um Corticoide Inalatório (CI) como base. A adição de um LABA (Beta-agonista de Longa Duração) ao CI é a estratégia preferencial para controle de sintomas e prevenção de exacerbações em asma persistente moderada a grave. O SABA (Salbutamol) deve ser mantido como medicação de resgate para crises. A opção B reflete essa abordagem: CI + LABA para manutenção e SABA para resgate. As outras opções estão incorretas: A não é a terapia de primeira linha para controle; C usa corticoide oral (sistêmico) apenas em crises, o que não é ideal para controle crônico; D usa corticoide oral (sistêmico) nas crises, o que é excessivo; e E é incorreta pois a opção B é a mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta asma persistente (sintomas há 10 meses, piora com exercício, necessidade de medicação de resgate - salbutamol, e função pulmonar alterada com reversibilidade significativa: VEF1 de 70% e VEF1/CVF = 0,8, com aumento de 15% após broncodilatador). De acordo com as diretrizes atuais (GINA), a terapia de manutenção para asma persistente moderada a grave (que se enquadra neste quadro, dado o controle inadequado e as crises) deve incluir um Corticoide Inalatório (CI) como base. A adição de um LABA (Beta-agonista de Longa Duração) ao CI é a estratégia preferencial para controle de sintomas e prevenção de exacerbações em asma persistente moderada a grave. O SABA (Salbutamol) deve ser mantido como medicação de resgate para crises. A opção B reflete essa abordagem: CI + LABA para manutenção e SABA para resgate. As outras opções estão incorretas: A não é a terapia de primeira linha para controle; C usa corticoide oral (sistêmico) apenas em crises, o que não é ideal para controle crônico; D usa corticoide oral (sistêmico) nas crises, o que é excessivo; e E é incorreta pois a opção B é a mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-65ad544d-2973-4d0c-b7c7-8100af4d707e",
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 484,
+    "total_tokens": 800,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

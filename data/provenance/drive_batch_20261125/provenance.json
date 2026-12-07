@@ -1,0 +1,18 @@
+{
+  "drive_file_id": "1S0gYGoP5MPyHrjhUmsfhrwsZjyjq4fwe",
+  "before": "data/provenance/drive_batch_20261125/before.ipynb",
+  "before_sha256": "20159a7532c5b66301bffb4735c9313fbfbe5ceca5433fcea8741d7405b2d0b0",
+  "replacement": "data/drive/Answer Questions Local.ipynb",
+  "replacement_sha256": "39f908daa9d4d8adccded550a613d0f1d2d0b86290567dceee132efa8cc12107",
+  "approved_decisions": {
+    "batching": "fixed per GPU in existing campaign",
+    "batch_sizes": {
+      "L4": 4,
+      "A100": 16,
+      "G4": 32
+    },
+    "prompts_and_decoding": "preserved",
+    "attempts_per_run": 10
+  },
+  "validation": "mocked execution; CUDA performance not measured"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:42:48.924429+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_16",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "063569477eae4316a2639fd095d60015a05993e6ddfc6afac8e87c0a1dfb3522",
+  "elapsed_seconds": 2.727,
+  "text": "{\"answer\": \"D\", \"justification\": \"A questão foca na suspeita de trombofilia hereditária, especificamente mencionando a mutação genética associada à resistência à proteína C ativada (Fator V Leiden). O teste padrão ouro para detectar essa mutação é a Pesquisa de PCR para Fator V Leiden. As alternativas A e B investigam anticorpos antifosfolipídeos (anticoagulopatia ambo-sintomática), que são causas de trombofilia adquirida, não a hereditária primária mencionada. A alternativa C (proteína C e S livre) avalia a função dos anticoagulantes naturais, mas o teste molecular (PCR) é o método direto para confirmar a mutação genética específica citada (Fator V Leiden).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A questão foca na suspeita de trombofilia hereditária, especificamente mencionando a mutação genética associada à resistência à proteína C ativada (Fator V Leiden). O teste padrão ouro para detectar essa mutação é a Pesquisa de PCR para Fator V Leiden. As alternativas A e B investigam anticorpos antifosfolipídeos (anticoagulopatia ambo-sintomática), que são causas de trombofilia adquirida, não a hereditária primária mencionada. A alternativa C (proteína C e S livre) avalia a função dos anticoagulantes naturais, mas o teste molecular (PCR) é o método direto para confirmar a mutação genética específica citada (Fator V Leiden).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-618d9813-032d-4a80-b907-ed190ef1a19c",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 307,
+    "total_tokens": 474,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

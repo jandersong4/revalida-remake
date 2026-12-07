@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:33.110956+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_46",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "92017abc407ca03cbcf5bf48b51e56ecd903f6e9ae3933bce35e53a2da962ae0",
+  "elapsed_seconds": 1.44,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro de febre alta, calafrios, dor lombar intensa e sinais de toxemia, além de sintomas urinários prévios (disúria e polaciúria) que evoluíram para o quadro atual. A presença de dor no ângulo costovertebral direito e os sinais sistêmicos (toxemia) indicam que a infecção urinária subiu para o rim, caracterizando pielonefrite. No entanto, a presença de sinais de sepse (toxemia com febre alta e calafrios) eleva o diagnóstico para sepse de foco urinário, que é a alternativa mais precisa e grave entre as opções, exigindo manejo urgente. As outras alternativas são inadequadas: a pielonefrite grave (A) não contempla explicitamente o componente séptico; a bacteriúria assintomática (C) é assintomática; e a infecção de trato urinário não complicada (D) não explica a toxemia e a dor lombar intensa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro de febre alta, calafrios, dor lombar intensa e sinais de toxemia, além de sintomas urinários prévios (disúria e polaciúria) que evoluíram para o quadro atual. A presença de dor no ângulo costovertebral direito e os sinais sistêmicos (toxemia) indicam que a infecção urinária subiu para o rim, caracterizando pielonefrite. No entanto, a presença de sinais de sepse (toxemia com febre alta e calafrios) eleva o diagnóstico para sepse de foco urinário, que é a alternativa mais precisa e grave entre as opções, exigindo manejo urgente. As outras alternativas são inadequadas: a pielonefrite grave (A) não contempla explicitamente o componente séptico; a bacteriúria assintomática (C) é assintomática; e a infecção de trato urinário não complicada (D) não explica a toxemia e a dor lombar intensa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7ec244dd-2c13-451a-a905-25de6b5a6800",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 339,
+    "total_tokens": 579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

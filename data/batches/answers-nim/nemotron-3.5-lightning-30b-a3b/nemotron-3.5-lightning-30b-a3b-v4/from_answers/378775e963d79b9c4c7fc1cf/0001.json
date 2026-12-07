@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:10:02.920092+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3fe043651ceaef0f934a83e985028432937cabb88285cd76ecb1cbd8f9efb22b",
+  "elapsed_seconds": 9.148,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro de câncer metastático em estágio avançado com cuidados paliativos, dispneia intensa e dor torácica, mas sem sinais de insuficiência respiratória aguda ou complicações como pneumotórax. Nessa situação, o objetivo é o controle sintomático e o conforto. A morfina por via parenteral é o fármaco de escolha para aliviar tanto a dor quanto a dispneia em pacientes com câncer avançado, pois promove efeito analgésico e depressão respiratória controlada, reduzindo a sensação de falta de ar sem necessitar de intervenções invasivas como intubação ou ventilação mecânica, que seriam desproporcionais e contrárias aos princípios dos cuidados paliativos neste contexto. As outras opções (intubação, toracocentese ou ventilação não invasiva) indicam busca por cura ou estabilização fisiológica, não sendo a conduta adequada para controle sintomático em paciente terminal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro de câncer metastático em estágio avançado com cuidados paliativos, dispneia intensa e dor torácica, mas sem sinais de insuficiência respiratória aguda ou complicações como pneumotórax. Nessa situação, o objetivo é o controle sintomático e o conforto. A morfina por via parenteral é o fármaco de escolha para aliviar tanto a dor quanto a dispneia em pacientes com câncer avançado, pois promove efeito analgésico e depressão respiratória controlada, reduzindo a sensação de falta de ar sem necessitar de intervenções invasivas como intubação ou ventilação mecânica, que seriam desproporcionais e contrárias aos princípios dos cuidados paliativos neste contexto. As outras opções (intubação, toracocentese ou ventilação não invasiva) indicam busca por cura ou estabilização fisiológica, não sendo a conduta adequada para controle sintomático em paciente terminal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c59fe552-cdc4-406e-b402-494840c18e79",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 324,
+    "total_tokens": 550,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

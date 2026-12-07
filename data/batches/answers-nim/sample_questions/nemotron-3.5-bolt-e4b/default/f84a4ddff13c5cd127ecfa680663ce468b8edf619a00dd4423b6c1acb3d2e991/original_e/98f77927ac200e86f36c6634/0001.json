@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:58.788075+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3f75c356d6e43863a6568572f0143e6d3b352f3d4646b6cdee3b243c2e9a1480",
+  "elapsed_seconds": 7.225,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta anemia (Hb 7,6 g/dL), plaquetopenia (86.000/mcL) e leucopenia (2.800/mcL), configurando citopenias múltiplas. O hemograma mostra microcitose (VCM 113 fL - *Nota: VCM de 113 fL é macrocitose, não microcitose. VCM > 100 fL é macrocítico*), mas o quadro clínico (fraqueza, adinamia, desequilíbrio) e neurológico (perda de propriocepção e sensibilidade vibratória nos MMII, reflexo cutâneo-plantar em extensão) são altamente sugestivos de neuropatia periférica associada à deficiência de vitamina B12. A anemia perniciosa é uma causa de deficiência de B12 devido à má absorção (falta de Fator Intrínseco), resultando em anemia megaloblástica (macrocítica, VCM > 100 fL), citopenias e sintomas neurológicos característicos. A presença de plurissegmentação dos neutrófilos na hematoscopia é um achado sugestivo de deficiência de B12 ou folato, mas o quadro neurológico direciona fortemente para B12. O hipotireoidismo foi descartado como causa dos sintomas. Anemia hemolítica autoimune (B) causaria hemólise, não o padrão de citopenias e a neuropatia descrita. Deficiência de ácido fólico (D) causa anemia megaloblástica, mas tipicamente não causa os sintomas neurológicos graves observados (neuropatia periférica com perda de propriocepção/vibração), que são mais clássicos da deficiência de B12. Portanto, a anemia perniciosa (C) é a etiologia mais provável que une as citopenias, a macrocitose (VCM 113 fL) e a neuropatia periférica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia (Hb 7,6 g/dL), plaquetopenia (86.000/mcL) e leucopenia (2.800/mcL), configurando citopenias múltiplas. O hemograma mostra microcitose (VCM 113 fL - *Nota: VCM de 113 fL é macrocitose, não microcitose. VCM > 100 fL é macrocítico*), mas o quadro clínico (fraqueza, adinamia, desequilíbrio) e neurológico (perda de propriocepção e sensibilidade vibratória nos MMII, reflexo cutâneo-plantar em extensão) são altamente sugestivos de neuropatia periférica associada à deficiência de vitamina B12. A anemia perniciosa é uma causa de deficiência de B12 devido à má absorção (falta de Fator Intrínseco), resultando em anemia megaloblástica (macrocítica, VCM > 100 fL), citopenias e sintomas neurológicos característicos. A presença de plurissegmentação dos neutrófilos na hematoscopia é um achado sugestivo de deficiência de B12 ou folato, mas o quadro neurológico direciona fortemente para B12. O hipotireoidismo foi descartado como causa dos sintomas. Anemia hemolítica autoimune (B) causaria hemólise, não o padrão de citopenias e a neuropatia descrita. Deficiência de ácido fólico (D) causa anemia megaloblástica, mas tipicamente não causa os sintomas neurológicos graves observados (neuropatia periférica com perda de propriocepção/vibração), que são mais clássicos da deficiência de B12. Portanto, a anemia perniciosa (C) é a etiologia mais provável que une as citopenias, a macrocitose (VCM 113 fL) e a neuropatia periférica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c717ee2c-c586-4b8c-b2e1-4da76f360f2e",
+  "usage": {
+    "completion_tokens": 446,
+    "prompt_tokens": 724,
+    "total_tokens": 1170,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 608
+    }
+  }
+}

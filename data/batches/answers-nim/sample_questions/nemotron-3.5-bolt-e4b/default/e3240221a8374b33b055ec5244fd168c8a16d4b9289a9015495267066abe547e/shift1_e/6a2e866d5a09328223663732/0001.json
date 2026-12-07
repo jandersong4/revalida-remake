@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:41.640057+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d57afb633d2ff935b7cc0c3e6b1a985a33f488b57492545bbd60d050a2d2c38a",
+  "elapsed_seconds": 3.934,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (recém-nascido de 10 dias, febre alta, letargia, rigidez de nuca, fontanela abaulada, petéquias) e os achados do líquor (pleocitose, aumento de proteínas, diminuição de glicose) são altamente sugestivos de meningite bacteriana neonatal. Em recém-nascidos (especialmente menores de 1 mês), a principal causa bacteriana é o *Streptococcus agalactiae* (GBS) e *Escherichia coli*. O tratamento empírico de primeira linha para meningite neonatal, na ausência de cultura ou sensibilidade, é a Penicilina G cristalina intravenosa, devido à sua excelente penetração na barreira hematoencefálica e eficácia contra os patógenos mais comuns (GBS e E. coli). As outras opções (Gentamicina, Ceftazidima, Vancomicina) são geralmente reservadas para casos refratários, suspeita de resistência ou em protocolos específicos, mas a Penicilina é o pilar do tratamento inicial neonatal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (recém-nascido de 10 dias, febre alta, letargia, rigidez de nuca, fontanela abaulada, petéquias) e os achados do líquor (pleocitose, aumento de proteínas, diminuição de glicose) são altamente sugestivos de meningite bacteriana neonatal. Em recém-nascidos (especialmente menores de 1 mês), a principal causa bacteriana é o *Streptococcus agalactiae* (GBS) e *Escherichia coli*. O tratamento empírico de primeira linha para meningite neonatal, na ausência de cultura ou sensibilidade, é a Penicilina G cristalina intravenosa, devido à sua excelente penetração na barreira hematoencefálica e eficácia contra os patógenos mais comuns (GBS e E. coli). As outras opções (Gentamicina, Ceftazidima, Vancomicina) são geralmente reservadas para casos refratários, suspeita de resistência ou em protocolos específicos, mas a Penicilina é o pilar do tratamento inicial neonatal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-83d5429a-f271-4063-a021-4ce4a8d8f27f",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 352,
+    "total_tokens": 600,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

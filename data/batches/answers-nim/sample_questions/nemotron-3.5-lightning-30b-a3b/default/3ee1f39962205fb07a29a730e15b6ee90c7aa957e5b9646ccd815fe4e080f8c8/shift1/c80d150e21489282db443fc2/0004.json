@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:01.838613+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fe33aa3c137251ff0cb27dc21c7c08d8be1cbfaa34441398911ccf1f33288df9",
+  "elapsed_seconds": 2.242,
+  "text": "{\"answer\":\"B\",\"justification\":\"A pontuação na Escala de Glasgow (EG) é calculada com base em três parâmetros: abertura ocular, resposta verbal e resposta motora. Neste caso: abertura ocular ao chamado (pontuação 3), fala palavras inapropriadas (pontuação 4) e localiza a dor com os membros superiores (pontuação 5). O total é 3+4+5 = 12. Segundo as diretrizes do protocolo de traumatismo craniano (TC), uma pontuação de 13 a 15 indica traumatismo craniano leve, 9 a 12 indica moderado e menor que 9 indica grave. Portanto, o paciente tem traumatismo moderado. O manejo adequado para traumatismo moderado inclui solicitar tomografia de crânio e avaliação clínica seriada, conforme as diretrizes de imagem e observação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A pontuação na Escala de Glasgow (EG) é calculada com base em três parâmetros: abertura ocular, resposta verbal e resposta motora. Neste caso: abertura ocular ao chamado (pontuação 3), fala palavras inapropriadas (pontuação 4) e localiza a dor com os membros superiores (pontuação 5). O total é 3+4+5 = 12. Segundo as diretrizes do protocolo de traumatismo craniano (TC), uma pontuação de 13 a 15 indica traumatismo craniano leve, 9 a 12 indica moderado e menor que 9 indica grave. Portanto, o paciente tem traumatismo moderado. O manejo adequado para traumatismo moderado inclui solicitar tomografia de crânio e avaliação clínica seriada, conforme as diretrizes de imagem e observação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-53d6323c-b5e0-4de7-90c6-8a593b421ee7",
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 380,
+    "total_tokens": 576,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

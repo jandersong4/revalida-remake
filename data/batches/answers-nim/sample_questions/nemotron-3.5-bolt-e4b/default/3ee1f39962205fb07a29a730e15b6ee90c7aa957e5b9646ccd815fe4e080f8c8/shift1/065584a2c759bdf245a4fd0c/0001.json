@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:59.896279+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_99",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0ecdd670686a38f04826e3101a9fedb1ec84e4b857af28ea2d61f9e2f5ec482b",
+  "elapsed_seconds": 4.97,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta fatores de risco para parto prematuro (história de perdas gestacionais tardias) e um colo uterino curto (15 mm em 22 semanas). O manejo primário para colo uterino curto em gestações a termo ou tardias (após 24 semanas) com risco de parto prematuro é a administração de corticosteroides antenatais (betametasona ou dexametasona) para maturação pulmonar fetal, especialmente se houver risco iminente ou provável de parto prematuro. A cerclagem (A) é mais indicada em casos de colo curto mais precoce ou em situações específicas, e não é a primeira linha neste momento. O uso de nifedipina (B) é para tocolise, não para prevenção primária de parto prematuro por colo curto. A progesterona (D) é usada, mas a evidência mais forte para reduzir a morbimortalidade fetal em casos de colo curto em gestações mais avançadas é a administração de corticoides, e não apenas progesterona, que tem eficácia variável. Repetir a avaliação do colo em 30 semanas permite monitorar a progressão e decidir sobre intervenções mais definitivas (como cerclagem, se necessário) após a administração do corticoide.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta fatores de risco para parto prematuro (história de perdas gestacionais tardias) e um colo uterino curto (15 mm em 22 semanas). O manejo primário para colo uterino curto em gestações a termo ou tardias (após 24 semanas) com risco de parto prematuro é a administração de corticosteroides antenatais (betametasona ou dexametasona) para maturação pulmonar fetal, especialmente se houver risco iminente ou provável de parto prematuro. A cerclagem (A) é mais indicada em casos de colo curto mais precoce ou em situações específicas, e não é a primeira linha neste momento. O uso de nifedipina (B) é para tocolise, não para prevenção primária de parto prematuro por colo curto. A progesterona (D) é usada, mas a evidência mais forte para reduzir a morbimortalidade fetal em casos de colo curto em gestações mais avançadas é a administração de corticoides, e não apenas progesterona, que tem eficácia variável. Repetir a avaliação do colo em 30 semanas permite monitorar a progressão e decidir sobre intervenções mais definitivas (como cerclagem, se necessário) após a administração do corticoide.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-492e7d23-69f2-4f83-a80c-72d2fd8a66de",
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 335,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

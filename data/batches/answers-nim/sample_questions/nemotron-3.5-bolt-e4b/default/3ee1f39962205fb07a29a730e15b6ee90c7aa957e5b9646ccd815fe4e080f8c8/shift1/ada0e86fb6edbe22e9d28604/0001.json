@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:58.023353+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e8f43014525138b257d3b852fb6645ebd9a25111162a4842d5276780b9d02c41",
+  "elapsed_seconds": 6.766,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais de eclampsia ou agravamento da pré-eclâmpsia grave, caracterizados por hipertensão persistente (160x110 mmHg), edema, dispneia, crepitações e oligúria (20 mL/h nas últimas 6h), apesar do tratamento inicial com sulfato de magnésio e anti-hipertensivos. O sulfato de magnésio é o tratamento de escolha para prevenir e tratar convulsões na pré-eclâmpsia grave. A administração de gluconato de cálcio (1g IV lentamente) é indicada como antídoto imediato em caso de sinais de toxicidade por sulfato de magnésio (reflexos diminuídos/ausentes, depressão respiratória, alteração do nível de consciência), mas também pode ser usada em situações de instabilidade hemodinâmica ou para controle pressórico em casos refratários, embora a principal indicação aqui seja a monitorização da toxicidade. No entanto, a persistência da hipertensão grave e a instabilidade clínica exigem uma intervenção imediata para prevenir convulsões. Se os reflexos estão presentes, a toxicidade não é evidente, mas a hipertensão refratária exige controle. A opção B, administrar gluconato de cálcio, é a conduta mais segura e imediata em um cenário de instabilidade pressórica grave na pré-eclâmpsia, servindo como agente anticonvulsivante de resgate e estabilizador, enquanto se reavalia o manejo pressórico. As outras opções são inadequadas: A) Aumento da dose de sulfato de magnésio sem evidência de toxicidade é perigoso. C) Aumentar cristaloides e furosemida pode piorar a sobrecarga volêmica e a dispneia em uma paciente com comprometimento pulmonar e oligúria refratária. D) Hidralazina é um anti-hipertensivo, mas não é a conduta prioritária em um quadro de pré-eclâmpsia grave instável, onde a prevenção de convulsões (com magnésio, se necessário, ou cálcio) é crucial. Dado o quadro grave e a necessidade de estabilização imediata, o gluconato de cálcio é a intervenção mais crítica e segura neste contexto de emergência obstétrica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais de eclampsia ou agravamento da pré-eclâmpsia grave, caracterizados por hipertensão persistente (160x110 mmHg), edema, dispneia, crepitações e oligúria (20 mL/h nas últimas 6h), apesar do tratamento inicial com sulfato de magnésio e anti-hipertensivos. O sulfato de magnésio é o tratamento de escolha para prevenir e tratar convulsões na pré-eclâmpsia grave. A administração de gluconato de cálcio (1g IV lentamente) é indicada como antídoto imediato em caso de sinais de toxicidade por sulfato de magnésio (reflexos diminuídos/ausentes, depressão respiratória, alteração do nível de consciência), mas também pode ser usada em situações de instabilidade hemodinâmica ou para controle pressórico em casos refratários, embora a principal indicação aqui seja a monitorização da toxicidade. No entanto, a persistência da hipertensão grave e a instabilidade clínica exigem uma intervenção imediata para prevenir convulsões. Se os reflexos estão presentes, a toxicidade não é evidente, mas a hipertensão refratária exige controle. A opção B, administrar gluconato de cálcio, é a conduta mais segura e imediata em um cenário de instabilidade pressórica grave na pré-eclâmpsia, servindo como agente anticonvulsivante de resgate e estabilizador, enquanto se reavalia o manejo pressórico. As outras opções são inadequadas: A) Aumento da dose de sulfato de magnésio sem evidência de toxicidade é perigoso. C) Aumentar cristaloides e furosemida pode piorar a sobrecarga volêmica e a dispneia em uma paciente com comprometimento pulmonar e oligúria refratária. D) Hidralazina é um anti-hipertensivo, mas não é a conduta prioritária em um quadro de pré-eclâmpsia grave instável, onde a prevenção de convulsões (com magnésio, se necessário, ou cálcio) é crucial. Dado o quadro grave e a necessidade de estabilização imediata, o gluconato de cálcio é a intervenção mais crítica e segura neste contexto de emergência obstétrica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-82d61562-3395-4c05-ad9f-01c21e0bf3a3",
+  "usage": {
+    "completion_tokens": 503,
+    "prompt_tokens": 369,
+    "total_tokens": 872,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

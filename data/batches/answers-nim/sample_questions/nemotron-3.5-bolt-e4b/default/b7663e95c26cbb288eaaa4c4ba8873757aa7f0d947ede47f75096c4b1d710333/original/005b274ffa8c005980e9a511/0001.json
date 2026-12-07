@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:45.075833+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f3d11cc1b31eb04c513f331b3da82f861b1cb6ed9e17d534d03f7a687db0711f",
+  "elapsed_seconds": 4.86,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta Cetoacidose Diabética (CAD), evidenciada por náuseas/vômitos, poliúria/polidipsia (aumento de diurese e aumento de apetite), hálito cetônico, glicemia elevada (350 mg/dL), acidose metabólica (pH 7,20, Bicarbonato 10 mEq/L) e cetonúria. O tratamento inicial correto inclui reposição hídrica e insulina. A complicação apresentada 4 horas após o início do tratamento (redução do nível de consciência associada a bradicardia) sugere hipoglicemia, que é uma complicação comum do tratamento da CAD com insulina. A hipoglicemia é a causa mais provável da alteração do nível de consciência neste contexto. O tratamento imediato para hipoglicemia é a administração de glicose intravenosa (flush de 200 mg/kg), conforme diretrizes de manejo da CAD. As outras opções não são o tratamento primário para hipoglicemia: bicarbonato é usado em casos graves de acidose refratária, não rotineiramente; manitol é para edema cerebral, não para hipoglicemia; e reposição de potássio é feita monitorando os níveis séricos, não como tratamento primário para a alteração de consciência por hipoglicemia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta Cetoacidose Diabética (CAD), evidenciada por náuseas/vômitos, poliúria/polidipsia (aumento de diurese e aumento de apetite), hálito cetônico, glicemia elevada (350 mg/dL), acidose metabólica (pH 7,20, Bicarbonato 10 mEq/L) e cetonúria. O tratamento inicial correto inclui reposição hídrica e insulina. A complicação apresentada 4 horas após o início do tratamento (redução do nível de consciência associada a bradicardia) sugere hipoglicemia, que é uma complicação comum do tratamento da CAD com insulina. A hipoglicemia é a causa mais provável da alteração do nível de consciência neste contexto. O tratamento imediato para hipoglicemia é a administração de glicose intravenosa (flush de 200 mg/kg), conforme diretrizes de manejo da CAD. As outras opções não são o tratamento primário para hipoglicemia: bicarbonato é usado em casos graves de acidose refratária, não rotineiramente; manitol é para edema cerebral, não para hipoglicemia; e reposição de potássio é feita monitorando os níveis séricos, não como tratamento primário para a alteração de consciência por hipoglicemia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5951eb37-d4fb-48ac-bcba-68009d8a4abb",
+  "usage": {
+    "completion_tokens": 305,
+    "prompt_tokens": 539,
+    "total_tokens": 844,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_55",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "0035c6d1f84f32207375e50e544c636c543134b9b60353d38b7862da9f364005",
+  "timestamp": "2026-11-27T04:32:41.912486+00:00",
+  "raw_response": {
+    "id": "chatcmpl-2ce05abd-2e4c-43fb-80c1-060f1202a9c8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em relação ao manejo clínico e epidemiológico do vírus HPV, assinale a afirmativa correta:\\nA) a vacina anti-HPV quadrivalente consegue imunizar contra quatro tipos virais de alto grau, o que a torna indicada para pessoas de até 45 anos de idade.\\nB) a vacina anti-HPV quadrivalente, apesar de proteger contra os tipos não oncogênicos 6 e 11 do HPV, tem a mesma eficácia que a bivalente na prevenção das lesões intraepiteliais do colo uterino.\\nC) as mulheres vacinadas contra o HPV não têm mais a necessidade de realizar o exame de Papanicolau, pois, mesmo que tenham contato com o vírus, elas não desenvolvem a doença.\\nD) uma desvantagem da pesquisa do DNA-HPV é a necessidade de profissional treinado na coleta, o que dificultaria o acesso a mulheres com dificuldades geográficas e resistentes à coleta por profissional de saúde.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753962,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 209,
+      "prompt_tokens": 421,
+      "total_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-2ce05abd-2e4c-43fb-80c1-060f1202a9c8",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em relação ao manejo clínico e epidemiológico do vírus HPV, assinale a afirmativa correta:\\nA) a vacina anti-HPV quadrivalente consegue imunizar contra quatro tipos virais de alto grau, o que a torna indicada para pessoas de até 45 anos de idade.\\nB) a vacina anti-HPV quadrivalente, apesar de proteger contra os tipos não oncogênicos 6 e 11 do HPV, tem a mesma eficácia que a bivalente na prevenção das lesões intraepiteliais do colo uterino.\\nC) as mulheres vacinadas contra o HPV não têm mais a necessidade de realizar o exame de Papanicolau, pois, mesmo que tenham contato com o vírus, elas não desenvolvem a doença.\\nD) uma desvantagem da pesquisa do DNA-HPV é a necessidade de profissional treinado na coleta, o que dificultaria o acesso a mulheres com dificuldades geográficas e resistentes à coleta por profissional de saúde.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 421,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

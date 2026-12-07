@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:57.203993+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "acc33d6dd119e24f5f7a4eea17b66c51698e2c92f7f9dffc06e797a87ca0d4e1",
+  "elapsed_seconds": 3.142,
+  "text": "{\"answer\": \"D\", \"justification\": \"A suspeita clínica aponta para endometriose intestinal profunda, que é uma lesão que afeta estruturas profundas e não é bem visualizada por exames de imagem convencionais ou procedimentos invasivos iniciais. A Ressonância Magnética (RM) da pelve é o exame de imagem mais sensível e específico para o mapeamento de lesões de endometriose profunda (como endometriomas profundos, implantes intestinais e cervicais) em pacientes sintomáticas, sem a necessidade de intervenção cirúrgica inicial. A laparoscopia (B) é o padrão-ouro diagnóstico, mas é um procedimento cirúrgico, não um exame inicial ambulatorial. A TC (A) é menos sensível para tecidos moles pélvicos em comparação com a RM. A histerossonossalpingografia (C) é mais útil para avaliar a anatomia tubária e uterina, mas não é o método primário para mapear lesões profundas intestinais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A suspeita clínica aponta para endometriose intestinal profunda, que é uma lesão que afeta estruturas profundas e não é bem visualizada por exames de imagem convencionais ou procedimentos invasivos iniciais. A Ressonância Magnética (RM) da pelve é o exame de imagem mais sensível e específico para o mapeamento de lesões de endometriose profunda (como endometriomas profundos, implantes intestinais e cervicais) em pacientes sintomáticas, sem a necessidade de intervenção cirúrgica inicial. A laparoscopia (B) é o padrão-ouro diagnóstico, mas é um procedimento cirúrgico, não um exame inicial ambulatorial. A TC (A) é menos sensível para tecidos moles pélvicos em comparação com a RM. A histerossonossalpingografia (C) é mais útil para avaliar a anatomia tubária e uterina, mas não é o método primário para mapear lesões profundas intestinais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6cbb0dfb-9576-4044-80c1-38f93f8d7d00",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 375,
+    "total_tokens": 591,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

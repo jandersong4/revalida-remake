@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:54:46.998433+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "feddf891237158c7828c3761f6c9278b3045e110abf32a22fb880d2022d73d31",
+  "elapsed_seconds": 2.241,
+  "text": "{\"answer\":\"B\",\"justification\":\"A classificação Bethesda V indica um nódulo com alta suspeita de malignidade (risco de câncer de tireoide entre 50% e 75%). Nesse cenário, a conduta recomendada é a remoção cirúrgica do lobo tireoidiano (lobectomia), geralmente através de uma nova punção aspirativa com agulha fina (PAAF) para confirmação diagnóstica pré-operatória ou diretamente para cirurgia, dependendo do contexto clínico. As outras alternativas estão incorretas: a repetição da PAAF (B) não é a conduta padrão para Bethesda V, a cintilografia (C) tem papel limitado no diagnóstico de nódulos sólidos com suspeita de malignidade e o acompanhamento ultrassonográfico a cada 6 meses (D) é indicado para nódulos de baixo risco (Bethesda II ou III), não para classificação V.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A classificação Bethesda V indica um nódulo com alta suspeita de malignidade (risco de câncer de tireoide entre 50% e 75%). Nesse cenário, a conduta recomendada é a remoção cirúrgica do lobo tireoidiano (lobectomia), geralmente através de uma nova punção aspirativa com agulha fina (PAAF) para confirmação diagnóstica pré-operatória ou diretamente para cirurgia, dependendo do contexto clínico. As outras alternativas estão incorretas: a repetição da PAAF (B) não é a conduta padrão para Bethesda V, a cintilografia (C) tem papel limitado no diagnóstico de nódulos sólidos com suspeita de malignidade e o acompanhamento ultrassonográfico a cada 6 meses (D) é indicado para nódulos de baixo risco (Bethesda II ou III), não para classificação V.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-439ebdd9-a9a8-40b0-bdd4-277f4ea76d71",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 365,
+    "total_tokens": 579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

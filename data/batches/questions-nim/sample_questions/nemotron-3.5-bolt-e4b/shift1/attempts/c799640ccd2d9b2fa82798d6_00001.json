@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_73",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "bd856f832d4443be53be4f4866226b173f967428511e3109e8db93d4f89165d4",
+  "timestamp": "2026-11-27T04:33:25.015841+00:00",
+  "raw_response": {
+    "id": "chatcmpl-2ac97dba-9149-4495-8128-ec4cd1c4634c",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário de atendimento ambulatorial de pacientes com suspeita de COVID-19, seguindo diretrizes do Ministério da Saúde para a Atenção Primária à Saúde, qual é o principal objetivo do 'Fast-Track para Síndrome Gripal' derivado de protocolos de triagem em emergências?\\nA) o médico deve classificar a gravidade e verificar condições clínicas de risco que indicam encaminhamento do paciente para centro de referência/atenção especializada.\\nB) deve ser adotado por Unidades Básicas de Saúde ou Unidades de Pronto Atendimento, que são referências para atendimento de sintomáticos respiratórios, com objetivo de avaliar indicação de internação em Unidade de Terapia Intensiva.\\nC) ele substitui o protocolo de Manchester, devendo ser utilizado no acolhimento pelos profissionais de enfermagem, a fim de definir o acesso do paciente à Unidade Básica de Saúde ou seu encaminhamento para Unidade de Pronto Atendimento.\\nD) trata-se de fluxograma de uso exclusivo de médicos e enfermeiros, visando a avaliar a gravidade do paciente, a indicação de isolamento com precaução de contato e a necessidade de encaminhamento para atenção hospitalar de referência.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795754005,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 258,
+      "prompt_tokens": 510,
+      "total_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-2ac97dba-9149-4495-8128-ec4cd1c4634c",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário de atendimento ambulatorial de pacientes com suspeita de COVID-19, seguindo diretrizes do Ministério da Saúde para a Atenção Primária à Saúde, qual é o principal objetivo do 'Fast-Track para Síndrome Gripal' derivado de protocolos de triagem em emergências?\\nA) o médico deve classificar a gravidade e verificar condições clínicas de risco que indicam encaminhamento do paciente para centro de referência/atenção especializada.\\nB) deve ser adotado por Unidades Básicas de Saúde ou Unidades de Pronto Atendimento, que são referências para atendimento de sintomáticos respiratórios, com objetivo de avaliar indicação de internação em Unidade de Terapia Intensiva.\\nC) ele substitui o protocolo de Manchester, devendo ser utilizado no acolhimento pelos profissionais de enfermagem, a fim de definir o acesso do paciente à Unidade Básica de Saúde ou seu encaminhamento para Unidade de Pronto Atendimento.\\nD) trata-se de fluxograma de uso exclusivo de médicos e enfermeiros, visando a avaliar a gravidade do paciente, a indicação de isolamento com precaução de contato e a necessidade de encaminhamento para atenção hospitalar de referência.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 510,
+    "total_tokens": 768,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

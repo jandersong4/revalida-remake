@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:36:45.333837+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "29278d420cc6d541055848034f849a479a5abab4be50c062afb00c4a4e619309",
+  "elapsed_seconds": 1.423,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais adequada porque, diante de uma carga viral alta (98.000 cópias/mL) em um paciente com HIV conhecido, é fundamental avaliar a adesência e a possível resistência aos antirretrovirais em uso antes de iniciar ou ajustar o tratamento. No entanto, o diagnóstico de tuberculose pulmonar é uma condição urgente e potencialmente fatal, exigindo tratamento imediato. Portanto, o médico deve avaliar a resistência sem atrasar o início do tratamento antituberculoso. A alternativa C está incorreta porque o corte de 100.000 cópias/mL não isenta a necessidade de investigar resistência; a alternativa D é insuficiente pois a contagem de CD4 não substitui a análise de resistência viral; e a alternativa A sugere um atraso desnecessário no tratamento da TB.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais adequada porque, diante de uma carga viral alta (98.000 cópias/mL) em um paciente com HIV conhecido, é fundamental avaliar a adesência e a possível resistência aos antirretrovirais em uso antes de iniciar ou ajustar o tratamento. No entanto, o diagnóstico de tuberculose pulmonar é uma condição urgente e potencialmente fatal, exigindo tratamento imediato. Portanto, o médico deve avaliar a resistência sem atrasar o início do tratamento antituberculoso. A alternativa C está incorreta porque o corte de 100.000 cópias/mL não isenta a necessidade de investigar resistência; a alternativa D é insuficiente pois a contagem de CD4 não substitui a análise de resistência viral; e a alternativa A sugere um atraso desnecessário no tratamento da TB.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-94bdd433-215c-4ee1-852d-b7f2eeba59cc",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 398,
+    "total_tokens": 599,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

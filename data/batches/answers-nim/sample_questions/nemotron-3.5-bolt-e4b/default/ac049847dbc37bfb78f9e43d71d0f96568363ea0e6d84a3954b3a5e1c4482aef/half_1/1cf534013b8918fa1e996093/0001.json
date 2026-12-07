@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:37.988976+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_85",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0534132b40363ddbfa1ea1f71d93fb57883c83946140434673f57db8bdedefd5",
+  "elapsed_seconds": 3.741,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente encontra-se em estágio terminal de doença oncológica avançada, com prognóstico de vida muito limitado (poucos dias) e sofrimento físico intenso, refratário a tratamentos convencionais. Nesses cenários, o foco do cuidado deve ser o alívio sintomático e a qualidade de vida, conforme os princípios da Medicina Paliativa. A sedação paliativa é indicada quando o sofrimento físico é intolerável, grave e refratário a outras medidas paliativas (como opioides em doses adequadas), visando conforto e não sedação para diminuir a consciência. As opções A e C são inadequadas, pois a investigação diagnóstica invasiva (tomografia) ou o encaminhamento para emergência hospitalar visam tratamentos curativos ou de estabilização aguda, o que não é o objetivo primário em fase terminal refratária. A opção B (demora permitida) é insuficiente, pois o sofrimento físico intenso exige intervenção ativa, e não apenas orientação passiva.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente encontra-se em estágio terminal de doença oncológica avançada, com prognóstico de vida muito limitado (poucos dias) e sofrimento físico intenso, refratário a tratamentos convencionais. Nesses cenários, o foco do cuidado deve ser o alívio sintomático e a qualidade de vida, conforme os princípios da Medicina Paliativa. A sedação paliativa é indicada quando o sofrimento físico é intolerável, grave e refratário a outras medidas paliativas (como opioides em doses adequadas), visando conforto e não sedação para diminuir a consciência. As opções A e C são inadequadas, pois a investigação diagnóstica invasiva (tomografia) ou o encaminhamento para emergência hospitalar visam tratamentos curativos ou de estabilização aguda, o que não é o objetivo primário em fase terminal refratária. A opção B (demora permitida) é insuficiente, pois o sofrimento físico intenso exige intervenção ativa, e não apenas orientação passiva.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f461fb63-2c72-4932-a747-b6500e33afa0",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 357,
+    "total_tokens": 585,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

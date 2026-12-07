@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:34.352468+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3ad20317df2d93fcb1f6e671d32936372da9cee7f9a24501e3cf199a5819b382",
+  "elapsed_seconds": 3.385,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sintomas obstrutivos urinários crônicos (jato fraco, hesitação, esvaziamento incompleto, noctúria) há mais de um ano, associados a hiperplasia prostática benigna (HPB) confirmada por ultrassonografia (volume de 40g) e PSA dentro da faixa de normalidade (3,1 ng/mL). O tratamento inicial com finasterida (inibidor 5-alfa redutase) e doxazosina (alfa-bloqueador) não foi eficaz. Quando o tratamento medicamentoso padrão para HPB falha em aliviar os sintomas obstrutivos significativos, a conduta mais apropriada é a intervenção cirúrgica, como a Ressecção Transuretral da Próstata (RTUP), visando a desobstrução do trato urinário e melhora sintomática. A biópsia (A) não é indicada primariamente para HPB sintomática sem suspeita de malignidade (PSA normal e sem nódulos na USG). O tratamento empírico com antibióticos (B) é inadequado, pois os sintomas são crônicos e obstrutivos, não infecciosos. Repetir a USG (C) não alterará a conduta, visto que o diagnóstico de HPB é estabelecido e o tratamento falhou.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sintomas obstrutivos urinários crônicos (jato fraco, hesitação, esvaziamento incompleto, noctúria) há mais de um ano, associados a hiperplasia prostática benigna (HPB) confirmada por ultrassonografia (volume de 40g) e PSA dentro da faixa de normalidade (3,1 ng/mL). O tratamento inicial com finasterida (inibidor 5-alfa redutase) e doxazosina (alfa-bloqueador) não foi eficaz. Quando o tratamento medicamentoso padrão para HPB falha em aliviar os sintomas obstrutivos significativos, a conduta mais apropriada é a intervenção cirúrgica, como a Ressecção Transuretral da Próstata (RTUP), visando a desobstrução do trato urinário e melhora sintomática. A biópsia (A) não é indicada primariamente para HPB sintomática sem suspeita de malignidade (PSA normal e sem nódulos na USG). O tratamento empírico com antibióticos (B) é inadequado, pois os sintomas são crônicos e obstrutivos, não infecciosos. Repetir a USG (C) não alterará a conduta, visto que o diagnóstico de HPB é estabelecido e o tratamento falhou.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cca08e68-933b-4eff-9b81-a05820c16a7f",
+  "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 396,
+    "total_tokens": 700,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

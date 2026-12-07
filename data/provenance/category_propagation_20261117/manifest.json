@@ -1,0 +1,319 @@
+{
+  "state": "completed",
+  "source": "data/2025.csv",
+  "source_sha256": "813b2e55a653787f1153df3e01b8ceb1ef253e10c0a72f01d5ca818d271895c6",
+  "join_key": "question ID -> question_id",
+  "column": "categoria",
+  "files": [
+    {
+      "path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/Teacher Questions/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "before_sha256": "52b90df187bb60f1507ee003554687b7d647e1506f10874185efa5c82faf78a4",
+      "after_sha256": "fcba8d29616f7d8a40398b468ce896c670c3036fb228d7625543abaf4a388bd1"
+    },
+    {
+      "path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "before_sha256": "d6f21e1fd53021901700ff07af1f433f72e1a7d9e9190e9a2a857c9f9b17c12d",
+      "after_sha256": "f15153dd1808c436cf7b5170d0b5dbf6b3a40df8a01ee376b5f78a3dac1bac6b"
+    },
+    {
+      "path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/Teacher Questions/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "before_sha256": "f43065a22e1513927e5ce9c18cbf61ab11803e0c5d9f2125996bbf9d51349fd8",
+      "after_sha256": "2b483be69d44871ee8c133b08d612e75fe81de326ab90a4acbcf15478e07adf2"
+    },
+    {
+      "path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/Teacher Questions/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "before_sha256": "737c498db87b31e99046ab63816b7483bb93577c2e8efc0eadbf48c07147c167",
+      "after_sha256": "867442f0e44a6df483e605a1db740b5970e0c19b13b6f481ed86788a29487467"
+    },
+    {
+      "path": "data/Teacher Questions/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/Teacher Questions/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "before_sha256": "3eb1289165fb45e1ed4de2077ebf5294b6c47666ace5949364f4b41463b91997",
+      "after_sha256": "f9775b67203b24f655e65928f362dc3ef77c67c58d8be87daffcc26da02c8fde"
+    },
+    {
+      "path": "data/Teacher Questions/2025/original question.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/Teacher Questions/2025/original question.xlsx",
+      "before_sha256": "8e92cefe8c31e17da9f248217271e0b00bb2fbe83d82aae099fc40a09989d38f",
+      "after_sha256": "d3b13a3f0639663f7c449ebfb6d2610fa3a0210655683fe8e94dc2b8c8d1f07c"
+    },
+    {
+      "path": "data/Teacher Questions/2025/original question_E.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/Teacher Questions/2025/original question_E.xlsx",
+      "before_sha256": "4643fb2d6be0d2cfe4aebc4b91152a7ab58a875be155217bfcb8980b72de7895",
+      "after_sha256": "254410a0a26d0d926a414f111189ceec37c82e9ef52ab2cbfa61ff55576c0f4e"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1/gpt-4.1_from_answers.xlsx",
+      "before_sha256": "60b8400811363175efe8b23bf87d0eb032faa67582cfd24ee292c055c7971b7f",
+      "after_sha256": "ac6eaac5225092f9ba6a0beb0180bdfe61c6fa65536e05b924ee52b389bf5884"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1/gpt-4.1_half_1.xlsx",
+      "before_sha256": "28d293ddac7f12f157b100defa8669afe4fca75096da805d40102cba47369b4a",
+      "after_sha256": "969b53ede5a2520e9c4a287d0d96f06e1c3d7b1601046876f5f5a5a0936e2177"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1/gpt-4.1_half_2.xlsx",
+      "before_sha256": "d58679eb5e6753980f0dc56bb39486ad0e11cb4942cc9cc2ab95b4ce2486c559",
+      "after_sha256": "9d74c5d8a641c9c16587c1f05e506fc24ab17fb18d48d3ab57810082b3b0a218"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_original.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1/gpt-4.1_original.xlsx",
+      "before_sha256": "5c89990b6c94789667bfe7bda4090bffa3c9fc870363014ebba9784b20f8d872",
+      "after_sha256": "19dbdee7ac890ca11425390241505ac7e818816a5fbd5641fa7d9242083f7e4e"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_original_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1/gpt-4.1_original_e.xlsx",
+      "before_sha256": "60932d8d4571cfaab66b7de6c80a779d2c6c32e7f7dc3cfd9bf147ff4a0dd3f9",
+      "after_sha256": "439275ae01accdd47d622cfaabec956f65f6055e916b8fca215bff3233ee1607"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1/gpt-4.1_shift1.xlsx",
+      "before_sha256": "7dd058ab5fedbf7a244d232d944c3b6c60d207a2d915e40defa5b15c8426a879",
+      "after_sha256": "821bfe440bf1dc164bff67ff3b61380948649363945324fd85d5a33f1bd0e76e"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+      "before_sha256": "afa0b79540655d43359625a2206405df4e0c8ab426a8ad8659a5fb23ee5c114c",
+      "after_sha256": "394d9fa4c4839510dfcc43b48692688af5bc2f1111d3432b027ed71a0705c814"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_from_answers.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_from_answers.xlsx",
+      "before_sha256": "a11e5f38a97515022694730af6aad93b785867e48055813c93063792db35aa91",
+      "after_sha256": "6e27157aa38616ed18604ccbf86900bcececb83b5c6c1de54b4c5f5f8ca49111"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_1.xlsx",
+      "before_sha256": "9542367069147a32495fc29f7da2a3062faab2f99fa757e2f4ea50ddec224201",
+      "after_sha256": "08fcb160814776214c910ae1db2250fccc01c95874dd2e4737d6be269680fe3b"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_2.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_half_2.xlsx",
+      "before_sha256": "00a41701f7d58587a681bbe43335a67e050a2d840cfeaf0b654187cd58ad3434",
+      "after_sha256": "bb0bbc483ad5b0326306ae0ab7880a9c2facc8694dba1d1b2d361adf4a646573"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original.xlsx",
+      "before_sha256": "5b3a8881732431f060e45eefe98135d0b581f8d9a2c4c85e160ba8297b5b7882",
+      "after_sha256": "865a18fda78434d67abd64f36a309638a29d544721477b604e6c12c78eac6368"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx",
+      "before_sha256": "a8f590e71620ab6899dd02de2bf6ce2e3af2640114ce6ea1b96b076460c4d353",
+      "after_sha256": "48fbbc5f01b74b63ba8a351fdbdf2501e5a475c1f03cea3b590a6477e784a64d"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1.xlsx",
+      "before_sha256": "588a5eeb93269f6c9292d380ce06a6f02404e21909e04c27fc8b7008725ed888",
+      "after_sha256": "7287c431dc47ff05369d59596d27a74f0a549fd950d0cd1ee8d41572cee065e7"
+    },
+    {
+      "path": "data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx",
+      "before_sha256": "04277fb45623c8ebcbd77a1f75ac0d2bb3881743113c2292dbe1a0361177563f",
+      "after_sha256": "abce24651aab11816d8277593c2f72b7bc95271f1d0d30bcb5f36df1953ac39c"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers.xlsx",
+      "before_sha256": "5d34030d588bdaead34dda013315ac806fde186cc7d28e9a796f21a55138e707",
+      "after_sha256": "5236f027314016ac47b470f6264a48a29a8ce9e579fb7bfb43b5c96c4c4b2967"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1.xlsx",
+      "before_sha256": "4b95feb0eef2ea6072d983f7571a6863296cc6aa7ee4d016c242ae07eef83d03",
+      "after_sha256": "1d3637d6b1adf20ad4d5e5f73c71d97ab2e754b7e4f4731645e1c0e3909cca27"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2.xlsx",
+      "before_sha256": "5eecd259b4871e054bcf0812a512438e07d6cdd0842fe64d33690623b21e7571",
+      "after_sha256": "494833fbda32a75e0e8620a477f716edad7a512a209a65199ca707ddc2955ce6"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original.xlsx",
+      "before_sha256": "bf9ed5682fee9627d869b2662c2be12190c97ea98da6204aeef30fe89498b925",
+      "after_sha256": "483752d4732d491cefd5a9fd9e6c7655503fcad5ab84a4a17253845e8684c798"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx",
+      "before_sha256": "38ed9d56b71d96e7e7e56e82d213eb98fc344f3333ad8e71eb7a5bf1dbb20882",
+      "after_sha256": "7e9bd331edde748d5f77db816d3317b36a3d716cc55d62e1bd767db11124684d"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx",
+      "before_sha256": "66f7a898a5460e78e6a048609f628eb14285d4012911ed2cd17f2c201e518cef",
+      "after_sha256": "efc1103386541f899f8344c4ca97dca539e6ceabfb29eb2c565bfdbe9d6ec449"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx",
+      "before_sha256": "81a7a1138f4c8a07fc220824a88d09f810da2c4781c2142e072577e492a5c71b",
+      "after_sha256": "0bb6e14488bee3f8d793694dbc96e45a0728d0fe8b3813e189b8d8557be58479"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers.xlsx",
+      "before_sha256": "827e3bbb42f2ce1718683491e2c156088acdd889b0359ff2482f72d0d3a9e9d5",
+      "after_sha256": "7d517981184488c9131e40d06ffd15e3b6a20a0ea26f5d9261a51c6b32243763"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1.xlsx",
+      "before_sha256": "3fef5e68eb72cc0888a58af3c0b806a7ef32a9b325ca1a54131bfafa92d30e62",
+      "after_sha256": "be2c5927a3a93560e2eadc398b9ce2c57cf4d3d12293ba8cbc6d90b81212dfd6"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2.xlsx",
+      "before_sha256": "51e2dcbf5e0706334194cbd8dc00ce8560082c23445d2b65ab8b0c9bd61ba639",
+      "after_sha256": "a391fbc93a57614f4ed5a99dd9c31c1ce36e27c9795c8ce577511ab2e7c816a5"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original.xlsx",
+      "before_sha256": "88fb3140ecfc77cd56d169d70850fac5c8d5d0bd906b9b89c63ebf2ad4d2da65",
+      "after_sha256": "049e61e8a2147fdbfa520571a66972defa746b018978e11c5e0aaaa94727db10"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx",
+      "before_sha256": "c3af8eaaf1323cb22f9846adbdda40ca39318c7796d69764b95ef2d5441bd495",
+      "after_sha256": "a55396ede2f43c6802aad08f845f86fbb6ee72a705081d71dfba46cbb7b3caf8"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1.xlsx",
+      "before_sha256": "c07d07318d2e2e81b514624a6ffe07847556021c0e0d20d994a0b1de4b4fdc33",
+      "after_sha256": "c393520c31b5006028bc12cc1b7da09eb5592ee2bc5640c2ce84beb153fef26a"
+    },
+    {
+      "path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx",
+      "before_sha256": "498f77e8b67d19c882f842a15afb1d2178bfaf51150ab5903c85af5c34c2a90f",
+      "after_sha256": "09cc5ab4d8db599007445312d0f80cb52fd7a2e4811ca0716f871dd8dd0e09a9"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_from_answers.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabia-4/sabia-4_from_answers.xlsx",
+      "before_sha256": "8d0a1215471b32eaa73289e0167fca5ce6e0c238a33252b015f8f485681617b4",
+      "after_sha256": "d43f12b4960ca193475c8376ed6406efc9501d8a2f9434237f93b6c22d42aaaf"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_half_1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabia-4/sabia-4_half_1.xlsx",
+      "before_sha256": "6c5b5fce82a6a74507dc8ca3216fea71857378899350dd17e13576bfa5ab391a",
+      "after_sha256": "4b6d2fcba17184850f0b9598d0ddba8dfe9eaf5074d8665bd8a6b165329362f1"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_half_2.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabia-4/sabia-4_half_2.xlsx",
+      "before_sha256": "cb04119733cc2bb008ce285b1e5d173124426a76e7cc7dd4649c9b60ac488778",
+      "after_sha256": "6383b5a5981e300811d0309ccf8c18cdaf1f4a43381974dd72ac05d9c68ff467"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_original.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabia-4/sabia-4_original.xlsx",
+      "before_sha256": "fc09f84ad4f045386011dde05057b67e3174926c824d28ff411fdac49322744d",
+      "after_sha256": "29329eaebf3bf30ac5017c01db3c44ea3600e64f0accf40da0583f066cb1cb59"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_original_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabia-4/sabia-4_original_e.xlsx",
+      "before_sha256": "e0c5f6a49e8d08001bf93a1bbb966ac886be20f119202dfdbd8fcd2ef078b6a6",
+      "after_sha256": "f121e001e3daea3958a28432e6291da6e6e87287bb68b89a70f3fc4fb38c2db9"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_shift1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabia-4/sabia-4_shift1.xlsx",
+      "before_sha256": "1a32b4bc019be8341ce00d9bf7ac8bfcd0921601a10876a4c86f06b2f956ab2c",
+      "after_sha256": "567b3960a4f9180afb1f8a613cd97fb5c9baa23ad2d03d9456151a45e522d6a5"
+    },
+    {
+      "path": "data/results/2025/sabia-4/sabia-4_shift1_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabia-4/sabia-4_shift1_e.xlsx",
+      "before_sha256": "9b8bd4ad9ceb216d9e6048418bd45d772c2d7be79a2f2c9037b18c09bf803264",
+      "after_sha256": "9578f2e1d239b185bc94524668d331ad70bfe6b5d78bc05b0b38e80735938285"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_from_answers.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabiazinho-4/sabiazinho-4_from_answers.xlsx",
+      "before_sha256": "eec7d6d6fe17214c60d784fd8f7374f2be13ac4224ddad213d4dc691d1cc63c4",
+      "after_sha256": "70b0270adbbab96fc1ac4b7515a56872d858d73ac8d00445eff0953c61d53bf3"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_half_1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabiazinho-4/sabiazinho-4_half_1.xlsx",
+      "before_sha256": "a6f19bb6322f9a058205c408de092365a94bd221469a04d023659624917939f0",
+      "after_sha256": "d4816dc14effbb832597867491ff926c1c0347f7e33047f44bb2baef9aa41926"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_half_2.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabiazinho-4/sabiazinho-4_half_2.xlsx",
+      "before_sha256": "552280f5071e0fe89b117c9845810afefd7b38a4a48758851d21901a17e17dc2",
+      "after_sha256": "563f9591bf0ba0bd25eaf95eabfb3f98fa51175dba92fa32766ab2225af9d6b7"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_original.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabiazinho-4/sabiazinho-4_original.xlsx",
+      "before_sha256": "4f6dea7da4219b4b77f6a4954b0fff6c4ab3418d0076444c29141e8728933ab5",
+      "after_sha256": "32695a883963ee383315ed8723707d1cb5c79a26d961a1ff4889122609e425d9"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_original_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabiazinho-4/sabiazinho-4_original_e.xlsx",
+      "before_sha256": "ded076405144a9e8243a4715e92699a1a2633d4ffaf5f65d279fdf692e718f9f",
+      "after_sha256": "51cc6146aa71463b3792df2bb96abdfad7443cbda2bc3204e7605ccb3f86b5f2"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabiazinho-4/sabiazinho-4_shift1.xlsx",
+      "before_sha256": "a83f2b3da25fac9caebe0950375851c33c886a6214db23678549c8ceda1764bd",
+      "after_sha256": "4a9163bc03aee6f8f17688a9097519ff93748499e8d544c66727bd4050a7ddd8"
+    },
+    {
+      "path": "data/results/2025/sabiazinho-4/sabiazinho-4_shift1_e.xlsx",
+      "backup": "data/provenance/category_propagation_20261117/originals/data/results/2025/sabiazinho-4/sabiazinho-4_shift1_e.xlsx",
+      "before_sha256": "f94ecc7e9b602bc7525a0ce5c99727d17b0eea69f8e998f117fb3ed3416164d1",
+      "after_sha256": "bf8cb21e15a9ee8f70facf0ba107d5487cd70ceb765b1d182537aa52897858f5"
+    }
+  ],
+  "files_updated": 49,
+  "categories_written": 4165,
+  "transformation_artifacts": {
+    "propagate.mjs": {
+      "path": "data/provenance/category_propagation_20261117/propagate.mjs",
+      "sha256": "74ecf28aceec738151439076cc6e1f4a91e125b2b72bdbfdb909885d4f996c7d"
+    },
+    "mapping.json": {
+      "path": "data/provenance/category_propagation_20261117/mapping.json",
+      "sha256": "9b7d89d0f1096376cf6223767f9f3c6f4abea3be63073b686171cf10ddf161f1"
+    },
+    "files.json": {
+      "path": "data/provenance/category_propagation_20261117/files.json",
+      "sha256": "ac69dd65161b481ce16b52a68edabd126dbdf1be5f9be3dd1154782d6ed0c5ef"
+    }
+  }
+}

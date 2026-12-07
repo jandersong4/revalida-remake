@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:16.969673+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "adab92e5f91d7aaacc18834feebba9fa675e6343e41791b785440ec14c52fed2",
+  "elapsed_seconds": 4.575,
+  "text": "{\"answer\": \"B\", \"justification\": \"A profilaxia antibiótica cirúrgica é indicada para procedimentos com risco de infecção, geralmente definidos por classificação de tecidos (limpo, limpo-contaminado, sujo) e tipo de procedimento. A exérese de um pequeno lipoma subcutâneo em regime ambulatorial, sob anestesia local, é classificada como um procedimento de baixo risco, tipicamente classificado como 'limpo' ou 'limpo-contaminado' dependendo da técnica, mas não exige profilaxia antibiótica rotineira, especialmente quando não há sinais de infecção ou risco aumentado (como diabetes, imunossupressão, etc.). As alternativas A e D estão incorretas, pois a hipertensão não é um fator de risco para infecção cirúrgica, e o regime ambulatorial não indica profilaxia. A alternativa C é parcialmente verdadeira (anestesia local é um fator de menor risco), mas a justificativa principal para a não indicação é a classificação do procedimento como limpo, e não apenas o tipo de anestesia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A profilaxia antibiótica cirúrgica é indicada para procedimentos com risco de infecção, geralmente definidos por classificação de tecidos (limpo, limpo-contaminado, sujo) e tipo de procedimento. A exérese de um pequeno lipoma subcutâneo em regime ambulatorial, sob anestesia local, é classificada como um procedimento de baixo risco, tipicamente classificado como 'limpo' ou 'limpo-contaminado' dependendo da técnica, mas não exige profilaxia antibiótica rotineira, especialmente quando não há sinais de infecção ou risco aumentado (como diabetes, imunossupressão, etc.). As alternativas A e D estão incorretas, pois a hipertensão não é um fator de risco para infecção cirúrgica, e o regime ambulatorial não indica profilaxia. A alternativa C é parcialmente verdadeira (anestesia local é um fator de menor risco), mas a justificativa principal para a não indicação é a classificação do procedimento como limpo, e não apenas o tipo de anestesia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ebb47281-a876-4a97-9f77-ce31ba1f2c78",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 303,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

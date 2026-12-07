@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:59.070701+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "67d3284698c7a520ae056654ff15acc4f6d8663ebf813f5d6fc167409a1dfbad",
+  "elapsed_seconds": 4.474,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais e sintomas sugestivos de tuberculose (tosse > 3 semanas, febre vespertina, sudorese noturna, perda de peso) e histórico de contato com TB multirresistente (TB-MDR). A conduta inicial deve ser diagnóstica completa, incluindo coleta de 3 amostras de escarro (padrão ouro para diagnóstico de TB), TMR-TB e cultura, além de radiografia e rastreio de HIV. A orientação de isolamento deve ser com máscara cirúrgica (protege o ambiente e outras pessoas de gotículas, sendo suficiente para TB pulmonar não tratada, embora o isolamento de gotículas seja recomendado), e não máscara de tecido (menos eficaz) ou N-95 (reservada para procedimentos específicos ou quando o paciente não pode usar cirúrgica). O encaminhamento imediato para serviço de referência é crucial devido ao risco de TB-MDR. A alternativa B engloba todos os exames necessários, a orientação correta de máscara cirúrgica e o encaminhamento adequado ao serviço de referência, diferentemente das outras opções (A usa máscara de tecido; C usa apenas 2 amostras e omite baciloscopia inicial; D usa máscara N-95 de forma inadequada para a rotina inicial e omite a necessidade de encaminhamento imediato ao serviço de referência especializado).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais e sintomas sugestivos de tuberculose (tosse > 3 semanas, febre vespertina, sudorese noturna, perda de peso) e histórico de contato com TB multirresistente (TB-MDR). A conduta inicial deve ser diagnóstica completa, incluindo coleta de 3 amostras de escarro (padrão ouro para diagnóstico de TB), TMR-TB e cultura, além de radiografia e rastreio de HIV. A orientação de isolamento deve ser com máscara cirúrgica (protege o ambiente e outras pessoas de gotículas, sendo suficiente para TB pulmonar não tratada, embora o isolamento de gotículas seja recomendado), e não máscara de tecido (menos eficaz) ou N-95 (reservada para procedimentos específicos ou quando o paciente não pode usar cirúrgica). O encaminhamento imediato para serviço de referência é crucial devido ao risco de TB-MDR. A alternativa B engloba todos os exames necessários, a orientação correta de máscara cirúrgica e o encaminhamento adequado ao serviço de referência, diferentemente das outras opções (A usa máscara de tecido; C usa apenas 2 amostras e omite baciloscopia inicial; D usa máscara N-95 de forma inadequada para a rotina inicial e omite a necessidade de encaminhamento imediato ao serviço de referência especializado).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-14ae3dee-80ca-4256-abdb-76857ce9ddb6",
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 594,
+    "total_tokens": 894,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:10.629082+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_64",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2fa1bf051ed9dfae1f084439c5fd82dd58e26ef3fb81aca39a60a119a957bd5a",
+  "elapsed_seconds": 3.112,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em gestantes HIV positivas com carga viral desconhecida e sem tempo hábil para iniciar TARV antes do parto, a conduta recomendada pelas diretrizes brasileiras (e internacionais) é a realização de parto cesariana programada, idealmente na 38ª semana, associada à administração de zidovudina (AZT) intravenosa pelo menos 3 horas antes do procedimento. Isso visa minimizar a transmissão vertical do HIV. As outras opções são inadequadas: A) Indução tardia e uso de misoprostol/ocitocina sem o protocolo de AZT adequado; C) Esperar até 40 semanas e administrar AZT apenas 1 hora antes é insuficiente; D) Aguardar o parto espontâneo sem intervenção profilática adequada aumenta o risco de transmissão; E) A alternativa B reflete o manejo padrão para este cenário de risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em gestantes HIV positivas com carga viral desconhecida e sem tempo hábil para iniciar TARV antes do parto, a conduta recomendada pelas diretrizes brasileiras (e internacionais) é a realização de parto cesariana programada, idealmente na 38ª semana, associada à administração de zidovudina (AZT) intravenosa pelo menos 3 horas antes do procedimento. Isso visa minimizar a transmissão vertical do HIV. As outras opções são inadequadas: A) Indução tardia e uso de misoprostol/ocitocina sem o protocolo de AZT adequado; C) Esperar até 40 semanas e administrar AZT apenas 1 hora antes é insuficiente; D) Aguardar o parto espontâneo sem intervenção profilática adequada aumenta o risco de transmissão; E) A alternativa B reflete o manejo padrão para este cenário de risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-651f6fb0-ee1b-444f-a631-582745e81ea2",
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 400,
+    "total_tokens": 596,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

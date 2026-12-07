@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:22.012306+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "20e5cde0996abc87638ac556e29319666902a2818198992a49bf3aa9e9132b27",
+  "elapsed_seconds": 1.673,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta colonização por um bacilo gram-negativo resistente a carbapenêmicos, mas está assintomático, afebril e com exames laboratoriais normais. Nesse cenário, a conduta mais adequada é a observação clínica e a instituição de precauções de contato para prevenir a disseminação da resistência nos ambientes hospitalares, sem necessidade de tratamento antibiótico imediato, uma vez que não há evidência de infecção ativa. As outras alternativas são inadequadas: A não aborda a colonização; B trata sem indicação clínica; D sugere precauções aeróseas (gotículas) inapropriadas para infecções de contato e banho com clorhexidine não é a conduta padrão para colonização resistente sem sinais de infecção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta colonização por um bacilo gram-negativo resistente a carbapenêmicos, mas está assintomático, afebril e com exames laboratoriais normais. Nesse cenário, a conduta mais adequada é a observação clínica e a instituição de precauções de contato para prevenir a disseminação da resistência nos ambientes hospitalares, sem necessidade de tratamento antibiótico imediato, uma vez que não há evidência de infecção ativa. As outras alternativas são inadequadas: A não aborda a colonização; B trata sem indicação clínica; D sugere precauções aeróseas (gotículas) inapropriadas para infecções de contato e banho com clorhexidine não é a conduta padrão para colonização resistente sem sinais de infecção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d3b1a60f-1e27-4255-89f8-42e1e75b45f8",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 330,
+    "total_tokens": 524,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:28:15.257385+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_41",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cbb574c2571bdd4335152ffb60a511bab5c78eb7e3fd732097c6bc871e3f0c67",
+  "elapsed_seconds": 2.429,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sintomas depressivos (humor deprimido, anedonia, fadiga, dificuldade de concentração) que surgiram após o diagnóstico de uma condição médica crônica (hipotireoidismo). Isso configura um quadro de depressão secundária ou reacional à doença física, e não um transtorno depressivo persistente (que exige sintomas por pelo menos 2 anos), nem um transtorno de somatização (que foca primariamente em sintomas físicos sem explicação orgânica clara, embora possa haver comorbidade), nem Síndrome de Burnout (que está tipicamente associada ao ambiente de trabalho e esgotamento profissional). Portanto, o diagnóstico mais provável é o transtorno depressivo secundário à doença endócrina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sintomas depressivos (humor deprimido, anedonia, fadiga, dificuldade de concentração) que surgiram após o diagnóstico de uma condição médica crônica (hipotireoidismo). Isso configura um quadro de depressão secundária ou reacional à doença física, e não um transtorno depressivo persistente (que exige sintomas por pelo menos 2 anos), nem um transtorno de somatização (que foca primariamente em sintomas físicos sem explicação orgânica clara, embora possa haver comorbidade), nem Síndrome de Burnout (que está tipicamente associada ao ambiente de trabalho e esgotamento profissional). Portanto, o diagnóstico mais provável é o transtorno depressivo secundário à doença endócrina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3e035652-c45e-463e-9701-801e5db86f46",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 270,
+    "total_tokens": 437,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

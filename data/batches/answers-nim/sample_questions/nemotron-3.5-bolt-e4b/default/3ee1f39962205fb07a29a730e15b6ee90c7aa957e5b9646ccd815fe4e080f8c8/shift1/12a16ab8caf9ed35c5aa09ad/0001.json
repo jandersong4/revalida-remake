@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:25.905604+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_33",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c9477b496b7ef8524421af23bc961f9e62cc495b5082486dfe96044956cbf482",
+  "elapsed_seconds": 3.732,
+  "text": "{\"answer\": \"A\", \"justification\": \"A descrição clínica (massa indolor, de crescimento lento, localizada lateralmente ao pescoço, abaixo do ângulo da mandíbula, sem mobilidade com deglutição) é altamente sugestiva de um tumor benigno de origem linfática, como higroma cístico ou linfangioma. As outras opções são menos prováveis: B (Câncer de tireoide) geralmente se localiza mais centralmente ou é palpável na glândula tireoide, e a suspeita oncológica requer mais sinais (dor, disfagia, alteração de voz). C (Cisto tireoglosso) está relacionado à tireoide e sua ressecção é específica. D (Cisto do 3º arco branquial) é uma lesão congênita, mas o tratamento descrito (secção do ramo clavicular do ECM) é muito invasivo para um diagnóstico inicial sem confirmação histopatológica. O manejo inicial para massas linfáticas benignas suspeitas é a confirmação diagnóstica por aspiração/biópsia e, se for higroma/linfangioma, o tratamento local com bleomicina ou OK 432 é o padrão ouro para resolução.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A descrição clínica (massa indolor, de crescimento lento, localizada lateralmente ao pescoço, abaixo do ângulo da mandíbula, sem mobilidade com deglutição) é altamente sugestiva de um tumor benigno de origem linfática, como higroma cístico ou linfangioma. As outras opções são menos prováveis: B (Câncer de tireoide) geralmente se localiza mais centralmente ou é palpável na glândula tireoide, e a suspeita oncológica requer mais sinais (dor, disfagia, alteração de voz). C (Cisto tireoglosso) está relacionado à tireoide e sua ressecção é específica. D (Cisto do 3º arco branquial) é uma lesão congênita, mas o tratamento descrito (secção do ramo clavicular do ECM) é muito invasivo para um diagnóstico inicial sem confirmação histopatológica. O manejo inicial para massas linfáticas benignas suspeitas é a confirmação diagnóstica por aspiração/biópsia e, se for higroma/linfangioma, o tratamento local com bleomicina ou OK 432 é o padrão ouro para resolução.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-090953ad-e81a-4728-84fd-0315769f8060",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 417,
+    "total_tokens": 681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:34.539731+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7ada2cad54b8fecfad3f29e3b991dc6158b84b07dce7d27d62ab54522d86ada4",
+  "elapsed_seconds": 4.455,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta um quadro clínico altamente sugestivo de Acidente Vascular Cerebral (AVC) isquêmico agudo (disartria e hemiparesia direita de início súbito há 3 horas). O tempo de início (3 horas) é crucial para a janela terapêutica. A exclusão de sangramento na TC de crânio é o passo fundamental para iniciar a trombólise intravenosa (IV) ou considerar a trombectomia mecânica. No entanto, a alternativa D sugere a administração de AAS e observação em unidade semi-intensiva. O AAS é um tratamento antiagregante padrão para AVC isquêmico não trombólise-elegível ou como terapia adjuvante. A trombólise IV (Alteplase) é o tratamento de escolha se a paciente estiver dentro da janela de 4,5 horas e não houver contraindicações. Como a alternativa A (tratamento endovascular) e a trombólise IV não estão explicitamente listadas como a conduta *imediata* após a TC negativa, e a opção D inclui um tratamento antiagregante essencial (AAS) e um nível de monitoramento adequado (semi-intensiva), ela representa uma conduta inicial segura e terapêutica, enquanto B (UTI) é excessiva para este quadro inicial estável, e C é incorreta. Em muitos protocolos, após TC negativa, se a trombólise IV for elegível, ela é administrada; caso contrário, o AAS é iniciado, e a observação em unidade semi-intensiva é padrão para monitorar complicações e definir a estratégia subsequente (ex: dupla antiagregação). Dada a ausência da opção de trombólise IV, a administração de AAS e observação é a conduta mais apropriada entre as listadas para iniciar o manejo do AVC isquêmico agudo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta um quadro clínico altamente sugestivo de Acidente Vascular Cerebral (AVC) isquêmico agudo (disartria e hemiparesia direita de início súbito há 3 horas). O tempo de início (3 horas) é crucial para a janela terapêutica. A exclusão de sangramento na TC de crânio é o passo fundamental para iniciar a trombólise intravenosa (IV) ou considerar a trombectomia mecânica. No entanto, a alternativa D sugere a administração de AAS e observação em unidade semi-intensiva. O AAS é um tratamento antiagregante padrão para AVC isquêmico não trombólise-elegível ou como terapia adjuvante. A trombólise IV (Alteplase) é o tratamento de escolha se a paciente estiver dentro da janela de 4,5 horas e não houver contraindicações. Como a alternativa A (tratamento endovascular) e a trombólise IV não estão explicitamente listadas como a conduta *imediata* após a TC negativa, e a opção D inclui um tratamento antiagregante essencial (AAS) e um nível de monitoramento adequado (semi-intensiva), ela representa uma conduta inicial segura e terapêutica, enquanto B (UTI) é excessiva para este quadro inicial estável, e C é incorreta. Em muitos protocolos, após TC negativa, se a trombólise IV for elegível, ela é administrada; caso contrário, o AAS é iniciado, e a observação em unidade semi-intensiva é padrão para monitorar complicações e definir a estratégia subsequente (ex: dupla antiagregação). Dada a ausência da opção de trombólise IV, a administração de AAS e observação é a conduta mais apropriada entre as listadas para iniciar o manejo do AVC isquêmico agudo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-60795fcc-047c-4bd3-a391-7d183c90f346",
+  "usage": {
+    "completion_tokens": 403,
+    "prompt_tokens": 451,
+    "total_tokens": 854,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

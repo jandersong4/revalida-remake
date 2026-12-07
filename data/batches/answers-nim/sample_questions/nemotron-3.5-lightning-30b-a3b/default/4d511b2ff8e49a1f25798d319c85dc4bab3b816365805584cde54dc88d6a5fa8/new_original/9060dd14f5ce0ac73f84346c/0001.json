@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:59:39.399415+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c6d0f23e545a7dad0845b4d07d1b3219ac95421b135ceb04b22d04468c0c3e04",
+  "elapsed_seconds": 2.85,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque as demais contêm erros conceituais e fáticos significativos. A alternativa A incorretamente classifica o trauma como 'moderado' (o paciente estava lúcido e hemodinamicamente estável na admissão) e atribui a evolução ao 'choque hipovolêmico', mas o quadro de bradicardia (FC 62 bpm), hipertensão (PA 180x110 mmHg) e pupila midríase com hemiparesia indicam aumento da pressão intracraniana (síndrome de Cushing), não perda de volume sanguíneo. A alternativa B classifica indevidamente o trauma como 'moderado' e diagnostica erradamente 'choque neurogênico', que geralmente ocorre com lesão medular alta, não se manifestando com pupila midríase e hemiparesia unilateral. A alternativa D classifica o trauma como 'leve', mas a presença de hematoma extradural e a evolução para coma e sinais de hérnia cerebral indicam gravidade maior. O cenário descreve um paciente com trauma cranioencefálico grave, inicialmente estável, que evoluiu para um quadro de aumento da pressão intracraniana com sinais de hérnia (midríase, hemiparesia), exigindo intervenção neurocirúrgica urgente, e não apenas repetição de tomografia ou investigação de choque hipovolêmico/neurogênico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque as demais contêm erros conceituais e fáticos significativos. A alternativa A incorretamente classifica o trauma como 'moderado' (o paciente estava lúcido e hemodinamicamente estável na admissão) e atribui a evolução ao 'choque hipovolêmico', mas o quadro de bradicardia (FC 62 bpm), hipertensão (PA 180x110 mmHg) e pupila midríase com hemiparesia indicam aumento da pressão intracraniana (síndrome de Cushing), não perda de volume sanguíneo. A alternativa B classifica indevidamente o trauma como 'moderado' e diagnostica erradamente 'choque neurogênico', que geralmente ocorre com lesão medular alta, não se manifestando com pupila midríase e hemiparesia unilateral. A alternativa D classifica o trauma como 'leve', mas a presença de hematoma extradural e a evolução para coma e sinais de hérnia cerebral indicam gravidade maior. O cenário descreve um paciente com trauma cranioencefálico grave, inicialmente estável, que evoluiu para um quadro de aumento da pressão intracraniana com sinais de hérnia (midríase, hemiparesia), exigindo intervenção neurocirúrgica urgente, e não apenas repetição de tomografia ou investigação de choque hipovolêmico/neurogênico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-137f8eb6-c063-4b12-9dd4-1e9c80f55a4e",
+  "usage": {
+    "completion_tokens": 327,
+    "prompt_tokens": 843,
+    "total_tokens": 1170,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

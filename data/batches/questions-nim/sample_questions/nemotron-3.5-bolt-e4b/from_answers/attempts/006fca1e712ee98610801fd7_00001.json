@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_86",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "319d396d98ec1e773885a07e52bac60a33243afc17d6dc5066847f088aba9207",
+  "timestamp": "2026-11-27T05:09:22.242834+00:00",
+  "raw_response": {
+    "id": "chatcmpl-f9f99620-0e23-4667-a7c1-9508a65a97a7",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com queixa de dor lombar crônica e suspeita de hérnia de disco com compressão radicular, qual modalidade de imagem é considerada o padrão-ouro para detalhamento das estruturas neurais e avaliação da compressão discal?\\nA) Radiografia de coluna lombossacra e de bacia.\\nB) Punção lombar com análise do líquor.\\nC) Ressonância magnética da coluna lombar.\\nD) Exame de rotina de urina (EAS) e urocultura.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756162,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 292,
+      "total_tokens": 410,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-f9f99620-0e23-4667-a7c1-9508a65a97a7",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com queixa de dor lombar crônica e suspeita de hérnia de disco com compressão radicular, qual modalidade de imagem é considerada o padrão-ouro para detalhamento das estruturas neurais e avaliação da compressão discal?\\nA) Radiografia de coluna lombossacra e de bacia.\\nB) Punção lombar com análise do líquor.\\nC) Ressonância magnética da coluna lombar.\\nD) Exame de rotina de urina (EAS) e urocultura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 292,
+    "total_tokens": 410,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

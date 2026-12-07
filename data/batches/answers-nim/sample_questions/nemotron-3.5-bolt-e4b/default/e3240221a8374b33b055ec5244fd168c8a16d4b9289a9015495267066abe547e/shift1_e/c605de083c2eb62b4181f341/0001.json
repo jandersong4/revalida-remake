@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:14.349740+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_79",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c6898a3a7513c971a6ac40f158c51009d8249b4c13b8db7b74ce185f414c7cd6",
+  "elapsed_seconds": 3.17,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre alta, artralgia migratória, dor torácica, palpitações, sopro mitral novo, eritema marginado no tronco) associado aos achados laboratoriais (VHS/PCR elevados, leucocitose, ASLO positivo) é altamente sugestivo de febre reumática aguda, que pode evoluir com cardite reumática aguda. A cardite reumática aguda é a manifestação inflamatória do processo reumático, caracterizada por inflamação das válvulas cardíacas, frequentemente afetando a mitral, e não primariamente por uma insuficiência valvar crônica (A ou B) ou endocardite infecciosa (D), que teria etiologia bacteriana diferente e apresentação clínica distinta. O ASLO positivo confirma a infecção estreptocócica prévia, base da febre reumática.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre alta, artralgia migratória, dor torácica, palpitações, sopro mitral novo, eritema marginado no tronco) associado aos achados laboratoriais (VHS/PCR elevados, leucocitose, ASLO positivo) é altamente sugestivo de febre reumática aguda, que pode evoluir com cardite reumática aguda. A cardite reumática aguda é a manifestação inflamatória do processo reumático, caracterizada por inflamação das válvulas cardíacas, frequentemente afetando a mitral, e não primariamente por uma insuficiência valvar crônica (A ou B) ou endocardite infecciosa (D), que teria etiologia bacteriana diferente e apresentação clínica distinta. O ASLO positivo confirma a infecção estreptocócica prévia, base da febre reumática.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f01bf40b-4acd-44c5-bc9f-a3e2bf20e551",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 348,
+    "total_tokens": 539,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

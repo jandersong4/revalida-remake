@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:13.533367+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fc94519f600b6c0762733de4367013b87fb67847b26c20855c68e5c59c09bfc7",
+  "elapsed_seconds": 3.935,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta HSIL (lesão intraepitelial de alto grau) em um colo uterino totalmente visível, o que permite uma avaliação colposcópica adequada. A lesão identificada (mosaico grosseiro de 0,7 cm) requer tratamento definitivo. A conização a frio (ou excisão eletrocirúrgica/laser, dependendo do protocolo local, mas a conização é o procedimento padrão para lesões de alto grau) com margem de segurança é o método de escolha para remover a zona de transformação afetada, permitindo a análise histopatológica das margens para garantir a erradicação da lesão, diferentemente da exérese com alça de alta frequência (que pode ser menos precisa para margens) ou da amputação (procedimento mais invasivo e reservado para casos mais avançados ou refratários). A repetição da citologia (C) é inadequada para HSIL confirmada e a amputação (D) é excessiva para esta apresentação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta HSIL (lesão intraepitelial de alto grau) em um colo uterino totalmente visível, o que permite uma avaliação colposcópica adequada. A lesão identificada (mosaico grosseiro de 0,7 cm) requer tratamento definitivo. A conização a frio (ou excisão eletrocirúrgica/laser, dependendo do protocolo local, mas a conização é o procedimento padrão para lesões de alto grau) com margem de segurança é o método de escolha para remover a zona de transformação afetada, permitindo a análise histopatológica das margens para garantir a erradicação da lesão, diferentemente da exérese com alça de alta frequência (que pode ser menos precisa para margens) ou da amputação (procedimento mais invasivo e reservado para casos mais avançados ou refratários). A repetição da citologia (C) é inadequada para HSIL confirmada e a amputação (D) é excessiva para esta apresentação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-82ec5114-e649-43f3-a32c-f26acfeb02d8",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 336,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:27.184018+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "33e47c3c67bb2e20714407ed087807a01885a50dabb43e96fb6e49dccb3b29a5",
+  "elapsed_seconds": 6.114,
+  "text": "{\"answer\": \"E\", \"justification\": \"O pai é heterozigoto (Aa) para anemia falciforme (onde 'A' é o alelo normal e 'a' é o alelo falciforme). A mãe é homozigota normal (AA). O cruzamento é Aa x AA. Os genótipos possíveis para os descendentes são 50% AA (normal) e 50% Aa (traço falciforme). Não há chance de o recém-nascido desenvolver anemia falciforme (aa), pois a mãe não pode doar o alelo 'a'. Portanto, as alternativas A e B estão incorretas. A alternativa C está incorreta, pois a anemia falciforme é uma herança autossômica recessiva, não ligada ao sexo. A alternativa D está incorreta, pois o pai tem 50% de chance de transmitir o alelo 'a' para qualquer descendente, mas a probabilidade de o recém-nascido ser portador (Aa) é de 50%, não 50% de chance de ter transmitido o gene, e a questão foca na probabilidade do recém-nascido. A orientação correta é que o recém-nascido tem 50% de chance de ser portador do traço falciforme (Aa) e 50% de chance de ser normal (AA). Como nenhuma alternativa reflete corretamente essa probabilidade (50% de traço falciforme), a alternativa E é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O pai é heterozigoto (Aa) para anemia falciforme (onde 'A' é o alelo normal e 'a' é o alelo falciforme). A mãe é homozigota normal (AA). O cruzamento é Aa x AA. Os genótipos possíveis para os descendentes são 50% AA (normal) e 50% Aa (traço falciforme). Não há chance de o recém-nascido desenvolver anemia falciforme (aa), pois a mãe não pode doar o alelo 'a'. Portanto, as alternativas A e B estão incorretas. A alternativa C está incorreta, pois a anemia falciforme é uma herança autossômica recessiva, não ligada ao sexo. A alternativa D está incorreta, pois o pai tem 50% de chance de transmitir o alelo 'a' para qualquer descendente, mas a probabilidade de o recém-nascido ser portador (Aa) é de 50%, não 50% de chance de ter transmitido o gene, e a questão foca na probabilidade do recém-nascido. A orientação correta é que o recém-nascido tem 50% de chance de ser portador do traço falciforme (Aa) e 50% de chance de ser normal (AA). Como nenhuma alternativa reflete corretamente essa probabilidade (50% de traço falciforme), a alternativa E é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-00b5cd0f-8e90-4f91-8c5e-51aab6793775",
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 386,
+    "total_tokens": 718,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

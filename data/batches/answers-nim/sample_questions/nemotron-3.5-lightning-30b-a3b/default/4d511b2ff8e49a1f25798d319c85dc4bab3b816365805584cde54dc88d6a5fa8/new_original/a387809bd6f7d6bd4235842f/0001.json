@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:59:47.477013+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9057a4c3efbcf7e1fd22818f6eb3a81465e41336b6be9581f21de3f605c69b71",
+  "elapsed_seconds": 2.592,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de sepse ou infecção profunda no sítio cirúrgico, evidenciados pela febre persistente, leucocitose severa (15.200/mm³) e alteração da contagem diferencial (presença de bastonetes, indicando resposta inflamatória aguda). A dor ao fletir a coxa direita com resistência do examinador sugere o sinal de psoas, frequentemente associado a apendicite retrocecal com envolvimento retroperitoneal ou coleção de pus. A presença de bastonetes no sangue periférico e a febre contínua, apesar do uso de ceftriaxona e metronidazol, indicam que o esquema antibiótico atual não está eficaz contra o agente etiológico. Portanto, a conduta adequada é a substituição dos antibióticos, buscando cobertura contra possíveis patógenos resistentes ou anaeróbios não controlados pelo esquema atual. A radiografia em pé e deitado (A) seria útil para avaliar perfuração intestinal, mas o quadro clínico já sugere coleção/abscesso. Manter os antibióticos sem alteração (C) seria inadequado diante da falha terapêutica evidenciada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de sepse ou infecção profunda no sítio cirúrgico, evidenciados pela febre persistente, leucocitose severa (15.200/mm³) e alteração da contagem diferencial (presença de bastonetes, indicando resposta inflamatória aguda). A dor ao fletir a coxa direita com resistência do examinador sugere o sinal de psoas, frequentemente associado a apendicite retrocecal com envolvimento retroperitoneal ou coleção de pus. A presença de bastonetes no sangue periférico e a febre contínua, apesar do uso de ceftriaxona e metronidazol, indicam que o esquema antibiótico atual não está eficaz contra o agente etiológico. Portanto, a conduta adequada é a substituição dos antibióticos, buscando cobertura contra possíveis patógenos resistentes ou anaeróbios não controlados pelo esquema atual. A radiografia em pé e deitado (A) seria útil para avaliar perfuração intestinal, mas o quadro clínico já sugere coleção/abscesso. Manter os antibióticos sem alteração (C) seria inadequado diante da falha terapêutica evidenciada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8c53312e-0919-45dc-a891-2f88e4c6b56b",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 504,
+    "total_tokens": 786,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:42:14.212664+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "168bd5b6765e4cbe7a95437f188e04e58bccd1b4bb73eb1920fcb003c27a7510",
+  "elapsed_seconds": 2.959,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico da paciente (dor lombar, fraqueza progressiva em MMII, incontinência urinária e alteração de sensibilidade abaixo do nível lombar) é altamente sugestivo de compressão medular ou radicular significativa (sinais de mielopatia/radiculopatia). A Ressonância Magnética (RM) da coluna lombar é o exame de imagem de escolha para avaliar tecidos moles, como discos intervertebrais, hérnias de disco, estenoses, tumores ou compressões medulares, sendo superior à radiografia (que avalia apenas ossos) e mais informativa que a punção lombar (que avalia infecções/inflamações do líquor, não a causa estrutural da compressão). O EAS e urocultura são importantes para investigar infecção urinária, mas não abordam a causa neurológica primária apresentada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico da paciente (dor lombar, fraqueza progressiva em MMII, incontinência urinária e alteração de sensibilidade abaixo do nível lombar) é altamente sugestivo de compressão medular ou radicular significativa (sinais de mielopatia/radiculopatia). A Ressonância Magnética (RM) da coluna lombar é o exame de imagem de escolha para avaliar tecidos moles, como discos intervertebrais, hérnias de disco, estenoses, tumores ou compressões medulares, sendo superior à radiografia (que avalia apenas ossos) e mais informativa que a punção lombar (que avalia infecções/inflamações do líquor, não a causa estrutural da compressão). O EAS e urocultura são importantes para investigar infecção urinária, mas não abordam a causa neurológica primária apresentada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c9b1f142-7a6e-4efa-97f9-d495f58d61e5",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 360,
+    "total_tokens": 560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

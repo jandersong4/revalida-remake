@@ -1,0 +1,44 @@
+{
+  "model": "gpt-4.1-nano",
+  "provider": "openai",
+  "requested_versions": [
+    "original",
+    "original_e",
+    "shift1",
+    "shift1_e",
+    "from_answers"
+  ],
+  "attempted_version": "original",
+  "remote_error_code": "model_not_found",
+  "remote_message": "The model `gpt-4.1-nano` has been deprecated.",
+  "batches": [
+    {
+      "run_dir": "data/batches/answers/original question/openai/gpt-4.1-nano/20261105T191139Z_cafecf49",
+      "batch_id": "batch_6aecd4ed0e8081908b58aec43b69a64b",
+      "status": "failed",
+      "request_count": 85,
+      "accepted_count": 0,
+      "failed_count": 85
+    },
+    {
+      "run_dir": "data/batches/answers/original question/openai/gpt-4.1-nano/20261105T191245Z_b5dfca8f",
+      "batch_id": "batch_6aecd52f4804819086a829f8b90d222a",
+      "status": "failed",
+      "request_count": 85,
+      "accepted_count": 0,
+      "failed_count": 85
+    },
+    {
+      "run_dir": "data/batches/answers/original question/openai/gpt-4.1-nano/20261105T191259Z_8651ad02",
+      "batch_id": "batch_6aecd53cc7b88190bf7727bb81be6de4",
+      "status": "failed",
+      "request_count": 85,
+      "accepted_count": 0,
+      "failed_count": 85
+    }
+  ],
+  "official_results_created": 0,
+  "empty_result_artifact": "data/batches/answers/original question/openai/gpt-4.1-nano/20261105T191139Z_cafecf49/failed_result_unanswered.xlsx",
+  "empty_result_sha256": "f55e9091f74723f3df7f89b709d8cbec58c05f2af36a683b6a8f1e1ab8664fdd",
+  "action": "Stopped before submitting remaining versions; preserved the empty workbook only with failed batch artifacts."
+}

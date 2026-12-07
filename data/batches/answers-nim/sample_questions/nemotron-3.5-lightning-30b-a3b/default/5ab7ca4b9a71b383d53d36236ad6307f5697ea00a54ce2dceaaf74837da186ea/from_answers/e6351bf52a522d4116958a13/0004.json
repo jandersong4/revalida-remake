@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:00:33.584845+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "703260071fde6ee582ec6664e668cf4e2028a29115bd0539dce6b8cb8d3d7250",
+  "elapsed_seconds": 2.39,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta um quadro de choque hipovolêmico secundário a sangramento digestivo alto (hematêmese volumosa, hipotensão, taquicardia e extremidades frias). A endoscopia confirmou uma úlcera gástrica com sangramento ativo tipo Forrest Ia (spurting), que é o tipo de sangramento mais grave e de maior risco de mortalidade. Diante da instabilidade hemodinâmica e da inexistência de recursos para tratamento endoscópico imediato no serviço, a conduta adequada é a estabilização em terapia intensiva associada ao uso de inibidor de bomba de prótons endovenoso (para controlar a secreção ácida e promover a coagulação do coágulo endoscópico) e preparo para tratamento cirúrgico (gastrectomia ou ligadura), uma vez que o controle do sangramento ativo requer intervenção cirúrgica quando a endoscopia não está disponível ou falha. As outras opções são inadequadas: a nova endoscopia (A) seria arriscada em paciente instável e sem recursos; a angiografia (C) não é a primeira linha para sangramento digestivo alto ativo quando há disponibilidade cirúrgica; e dobrar a dose de IBP (D) não controla o sangramento ativo de spurting sozinho.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de choque hipovolêmico secundário a sangramento digestivo alto (hematêmese volumosa, hipotensão, taquicardia e extremidades frias). A endoscopia confirmou uma úlcera gástrica com sangramento ativo tipo Forrest Ia (spurting), que é o tipo de sangramento mais grave e de maior risco de mortalidade. Diante da instabilidade hemodinâmica e da inexistência de recursos para tratamento endoscópico imediato no serviço, a conduta adequada é a estabilização em terapia intensiva associada ao uso de inibidor de bomba de prótons endovenoso (para controlar a secreção ácida e promover a coagulação do coágulo endoscópico) e preparo para tratamento cirúrgico (gastrectomia ou ligadura), uma vez que o controle do sangramento ativo requer intervenção cirúrgica quando a endoscopia não está disponível ou falha. As outras opções são inadequadas: a nova endoscopia (A) seria arriscada em paciente instável e sem recursos; a angiografia (C) não é a primeira linha para sangramento digestivo alto ativo quando há disponibilidade cirúrgica; e dobrar a dose de IBP (D) não controla o sangramento ativo de spurting sozinho.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b935faae-c3ad-49a1-ba33-144d45d4cc05",
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 380,
+    "total_tokens": 680,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

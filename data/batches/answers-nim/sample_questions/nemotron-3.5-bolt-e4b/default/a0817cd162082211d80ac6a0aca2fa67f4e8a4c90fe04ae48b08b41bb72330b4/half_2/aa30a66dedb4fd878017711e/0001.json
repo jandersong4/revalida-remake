@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:30.123213+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ae2aa9294dc306dc0ef3ae361e987005a5269d3185ce8c8084a765f502c9055e",
+  "elapsed_seconds": 4.862,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro agudo de exacerbação asmática desencadeada por exposição a poeira, com dispneia, taquipneia (22 irpm), taquicardia (102 bpm) e sibilos expiratórios, mas com saturação de O2 de 95% e bom estado geral (consegue completar frases). Este quadro requer tratamento imediato em ambiente de emergência. O tratamento inicial padrão para exacerbação moderada a grave inclui broncodilatadores de curta ação (SABA, como salbutamol) em doses repetidas (ex: 4 jatos a cada 20 minutos, repetindo conforme resposta) e corticosteroide sistêmico (geralmente prednisona oral ou hidrocortisona IV, dependendo da gravidade e estabilidade). A opção B (4 jatos de salbutamol a cada 20 minutos e 40 mg de prednisona oral, reavaliar após 1 hora) representa o manejo inicial adequado para estabilização em emergência, permitindo reavaliação rápida. As opções A e D sugerem alta precoce sem monitoramento adequado para uma exacerbação sintomática, e a opção C sugere uma dose muito alta de hidrocortisona IV (500 mg é excessivo para exacerbação não grave/moderada) e um tempo de reavaliação inadequado (24h).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro agudo de exacerbação asmática desencadeada por exposição a poeira, com dispneia, taquipneia (22 irpm), taquicardia (102 bpm) e sibilos expiratórios, mas com saturação de O2 de 95% e bom estado geral (consegue completar frases). Este quadro requer tratamento imediato em ambiente de emergência. O tratamento inicial padrão para exacerbação moderada a grave inclui broncodilatadores de curta ação (SABA, como salbutamol) em doses repetidas (ex: 4 jatos a cada 20 minutos, repetindo conforme resposta) e corticosteroide sistêmico (geralmente prednisona oral ou hidrocortisona IV, dependendo da gravidade e estabilidade). A opção B (4 jatos de salbutamol a cada 20 minutos e 40 mg de prednisona oral, reavaliar após 1 hora) representa o manejo inicial adequado para estabilização em emergência, permitindo reavaliação rápida. As opções A e D sugerem alta precoce sem monitoramento adequado para uma exacerbação sintomática, e a opção C sugere uma dose muito alta de hidrocortisona IV (500 mg é excessivo para exacerbação não grave/moderada) e um tempo de reavaliação inadequado (24h).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-69714396-d39f-41d3-8c95-d218dde923fa",
+  "usage": {
+    "completion_tokens": 323,
+    "prompt_tokens": 503,
+    "total_tokens": 826,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

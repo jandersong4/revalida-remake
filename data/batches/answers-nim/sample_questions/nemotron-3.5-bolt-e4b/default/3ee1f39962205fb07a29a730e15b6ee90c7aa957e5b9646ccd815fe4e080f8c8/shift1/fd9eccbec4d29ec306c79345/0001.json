@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:56.105556+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_98",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6a5679c4e04f89bdad80f39d9a4aec1eb827b56c0d90abd1d582dde394010c3d",
+  "elapsed_seconds": 2.932,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente está em período pós-operatório recente (3 semanas) de gastrectomia vertical e apresenta dor abdominal periumbilical, distensão e vômitos biliosos, com abaulamento discreto na região da incisão. Este quadro é altamente sugestivo de complicação local da cirurgia, como uma hérnia incisional. A radiografia de abdome (ou, idealmente, uma ultrassonografia focada na incisão) é um exame inicial útil para avaliar a presença de conteúdo herniado ou complicações locais, sendo mais direcionado ao quadro cirúrgico recente do que as outras opções (Colelitíase, Síndrome de Dumping ou problemas esofágicos, que não se encaixam tão bem no contexto imediato pós-bariátrica com abaulamento incisional).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente está em período pós-operatório recente (3 semanas) de gastrectomia vertical e apresenta dor abdominal periumbilical, distensão e vômitos biliosos, com abaulamento discreto na região da incisão. Este quadro é altamente sugestivo de complicação local da cirurgia, como uma hérnia incisional. A radiografia de abdome (ou, idealmente, uma ultrassonografia focada na incisão) é um exame inicial útil para avaliar a presença de conteúdo herniado ou complicações locais, sendo mais direcionado ao quadro cirúrgico recente do que as outras opções (Colelitíase, Síndrome de Dumping ou problemas esofágicos, que não se encaixam tão bem no contexto imediato pós-bariátrica com abaulamento incisional).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4e0a596a-40d8-442a-a923-e00c3f581b03",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 346,
+    "total_tokens": 524,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

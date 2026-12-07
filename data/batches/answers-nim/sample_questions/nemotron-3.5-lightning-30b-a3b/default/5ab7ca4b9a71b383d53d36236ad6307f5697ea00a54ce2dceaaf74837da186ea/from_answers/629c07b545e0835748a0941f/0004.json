@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:28.255599+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b00c4e5d7121a18bf87ef1323999c6b47fdd94e1e08396d886ea65aa89e4578a",
+  "elapsed_seconds": 2.887,
+  "text": "{\"answer\":\"B\",\"justification\":\"O quadro clínico descrito é característico da transposação das grandes artérias (TGA). O recém-nascido apresenta cianose central intensa, saturação baixa em ar ambiente, taquipneia e sopro cardíaco. A ausência de pulsos femorais com coração em 'ovo deitado' no raio-X sugere ainda a presença de coartação da aorta, mas o achado mais crítico é a cianose severa. Na TGA, o sangue oxigenado do pulmão vai para a aorta pulmonar e o sangue desoxigenado do corpo vai para a aorta sistêmica, sem mistura intracardiaca espontânea suficiente. A administração de prostaglandina E1 é a conduta inicial urgente, pois este fármaco mantém a patência do ductus arterioso, permitindo a mistura do sangue venoso e arterial no coração, o que é vital para estabilizar o paciente até a correção cirúrgica definitiva. As outras opções são inadequadas: a atrio-septostomia é um procedimento paliativo temporário, a ventilação com alta FiO2 não resolve o problema de shunt e a cirurgia corretiva não é a conduta inicial imediata sem estabilização prévia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico descrito é característico da transposação das grandes artérias (TGA). O recém-nascido apresenta cianose central intensa, saturação baixa em ar ambiente, taquipneia e sopro cardíaco. A ausência de pulsos femorais com coração em 'ovo deitado' no raio-X sugere ainda a presença de coartação da aorta, mas o achado mais crítico é a cianose severa. Na TGA, o sangue oxigenado do pulmão vai para a aorta pulmonar e o sangue desoxigenado do corpo vai para a aorta sistêmica, sem mistura intracardiaca espontânea suficiente. A administração de prostaglandina E1 é a conduta inicial urgente, pois este fármaco mantém a patência do ductus arterioso, permitindo a mistura do sangue venoso e arterial no coração, o que é vital para estabilizar o paciente até a correção cirúrgica definitiva. As outras opções são inadequadas: a atrio-septostomia é um procedimento paliativo temporário, a ventilação com alta FiO2 não resolve o problema de shunt e a cirurgia corretiva não é a conduta inicial imediata sem estabilização prévia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2c8a48b9-6acc-47c9-8cfb-5ada36b535e4",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 323,
+    "total_tokens": 605,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

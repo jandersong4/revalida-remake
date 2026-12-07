@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:24.036114+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_99",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "55739ac5f486e4cc568538ef6713ca95f2b42ac0a28c070bea624e66381f91c5",
+  "elapsed_seconds": 3.477,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta histórico de perdas gestacionais tardias (risco aumentado de parto prematuro) e colo uterino curto (15 mm a 22 semanas). O tratamento de escolha para gestações de risco com colo curto, na ausência de sinais de trabalho de parto ativo, é a suplementação com progesterona (geralmente vaginal ou intramuscular), visando a manutenção da gestação até um termo mais seguro (36 semanas). A cerclagem (A) é reservada para casos mais graves ou quando a progesterona falha. O uso de nifedipina (B) é para tocolise em trabalho de parto, não para prevenção primária. A betametasona (C) é indicada para maturação pulmonar em risco iminente de parto prematuro (geralmente antes de 34 semanas), e não como tratamento primário para colo curto assintomático. A progesterona (D) é a terapia de primeira linha para este cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta histórico de perdas gestacionais tardias (risco aumentado de parto prematuro) e colo uterino curto (15 mm a 22 semanas). O tratamento de escolha para gestações de risco com colo curto, na ausência de sinais de trabalho de parto ativo, é a suplementação com progesterona (geralmente vaginal ou intramuscular), visando a manutenção da gestação até um termo mais seguro (36 semanas). A cerclagem (A) é reservada para casos mais graves ou quando a progesterona falha. O uso de nifedipina (B) é para tocolise em trabalho de parto, não para prevenção primária. A betametasona (C) é indicada para maturação pulmonar em risco iminente de parto prematuro (geralmente antes de 34 semanas), e não como tratamento primário para colo curto assintomático. A progesterona (D) é a terapia de primeira linha para este cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9d5cb46c-70fb-4f45-aa39-8712a5612143",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 351,
+    "total_tokens": 571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

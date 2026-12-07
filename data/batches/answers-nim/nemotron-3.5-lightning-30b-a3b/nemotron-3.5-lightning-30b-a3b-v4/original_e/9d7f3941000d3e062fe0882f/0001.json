@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:03:17.216338+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0e4d9cc35944800f2e97ad770a469ba1001467e5e6972ce2cd0aaab192a9b586",
+  "elapsed_seconds": 3.336,
+  "text": "{\"answer\":\"D\",\"justification\":\"O quadro clínico descreve um paciente jovem com dor abdominal progressiva, sinais de infecção (leucocitose com predominância de neutrófilos) e sinais de irritação peritoneal (dor exacerbada pela tosse, diferença de temperatura entre axila e retal). A combinação de dor em mesogástrio/epigástrio com sinais de irritação peritoneal direciona para apendicite. O achado clínico que complementa o diagnóstico de apendicite é a dor à descompressão (signo de Blumberg) entre a espinha ilíaca ântero-superior e o umbigo (região de McBurney), que é o local clássico de localização do apendice e onde a pressão profunda e a liberação súbita provocam dor aguda. As outras alternativas descrevem sinais de outras condições (pneumoperitônio, colecistite ou sinais de irritação peritoneal generalizada), mas o signo de Blumberg na região de McBurney é o mais específico para o diagnóstico de apendicite neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico descreve um paciente jovem com dor abdominal progressiva, sinais de infecção (leucocitose com predominância de neutrófilos) e sinais de irritação peritoneal (dor exacerbada pela tosse, diferença de temperatura entre axila e retal). A combinação de dor em mesogástrio/epigástrio com sinais de irritação peritoneal direciona para apendicite. O achado clínico que complementa o diagnóstico de apendicite é a dor à descompressão (signo de Blumberg) entre a espinha ilíaca ântero-superior e o umbigo (região de McBurney), que é o local clássico de localização do apendice e onde a pressão profunda e a liberação súbita provocam dor aguda. As outras alternativas descrevem sinais de outras condições (pneumoperitônio, colecistite ou sinais de irritação peritoneal generalizada), mas o signo de Blumberg na região de McBurney é o mais específico para o diagnóstico de apendicite neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-71340f62-2afa-42b5-8071-ee87eb7c2808",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 443,
+    "total_tokens": 694,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:48:29.547403+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_39",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fbb793c32642041733dad229c7a27c13b2d2e81c50aa369c5515259957074179",
+  "elapsed_seconds": 2.487,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta gravidez de termo (40 semanas), pressão arterial controlada com metildopa, mas o exame físico revela índice de Bishop de 4, que indica um colo uterino desfavorável para o trabalho de parto espontâneo. Segundo o Manual de Gestação de Alto Risco do Ministério da Saúde (2022), a presença de indicação para o parto (gestão a termo com hipertensão gestacional controlada) aliada a um colo uterino desfavorável (Bishop score baixo) justifica a realização de indução de trabalho de parto, utilizando técnicas de amadurecimento cervical e/ou oxitocina, para evitar complicações de prolongamento da gestação. As outras alternativas são inadequadas: a ecografia já foi realizada recentemente; a amnioscopia não é indicada rotineiramente; o retorno em 3 dias atrasaria o parto a termo; e a conduta não é 'nenhuma das alternativas', pois a indução é a conduta correta para esse cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta gravidez de termo (40 semanas), pressão arterial controlada com metildopa, mas o exame físico revela índice de Bishop de 4, que indica um colo uterino desfavorável para o trabalho de parto espontâneo. Segundo o Manual de Gestação de Alto Risco do Ministério da Saúde (2022), a presença de indicação para o parto (gestão a termo com hipertensão gestacional controlada) aliada a um colo uterino desfavorável (Bishop score baixo) justifica a realização de indução de trabalho de parto, utilizando técnicas de amadurecimento cervical e/ou oxitocina, para evitar complicações de prolongamento da gestação. As outras alternativas são inadequadas: a ecografia já foi realizada recentemente; a amnioscopia não é indicada rotineiramente; o retorno em 3 dias atrasaria o parto a termo; e a conduta não é 'nenhuma das alternativas', pois a indução é a conduta correta para esse cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6f2ccc99-1b78-437f-b537-450ff8efad51",
+  "usage": {
+    "completion_tokens": 236,
+    "prompt_tokens": 550,
+    "total_tokens": 786,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

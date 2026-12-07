@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:32.011139+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_24",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "96ad22d57d83fa09c845fb5e50c98b9c43e3c37f7bbd26b1785be177a20c8488",
+  "elapsed_seconds": 4.323,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta quadro clínico (dor no hipocôndrio direito e vômitos há 30 dias) e achados de ultrassonografia (colelitíase e vesícula com paredes discretamente espessadas), mas no momento do atendimento, o exame físico é benigno (abdome flácido, sem dor à palpação) e os exames laboratoriais estão majoritariamente normais (glicemia controlada, função renal normal, leucocitose discreta sem sinais de infecção aguda). A colelitíase assintomática ou com sintomas leves e recorrentes, sem sinais de inflamação aguda (colecistite aguda, cólica biliar intensa), geralmente é manejada clinicamente. A conduta padrão é tratar as comorbidades (como o controle glicêmico, embora já esteja razoável) e monitorar a condição com ultrassonografias periódicas (anual ou conforme avaliação clínica), evitando intervenção cirúrgica imediata ou eletiva sem indicação clara de complicação (como colecistite aguda ou obstrução).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro clínico (dor no hipocôndrio direito e vômitos há 30 dias) e achados de ultrassonografia (colelitíase e vesícula com paredes discretamente espessadas), mas no momento do atendimento, o exame físico é benigno (abdome flácido, sem dor à palpação) e os exames laboratoriais estão majoritariamente normais (glicemia controlada, função renal normal, leucocitose discreta sem sinais de infecção aguda). A colelitíase assintomática ou com sintomas leves e recorrentes, sem sinais de inflamação aguda (colecistite aguda, cólica biliar intensa), geralmente é manejada clinicamente. A conduta padrão é tratar as comorbidades (como o controle glicêmico, embora já esteja razoável) e monitorar a condição com ultrassonografias periódicas (anual ou conforme avaliação clínica), evitando intervenção cirúrgica imediata ou eletiva sem indicação clara de complicação (como colecistite aguda ou obstrução).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f738b015-664f-438c-9d08-520f2850fa61",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 505,
+    "total_tokens": 745,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 416
+    }
+  }
+}

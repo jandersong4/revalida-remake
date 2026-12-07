@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:39.496563+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7f0b2990ee1322a990d4d43eabf5a98221781108753d282dbe6be77776e8a9f8",
+  "elapsed_seconds": 4.838,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta exacerbação de asma moderada a grave, evidenciada por dispneia, taquipneia (32 irpm), taquicardia (120 bpm), hipoxemia (SatO2 91% em ar ambiente), uso de musculatura acessória e má resposta ao broncodilatador de primeira linha (salbutamol). A manutenção em observação sem otimização terapêutica (Alternativa A e B) é inadequada dada a hipoxemia e a gravidade dos sinais. A intubação imediata (Alternativa D) é reservada para falência respiratória iminente ou refratária, e não é a primeira conduta. A conduta mais adequada é a internação (admissão em enfermaria) para monitorização e terapia otimizada com broncodilatadores de curta ação (salbutamol) e anticolinérgico (ipratrópio) em doses repetidas e espaçadas (ex: 1/1 hora), visando a reversão da broncoconstrição e melhora da saturação, antes de considerar suporte ventilatório invasivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta exacerbação de asma moderada a grave, evidenciada por dispneia, taquipneia (32 irpm), taquicardia (120 bpm), hipoxemia (SatO2 91% em ar ambiente), uso de musculatura acessória e má resposta ao broncodilatador de primeira linha (salbutamol). A manutenção em observação sem otimização terapêutica (Alternativa A e B) é inadequada dada a hipoxemia e a gravidade dos sinais. A intubação imediata (Alternativa D) é reservada para falência respiratória iminente ou refratária, e não é a primeira conduta. A conduta mais adequada é a internação (admissão em enfermaria) para monitorização e terapia otimizada com broncodilatadores de curta ação (salbutamol) e anticolinérgico (ipratrópio) em doses repetidas e espaçadas (ex: 1/1 hora), visando a reversão da broncoconstrição e melhora da saturação, antes de considerar suporte ventilatório invasivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ee6e40c7-7a48-40cb-99c0-d7c8a8470fd7",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 528,
+    "total_tokens": 786,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

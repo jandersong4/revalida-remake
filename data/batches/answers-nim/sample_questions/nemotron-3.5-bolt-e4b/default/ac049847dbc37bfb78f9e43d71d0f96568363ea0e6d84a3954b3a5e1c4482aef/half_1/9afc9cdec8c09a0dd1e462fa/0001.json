@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:24.552202+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7c0672fc1059d28c29a31a04d8f7f8bd783a1a8dce6d3fb77af91569f40b2526",
+  "elapsed_seconds": 4.864,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (dor em hipocôndrio direito, febre, icterícia, colúria e acolia fecal) associado aos achados laboratoriais (leucocitose, elevação de bilirrubinas e FA) e ultrassonográficos (dilatação das vias biliares intra e extra-hepáticas, sem colelitíase vesicular) é altamente sugestivo de Colangite Aguda. A colangite aguda é uma infecção das vias biliares, geralmente secundária à obstrução (coledocolitíase ou estenose, embora a colelitíase vesicular não esteja presente). A conduta inicial mais adequada para colangite aguda é o tratamento empírico com antibioticoterapia venosa de amplo espectro, enquanto se investiga a causa da obstrução (ex: CPRE para desobstrução). A colecistite aguda (A e C) é menos provável, pois não há sinais de colelitíase vesicular ou inflamação vesicular proeminente, e a colangite é definida pela infecção das vias biliares obstruidas. A drenagem cirúrgica (D) é um tratamento definitivo para a obstrução, mas a antibioticoterapia é a prioridade imediata para estabilizar a paciente e tratar a infecção sistêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (dor em hipocôndrio direito, febre, icterícia, colúria e acolia fecal) associado aos achados laboratoriais (leucocitose, elevação de bilirrubinas e FA) e ultrassonográficos (dilatação das vias biliares intra e extra-hepáticas, sem colelitíase vesicular) é altamente sugestivo de Colangite Aguda. A colangite aguda é uma infecção das vias biliares, geralmente secundária à obstrução (coledocolitíase ou estenose, embora a colelitíase vesicular não esteja presente). A conduta inicial mais adequada para colangite aguda é o tratamento empírico com antibioticoterapia venosa de amplo espectro, enquanto se investiga a causa da obstrução (ex: CPRE para desobstrução). A colecistite aguda (A e C) é menos provável, pois não há sinais de colelitíase vesicular ou inflamação vesicular proeminente, e a colangite é definida pela infecção das vias biliares obstruidas. A drenagem cirúrgica (D) é um tratamento definitivo para a obstrução, mas a antibioticoterapia é a prioridade imediata para estabilizar a paciente e tratar a infecção sistêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b05635f0-ac53-48a0-b924-3790c6dc3c73",
+  "usage": {
+    "completion_tokens": 287,
+    "prompt_tokens": 377,
+    "total_tokens": 664,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

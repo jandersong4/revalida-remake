@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:07.056813+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "26260a74a97ca74965ea793177a48f1a57432d59272d50c21beca89519ef6fa7",
+  "elapsed_seconds": 2.086,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente é jovem, não fumante e assintomático, com espirometria dentro dos valores de referência. A alternativa A (FEF25-75 superior a 100% do previsto) indica um fluxo expiratório rápido normal ou aumentado, o que é compatível com um padrão ventilatório normal/saudável. As alternativas B, C e D descrevem achados patológicos: C e D indicam obstrução (VEF1 < 80% previsto ou VEF1/CVF < 0,7), e B descreve um aumento absoluto de VEF1 que não é um critério diagnóstico padrão para normalidade em um contexto de percentual previsto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente é jovem, não fumante e assintomático, com espirometria dentro dos valores de referência. A alternativa A (FEF25-75 superior a 100% do previsto) indica um fluxo expiratório rápido normal ou aumentado, o que é compatível com um padrão ventilatório normal/saudável. As alternativas B, C e D descrevem achados patológicos: C e D indicam obstrução (VEF1 < 80% previsto ou VEF1/CVF < 0,7), e B descreve um aumento absoluto de VEF1 que não é um critério diagnóstico padrão para normalidade em um contexto de percentual previsto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ea2505b0-ee24-44c1-8632-ebec9b240538",
+  "usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 332,
+    "total_tokens": 491,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:08:04.076976+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "dc1f03f76e8ce230059d0c55cc5e8333542ce6ead36f5f8892e6f11400ae1cb0",
+  "elapsed_seconds": 1.918,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro clínico e laboratorial compatível com Diabetes Mellitus Gestacional (DMG). O diagnóstico é baseado nos critérios da OMS/ADA: glicemia de jejum ≥ 92 mg/dL (140 mg/dL encontrada) e/ou hemoglobina glicada ≥ 6,5% (7,5% encontrada) em gestação. A perda ponderal e os sintomas (poliúria, polidipsia) são manifestações da hiperglicemia. A conduta correta é o diagnóstico de DMG, que exige manejo especializado devido aos riscos materno-fetais (macrossomia, pré-eclâmpsia, hipoglicemia neonatal). Portanto, o acompanhamento deve ser transferido para pré-natal de alto risco, mantendo o acompanhamento longitudinal na USF como parte integrante do cuidado, mas com supervisão especializada. A alternativa C é a única que combina o diagnóstico correto com o encaminhamento adequado para alto risco, enquanto a B sugere insulinoterapia inicial sem comprovação de falha da dieta e a A subestima a gravidade do quadro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro clínico e laboratorial compatível com Diabetes Mellitus Gestacional (DMG). O diagnóstico é baseado nos critérios da OMS/ADA: glicemia de jejum ≥ 92 mg/dL (140 mg/dL encontrada) e/ou hemoglobina glicada ≥ 6,5% (7,5% encontrada) em gestação. A perda ponderal e os sintomas (poliúria, polidipsia) são manifestações da hiperglicemia. A conduta correta é o diagnóstico de DMG, que exige manejo especializado devido aos riscos materno-fetais (macrossomia, pré-eclâmpsia, hipoglicemia neonatal). Portanto, o acompanhamento deve ser transferido para pré-natal de alto risco, mantendo o acompanhamento longitudinal na USF como parte integrante do cuidado, mas com supervisão especializada. A alternativa C é a única que combina o diagnóstico correto com o encaminhamento adequado para alto risco, enquanto a B sugere insulinoterapia inicial sem comprovação de falha da dieta e a A subestima a gravidade do quadro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-cc2243de-6da7-4067-94f3-5a5f87aaf334",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 469,
+    "total_tokens": 734,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

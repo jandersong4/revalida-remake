@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:26:30.383314+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_38",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "080b4f0ee5e0ad8daa282f0a8319febb9ed20c08ddf3c0f5fe8e6e31a0c13d8a",
+  "elapsed_seconds": 2.341,
+  "text": "{\"answer\":\"C\",\"justification\":\"O protocolo de tratamento do mal epiléptico segue uma escada de intervenções. Após a falha da administração de benzodiazepínicos (como diazepam) e a tentativa de fenitoína (hidantalização), a próxima etapa é o uso de anestésicos anestésicos, sendo o propofol a escolha mais comum em protocolos atuais devido à sua rápida ação e curta meia-vida. O principal risco associado ao uso de propofol em cenário de mal epiléptico é a instabilidade hemodinâmica, incluindo hipotensão e possível parada cardiorrespiratória, exigindo monitoramento rigoroso e, frequentemente, administração em ambiente de UTI. As outras alternativas estão incorretas: o tiopental não é a primeira escolha neste estágio; o midazolam, embora usado intravenosamente, já teria sido considerado antes da hidantoína; e o fenobarbital, embora cause depressão respiratória, não é o próximo passo padrão após a falha da fenitoína neste cenário específico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O protocolo de tratamento do mal epiléptico segue uma escada de intervenções. Após a falha da administração de benzodiazepínicos (como diazepam) e a tentativa de fenitoína (hidantalização), a próxima etapa é o uso de anestésicos anestésicos, sendo o propofol a escolha mais comum em protocolos atuais devido à sua rápida ação e curta meia-vida. O principal risco associado ao uso de propofol em cenário de mal epiléptico é a instabilidade hemodinâmica, incluindo hipotensão e possível parada cardiorrespiratória, exigindo monitoramento rigoroso e, frequentemente, administração em ambiente de UTI. As outras alternativas estão incorretas: o tiopental não é a primeira escolha neste estágio; o midazolam, embora usado intravenosamente, já teria sido considerado antes da hidantoína; e o fenobarbital, embora cause depressão respiratória, não é o próximo passo padrão após a falha da fenitoína neste cenário específico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-993771db-a311-4b05-9800-d6d06f5436e4",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 493,
+    "total_tokens": 726,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

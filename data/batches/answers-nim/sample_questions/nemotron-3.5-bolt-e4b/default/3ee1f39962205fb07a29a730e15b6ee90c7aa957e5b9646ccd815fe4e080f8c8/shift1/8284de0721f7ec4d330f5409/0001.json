@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:27.326773+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_90",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c2cedf109387f54ec93f8588ee9f6285bd0782b061ae830250b22140ff02d9b1",
+  "elapsed_seconds": 3.936,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta anemia (Hb = 10,5 g/dL, abaixo do valor de referência de $\\\\geq 12$ g% para adolescentes). O VCM (110 fL) está elevado (macrocitose), e o CHCM (34 g/dL) está normal ou levemente elevado. A combinação de anemia macrocítica (VCM alto) com sintomas como glossite e queilite angular, associada a uma dieta predominantemente vegetariana com baixa ingestão de fontes animais (carne, ovos, laticínios), sugere fortemente deficiência de Vitamina B12 ou folato. A anemia megaloblástica é caracterizada por macrocitose. A correção deve focar em suplementação/dieta rica em B12 e folatos. A alternativa C (anemia ferropriva) é incorreta porque a anemia ferropriva tipicamente causa microcitose (VCM baixo), e não macrocitose (VCM alto). A alternativa B e D estão incorretas porque há alterações laboratoriais e clínicas claras (anemia, glossite, queilite angular).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta anemia (Hb = 10,5 g/dL, abaixo do valor de referência de $\\geq 12$ g% para adolescentes). O VCM (110 fL) está elevado (macrocitose), e o CHCM (34 g/dL) está normal ou levemente elevado. A combinação de anemia macrocítica (VCM alto) com sintomas como glossite e queilite angular, associada a uma dieta predominantemente vegetariana com baixa ingestão de fontes animais (carne, ovos, laticínios), sugere fortemente deficiência de Vitamina B12 ou folato. A anemia megaloblástica é caracterizada por macrocitose. A correção deve focar em suplementação/dieta rica em B12 e folatos. A alternativa C (anemia ferropriva) é incorreta porque a anemia ferropriva tipicamente causa microcitose (VCM baixo), e não macrocitose (VCM alto). A alternativa B e D estão incorretas porque há alterações laboratoriais e clínicas claras (anemia, glossite, queilite angular).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2a6f53ad-3e43-4b11-bcfb-40e76cf738f9",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 464,
+    "total_tokens": 718,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

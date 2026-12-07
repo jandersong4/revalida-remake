@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_98",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "d0fdec3f39f7198e4d4ea57abad7fcf4df4c1edd449ba3ff0ac530a209f9d67d",
+  "timestamp": "2026-11-27T05:47:39.615235+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c020657d-be71-49d2-8a64-55d1821ec45e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Qual abordagem em saúde se alinha com uma visão ampliada do processo saúde-doença, priorizando a promoção global do cuidado humano e o autocuidado, em contraste com modelos restritivos ou tecnologicamente limitados?\\nA) o seu campo de atuação envolve sistemas médicos simplificados com a utilização de recursos terapêuticos simples.\\nB) estimula mecanismos naturais de tratamento de algumas doenças e recuperação da saúde com utilização de tecnologias frágeis e nem sempre seguras.\\nC) limita o acesso à tecnologia de ponta e aumenta o número de atendimentos nas unidades, contribuindo para ampliar a resolubilidade do sistema.\\nD) compartilha da visão ampliada do processo saúde-doença e a promoção global do cuidado humano, especialmente do autocuidado.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795758459,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 163,
+      "prompt_tokens": 343,
+      "total_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c020657d-be71-49d2-8a64-55d1821ec45e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Qual abordagem em saúde se alinha com uma visão ampliada do processo saúde-doença, priorizando a promoção global do cuidado humano e o autocuidado, em contraste com modelos restritivos ou tecnologicamente limitados?\\nA) o seu campo de atuação envolve sistemas médicos simplificados com a utilização de recursos terapêuticos simples.\\nB) estimula mecanismos naturais de tratamento de algumas doenças e recuperação da saúde com utilização de tecnologias frágeis e nem sempre seguras.\\nC) limita o acesso à tecnologia de ponta e aumenta o número de atendimentos nas unidades, contribuindo para ampliar a resolubilidade do sistema.\\nD) compartilha da visão ampliada do processo saúde-doença e a promoção global do cuidado humano, especialmente do autocuidado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 343,
+    "total_tokens": 506,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

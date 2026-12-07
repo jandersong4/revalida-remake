@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "drive_file_id": "1S0gYGoP5MPyHrjhUmsfhrwsZjyjq4fwe",
+  "before": {
+    "data/provenance/resume_pending_20261202/before/drive.ipynb": "330e8b127fbb91efe99439848694e28a95c1a12df046030e861b9947b839487f",
+    "data/provenance/resume_pending_20261202/before/local_export.ipynb": "644c13e9d2b6e71c3e5bf5f109811ab56f3da0e23308c56ca826bfc38e1f9dbd"
+  },
+  "after": {
+    "path": "data/drive/Answer Questions Local.ipynb",
+    "sha256": "234ac7327700e0ba44b8455e3cdceae746d724d400c57f88aefd9ab22cb5f8cb",
+    "md5": "266fc6eac4815b5a5c5f91a3c301d295"
+  },
+  "changes": [
+    "run_campaign recebe plano da pré-validação e executa somente versões pendentes.",
+    "O registro valida a identidade e o hash do manifesto da pré-validação; divergência requer nova pré-validação.",
+    "Versões completas já conferidas não reabrem entrada, saída ou históricos na célula de execução.",
+    "get_manifest não lê históricos que run_version recuperará.",
+    "load_history consulta a pasta da versão uma vez e lista somente pastas de IDs solicitados presentes.",
+    "Tempos por etapa antes da inferência."
+  ],
+  "checks": {
+    "tests_passed": 13,
+    "complete_version_file_reads_in_execution": 0,
+    "missing_history_question_globs": 0,
+    "new_question_reconciliation": true,
+    "stale_preflight_rejected": true,
+    "all_cells_syntax_valid": true
+  },
+  "model_calls": 0,
+  "benchmark_on_user_colab": false
+}

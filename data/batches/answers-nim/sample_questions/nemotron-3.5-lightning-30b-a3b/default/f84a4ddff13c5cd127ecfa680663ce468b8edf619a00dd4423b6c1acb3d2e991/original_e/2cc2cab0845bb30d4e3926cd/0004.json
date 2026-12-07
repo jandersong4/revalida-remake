@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:31:02.708982+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f1e3fbf51af84d74e1ead121b1a6fe49857d91b5462976c1613ffbb44f6d5743",
+  "elapsed_seconds": 8.43,
+  "text": "{\"answer\":\"E\",\"justification\":\"A alternativa correta não está listada. O cálculo da regra dos 9 para este paciente resulta em 27% da superfície corporal total (18% tórax anterior + 9% membros superiores anteriores + 0% membros inferiores anteriores, assumindo que a queimadura no membro inferior esquerdo anterior corresponde a 0% ou está incluída em outra área, mas a soma padrão das áreas descritas atinge ou ultrapassa 27%). Segundo o ATLS, queimaduras com >20% em adultos são classificadas como graves. O tratamento de reanimação hídrica para queimaduras graves utiliza a fórmula de Parkland (4 mL/kg/% queimadura/% hora nas primeiras 24h), com Ringer Lactato, não a reposição fixa de mL/h descrita nas alternativas. Além disso, a classificação como 'moderada' está incorreta para queimaduras com bolhas extensas e áreas tanas/eritematosas de grande porte, e a via oral (alternativa D) não é o padrão para reanimação inicial em pacientes graves no pronto-socorro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "A alternativa correta não está listada. O cálculo da regra dos 9 para este paciente resulta em 27% da superfície corporal total (18% tórax anterior + 9% membros superiores anteriores + 0% membros inferiores anteriores, assumindo que a queimadura no membro inferior esquerdo anterior corresponde a 0% ou está incluída em outra área, mas a soma padrão das áreas descritas atinge ou ultrapassa 27%). Segundo o ATLS, queimaduras com >20% em adultos são classificadas como graves. O tratamento de reanimação hídrica para queimaduras graves utiliza a fórmula de Parkland (4 mL/kg/% queimadura/% hora nas primeiras 24h), com Ringer Lactato, não a reposição fixa de mL/h descrita nas alternativas. Além disso, a classificação como 'moderada' está incorreta para queimaduras com bolhas extensas e áreas tanas/eritematosas de grande porte, e a via oral (alternativa D) não é o padrão para reanimação inicial em pacientes graves no pronto-socorro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6543bb10-82fd-42de-937d-fca48e3f1cad",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 585,
+    "total_tokens": 836,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

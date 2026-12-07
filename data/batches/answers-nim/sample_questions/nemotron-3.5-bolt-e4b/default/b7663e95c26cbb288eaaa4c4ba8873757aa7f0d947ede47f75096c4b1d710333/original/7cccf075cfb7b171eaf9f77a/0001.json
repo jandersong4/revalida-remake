@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:55.720328+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b7f92e5c8469a223cfc339f29e28dce4ce06b3a6708b8bfdc335bb92889ff8ab",
+  "elapsed_seconds": 6.182,
+  "text": "{\"answer\": \"C\", \"justification\": \"O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os critérios de rastreio e/ou teste oral de tolerância à glicose (TOTG) são positivos. Os critérios diagnósticos para DMG, segundo as diretrizes brasileiras (e internacionais, como as da OMS/ADA), geralmente incluem: glicemia de jejum $\\\\ge 92 \\\\text{ mg/dL}$ OU glicemia 1h $\\\\ge 180 \\\\text{ mg/dL}$ OU glicemia 2h $\\\\ge 153 \\\\text{ mg/dL}$ (em testes de 75g, ou critérios equivalentes em testes de 100g). No caso apresentado, os valores após TOTG são: jejum $85 \\\\text{ mg/dL}$ (normal), 1h $192 \\\\text{ mg/dL}$ ($\\\\ge 180 \\\\text{ mg/dL}$), e 2h $180 \\\\text{ mg/dL}$ ($\\\\ge 153 \\\\text{ mg/dL}$). Portanto, a paciente preenche os critérios para DMG. A conduta correta para DMG, especialmente quando os níveis estão elevados, é o acompanhamento longitudinal na USF, mas com estratificação de risco. Como a paciente já apresenta valores elevados no TOTG, ela deve ser classificada em pré-natal de alto risco, necessitando de monitoramento mais rigoroso (ex: monitorização glicêmica mais frequente, avaliação de complicações, e manejo nutricional/medicamentoso conforme a evolução). A alternativa C reflete corretamente o diagnóstico (DMG) e a conduta (acompanhamento longitudinal na USF com encaminhamento para pré-natal de alto risco), enquanto a alternativa B sugere insulinoterapia imediata sem avaliação prévia de manejo nutricional e sem a correta estratificação de risco inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os critérios de rastreio e/ou teste oral de tolerância à glicose (TOTG) são positivos. Os critérios diagnósticos para DMG, segundo as diretrizes brasileiras (e internacionais, como as da OMS/ADA), geralmente incluem: glicemia de jejum $\\ge 92 \\text{ mg/dL}$ OU glicemia 1h $\\ge 180 \\text{ mg/dL}$ OU glicemia 2h $\\ge 153 \\text{ mg/dL}$ (em testes de 75g, ou critérios equivalentes em testes de 100g). No caso apresentado, os valores após TOTG são: jejum $85 \\text{ mg/dL}$ (normal), 1h $192 \\text{ mg/dL}$ ($\\ge 180 \\text{ mg/dL}$), e 2h $180 \\text{ mg/dL}$ ($\\ge 153 \\text{ mg/dL}$). Portanto, a paciente preenche os critérios para DMG. A conduta correta para DMG, especialmente quando os níveis estão elevados, é o acompanhamento longitudinal na USF, mas com estratificação de risco. Como a paciente já apresenta valores elevados no TOTG, ela deve ser classificada em pré-natal de alto risco, necessitando de monitoramento mais rigoroso (ex: monitorização glicêmica mais frequente, avaliação de complicações, e manejo nutricional/medicamentoso conforme a evolução). A alternativa C reflete corretamente o diagnóstico (DMG) e a conduta (acompanhamento longitudinal na USF com encaminhamento para pré-natal de alto risco), enquanto a alternativa B sugere insulinoterapia imediata sem avaliação prévia de manejo nutricional e sem a correta estratificação de risco inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a6abb652-4db6-45b1-a1f2-7f62bcd51eae",
+  "usage": {
+    "completion_tokens": 410,
+    "prompt_tokens": 479,
+    "total_tokens": 889,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

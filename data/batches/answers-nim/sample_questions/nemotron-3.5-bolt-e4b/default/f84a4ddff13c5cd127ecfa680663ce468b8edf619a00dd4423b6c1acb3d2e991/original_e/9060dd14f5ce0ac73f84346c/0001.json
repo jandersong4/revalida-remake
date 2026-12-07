@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:18.856832+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0154b309424ac9dff6caa02270bc186fd0e997dec46b2cfa2c452b821435d0cd",
+  "elapsed_seconds": 5.704,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresentava um quadro inicial de trauma cranioencefálico (TCE) leve (Glasgow 15, conversação clara, mobilidade espontânea). O achado inicial na TC foi um hematoma extradural (HED) à direita. Duas horas após, houve deterioração neurológica grave (Glasgow < 8, rebaixamento do nível de consciência, vômitos, midríase pupilar unilateral, hemiparesia esquerda), sinais clássicos de aumento da pressão intracraniana (PIC) e herniação transtentorial (herniação do úncus). O HED é uma lesão de emergência neurocirúrgica. A conduta correta diante de sinais de herniação iminente ou estabelecida é a avaliação neurocirúrgica imediata para descompressão, e não apenas repetição de TC ou investigação de choque (que neste caso é secundário à lesão cerebral, não hipovolêmico ou neurogênico primário). As alternativas A, B e D apresentam raciocínios incorretos (choque hipovolêmico não é o quadro principal; FAST é para trauma abdominal, não para manejo agudo de HED com herniação; repetição de TC sem indicação clara de progressão é tardia).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresentava um quadro inicial de trauma cranioencefálico (TCE) leve (Glasgow 15, conversação clara, mobilidade espontânea). O achado inicial na TC foi um hematoma extradural (HED) à direita. Duas horas após, houve deterioração neurológica grave (Glasgow < 8, rebaixamento do nível de consciência, vômitos, midríase pupilar unilateral, hemiparesia esquerda), sinais clássicos de aumento da pressão intracraniana (PIC) e herniação transtentorial (herniação do úncus). O HED é uma lesão de emergência neurocirúrgica. A conduta correta diante de sinais de herniação iminente ou estabelecida é a avaliação neurocirúrgica imediata para descompressão, e não apenas repetição de TC ou investigação de choque (que neste caso é secundário à lesão cerebral, não hipovolêmico ou neurogênico primário). As alternativas A, B e D apresentam raciocínios incorretos (choque hipovolêmico não é o quadro principal; FAST é para trauma abdominal, não para manejo agudo de HED com herniação; repetição de TC sem indicação clara de progressão é tardia).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e2a773b5-4c4e-43be-95de-5b6a63f4392e",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 849,
+    "total_tokens": 1130,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 736
+    }
+  }
+}

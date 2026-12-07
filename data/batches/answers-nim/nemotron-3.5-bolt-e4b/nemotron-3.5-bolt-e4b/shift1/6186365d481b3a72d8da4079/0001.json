@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:53.840549+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "35bda47345ad70da3ba6626f3dfeb993e6ff322e0c668f5627659ae7f34a0a60",
+  "elapsed_seconds": 2.903,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta Colangite Esclerosante Primária (CEP), caracterizada por icterícia progressiva, prurido intenso e dor abdominal, com dilatação das vias biliares intra-hepáticas na ultrassonografia. O tratamento de primeira linha e padrão-ouro para a CEP é a administração de ácido ursodesoxicólico (AUDC), que reduz a inflamação e a progressão da doença. A Tomografia Computadorizada (TC) de abdome é um exame complementar útil para avaliar a extensão da doença, excluir outras patologias e monitorar a progressão, sendo mais acessível e menos invasiva inicialmente do que a Colangiopancreatografia Endoscópica Retrógrada (CPRE), que é mais indicada para manejo de obstruções mecânicas ou para biópsias específicas, e não como primeira linha diagnóstica/terapêutica na CEP não complicada. A amitriptilina e a gabapentina são usadas para dor neuropática, mas o tratamento específico da CEP é o AUDC. Enzimas pancreáticas não são o tratamento primário para CEP.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta Colangite Esclerosante Primária (CEP), caracterizada por icterícia progressiva, prurido intenso e dor abdominal, com dilatação das vias biliares intra-hepáticas na ultrassonografia. O tratamento de primeira linha e padrão-ouro para a CEP é a administração de ácido ursodesoxicólico (AUDC), que reduz a inflamação e a progressão da doença. A Tomografia Computadorizada (TC) de abdome é um exame complementar útil para avaliar a extensão da doença, excluir outras patologias e monitorar a progressão, sendo mais acessível e menos invasiva inicialmente do que a Colangiopancreatografia Endoscópica Retrógrada (CPRE), que é mais indicada para manejo de obstruções mecânicas ou para biópsias específicas, e não como primeira linha diagnóstica/terapêutica na CEP não complicada. A amitriptilina e a gabapentina são usadas para dor neuropática, mas o tratamento específico da CEP é o AUDC. Enzimas pancreáticas não são o tratamento primário para CEP.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8fe2aa36-4cfb-4dac-a711-2e7b51eb8ad2",
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 343,
+    "total_tokens": 588,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

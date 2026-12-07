@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:12.513386+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7a2d06ba13714f6ef08d535d6f7c207844d477c5f07e68bcd004090cd7d2626f",
+  "elapsed_seconds": 3.316,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (tosse produtiva, febre, condensação em base direita na radiografia) em uma criança de 3 anos sugere uma pneumonia adquirida na comunidade (PAC). Em crianças sem comorbidades graves e em ambiente de atenção primária/emergência municipal, a etiologia mais provável é bacteriana, sendo o *Streptococcus pneumoniae* o principal agente. A Penicilina intravenosa (ou amoxicilina, se a via oral for viável e o quadro não for grave o suficiente para exigir IV imediata, mas entre as opções IV, a Penicilina é o tratamento de primeira linha para pneumonias típicas em pediatria) é o antibiótico de escolha empírico inicial para PAC pediátrica não complicada, devido à sua eficácia e baixo custo. Gentamicina (aminoglicosídeo) e Ceftazidima (cefalosporina de terceira geração) são geralmente reservadas para casos mais graves, sepse, ou suspeita de patógenos resistentes/hospitalares. Vancomicina é reservada para suspeita de MRSA, o que não é o cenário inicial mais provável aqui. Portanto, a Penicilina é a opção mais adequada como primeira escolha empírica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (tosse produtiva, febre, condensação em base direita na radiografia) em uma criança de 3 anos sugere uma pneumonia adquirida na comunidade (PAC). Em crianças sem comorbidades graves e em ambiente de atenção primária/emergência municipal, a etiologia mais provável é bacteriana, sendo o *Streptococcus pneumoniae* o principal agente. A Penicilina intravenosa (ou amoxicilina, se a via oral for viável e o quadro não for grave o suficiente para exigir IV imediata, mas entre as opções IV, a Penicilina é o tratamento de primeira linha para pneumonias típicas em pediatria) é o antibiótico de escolha empírico inicial para PAC pediátrica não complicada, devido à sua eficácia e baixo custo. Gentamicina (aminoglicosídeo) e Ceftazidima (cefalosporina de terceira geração) são geralmente reservadas para casos mais graves, sepse, ou suspeita de patógenos resistentes/hospitalares. Vancomicina é reservada para suspeita de MRSA, o que não é o cenário inicial mais provável aqui. Portanto, a Penicilina é a opção mais adequada como primeira escolha empírica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-63cf5726-0029-4b8d-b6dd-fb6e9ff92db9",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 424,
+    "total_tokens": 696,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

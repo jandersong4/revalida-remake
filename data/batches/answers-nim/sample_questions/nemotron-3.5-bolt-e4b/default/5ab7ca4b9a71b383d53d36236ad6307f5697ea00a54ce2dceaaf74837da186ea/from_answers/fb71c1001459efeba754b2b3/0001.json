@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:04.610977+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c3ede6d657c0e54a261ed4d1b019ef5b05919060044575fe9352ec98705c8601",
+  "elapsed_seconds": 2.961,
+  "text": "{\"answer\": \"C\", \"justification\": \"O cenário clínico (tosse produtiva > 3 semanas, febre vespertina, sudorese noturna, infiltrado no lobo superior direito) é altamente sugestivo de tuberculose pulmonar. A questão enfatiza a necessidade de **diagnóstico rápido** e **detecção de resistência à rifampicina**. O ensaio Xpert MTB/RIF é um teste molecular automatizado que detecta o DNA do *Mycobacterium tuberculosis* e, simultaneamente, identifica a resistência à rifampicina em poucas horas, sendo significativamente mais rápido e sensível que a baciloscopia (A) e a cultura (D). O IGRA (B) é útil para rastreio, mas não fornece diagnóstico rápido de infecção ativa pulmonar nem resistência medicamentosa diretamente no escarro, que é o material de coleta primário neste caso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O cenário clínico (tosse produtiva > 3 semanas, febre vespertina, sudorese noturna, infiltrado no lobo superior direito) é altamente sugestivo de tuberculose pulmonar. A questão enfatiza a necessidade de **diagnóstico rápido** e **detecção de resistência à rifampicina**. O ensaio Xpert MTB/RIF é um teste molecular automatizado que detecta o DNA do *Mycobacterium tuberculosis* e, simultaneamente, identifica a resistência à rifampicina em poucas horas, sendo significativamente mais rápido e sensível que a baciloscopia (A) e a cultura (D). O IGRA (B) é útil para rastreio, mas não fornece diagnóstico rápido de infecção ativa pulmonar nem resistência medicamentosa diretamente no escarro, que é o material de coleta primário neste caso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fe1c92d7-95a2-4094-87f2-ddc4eb616552",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 301,
+    "total_tokens": 492,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

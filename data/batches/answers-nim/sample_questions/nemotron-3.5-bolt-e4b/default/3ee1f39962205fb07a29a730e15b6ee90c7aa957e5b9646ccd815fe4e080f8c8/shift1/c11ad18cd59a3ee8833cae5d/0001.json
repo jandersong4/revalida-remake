@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:35.618849+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_80",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efe65276b0727f67696a6168145ee5423f9045f4693e5bd5ec41104c40e5b4ba",
+  "elapsed_seconds": 3.654,
+  "text": "{\"answer\": \"A\", \"justification\": \"A eclâmpsia foi tratada e a mãe recebeu alta em boas condições, portanto, não houve óbito materno, e a mortalidade materna não é um fator neste caso. A criança nasceu viva (3.200g, 49cm) e, portanto, deve ser contabilizada na natalidade. O óbito ocorreu após 12 horas de vida, o que a classifica como óbito neonatal precoce (ou neonatal imediato/precoce, dependendo da classificação exata, mas está dentro do período neonatal). A mortalidade neonatal precoce é um componente da mortalidade infantil, mas a opção A descreve corretamente a contabilização: a mãe não morreu (não entra na mortalidade materna), e a criança entra na natalidade e na mortalidade neonatal precoce.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A eclâmpsia foi tratada e a mãe recebeu alta em boas condições, portanto, não houve óbito materno, e a mortalidade materna não é um fator neste caso. A criança nasceu viva (3.200g, 49cm) e, portanto, deve ser contabilizada na natalidade. O óbito ocorreu após 12 horas de vida, o que a classifica como óbito neonatal precoce (ou neonatal imediato/precoce, dependendo da classificação exata, mas está dentro do período neonatal). A mortalidade neonatal precoce é um componente da mortalidade infantil, mas a opção A descreve corretamente a contabilização: a mãe não morreu (não entra na mortalidade materna), e a criança entra na natalidade e na mortalidade neonatal precoce.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0e1d6932-cf26-4c0e-b07a-d6732c70778e",
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 451,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

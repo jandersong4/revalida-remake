@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:56:52.121271+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9cf27135db13b805560b54641556b5f0cca821c1f44f1cc1708e71edcf39ffbb",
+  "elapsed_seconds": 1.988,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente apresenta estabilidade hemodinâmica (PA 100x60 mmHg, FC 88 bpm) e sinais de lucidez e cooperação. O achado de líquido livre no abdome com lesão hepática é suspeito de hemorragia, mas a estabilidade inicial permite uma conduta não cirúrgica imediata. O manejo padrão para trauma hepático hemodinamicamente estável é o tratamento conservador com monitorização rigorosa em UTI, controle serial de hemáglobin/hematócrito e repetição de tomografia para avaliar a evolução do hematoma e possíveis sinais de instabilidade. A laparotomia (alternativas A e B) é indicada para pacientes instáveis ou com lesões que não controlam o sangramento conservador, o que não é o caso apresentado. Portanto, a conduta mais adequada é a internação e monitorização em UTI.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta estabilidade hemodinâmica (PA 100x60 mmHg, FC 88 bpm) e sinais de lucidez e cooperação. O achado de líquido livre no abdome com lesão hepática é suspeito de hemorragia, mas a estabilidade inicial permite uma conduta não cirúrgica imediata. O manejo padrão para trauma hepático hemodinamicamente estável é o tratamento conservador com monitorização rigorosa em UTI, controle serial de hemáglobin/hematócrito e repetição de tomografia para avaliar a evolução do hematoma e possíveis sinais de instabilidade. A laparotomia (alternativas A e B) é indicada para pacientes instáveis ou com lesões que não controlam o sangramento conservador, o que não é o caso apresentado. Portanto, a conduta mais adequada é a internação e monitorização em UTI.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a8b782f6-d7ce-4f14-b0a1-9a51ed0032cb",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 457,
+    "total_tokens": 671,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

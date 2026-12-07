@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:39.208329+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_54",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e11baed5d4000ab018b6fde5db14157524be57aa86f6b64a51acfed1aa31423e",
+  "elapsed_seconds": 4.574,
+  "text": "{\"answer\": \"B\", \"justification\": \"O diagnóstico de diabetes gestacional (DG) é tipicamente realizado entre 24 e 28 semanas de gestação, ou conforme protocolos específicos (como o teste de glicemia de jejum entre 28 e 30 semanas, dependendo do protocolo adotado). Os resultados apresentados (Glicemia de jejum 102 mg/dL e Curva de 75g: 95/185/160 mg/dL) são sugestivos de alteração, mas não confirmam o DG de forma definitiva neste momento, especialmente porque o teste de 75g é frequentemente realizado mais tardiamente. A conduta correta é aguardar o período ideal para a confirmação diagnóstica (entre 28 e 30 semanas) com o teste de glicemia de jejum ou a curva de tolerância, conforme diretrizes clínicas, para confirmar ou descartar o DG, evitando tratamentos desnecessários (C e D) ou procedimentos prematuros (A).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O diagnóstico de diabetes gestacional (DG) é tipicamente realizado entre 24 e 28 semanas de gestação, ou conforme protocolos específicos (como o teste de glicemia de jejum entre 28 e 30 semanas, dependendo do protocolo adotado). Os resultados apresentados (Glicemia de jejum 102 mg/dL e Curva de 75g: 95/185/160 mg/dL) são sugestivos de alteração, mas não confirmam o DG de forma definitiva neste momento, especialmente porque o teste de 75g é frequentemente realizado mais tardiamente. A conduta correta é aguardar o período ideal para a confirmação diagnóstica (entre 28 e 30 semanas) com o teste de glicemia de jejum ou a curva de tolerância, conforme diretrizes clínicas, para confirmar ou descartar o DG, evitando tratamentos desnecessários (C e D) ou procedimentos prematuros (A).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-326d3592-1aea-4513-9b20-f7bc8b013a06",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 437,
+    "total_tokens": 661,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

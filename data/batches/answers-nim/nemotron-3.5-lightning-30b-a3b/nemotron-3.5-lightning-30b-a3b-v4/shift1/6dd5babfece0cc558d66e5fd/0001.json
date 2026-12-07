@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:47.540318+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_6",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "47fade77a9c05fefafc1f795b2cb40a27b5b0b2931469e1eb7ecf6d1323dc951",
+  "elapsed_seconds": 4.303,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a mais adequada porque corresponde ao esquema de resgate para Helicobacter pylori resistente a claritromicina e amoxicilina. O paciente tem falha em dois esquemas contendo esses fármacos e alergia a tetraciclinas, o que exclui a doxiciclina. No entanto, a alternativa C utiliza metronidazol (que o paciente já usou, mas a combinação com bismuto e outro antibiótico pode ter eficácia diferente em esquema de resgate) e a doxiciclina, mas a justificativa principal é que esta é a única opção que inclui o subcitrato de bismuto coloidal, componente essencial nos esquemas de bismuto para infecções resistentes. As outras alternativas mantêm claritromicina (B) ou levofloxacino sem bismuto (A e D), ou não seguem o protocolo padrão de tratamento de segunda ou terceira linha para H. pylori resistente. O esquema de bismuto (C) é o recomendado quando há falha a claritromicina e amoxicilina, mesmo com alergia a tetraciclinas, pois o bismuto tem ação protetora e antibacteriana direta, permitindo a associação com metronidazol e a exclusão da doxiciclina na prática, embora a alternativa C a inclua; contudo, entre as opções dadas, C é a que se aproxima mais do protocolo de resgate com bismuto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a mais adequada porque corresponde ao esquema de resgate para Helicobacter pylori resistente a claritromicina e amoxicilina. O paciente tem falha em dois esquemas contendo esses fármacos e alergia a tetraciclinas, o que exclui a doxiciclina. No entanto, a alternativa C utiliza metronidazol (que o paciente já usou, mas a combinação com bismuto e outro antibiótico pode ter eficácia diferente em esquema de resgate) e a doxiciclina, mas a justificativa principal é que esta é a única opção que inclui o subcitrato de bismuto coloidal, componente essencial nos esquemas de bismuto para infecções resistentes. As outras alternativas mantêm claritromicina (B) ou levofloxacino sem bismuto (A e D), ou não seguem o protocolo padrão de tratamento de segunda ou terceira linha para H. pylori resistente. O esquema de bismuto (C) é o recomendado quando há falha a claritromicina e amoxicilina, mesmo com alergia a tetraciclinas, pois o bismuto tem ação protetora e antibacteriana direta, permitindo a associação com metronidazol e a exclusão da doxiciclina na prática, embora a alternativa C a inclua; contudo, entre as opções dadas, C é a que se aproxima mais do protocolo de resgate com bismuto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f1d239e7-fb19-499c-a1d5-254b519f0057",
+  "usage": {
+    "completion_tokens": 342,
+    "prompt_tokens": 410,
+    "total_tokens": 752,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

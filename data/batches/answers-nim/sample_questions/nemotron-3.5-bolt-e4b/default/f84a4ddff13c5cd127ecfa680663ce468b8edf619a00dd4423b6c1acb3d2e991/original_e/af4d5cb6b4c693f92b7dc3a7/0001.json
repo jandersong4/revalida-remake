@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:09.045813+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c74bbbd6c780da225fe5f985e37544b9f0eb04f7167d3b1ca377978249331365",
+  "elapsed_seconds": 4.79,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (parada de eliminação de flatos e fezes há 1 semana, abdome globoso, hipertimpânico, dor difusa com sinais de irritação peritoneal) e radiológico (distensão volumosa de cólon/ceco > 12 cm com níveis hidroaéreos, sem distensão de delgado) é altamente sugestivo de íleo paralítico ou obstrução colônica distal. A presença de sinais de irritação peritoneal, mesmo sem sinais francos de perfuração, exige manejo inicial conservador e diagnóstico etiológico. A primeira conduta em um paciente com distensão abdominal e suspeita de íleo/obstrução é a descompressão gástrica e intestinal, realizada por sonda nasogástrica (SNG), para aliviar a distensão, prevenir vômitos e reduzir o risco de aspiração. Observação (B) é insuficiente dada a irritação peritoneal. Clister glicerinado (D) é contraindicado em obstrução ou íleo, pois pode piorar a distensão ou causar perfuração. Laparotomia (C) é reservada para casos de isquemia, perfuração ou falha do tratamento conservador. Portanto, a SNG é a medida inicial mais apropriada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (parada de eliminação de flatos e fezes há 1 semana, abdome globoso, hipertimpânico, dor difusa com sinais de irritação peritoneal) e radiológico (distensão volumosa de cólon/ceco > 12 cm com níveis hidroaéreos, sem distensão de delgado) é altamente sugestivo de íleo paralítico ou obstrução colônica distal. A presença de sinais de irritação peritoneal, mesmo sem sinais francos de perfuração, exige manejo inicial conservador e diagnóstico etiológico. A primeira conduta em um paciente com distensão abdominal e suspeita de íleo/obstrução é a descompressão gástrica e intestinal, realizada por sonda nasogástrica (SNG), para aliviar a distensão, prevenir vômitos e reduzir o risco de aspiração. Observação (B) é insuficiente dada a irritação peritoneal. Clister glicerinado (D) é contraindicado em obstrução ou íleo, pois pode piorar a distensão ou causar perfuração. Laparotomia (C) é reservada para casos de isquemia, perfuração ou falha do tratamento conservador. Portanto, a SNG é a medida inicial mais apropriada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fdeee3c0-d7dc-4ed6-ba12-ac3f341817fd",
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 384,
+    "total_tokens": 659,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

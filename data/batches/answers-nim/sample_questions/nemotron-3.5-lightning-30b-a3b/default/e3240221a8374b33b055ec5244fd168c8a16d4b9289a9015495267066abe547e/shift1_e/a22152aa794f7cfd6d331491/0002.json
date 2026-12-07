@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:55:12.821572+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_32",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "214707840ee75b98d88830910bd731004ad71341a43f5eb48f3adef432a3975a",
+  "elapsed_seconds": 0.718,
+  "text": "{\"answer\":\"A\",\"justification\":\"O caso descreve um paciente com derrame pleural transudativo. A toracocentese revelou líquido transudativo. Em derrames transudativos, o pH do líquido pleural costuma ser normal ou ligeiramente alcalino, geralmente maior que 7,2. As outras alternativas correspondem a características de derrames exsudativos: LDH elevada (B), glicose baixa (C) e proteínas elevadas (D).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso descreve um paciente com derrame pleural transudativo. A toracocentese revelou líquido transudativo. Em derrames transudativos, o pH do líquido pleural costuma ser normal ou ligeiramente alcalino, geralmente maior que 7,2. As outras alternativas correspondem a características de derrames exsudativos: LDH elevada (B), glicose baixa (C) e proteínas elevadas (D).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-dd94a756-a653-4514-8355-aeb10abcbcb1",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 420,
+    "total_tokens": 522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

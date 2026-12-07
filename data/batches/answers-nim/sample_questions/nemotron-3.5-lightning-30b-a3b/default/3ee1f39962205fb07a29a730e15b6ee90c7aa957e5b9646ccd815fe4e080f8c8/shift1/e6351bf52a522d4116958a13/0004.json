@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:43:49.626938+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ce550778391f9887783498296103caab5d78b84aafd363d6deca2a407906af53",
+  "elapsed_seconds": 1.345,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta choque hemorrágico refratário ao tratamento inicial com reposição volêmica e hemostasia endoscópica falha. Nessa situação, a abordagem cirúrgica (ressecção gástrica e ligadura do vaso) é a conduta padrão para controlar o sangramento ativo e garantir a hemostasia definitiva quando a endoscopia não consegue estabilizar o paciente hemodinamicamente. A terapia intensiva é necessária para suporte, mas sozinha não resolve a fonte do sangramento. A angiografia é uma opção em centros especializados, mas em cenário de choque refratário, a cirurgia é a prioridade para salvar a vida. Dobrar a dose de IBP não tem eficácia comprovada para controlar sangramento ativo refratário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta choque hemorrágico refratário ao tratamento inicial com reposição volêmica e hemostasia endoscópica falha. Nessa situação, a abordagem cirúrgica (ressecção gástrica e ligadura do vaso) é a conduta padrão para controlar o sangramento ativo e garantir a hemostasia definitiva quando a endoscopia não consegue estabilizar o paciente hemodinamicamente. A terapia intensiva é necessária para suporte, mas sozinha não resolve a fonte do sangramento. A angiografia é uma opção em centros especializados, mas em cenário de choque refratário, a cirurgia é a prioridade para salvar a vida. Dobrar a dose de IBP não tem eficácia comprovada para controlar sangramento ativo refratário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a878fcc5-d895-4c64-83cc-262f75ccbca9",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 401,
+    "total_tokens": 583,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "run_id": "20261023T214323Z_01a8155e",
+  "retry_of": "/home/janderson/Documentos/revalida-remake/data/batches/New Revalida Prompts/20261023T214029Z_7d897075",
+  "created_at": "2026-10-23T21:43:23.282973+00:00",
+  "input_path": "/home/janderson/Documentos/revalida-remake/data/prontos/New Revalida Prompts.xlsx",
+  "input_sha256": "cd3a409e2ec24ead9228d449e24e593e5b46f7664d1addbc83e7b153fd5b055f",
+  "sheet_name": 0,
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "original question",
+    "Original Answer",
+    "prompt",
+    "New Question",
+    "correct_question"
+  ],
+  "row_count": 85,
+  "selected_ids": [
+    "revalida_2025_5",
+    "revalida_2025_16",
+    "revalida_2025_28",
+    "revalida_2025_44",
+    "revalida_2025_48"
+  ],
+  "spec_1": "Spec 1.md — template versão 2",
+  "model": "gpt-4.1",
+  "temperature": 0,
+  "max_completion_tokens": null,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "new_question",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "openai_sdk_version": "2.6.0",
+  "jsonl_sha256": "073edd291dfb650d4c8b544211a6308a6437825a9a61d30f091aded604d76a84",
+  "jsonl_bytes": 11731,
+  "request_count": 5,
+  "status": "superseded",
+  "input_file_id": null,
+  "batch_id": null,
+  "superseded_reason": "Cinco respostas originais aceitas após revisão de diferenças apenas nos marcadores Markdown de itálico.",
+  "superseded_at": "2026-10-26T23:35:18.794380+00:00"
+}

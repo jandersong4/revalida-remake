@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:20.668687+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fad6601f7838ea7859f8a88b04c647af22253e82e19ac510c4ec90ae65ade575",
+  "elapsed_seconds": 3.18,
+  "text": "{\"answer\": \"C\", \"justification\": \"A Organização Mundial da Saúde (OMS) e as diretrizes clínicas atuais recomendam o teste molecular rápido, como o Xpert MTB/RIF (amplificação automatizada de ácido nucleico), como teste diagnóstico de primeira linha para tuberculose pulmonar em pacientes imunossuprimidos (como portadores de HIV) com doença pulmonar ativa. Esta tecnologia não só detecta o *Mycobacterium tuberculosis*, mas também identifica simultaneamente a resistência à rifampicina, permitindo um manejo terapêutico mais rápido e direcionado, o que é crucial em pacientes com HIV. A pesquisa de bacilo álcool-ácido resistente (A) é um método laboratorial mais lento; o IGRA (B) é útil para diagnóstico de infecção latente, mas não para doença pulmonar ativa; e a cultura (D) é o padrão ouro, mas é demorada, não sendo o teste de primeira linha recomendado pela OMS para triagem rápida e resistência.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A Organização Mundial da Saúde (OMS) e as diretrizes clínicas atuais recomendam o teste molecular rápido, como o Xpert MTB/RIF (amplificação automatizada de ácido nucleico), como teste diagnóstico de primeira linha para tuberculose pulmonar em pacientes imunossuprimidos (como portadores de HIV) com doença pulmonar ativa. Esta tecnologia não só detecta o *Mycobacterium tuberculosis*, mas também identifica simultaneamente a resistência à rifampicina, permitindo um manejo terapêutico mais rápido e direcionado, o que é crucial em pacientes com HIV. A pesquisa de bacilo álcool-ácido resistente (A) é um método laboratorial mais lento; o IGRA (B) é útil para diagnóstico de infecção latente, mas não para doença pulmonar ativa; e a cultura (D) é o padrão ouro, mas é demorada, não sendo o teste de primeira linha recomendado pela OMS para triagem rápida e resistência.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a59b792e-d6e6-4429-a579-eae9654cae08",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 392,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

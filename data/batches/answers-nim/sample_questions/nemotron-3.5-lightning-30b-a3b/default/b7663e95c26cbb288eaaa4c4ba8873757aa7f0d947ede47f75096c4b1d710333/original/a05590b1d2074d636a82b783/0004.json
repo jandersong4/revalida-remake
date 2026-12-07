@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:25:29.235673+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_97",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0ac5be42ccdb26f8586ef1d9af08ed524cdacc1a3f89d3c3a7a3759f028d2134",
+  "elapsed_seconds": 2.01,
+  "text": "{\"answer\":\"B\",\"justification\":\"A hipótese diagnóstica de pancreatite aguda é a mais provável devido ao quadro clínico clássico: dor abdominal súbita e difusa em paciente com fatores de risco (tabagismo e etilismo), associada à elevação de amilase e lipase (embora os valores estejam levemente elevados, o padrão é sugestivo), além da presença de icterícia e sinais de desidratação e agitação. A gasometria venosa com pH acidótico (7,32) e lactato elevado (27 mg/dL) indica um processo inflamatório sistêmico severo, comum em pancreatite grave. Embora a história de úlcera péptica anterior (A) seja relevante, a ausência de sinais de perfuração (abdome normotenso, sem rigidez peritoneal) e a presença de icterícia e enzimas elevadas tornam a pancreatite a causa mais consistente para o 'abdome agudo' neste caso. A obstrução intestinal (C) e a isquemia mesentérica (D) são menos prováveis diante dos achados laboratoriais e clínicos apresentados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A hipótese diagnóstica de pancreatite aguda é a mais provável devido ao quadro clínico clássico: dor abdominal súbita e difusa em paciente com fatores de risco (tabagismo e etilismo), associada à elevação de amilase e lipase (embora os valores estejam levemente elevados, o padrão é sugestivo), além da presença de icterícia e sinais de desidratação e agitação. A gasometria venosa com pH acidótico (7,32) e lactato elevado (27 mg/dL) indica um processo inflamatório sistêmico severo, comum em pancreatite grave. Embora a história de úlcera péptica anterior (A) seja relevante, a ausência de sinais de perfuração (abdome normotenso, sem rigidez peritoneal) e a presença de icterícia e enzimas elevadas tornam a pancreatite a causa mais consistente para o 'abdome agudo' neste caso. A obstrução intestinal (C) e a isquemia mesentérica (D) são menos prováveis diante dos achados laboratoriais e clínicos apresentados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-799216a1-28a7-441b-a56a-9feb5d0f9194",
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 635,
+    "total_tokens": 903,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

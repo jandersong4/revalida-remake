@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:57.452495+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_88",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "69af0b0792266d2ce1872da1b88154008395397159dcef82261dc55aec468208",
+  "elapsed_seconds": 2.304,
+  "text": "{\"answer\": \"C\", \"justification\": \"O caso deve ser classificado como negligência, e não como acidente fortuito (A), pois a ocorrência foi diretamente relacionada à ausência de supervisão adulta e à presença de um risco evitável (panela ao alcance da criança). Não há indícios clínicos ou contextuais que caracterizem maus-tratos (B) ou violência doméstica (D); a negligência refere-se ao descuido na prevenção de riscos conhecidos. A negligência é a falha em tomar as medidas preventivas razoáveis (supervisão, segurança doméstica) que poderiam ter evitado o dano.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso deve ser classificado como negligência, e não como acidente fortuito (A), pois a ocorrência foi diretamente relacionada à ausência de supervisão adulta e à presença de um risco evitável (panela ao alcance da criança). Não há indícios clínicos ou contextuais que caracterizem maus-tratos (B) ou violência doméstica (D); a negligência refere-se ao descuido na prevenção de riscos conhecidos. A negligência é a falha em tomar as medidas preventivas razoáveis (supervisão, segurança doméstica) que poderiam ter evitado o dano.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-30cb20f9-03c5-413d-9643-8d4acd7fb4da",
+  "usage": {
+    "completion_tokens": 136,
+    "prompt_tokens": 342,
+    "total_tokens": 478,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

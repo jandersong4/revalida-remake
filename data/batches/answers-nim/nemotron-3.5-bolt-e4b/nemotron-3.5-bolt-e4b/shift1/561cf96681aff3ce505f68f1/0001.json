@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:01.550234+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6be8ca8df73788a1660bcd6e33bae3eb5cd1ce72200bddffb63f0771eb0cbf7b",
+  "elapsed_seconds": 2.9,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sintomas obstrutivos urinários (dificuldade, jato fraco, noctúria) e achados clínicos sugestivos de hiperplasia prostática benigna (HPB) ou, mais preocupante, câncer de próstata (próstata aumentada, endurecida, nódulo palpável no toque retal). O PSA de 7,2 ng/mL está elevado (acima do limiar de preocupação, geralmente 4,0 ng/mL), e o toque retal é suspeito. Embora a ultrassonografia não tenha mostrado lesões focais, a presença de nódulo palpável e o PSA elevado justificam a investigação histológica para diferenciar HPB de neoplasia maligna. A biópsia prostática é o padrão-ouro para confirmar ou excluir câncer de próstata, sendo a conduta mais apropriada neste cenário de alta suspeita clínica e laboratorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sintomas obstrutivos urinários (dificuldade, jato fraco, noctúria) e achados clínicos sugestivos de hiperplasia prostática benigna (HPB) ou, mais preocupante, câncer de próstata (próstata aumentada, endurecida, nódulo palpável no toque retal). O PSA de 7,2 ng/mL está elevado (acima do limiar de preocupação, geralmente 4,0 ng/mL), e o toque retal é suspeito. Embora a ultrassonografia não tenha mostrado lesões focais, a presença de nódulo palpável e o PSA elevado justificam a investigação histológica para diferenciar HPB de neoplasia maligna. A biópsia prostática é o padrão-ouro para confirmar ou excluir câncer de próstata, sendo a conduta mais apropriada neste cenário de alta suspeita clínica e laboratorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e7c51ccd-1061-40dc-9ba7-28d6d3d8d627",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 338,
+    "total_tokens": 541,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

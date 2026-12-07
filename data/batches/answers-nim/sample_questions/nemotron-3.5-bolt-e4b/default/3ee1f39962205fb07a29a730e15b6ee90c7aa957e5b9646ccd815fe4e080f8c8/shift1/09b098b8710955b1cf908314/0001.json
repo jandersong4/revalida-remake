@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:01.645551+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3cb59888899ba02b7a2815e853b7a6727a7f06f896cce1a6638407f2d4670522",
+  "elapsed_seconds": 3.323,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor lombar aguda após esforço, contratura muscular, sem sinais neurológicos) é sugestivo de lombalgia mecânica, comum na Atenção Primária à Saúde (APS). O médico de família é o profissional ideal para o manejo inicial. O agulhamento seco é uma técnica que pode ser realizada por profissionais habilitados, como acupunturistas integrados ao NASF (Núcleo de Apoio à Saúde da Família). A abordagem correta na APS é a integral e multiprofissional. Portanto, o médico de família pode, em conjunto com o acupunturista do NASF, elaborar um plano terapêutico que pode incluir medidas conservadoras, fisioterapia, e, se indicado, agulhamento seco, sem a necessidade imediata de encaminhamento cirúrgico (A) ou de restringir o manejo apenas ao acupunturista (B e D). A opção C reflete a integralidade do cuidado na APS.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor lombar aguda após esforço, contratura muscular, sem sinais neurológicos) é sugestivo de lombalgia mecânica, comum na Atenção Primária à Saúde (APS). O médico de família é o profissional ideal para o manejo inicial. O agulhamento seco é uma técnica que pode ser realizada por profissionais habilitados, como acupunturistas integrados ao NASF (Núcleo de Apoio à Saúde da Família). A abordagem correta na APS é a integral e multiprofissional. Portanto, o médico de família pode, em conjunto com o acupunturista do NASF, elaborar um plano terapêutico que pode incluir medidas conservadoras, fisioterapia, e, se indicado, agulhamento seco, sem a necessidade imediata de encaminhamento cirúrgico (A) ou de restringir o manejo apenas ao acupunturista (B e D). A opção C reflete a integralidade do cuidado na APS.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d3c6adb6-0112-4501-9e71-f79b3c446a84",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 384,
+    "total_tokens": 595,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

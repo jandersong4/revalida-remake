@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:18:49.067300+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c6d0f23e545a7dad0845b4d07d1b3219ac95421b135ceb04b22d04468c0c3e04",
+  "elapsed_seconds": 4.085,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente, à admissão, apresentava sinais de lesão craniana, mas estava neurologicamente estável (Glasgow 15, conversava, mobilidade completa), o que não configura um TCE moderado ou grave inicialmente. O achado de hematoma extradural (HED) é uma emergência neurocirúrgica. A piora clínica (Glasgow alterado, vômitos, hipertensão/bradicardia, midríase, hemiparesia) 2 horas após a TC indica progressão da lesão, provavelmente por expansão do HED ou efeito de massa, e não choque hipovolêmico (A) ou choque neurogênico (B) (a PA elevada e FC baixa são mais sugestivas de resposta autonômica à lesão cerebral aguda, mas o foco principal é a deterioração neurológica). O FAST (B) é para avaliar hemorragia intra-abdominal, mas o quadro agudo é primariamente neurocirúrgico. A conduta correta diante de piora neurológica com HED é monitorização intensiva, controle da pressão intracraniana e, muito provavelmente, intervenção neurocirúrgica (craniotomia/evacuação do hematoma), e não apenas repetição de TC (A) ou nova TC sem indicação clara de mudança de manejo (D). Portanto, nenhuma das alternativas A, B ou D descreve o diagnóstico, raciocínio e conduta mais corretos e urgentes para este quadro de deterioração neurológica pós-HED.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente, à admissão, apresentava sinais de lesão craniana, mas estava neurologicamente estável (Glasgow 15, conversava, mobilidade completa), o que não configura um TCE moderado ou grave inicialmente. O achado de hematoma extradural (HED) é uma emergência neurocirúrgica. A piora clínica (Glasgow alterado, vômitos, hipertensão/bradicardia, midríase, hemiparesia) 2 horas após a TC indica progressão da lesão, provavelmente por expansão do HED ou efeito de massa, e não choque hipovolêmico (A) ou choque neurogênico (B) (a PA elevada e FC baixa são mais sugestivas de resposta autonômica à lesão cerebral aguda, mas o foco principal é a deterioração neurológica). O FAST (B) é para avaliar hemorragia intra-abdominal, mas o quadro agudo é primariamente neurocirúrgico. A conduta correta diante de piora neurológica com HED é monitorização intensiva, controle da pressão intracraniana e, muito provavelmente, intervenção neurocirúrgica (craniotomia/evacuação do hematoma), e não apenas repetição de TC (A) ou nova TC sem indicação clara de mudança de manejo (D). Portanto, nenhuma das alternativas A, B ou D descreve o diagnóstico, raciocínio e conduta mais corretos e urgentes para este quadro de deterioração neurológica pós-HED.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1c73867b-fbea-41f3-b8aa-1bf6ba1b094b",
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 784,
+    "total_tokens": 1116,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

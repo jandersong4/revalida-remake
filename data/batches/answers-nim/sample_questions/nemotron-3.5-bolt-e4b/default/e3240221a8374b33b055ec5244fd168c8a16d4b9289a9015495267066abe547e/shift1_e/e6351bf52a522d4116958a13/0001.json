@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:27.202706+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7adb3685d45540ab181810943df95aef70e86a69994197c6cb30793ee0792df0",
+  "elapsed_seconds": 3.641,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta choque hemorrágico instável (PA 70/40 mmHg, FC 120 bpm) secundário a úlcera gástrica sangrante refratária à hemostasia endoscópica inicial. Em casos de sangramento digestivo alto maciço e instabilidade hemodinâmica persistente após medidas iniciais (reposição volêmica e IBP IV), a conduta padrão é a estabilização em Terapia Intensiva (UTI), manutenção do suporte medicamentoso (IBP) e, crucialmente, a avaliação para intervenção cirúrgica (tratamento operatório), pois a hemostasia endoscópica falhou. As opções A e C são complementares, mas não abordam a necessidade imediata de suporte avançado (UTI) e a via definitiva (cirurgia) quando a endoscopia falha em um paciente em choque. A opção D é insuficiente, pois apenas aumenta a dose do IBP sem resolver a instabilidade hemodinâmica ou a causa mecânica do sangramento. Portanto, a combinação de UTI, IBP e preparo/realização do tratamento operatório é a mais completa e segura para este cenário de emergência grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta choque hemorrágico instável (PA 70/40 mmHg, FC 120 bpm) secundário a úlcera gástrica sangrante refratária à hemostasia endoscópica inicial. Em casos de sangramento digestivo alto maciço e instabilidade hemodinâmica persistente após medidas iniciais (reposição volêmica e IBP IV), a conduta padrão é a estabilização em Terapia Intensiva (UTI), manutenção do suporte medicamentoso (IBP) e, crucialmente, a avaliação para intervenção cirúrgica (tratamento operatório), pois a hemostasia endoscópica falhou. As opções A e C são complementares, mas não abordam a necessidade imediata de suporte avançado (UTI) e a via definitiva (cirurgia) quando a endoscopia falha em um paciente em choque. A opção D é insuficiente, pois apenas aumenta a dose do IBP sem resolver a instabilidade hemodinâmica ou a causa mecânica do sangramento. Portanto, a combinação de UTI, IBP e preparo/realização do tratamento operatório é a mais completa e segura para este cenário de emergência grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a67088ea-9d4e-47b9-8575-3009342a5910",
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 399,
+    "total_tokens": 665,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:35.923362+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3b50b05ee3e0c37b07c02199bc45f4bae13ca56572bd691c033881ad63f7ce36",
+  "elapsed_seconds": 4.876,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta quadro sugestivo de gastrite erosiva/úlcera gástrica (dor epigástrica, náuseas, vômitos, uso de AINEs, erosões em endoscopia). Embora apresente hipocromia leve e discreta elevação de ureia, os parâmetros hematológicos (Hb 13%, Ht 39%) e de coagulação (INR 1,2) não indicam instabilidade hemodinâmica grave ou sangramento ativo maciço que justifique transfusão imediata. A conduta inicial prioritária em casos de lesão gástrica sintomática, sem sinais de choque ou hemorragia digestiva alta maciça (hematêmese/melena), é a estabilização volêmica com cristaloides e o tratamento da causa/lesão, que é feito com Inibidores da Bomba Protônica (IBP) para cicatrização e controle da dor. As opções A, B e D sugerem transfusões desnecessárias neste momento, pois não há sinais de anemia grave (Hb > 7-8 g/dL) ou coagulopatia grave. A dieta zero é apropriada inicialmente, mas a terapia medicamentosa essencial é o IBP, combinada com hidratação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro sugestivo de gastrite erosiva/úlcera gástrica (dor epigástrica, náuseas, vômitos, uso de AINEs, erosões em endoscopia). Embora apresente hipocromia leve e discreta elevação de ureia, os parâmetros hematológicos (Hb 13%, Ht 39%) e de coagulação (INR 1,2) não indicam instabilidade hemodinâmica grave ou sangramento ativo maciço que justifique transfusão imediata. A conduta inicial prioritária em casos de lesão gástrica sintomática, sem sinais de choque ou hemorragia digestiva alta maciça (hematêmese/melena), é a estabilização volêmica com cristaloides e o tratamento da causa/lesão, que é feito com Inibidores da Bomba Protônica (IBP) para cicatrização e controle da dor. As opções A, B e D sugerem transfusões desnecessárias neste momento, pois não há sinais de anemia grave (Hb > 7-8 g/dL) ou coagulopatia grave. A dieta zero é apropriada inicialmente, mas a terapia medicamentosa essencial é o IBP, combinada com hidratação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-22a0b5eb-f208-479b-9702-001c3e08bd09",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 607,
+    "total_tokens": 888,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

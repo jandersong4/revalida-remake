@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:39.005991+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f3708bd4cb4c5e1138545c8008dc3e415756e1fe9fcb59d99d89dd2c85892438",
+  "elapsed_seconds": 3.013,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta pH arterial de 7,52 (alcalemia), indicando um distúrbio alcalótico. O bicarbonato sérico é de 34 mEq/L (elevado, normal ~22-28 mEq/L), confirmando a alcalose metabólica. O cloro sérico é de 88 mEq/L (baixo, normal ~98-106 mEq/L), caracterizando a hipocloremia. Portanto, o distúrbio mais provável é a alcalose metabólica hipoclorêmica. O quadro clínico (vômitos intensos) é classicamente associado à perda de HCl gástrico, levando à alcalose metabólica hipoclorêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta pH arterial de 7,52 (alcalemia), indicando um distúrbio alcalótico. O bicarbonato sérico é de 34 mEq/L (elevado, normal ~22-28 mEq/L), confirmando a alcalose metabólica. O cloro sérico é de 88 mEq/L (baixo, normal ~98-106 mEq/L), caracterizando a hipocloremia. Portanto, o distúrbio mais provável é a alcalose metabólica hipoclorêmica. O quadro clínico (vômitos intensos) é classicamente associado à perda de HCl gástrico, levando à alcalose metabólica hipoclorêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-86cfceea-586c-4788-b7cc-38b73fee808c",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 333,
+    "total_tokens": 503,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

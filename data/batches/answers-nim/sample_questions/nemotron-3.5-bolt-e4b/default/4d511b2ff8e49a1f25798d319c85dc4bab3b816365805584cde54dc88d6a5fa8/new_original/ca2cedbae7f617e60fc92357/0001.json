@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:17:40.559724+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fa6cc61e5ca5506990e8e080c4fe4fb2cafb518f8c2849ed1dda9523fe6dac29",
+  "elapsed_seconds": 2.971,
+  "text": "{\"answer\": \"C\", \"justification\": \"A afirmação apresentada no enunciado trata da necessidade de o médico informar o paciente sobre procedimentos (consentimento informado), e o prontuário deve registrar isso. No entanto, as alternativas A, B e D fazem afirmações incorretas sobre a propriedade e responsabilidade do prontuário médico. O prontuário médico é, primariamente, um documento do paciente (que tem direito a acesso e cópia), embora o hospital/clínica seja o responsável pela guarda e manutenção legal. A alternativa D está incorreta ao dizer que os documentos técnicos são de guarda e responsabilidade do hospital, mas de propriedade do paciente, pois a responsabilidade legal pela integridade do registro é do prestador de serviço (hospital/médico). A alternativa B é muito restritiva ao limitar a responsabilidade apenas a documentos técnicos e administrativos da internação. A alternativa A é incorreta ao focar apenas em procedimentos administrativos do hospital. Portanto, nenhuma das alternativas A, B ou D descreve corretamente a complexa relação de guarda, responsabilidade e propriedade do prontuário médico, tornando a alternativa C a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A afirmação apresentada no enunciado trata da necessidade de o médico informar o paciente sobre procedimentos (consentimento informado), e o prontuário deve registrar isso. No entanto, as alternativas A, B e D fazem afirmações incorretas sobre a propriedade e responsabilidade do prontuário médico. O prontuário médico é, primariamente, um documento do paciente (que tem direito a acesso e cópia), embora o hospital/clínica seja o responsável pela guarda e manutenção legal. A alternativa D está incorreta ao dizer que os documentos técnicos são de guarda e responsabilidade do hospital, mas de propriedade do paciente, pois a responsabilidade legal pela integridade do registro é do prestador de serviço (hospital/médico). A alternativa B é muito restritiva ao limitar a responsabilidade apenas a documentos técnicos e administrativos da internação. A alternativa A é incorreta ao focar apenas em procedimentos administrativos do hospital. Portanto, nenhuma das alternativas A, B ou D descreve corretamente a complexa relação de guarda, responsabilidade e propriedade do prontuário médico, tornando a alternativa C a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0a2877de-fe1d-4497-bd12-a446c9e83cb2",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 327,
+    "total_tokens": 567,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

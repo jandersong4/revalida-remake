@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:07.958854+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b82e8086dbbeb92d2a28237e35b6f6fc0012a84eb2f16b3c60c276461244f8a4",
+  "elapsed_seconds": 2.72,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes atuais de manejo de vias aéreas em pacientes críticos, especialmente aqueles com previsão de ventilação mecânica prolongada (>7 dias) e risco de lesão traqueal (como neste caso, com Glasgow < 8 e SARA), recomendam a traqueostomia precoce, idealmente dentro de 7 dias de intubação orotraqueal. Isso visa prevenir complicações associadas à intubação prolongada (como pneumonia associada à ventilação mecânica, traqueíte e lesão traqueal). As opções A e D estão incorretas por atrasarem a intervenção. A opção C (cricotireoidostomia) é um procedimento de emergência para falha de via aérea, não uma estratégia de desmame ou manejo prolongado planejado, sendo inadequada para este cenário de estabilidade controlada com necessidade de ventilação prolongada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes atuais de manejo de vias aéreas em pacientes críticos, especialmente aqueles com previsão de ventilação mecânica prolongada (>7 dias) e risco de lesão traqueal (como neste caso, com Glasgow < 8 e SARA), recomendam a traqueostomia precoce, idealmente dentro de 7 dias de intubação orotraqueal. Isso visa prevenir complicações associadas à intubação prolongada (como pneumonia associada à ventilação mecânica, traqueíte e lesão traqueal). As opções A e D estão incorretas por atrasarem a intervenção. A opção C (cricotireoidostomia) é um procedimento de emergência para falha de via aérea, não uma estratégia de desmame ou manejo prolongado planejado, sendo inadequada para este cenário de estabilidade controlada com necessidade de ventilação prolongada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f5bd9236-f85f-4aea-9e92-2594fabba112",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 423,
+    "total_tokens": 624,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:36:06.882728+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_44",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "cbe80300f84ae377174d12ba7d20f3f082d59f5d103a8dd4a68806394976535c",
+  "elapsed_seconds": 2.127,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sangramentos intermenstruais após a troca de contraceptivo hormonal oral. O fator determinante para o sangramento é o uso de fenitoína, um potente indutor enzimático das enzimas do citocromo P450, que acelera o metabolismo dos estrogênios e progestágenos. O novo CHO escolhido (etinilestradiol 20 mcg + gestodeno) possui uma dose menor de estrogênio e um progestágeno diferente, o que pode resultar em níveis séricos insuficientes para evitar o sangramento intermitente. A paciente já havia usado uma fórmula com etinilestradiol 35 mcg + acetato de ciproterona 2 mg sem relatos de sangramentos, indicando que essa dose era adequada para o seu metabolismo induzido pela fenitoína. Portanto, a orientação correta é retornar ao uso do CHO de dose maior anteriormente utilizado, que manteve a eficácia contraceptiva e controlou o sangramento. As outras alternativas são inadequadas: a) apenas controla o sintoma sem abordar a causa; c) há indicação para uso de métodos hormonais; d) o acetato de ciproterona já foi usado com sucesso; e) a alternativa B está correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sangramentos intermenstruais após a troca de contraceptivo hormonal oral. O fator determinante para o sangramento é o uso de fenitoína, um potente indutor enzimático das enzimas do citocromo P450, que acelera o metabolismo dos estrogênios e progestágenos. O novo CHO escolhido (etinilestradiol 20 mcg + gestodeno) possui uma dose menor de estrogênio e um progestágeno diferente, o que pode resultar em níveis séricos insuficientes para evitar o sangramento intermitente. A paciente já havia usado uma fórmula com etinilestradiol 35 mcg + acetato de ciproterona 2 mg sem relatos de sangramentos, indicando que essa dose era adequada para o seu metabolismo induzido pela fenitoína. Portanto, a orientação correta é retornar ao uso do CHO de dose maior anteriormente utilizado, que manteve a eficácia contraceptiva e controlou o sangramento. As outras alternativas são inadequadas: a) apenas controla o sintoma sem abordar a causa; c) há indicação para uso de métodos hormonais; d) o acetato de ciproterona já foi usado com sucesso; e) a alternativa B está correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-150e5537-4c86-4f78-93a3-f23e46214c1b",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 550,
+    "total_tokens": 846,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

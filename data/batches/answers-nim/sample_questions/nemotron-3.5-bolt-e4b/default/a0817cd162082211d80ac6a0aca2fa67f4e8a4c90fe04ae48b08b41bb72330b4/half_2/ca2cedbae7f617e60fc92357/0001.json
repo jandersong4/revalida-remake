@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:44.141660+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9170ee51152e6030bd00586fd5d7485a2552cdf3547800753dacc13eb2cab34b",
+  "elapsed_seconds": 2.512,
+  "text": "{\"answer\": \"C\", \"justification\": \"De acordo com a legislação brasileira (como o Código de Ética Médica e resoluções do CFM), o prontuário médico contém tanto informações técnicas (atos médicos) quanto administrativas (registros de internação, etc.). A guarda e a responsabilidade pela manutenção física e legal do prontuário são do estabelecimento de saúde (hospital). Contudo, o conteúdo do prontuário é inerente ao paciente, sendo, portanto, de propriedade do paciente. As alternativas A, B e D estão incorretas porque ou excluem aspectos importantes (como a propriedade do paciente) ou restringem o conteúdo apenas a aspectos administrativos ou técnicos, respectivamente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com a legislação brasileira (como o Código de Ética Médica e resoluções do CFM), o prontuário médico contém tanto informações técnicas (atos médicos) quanto administrativas (registros de internação, etc.). A guarda e a responsabilidade pela manutenção física e legal do prontuário são do estabelecimento de saúde (hospital). Contudo, o conteúdo do prontuário é inerente ao paciente, sendo, portanto, de propriedade do paciente. As alternativas A, B e D estão incorretas porque ou excluem aspectos importantes (como a propriedade do paciente) ou restringem o conteúdo apenas a aspectos administrativos ou técnicos, respectivamente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5ba4e23d-5a0a-424e-a57b-3e9694da5548",
+  "usage": {
+    "completion_tokens": 144,
+    "prompt_tokens": 344,
+    "total_tokens": 488,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:00:59.362057+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "33cde4c193adca1ac2cce872c6c139798fbf1bbb7f0a3dc68561796d5bd499eb",
+  "elapsed_seconds": 2.053,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente tem infecção por HIV com carga viral indetectável há 1 mês e boa aderência ao tratamento, o que indica imunossupressão relativa e maior risco de progressão da infecção latente por Mycobacterium tuberculosis para a forma ativa. O exame de escarro com bacilo álcool ácido positivo (mesmo com cultura ainda não pronta) é altamente sugestivo de tuberculose. O tratamento da tuberculose deve ser iniciado imediatamente em pacientes HIV-positivos, independentemente do resultado da cultura, para evitar complicações e mortalidade. Suspender o tratamento antirretroviral não é recomendado, pois a interrupção pode levar à perda de controle da infecção por HIV e aumento da carga viral. Portanto, a conduta correta é iniciar o tratamento de tuberculose de imediato mantendo o tratamento para HIV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente tem infecção por HIV com carga viral indetectável há 1 mês e boa aderência ao tratamento, o que indica imunossupressão relativa e maior risco de progressão da infecção latente por Mycobacterium tuberculosis para a forma ativa. O exame de escarro com bacilo álcool ácido positivo (mesmo com cultura ainda não pronta) é altamente sugestivo de tuberculose. O tratamento da tuberculose deve ser iniciado imediatamente em pacientes HIV-positivos, independentemente do resultado da cultura, para evitar complicações e mortalidade. Suspender o tratamento antirretroviral não é recomendado, pois a interrupção pode levar à perda de controle da infecção por HIV e aumento da carga viral. Portanto, a conduta correta é iniciar o tratamento de tuberculose de imediato mantendo o tratamento para HIV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-cc016543-cde9-4078-8136-0c1c798f8141",
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 369,
+    "total_tokens": 564,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

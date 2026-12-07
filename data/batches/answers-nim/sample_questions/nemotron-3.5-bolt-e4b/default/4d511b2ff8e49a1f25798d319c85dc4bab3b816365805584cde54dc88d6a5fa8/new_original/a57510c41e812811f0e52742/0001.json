@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:18:13.737839+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f771025b4f474ba4a78c30a7ba623198ad75ddcb581330e079ed0cb05b3ee74a",
+  "elapsed_seconds": 2.633,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta lesão de alto grau (NIC 2 ou NIC 3, dependendo da classificação citológica, mas clinicamente requer manejo) e uma lesão visível em colposcopia (área de mosaico grosseiro de 0,7 cm). O tratamento padrão-ouro para lesões cervicais de alto grau, especialmente quando visíveis e de tamanho adequado (até 1-2 cm), é a conização (excisão) com margem de segurança (ex: LEEP ou conização a frio). A repetição da citologia (C) é inadequada para lesões de alto grau confirmadas clinicamente. A amputação (D) é um procedimento mais drástico, reservado para casos refratários ou em situações específicas, não sendo a primeira linha de tratamento. A conização permite a remoção da lesão com análise histopatológica das margens, garantindo o tratamento adequado e a prevenção de câncer invasivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta lesão de alto grau (NIC 2 ou NIC 3, dependendo da classificação citológica, mas clinicamente requer manejo) e uma lesão visível em colposcopia (área de mosaico grosseiro de 0,7 cm). O tratamento padrão-ouro para lesões cervicais de alto grau, especialmente quando visíveis e de tamanho adequado (até 1-2 cm), é a conização (excisão) com margem de segurança (ex: LEEP ou conização a frio). A repetição da citologia (C) é inadequada para lesões de alto grau confirmadas clinicamente. A amputação (D) é um procedimento mais drástico, reservado para casos refratários ou em situações específicas, não sendo a primeira linha de tratamento. A conização permite a remoção da lesão com análise histopatológica das margens, garantindo o tratamento adequado e a prevenção de câncer invasivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-be747734-d00e-4018-a5f2-b656fb611b9c",
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 350,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

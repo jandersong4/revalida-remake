@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:26:38.456480+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_44",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "845e44ddf38e2b25eb93c86cfd70de17d78a383bcc6d59b65174e6cc768edf89",
+  "elapsed_seconds": 2.06,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sangramentos intermenstruais após a troca de contraceptivo hormonal oral. A mudança de um CHO com etinilestradiol 35 mcg + acetato de ciproterona 2 mg para um com etinilestradiol 20 mcg + gestodeno 75 mcg reduziu a dose de estrogênio e introduziu um progestágeno diferente. A fenitoína é um indutor enzimático dos citocromos P450, acelerando o metabolismo dos estrogênios e progestágenos, o que pode reduzir os níveis plasmáticos do novo contraceptivo, causando sangramento de ruptura. A orientação correta é retornar ao CHO de dose maior (etinilestradiol 35 mcg + acetato de ciproterona 2 mg), que possui maior potência estrogênica e progestativa, compensando o efeito indutor da fenitoína e estabilizando o sangramento menstrual.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sangramentos intermenstruais após a troca de contraceptivo hormonal oral. A mudança de um CHO com etinilestradiol 35 mcg + acetato de ciproterona 2 mg para um com etinilestradiol 20 mcg + gestodeno 75 mcg reduziu a dose de estrogênio e introduziu um progestágeno diferente. A fenitoína é um indutor enzimático dos citocromos P450, acelerando o metabolismo dos estrogênios e progestágenos, o que pode reduzir os níveis plasmáticos do novo contraceptivo, causando sangramento de ruptura. A orientação correta é retornar ao CHO de dose maior (etinilestradiol 35 mcg + acetato de ciproterona 2 mg), que possui maior potência estrogênica e progestativa, compensando o efeito indutor da fenitoína e estabilizando o sangramento menstrual.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2b5eac01-9907-4388-b946-94bc4d229e54",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 534,
+    "total_tokens": 759,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

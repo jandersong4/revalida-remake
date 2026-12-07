@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_62",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 3,
+  "attempt_in_pass": 3,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "bccde4735927db6fe225bdfa2441137bdac522053cb2084d84400317258433eb",
+  "timestamp": "2026-11-27T14:19:39.989951+00:00",
+  "raw_response": {
+    "id": "chatcmpl-2e31630e-1fda-4ac9-a58c-fdcc8f3e2084",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente é um homem de 70 anos, tabagista crônico, que relata prurido no corpo e, ao exame, apresenta icterícia moderada (2+/4+). Paciente sem comorbidades prévias. Considerando o caso apresentado, qual a principal hipótese diagnóstica e o exame de imagem inicial a ser solicitado?\\nA) Câncer de pâncreas; ultrassom de abdome.\\nB) Câncer de vias biliares; ressonância nuclear magnética de abdome.\\nC) Câncer de fígado; tomografia computadorizada de abdome com contraste venoso.\\nD) Coledocolitiase; colangiopancreatografia retrógrada endoscópica com papilotomia.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789180,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 168,
+      "prompt_tokens": 389,
+      "total_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-2e31630e-1fda-4ac9-a58c-fdcc8f3e2084",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente é um homem de 70 anos, tabagista crônico, que relata prurido no corpo e, ao exame, apresenta icterícia moderada (2+/4+). Paciente sem comorbidades prévias. Considerando o caso apresentado, qual a principal hipótese diagnóstica e o exame de imagem inicial a ser solicitado?\\nA) Câncer de pâncreas; ultrassom de abdome.\\nB) Câncer de vias biliares; ressonância nuclear magnética de abdome.\\nC) Câncer de fígado; tomografia computadorizada de abdome com contraste venoso.\\nD) Coledocolitiase; colangiopancreatografia retrógrada endoscópica com papilotomia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 389,
+    "total_tokens": 557,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

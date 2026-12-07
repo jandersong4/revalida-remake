@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:18:30.327587+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "be79693d2ec3baa437b5c46f61fe153a1225f664cfa59a5c039edde1de48b97a",
+  "elapsed_seconds": 3.681,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sinais clínicos e laboratoriais de infecção puerperal grave (febre alta, taquicardia, hipotensão leve, dor uterina intensa, loquiação fétida, leucocitose com desvio à esquerda) 8 dias após cesárea. O útero está aumentado, amolecido e doloroso, indicando endometrite/infecção uterina. Embora a USG não mostre conteúdo anormal, a clínica é sugestiva de infecção uterina grave. O quadro é grave (febre alta, instabilidade hemodinâmica leve - PA 100x60 mmHg, FC 120 bpm) e requer internação imediata. A conduta padrão para infecção puerperal grave com sinais de sepse/endometrite é antibioticoterapia intravenosa de amplo espectro (ex: clindamicina + gentamicina ou cefalosporinas de 3ª geração) e, dependendo da avaliação clínica e laboratorial (cultura de loquial), pode ser necessária a remoção do tecido infectado (curetagem uterina de urgência) para controle da infecção. A amamentação deve ser mantida, exceto se houver sinais de sepse grave ou contraindicações específicas, mas a prioridade aqui é o tratamento da infecção grave, que exige internação e terapia IV, descartando as opções A e B (ambulatorial).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais clínicos e laboratoriais de infecção puerperal grave (febre alta, taquicardia, hipotensão leve, dor uterina intensa, loquiação fétida, leucocitose com desvio à esquerda) 8 dias após cesárea. O útero está aumentado, amolecido e doloroso, indicando endometrite/infecção uterina. Embora a USG não mostre conteúdo anormal, a clínica é sugestiva de infecção uterina grave. O quadro é grave (febre alta, instabilidade hemodinâmica leve - PA 100x60 mmHg, FC 120 bpm) e requer internação imediata. A conduta padrão para infecção puerperal grave com sinais de sepse/endometrite é antibioticoterapia intravenosa de amplo espectro (ex: clindamicina + gentamicina ou cefalosporinas de 3ª geração) e, dependendo da avaliação clínica e laboratorial (cultura de loquial), pode ser necessária a remoção do tecido infectado (curetagem uterina de urgência) para controle da infecção. A amamentação deve ser mantida, exceto se houver sinais de sepse grave ou contraindicações específicas, mas a prioridade aqui é o tratamento da infecção grave, que exige internação e terapia IV, descartando as opções A e B (ambulatorial).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6d0a5fb0-ec40-49d5-93ec-fce9cbd1f3e5",
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 461,
+    "total_tokens": 772,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

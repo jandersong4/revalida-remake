@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:17.583752+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "eb85ab164ef7a5e81ad7293daf9969adff41d3479129ab4ee5b71537c3e78f1f",
+  "elapsed_seconds": 6.114,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente é pré-menopausa/perimenopausa (48 anos) com sintomas vasomotores intensos e útero/ovários preservados. A terapia hormonal (TH) é eficaz para sintomas vasomotores. Como ela não tem contraindicações e não há menção a hiperplasia endometrial ou sangramento uterino anormal, a escolha do método deve focar na segurança e eficácia. O estradiol transdérmico é a via preferencial para sintomas vasomotores, pois oferece boa absorção sistêmica com menor risco de efeitos hepáticos e é eficaz na redução de sintomas e prevenção de osteoporose. A alternativa A está incorreta porque raloxifeno é um modulador seletivo do receptor de estrogênio (SERM) e não é a primeira linha para sintomas vasomotores intensos, nem seus benefícios cognitivos são o foco principal aqui. A alternativa C está incorreta porque, como ela possui útero preservado, a TH combinada (estrogênio + progesterona) é necessária *somente* se houver risco de hiperplasia endometrial (ex: sangramento uterino anormal ou histórico de pólipos/hiperplasia), o que não foi relatado. A alternativa D está incorreta porque ela não é histerectomizada (o enunciado diz que tem útero preservado) e o uso de anti-inflamatórios não contraindica a TH, mas sim a necessidade de avaliar o risco-benefício individualizado, o que favorece a TH em casos sintomáticos sem contraindicações.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é pré-menopausa/perimenopausa (48 anos) com sintomas vasomotores intensos e útero/ovários preservados. A terapia hormonal (TH) é eficaz para sintomas vasomotores. Como ela não tem contraindicações e não há menção a hiperplasia endometrial ou sangramento uterino anormal, a escolha do método deve focar na segurança e eficácia. O estradiol transdérmico é a via preferencial para sintomas vasomotores, pois oferece boa absorção sistêmica com menor risco de efeitos hepáticos e é eficaz na redução de sintomas e prevenção de osteoporose. A alternativa A está incorreta porque raloxifeno é um modulador seletivo do receptor de estrogênio (SERM) e não é a primeira linha para sintomas vasomotores intensos, nem seus benefícios cognitivos são o foco principal aqui. A alternativa C está incorreta porque, como ela possui útero preservado, a TH combinada (estrogênio + progesterona) é necessária *somente* se houver risco de hiperplasia endometrial (ex: sangramento uterino anormal ou histórico de pólipos/hiperplasia), o que não foi relatado. A alternativa D está incorreta porque ela não é histerectomizada (o enunciado diz que tem útero preservado) e o uso de anti-inflamatórios não contraindica a TH, mas sim a necessidade de avaliar o risco-benefício individualizado, o que favorece a TH em casos sintomáticos sem contraindicações.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6f3769b7-65d2-4d65-b3c2-190cbe46bdf9",
+  "usage": {
+    "completion_tokens": 341,
+    "prompt_tokens": 370,
+    "total_tokens": 711,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

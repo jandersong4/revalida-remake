@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:07:28.836687+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b7ca72dc93ecfd9091f159a9d5d23e65130849d2dcec421be6cc6f105b225490",
+  "elapsed_seconds": 4.216,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico/distributivo (PA 90/60 mmHg, FC 120/140 bpm) após trauma contuso toracoabdominal. A evolução para inconsciência e hipotensão grave (60 mmHg) em contexto de trauma exige estabilização imediata das vias aéreas (risco de hipóxia/comprometimento neurológico). A presença de distensão de veias cervicais (turgência jugular) em um paciente instável, juntamente com murmúrio vesicular presente bilateralmente, sugere um possível tamponamento cardíaco ou choque obstrutivo, mas a prioridade inicial em trauma grave e instabilidade hemodinâmica é garantir a ventilação e oxigenação (entubação se houver comprometimento da via aérea ou falha na ventilação/oxigenação). A ultrassonografia de tórax (FAST/POCUS) é o método rápido e não invasivo de escolha no trauma para identificar pneumotórax hipertensivo, hemotórax ou tamponamento cardíaco, guiando a intervenção subsequente (ex: descompressão ou pericardiocentese), mas a estabilização da via aérea é prioritária antes de procedimentos invasivos complexos como toracocentese ou pericardiocentese, a menos que o pneumotórax hipertensivo seja evidente e necessite de descompressão imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico/distributivo (PA 90/60 mmHg, FC 120/140 bpm) após trauma contuso toracoabdominal. A evolução para inconsciência e hipotensão grave (60 mmHg) em contexto de trauma exige estabilização imediata das vias aéreas (risco de hipóxia/comprometimento neurológico). A presença de distensão de veias cervicais (turgência jugular) em um paciente instável, juntamente com murmúrio vesicular presente bilateralmente, sugere um possível tamponamento cardíaco ou choque obstrutivo, mas a prioridade inicial em trauma grave e instabilidade hemodinâmica é garantir a ventilação e oxigenação (entubação se houver comprometimento da via aérea ou falha na ventilação/oxigenação). A ultrassonografia de tórax (FAST/POCUS) é o método rápido e não invasivo de escolha no trauma para identificar pneumotórax hipertensivo, hemotórax ou tamponamento cardíaco, guiando a intervenção subsequente (ex: descompressão ou pericardiocentese), mas a estabilização da via aérea é prioritária antes de procedimentos invasivos complexos como toracocentese ou pericardiocentese, a menos que o pneumotórax hipertensivo seja evidente e necessite de descompressão imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2b91f42c-bd24-4127-a416-aa73a581db70",
+  "usage": {
+    "completion_tokens": 314,
+    "prompt_tokens": 359,
+    "total_tokens": 673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

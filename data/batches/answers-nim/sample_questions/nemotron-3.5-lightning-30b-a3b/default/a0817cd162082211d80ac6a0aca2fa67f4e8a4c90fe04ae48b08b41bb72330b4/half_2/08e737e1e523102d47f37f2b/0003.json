@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:11:00.508424+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_20",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "16a7d8c2c8e9bd386171dacd0bb8b77a99850ace7a9916ce35f8476adb471b8c",
+  "elapsed_seconds": 2.66,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque identifica corretamente a falta de acesso aos serviços de saúde e o acompanhamento irregular como determinantes centrais para o desfecho desfavorável dos casos. O cenário descreve um bairro com precárias condições sanitárias (baixo saneamento, acúmulo de lixo e esgoto a céu aberto), o que favorece a transmissão de agentes etiológicos de diarreia. No entanto, o ponto crítico que diferencia o desfecho grave (internação) é a ausência de acompanhamento regular pela equipe de saúde da família. Isso impede a vigilância epidemiológica, a orientação precocemente e o tratamento adequado em casa, fazendo com que casos leves ou moderados evoluam para quadros graves que exigem internação hospitalar. As outras alternativas são incorretas: A foca apenas no agente biológico e em medidas medicamentosas, ignorando os determinantes sociais e estruturais; B subestima o problema ao sugerir que a educação sozinha seria suficiente para combater condições sanitárias precárias; D foca apenas em medidas de tratamento da água, não abordando o núcleo do problema que é o acesso ao acompanhamento e as condições ambientais do bairro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque identifica corretamente a falta de acesso aos serviços de saúde e o acompanhamento irregular como determinantes centrais para o desfecho desfavorável dos casos. O cenário descreve um bairro com precárias condições sanitárias (baixo saneamento, acúmulo de lixo e esgoto a céu aberto), o que favorece a transmissão de agentes etiológicos de diarreia. No entanto, o ponto crítico que diferencia o desfecho grave (internação) é a ausência de acompanhamento regular pela equipe de saúde da família. Isso impede a vigilância epidemiológica, a orientação precocemente e o tratamento adequado em casa, fazendo com que casos leves ou moderados evoluam para quadros graves que exigem internação hospitalar. As outras alternativas são incorretas: A foca apenas no agente biológico e em medidas medicamentosas, ignorando os determinantes sociais e estruturais; B subestima o problema ao sugerir que a educação sozinha seria suficiente para combater condições sanitárias precárias; D foca apenas em medidas de tratamento da água, não abordando o núcleo do problema que é o acesso ao acompanhamento e as condições ambientais do bairro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3898a4ed-29de-4c32-a6dc-79cdca616712",
+  "usage": {
+    "completion_tokens": 275,
+    "prompt_tokens": 640,
+    "total_tokens": 915,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

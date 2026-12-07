@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:50:35.597021+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_70",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5f514b6b52c0752305342db4d8588a2098b58adc597d4ade953811409d90de84",
+  "elapsed_seconds": 2.002,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com o Calendário de Vacinação do Ministério da Saúde, a vacina tríplice viral (sarampo, rubéola e caxumba) é administrada aos 12 meses e a segunda dose é recomendada aos 15 meses. A vacina da varicela (varicela) também segue esquema de duas doses, sendo a primeira aos 12 meses e a segunda aos 15 meses. Portanto, para atualizar o esquema vacinal atrasado de uma criança de 18 meses que já recebeu todas as doses anteriores, o correto é administrar a segunda dose da tríplice viral e a segunda dose da varicela. As outras alternativas referem-se a vacinas específicas (pneumocócica ou meningocócica C) que não são as de rotina prioritárias para fechar o esquema atrasado aos 15 meses neste cenário, ou a combinações incorretas como a tríplice viral + tetraviral (esta última não existe no calendário padrão).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com o Calendário de Vacinação do Ministério da Saúde, a vacina tríplice viral (sarampo, rubéola e caxumba) é administrada aos 12 meses e a segunda dose é recomendada aos 15 meses. A vacina da varicela (varicela) também segue esquema de duas doses, sendo a primeira aos 12 meses e a segunda aos 15 meses. Portanto, para atualizar o esquema vacinal atrasado de uma criança de 18 meses que já recebeu todas as doses anteriores, o correto é administrar a segunda dose da tríplice viral e a segunda dose da varicela. As outras alternativas referem-se a vacinas específicas (pneumocócica ou meningocócica C) que não são as de rotina prioritárias para fechar o esquema atrasado aos 15 meses neste cenário, ou a combinações incorretas como a tríplice viral + tetraviral (esta última não existe no calendário padrão).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f60639a6-a3b8-4daa-ac26-5a552a08d5e7",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 312,
+    "total_tokens": 539,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

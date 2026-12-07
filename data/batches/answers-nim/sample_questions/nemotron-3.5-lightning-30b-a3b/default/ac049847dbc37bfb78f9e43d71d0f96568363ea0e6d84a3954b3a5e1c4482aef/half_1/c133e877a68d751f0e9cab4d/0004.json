@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:11:05.751496+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "76645ff4cbaa775279af247e3297350776840ec7cc1beaf4c482a39794415a60",
+  "elapsed_seconds": 2.189,
+  "text": "{\"answer\":\"A\",\"justification\":\"De acordo com o protocolo de reanimação neonatal (NRP - Neonatal Resuscitation Program), o recém-nascido apresenta sinais de depressão respiratória e cardíaca (frequência cardíaca < 100 bpm e esforço respiratório ineficaz) após as manobras iniciais de posicionamento e aspiração das vias aéreas. Quando a frequência cardíaca persiste abaixo de 100 bpm e a respiração é ineficaz, a próxima etapa é a ventilação com pressão positiva (VPP) usando máscara facial. A intubação orotraqueal (C) ou aspiração traqueal (D) são procedimentos que ocorrem após a tentativa de ventilação com máscara, caso a frequência cardíaca não aumente. A massagem cardíaca (B) é indicada apenas se a frequência cardíaca permanecer abaixo de 60 bpm após 30 segundos de ventilação adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com o protocolo de reanimação neonatal (NRP - Neonatal Resuscitation Program), o recém-nascido apresenta sinais de depressão respiratória e cardíaca (frequência cardíaca < 100 bpm e esforço respiratório ineficaz) após as manobras iniciais de posicionamento e aspiração das vias aéreas. Quando a frequência cardíaca persiste abaixo de 100 bpm e a respiração é ineficaz, a próxima etapa é a ventilação com pressão positiva (VPP) usando máscara facial. A intubação orotraqueal (C) ou aspiração traqueal (D) são procedimentos que ocorrem após a tentativa de ventilação com máscara, caso a frequência cardíaca não aumente. A massagem cardíaca (B) é indicada apenas se a frequência cardíaca permanecer abaixo de 60 bpm após 30 segundos de ventilação adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-59386b74-bfdf-4f08-87b5-d9157aab0eef",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 332,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

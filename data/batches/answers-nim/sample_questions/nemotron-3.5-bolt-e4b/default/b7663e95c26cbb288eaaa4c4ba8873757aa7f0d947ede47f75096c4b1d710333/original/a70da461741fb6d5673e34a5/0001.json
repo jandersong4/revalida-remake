@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:19.905771+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "73be9349b714ee96198d3d8816bac0259b168bc747c628c3dc3f884591000a0a",
+  "elapsed_seconds": 4.554,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica (febre, mal-estar, artralgias, sinovite, alopecia). Os exames laboratoriais confirmam a atividade lúpica (FAN 1:640, anti-DNAds 1:240) e evidenciam envolvimento multissistêmico: anemia (Hb 10,2), plaquetopenia (102.000), tireoidite (TSH 8 UI/mL, indicando hipotireoidismo subclínico/não controlado), e, crucialmente, envolvimento renal (hematúria microscópica, proteinúria, creatinina elevada, SPOT 560 mg), caracterizando nefrite lúpica. Embora haja evidência de Síndrome do Anticorpo Antifosfolipídio (IgG anticardiolipina 12 GPL e VDRL positivo, embora o VDRL possa ser um achado incidental ou de infecção não relacionada primariamente ao lúpus), o achado mais grave e definidor do prognóstico neste momento é a nefrite lúpica. A opção B engloba o diagnóstico principal (LES) e sua complicação mais relevante e ativa (nefrite lúpica), enquanto a opção A foca apenas na Síndrome do Anticorpo Antifosfolipídio, ignorando a manifestação renal ativa. A opção C e D são incompletas ou incorretas, pois o LES é o diagnóstico primário, e a sífilis não explica o quadro autoimune sistêmico completo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica (febre, mal-estar, artralgias, sinovite, alopecia). Os exames laboratoriais confirmam a atividade lúpica (FAN 1:640, anti-DNAds 1:240) e evidenciam envolvimento multissistêmico: anemia (Hb 10,2), plaquetopenia (102.000), tireoidite (TSH 8 UI/mL, indicando hipotireoidismo subclínico/não controlado), e, crucialmente, envolvimento renal (hematúria microscópica, proteinúria, creatinina elevada, SPOT 560 mg), caracterizando nefrite lúpica. Embora haja evidência de Síndrome do Anticorpo Antifosfolipídio (IgG anticardiolipina 12 GPL e VDRL positivo, embora o VDRL possa ser um achado incidental ou de infecção não relacionada primariamente ao lúpus), o achado mais grave e definidor do prognóstico neste momento é a nefrite lúpica. A opção B engloba o diagnóstico principal (LES) e sua complicação mais relevante e ativa (nefrite lúpica), enquanto a opção A foca apenas na Síndrome do Anticorpo Antifosfolipídio, ignorando a manifestação renal ativa. A opção C e D são incompletas ou incorretas, pois o LES é o diagnóstico primário, e a sífilis não explica o quadro autoimune sistêmico completo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9926938d-f99d-4671-8748-002082e43c2a",
+  "usage": {
+    "completion_tokens": 355,
+    "prompt_tokens": 797,
+    "total_tokens": 1152,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

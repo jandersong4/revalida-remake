@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:39.714420+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "86afac711850789cee16b2d9db75d769df7032d4f871c0b6eb53057c5d608c71",
+  "elapsed_seconds": 4.407,
+  "text": "{\"answer\": \"C\", \"justification\": \"À admissão, o paciente estava completamente orientado e com sinais vitais estáveis (PA 130x80 mmHg, FC 88 bpm), caracterizando um TCE leve (Glasgow 15). A TC revelou um hematoma extradural à direita. Duas horas depois, houve deterioração neurológica (Glasgow alterado: abertura ocular apenas ao estímulo doloroso, fala inapropriada), sinais de hipertensão intracraniana (pupila direita em midríase, hemiparesia esquerda) e instabilidade hemodinâmica paradoxal (PA elevada 180x110 mmHg, FC 62 bpm, indicando resposta autonômica à lesão cerebral, não choque hipovolêmico ou neurogênico clássico). O hematoma extradural, se em expansão, pode causar herniação transtentorial (herniação do úncus), levando à deterioração rápida. A conduta correta diante de sinais de herniação iminente ou estabelecida é a avaliação neurocirúrgica imediata para descompressão, e não apenas repetição de TC ou exames complementares não urgentes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "À admissão, o paciente estava completamente orientado e com sinais vitais estáveis (PA 130x80 mmHg, FC 88 bpm), caracterizando um TCE leve (Glasgow 15). A TC revelou um hematoma extradural à direita. Duas horas depois, houve deterioração neurológica (Glasgow alterado: abertura ocular apenas ao estímulo doloroso, fala inapropriada), sinais de hipertensão intracraniana (pupila direita em midríase, hemiparesia esquerda) e instabilidade hemodinâmica paradoxal (PA elevada 180x110 mmHg, FC 62 bpm, indicando resposta autonômica à lesão cerebral, não choque hipovolêmico ou neurogênico clássico). O hematoma extradural, se em expansão, pode causar herniação transtentorial (herniação do úncus), levando à deterioração rápida. A conduta correta diante de sinais de herniação iminente ou estabelecida é a avaliação neurocirúrgica imediata para descompressão, e não apenas repetição de TC ou exames complementares não urgentes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-01621652-75a4-4bbd-bab2-c313760f489b",
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 739,
+    "total_tokens": 992,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:54.151026+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_3",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5a80f4e8a766625025584c193796798b21b9913e5eebff2fc0dbd439241649ac",
+  "elapsed_seconds": 3.333,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta púrpura leve e petéquias associadas a plaquetopenia moderada (45.000/mm³) em um indivíduo jovem, previamente saudável, e está hemodinamicamente estável, sem sinais de sangramento ativo ou comprometimento sistêmico. Este quadro é sugestivo de uma trombocitopenia leve/moderada, possivelmente imune (PTI), mas sem urgência terapêutica imediata. A conduta inicial mais adequada para casos estáveis, sem sinais de sangramento grave ou risco de hemorragia, é a observação clínica ambulatorial, com monitoramento laboratorial e reavaliação. As opções A (corticosteroide), B (esplenectomia) e D (imunoglobulina) são tratamentos mais invasivos ou indicados para casos mais graves, com sangramento ativo, plaquetopenia muito baixa (<20.000/mm³) ou falha terapêutica inicial, o que não é o caso aqui.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta púrpura leve e petéquias associadas a plaquetopenia moderada (45.000/mm³) em um indivíduo jovem, previamente saudável, e está hemodinamicamente estável, sem sinais de sangramento ativo ou comprometimento sistêmico. Este quadro é sugestivo de uma trombocitopenia leve/moderada, possivelmente imune (PTI), mas sem urgência terapêutica imediata. A conduta inicial mais adequada para casos estáveis, sem sinais de sangramento grave ou risco de hemorragia, é a observação clínica ambulatorial, com monitoramento laboratorial e reavaliação. As opções A (corticosteroide), B (esplenectomia) e D (imunoglobulina) são tratamentos mais invasivos ou indicados para casos mais graves, com sangramento ativo, plaquetopenia muito baixa (<20.000/mm³) ou falha terapêutica inicial, o que não é o caso aqui.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f77c081b-7090-4e79-a1d8-03fd1d9c9c2b",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 287,
+    "total_tokens": 515,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

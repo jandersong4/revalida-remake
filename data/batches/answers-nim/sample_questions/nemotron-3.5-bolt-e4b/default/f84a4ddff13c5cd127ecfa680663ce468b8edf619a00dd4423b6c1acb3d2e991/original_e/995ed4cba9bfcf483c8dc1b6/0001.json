@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:06:14.185587+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4b02af7bd7ac0b8a3e6f9daea8747f2fbc83379aa2100e38acfe3c9a190e64f9",
+  "elapsed_seconds": 4.369,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica, caracterizado por artralgias/artrite migratória (mãos, punhos, joelhos, tornozelos), sintomas sistêmicos (fadiga), manifestações mucocutâneas (úlceras orais, cianose em dedos ao frio - fenômeno de Raynaud), alterações laboratoriais (anemia, leucopenia, linfopenia, plaquetopenia) e icterícia leve. A presença de múltiplas manifestações em diferentes sistemas (articular, hematológico, mucoso, vascular) aponta fortemente para Lúpus Eritematoso Sistêmico (LES). O exame de triagem mais sensível e inicial para LES é o Anticorpo Antinuclear (FAN). O HLA-B27 é mais associado a espondiloartrites (ex: espondilite anquilosante), o FR é mais específico para Artrite Reumatoide, e ASLO é usado no diagnóstico de febre reumática. Dado o perfil sistêmico e hematológico, o FAN é o exame de primeira linha para confirmar a suspeita de LES.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica, caracterizado por artralgias/artrite migratória (mãos, punhos, joelhos, tornozelos), sintomas sistêmicos (fadiga), manifestações mucocutâneas (úlceras orais, cianose em dedos ao frio - fenômeno de Raynaud), alterações laboratoriais (anemia, leucopenia, linfopenia, plaquetopenia) e icterícia leve. A presença de múltiplas manifestações em diferentes sistemas (articular, hematológico, mucoso, vascular) aponta fortemente para Lúpus Eritematoso Sistêmico (LES). O exame de triagem mais sensível e inicial para LES é o Anticorpo Antinuclear (FAN). O HLA-B27 é mais associado a espondiloartrites (ex: espondilite anquilosante), o FR é mais específico para Artrite Reumatoide, e ASLO é usado no diagnóstico de febre reumática. Dado o perfil sistêmico e hematológico, o FAN é o exame de primeira linha para confirmar a suspeita de LES.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2e0587d3-9c95-4084-afce-ce45a466d4ad",
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 653,
+    "total_tokens": 909,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 544
+    }
+  }
+}

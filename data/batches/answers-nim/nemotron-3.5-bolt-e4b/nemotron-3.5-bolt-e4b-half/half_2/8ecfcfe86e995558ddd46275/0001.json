@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:46.125940+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "88d8ddb3240c779e986cb20337fd114e17971cad1783be87943591ab6b5220ec",
+  "elapsed_seconds": 3.128,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (febre alta, mialgia, cefaleia, tosse seca, dor retroocular) em um contexto epidemiológico de surto familiar sugere fortemente uma infecção viral respiratória, como a Influenza. A presença de estertores crepitantes indica pneumonia, mas a apresentação clínica é mais típica de uma infecção viral grave do que de uma pneumonia bacteriana típica (que geralmente cursa com exsudato purulento e piora mais rápida). A conduta mais adequada para suspeita de Influenza é a testagem e, se o paciente estiver em grupo de risco ou houver indicação clínica (como febre alta e sintomas agudos), o uso de antivirais como o oseltamivir, especialmente nos primeiros dias da doença, para reduzir a duração e gravidade da doença. As outras opções são menos prováveis: Tuberculose geralmente tem evolução mais insidiosa; Pneumonia bacteriana requer critérios mais claros (ex: exsudato, sepse); Resfriado comum não causa febre alta (39°C) nem pneumonia com estertores crepitantes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (febre alta, mialgia, cefaleia, tosse seca, dor retroocular) em um contexto epidemiológico de surto familiar sugere fortemente uma infecção viral respiratória, como a Influenza. A presença de estertores crepitantes indica pneumonia, mas a apresentação clínica é mais típica de uma infecção viral grave do que de uma pneumonia bacteriana típica (que geralmente cursa com exsudato purulento e piora mais rápida). A conduta mais adequada para suspeita de Influenza é a testagem e, se o paciente estiver em grupo de risco ou houver indicação clínica (como febre alta e sintomas agudos), o uso de antivirais como o oseltamivir, especialmente nos primeiros dias da doença, para reduzir a duração e gravidade da doença. As outras opções são menos prováveis: Tuberculose geralmente tem evolução mais insidiosa; Pneumonia bacteriana requer critérios mais claros (ex: exsudato, sepse); Resfriado comum não causa febre alta (39°C) nem pneumonia com estertores crepitantes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1706d4c3-70c4-4fb3-93b2-ee5f0804510a",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 370,
+    "total_tokens": 611,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

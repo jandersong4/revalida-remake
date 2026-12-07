@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:26:45.438338+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_49",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9b0e8c429ceed04c905acc104021091e31ebfd3e6d8e1611b86bf9a61dd3feb0",
+  "elapsed_seconds": 2.348,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente é soropositiva para HIV, mas encontra-se em bom estado imunológico (CD4+ > 500 células/mm³) e com carga viral indetectável há 6 meses de terapia antirretroviral. Nesse cenário, o uso de anticoncepcional hormonal é seguro e eficaz para prevenção de gravidez. No entanto, dado o relacionamento com outro soropositivo e o desejo de evitar transmissão de outras infecções sexualmente transmissíveis (ISTs) ou reinfecção por cepas resistentes de HIV, a associação com preservativo é a conduta recomendada. As outras opções são inadequadas: a laqueadura (A) e a vasectomia (D) são métodos definitivos, mas a paciente não deseja filhos e a vasectomia é de responsabilidade masculina; o DIU de cobre (C) não oferece proteção contra ISTs e, embora seja um método eficaz, a associação com preservativo é a conduta mais segura neste contexto de imunocomprometido (ainda que leve) e relação com outro portador de HIV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é soropositiva para HIV, mas encontra-se em bom estado imunológico (CD4+ > 500 células/mm³) e com carga viral indetectável há 6 meses de terapia antirretroviral. Nesse cenário, o uso de anticoncepcional hormonal é seguro e eficaz para prevenção de gravidez. No entanto, dado o relacionamento com outro soropositivo e o desejo de evitar transmissão de outras infecções sexualmente transmissíveis (ISTs) ou reinfecção por cepas resistentes de HIV, a associação com preservativo é a conduta recomendada. As outras opções são inadequadas: a laqueadura (A) e a vasectomia (D) são métodos definitivos, mas a paciente não deseja filhos e a vasectomia é de responsabilidade masculina; o DIU de cobre (C) não oferece proteção contra ISTs e, embora seja um método eficaz, a associação com preservativo é a conduta mais segura neste contexto de imunocomprometido (ainda que leve) e relação com outro portador de HIV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-51ebbec9-87b3-42ee-834e-8c820037d3e9",
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 434,
+    "total_tokens": 684,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

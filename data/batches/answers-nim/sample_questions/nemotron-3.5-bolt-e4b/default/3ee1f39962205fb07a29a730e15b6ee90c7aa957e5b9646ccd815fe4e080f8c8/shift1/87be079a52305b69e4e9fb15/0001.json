@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:28.387131+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_35",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "94504b10c9d44b979bd6da22b9351d57b563ba849b29d7e79c6d11ffc55fa41d",
+  "elapsed_seconds": 3.043,
+  "text": "{\"answer\": \"C\", \"justification\": \"Para pacientes com histórico familiar de câncer de próstata (pai diagnosticado aos 65 anos) e com 68 anos de idade, a vigilância deve ser iniciada ou intensificada. As diretrizes atuais (como as da SBC/SBUM e americanas) recomendam a avaliação regular. O toque retal, em conjunto com o PSA, é um pilar da rastreio. No entanto, entre as opções apresentadas, a recomendação mais imediata e fundamental para rastreio em um homem de 68 anos com risco aumentado é a avaliação periódica, sendo o toque retal anual uma prática estabelecida de rastreio, embora o PSA também seja crucial. A opção A (a cada 5 anos) é muito espaçada para um risco aumentado. A opção B é incorreta. A opção D (ultrassonografia com biópsia) é um procedimento diagnóstico, não de rastreio inicial. Portanto, a realização de toque retal anual (e, idealmente, acompanhado de PSA) é a recomendação mais adequada entre as escolhas para vigilância neste perfil de risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Para pacientes com histórico familiar de câncer de próstata (pai diagnosticado aos 65 anos) e com 68 anos de idade, a vigilância deve ser iniciada ou intensificada. As diretrizes atuais (como as da SBC/SBUM e americanas) recomendam a avaliação regular. O toque retal, em conjunto com o PSA, é um pilar da rastreio. No entanto, entre as opções apresentadas, a recomendação mais imediata e fundamental para rastreio em um homem de 68 anos com risco aumentado é a avaliação periódica, sendo o toque retal anual uma prática estabelecida de rastreio, embora o PSA também seja crucial. A opção A (a cada 5 anos) é muito espaçada para um risco aumentado. A opção B é incorreta. A opção D (ultrassonografia com biópsia) é um procedimento diagnóstico, não de rastreio inicial. Portanto, a realização de toque retal anual (e, idealmente, acompanhado de PSA) é a recomendação mais adequada entre as escolhas para vigilância neste perfil de risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-59f73778-f978-4f01-88e0-5c29d92ab29d",
+  "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 270,
+    "total_tokens": 515,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

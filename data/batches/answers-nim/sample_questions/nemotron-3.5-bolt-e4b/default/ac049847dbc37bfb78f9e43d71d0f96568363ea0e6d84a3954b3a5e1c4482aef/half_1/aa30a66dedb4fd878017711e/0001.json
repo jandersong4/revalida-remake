@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:03.489896+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8296146e6480349358592190140b01d8cdf127adf2600c51c5892fcb8b4c5436",
+  "elapsed_seconds": 4.863,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro de exacerbação asmática moderada a grave, caracterizado por dispneia, taquipneia (28 irpm), taquicardia (110 bpm), hipoxemia leve (SatO2 93% em ar ambiente), sibilos difusos e falha da resposta ao broncodilatador de curta ação (salbutamol) na emergência. A suspensão do corticoide inalatório (beclometasona) e a história de crises frequentes (1-2/semana) indicam descontrole da doença. A conduta inicial em exacerbação moderada/grave, com falha de broncodilatador, é a terapia combinada: broncodilatador de ação rápida (salbutamol) em doses repetidas (ex: 4 jatos a cada 20 min) associado a um corticoide sistêmico (prednisona oral, 40mg é uma dose comum para início de tratamento). A reavaliação em 1 hora é crucial para monitorar a resposta ao tratamento sistêmico e broncodilatador. As opções A e D são inadequadas pois liberam a paciente sem tratamento sistêmico adequado para uma exacerbação que não respondeu ao salbutamol. A opção C utiliza hidrocortisona EV, que é mais indicada em casos de piora rápida ou instabilidade, e o intervalo de reavaliação de 24h é muito longo para este quadro agudo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de exacerbação asmática moderada a grave, caracterizado por dispneia, taquipneia (28 irpm), taquicardia (110 bpm), hipoxemia leve (SatO2 93% em ar ambiente), sibilos difusos e falha da resposta ao broncodilatador de curta ação (salbutamol) na emergência. A suspensão do corticoide inalatório (beclometasona) e a história de crises frequentes (1-2/semana) indicam descontrole da doença. A conduta inicial em exacerbação moderada/grave, com falha de broncodilatador, é a terapia combinada: broncodilatador de ação rápida (salbutamol) em doses repetidas (ex: 4 jatos a cada 20 min) associado a um corticoide sistêmico (prednisona oral, 40mg é uma dose comum para início de tratamento). A reavaliação em 1 hora é crucial para monitorar a resposta ao tratamento sistêmico e broncodilatador. As opções A e D são inadequadas pois liberam a paciente sem tratamento sistêmico adequado para uma exacerbação que não respondeu ao salbutamol. A opção C utiliza hidrocortisona EV, que é mais indicada em casos de piora rápida ou instabilidade, e o intervalo de reavaliação de 24h é muito longo para este quadro agudo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d71eefd6-30a9-440c-9fc8-cabf30e8c6ec",
+  "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 559,
+    "total_tokens": 897,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

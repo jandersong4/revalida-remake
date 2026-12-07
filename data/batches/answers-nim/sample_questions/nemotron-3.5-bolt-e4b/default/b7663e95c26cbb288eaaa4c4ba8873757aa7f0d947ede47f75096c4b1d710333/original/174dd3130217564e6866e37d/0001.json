@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:20.596151+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d4b31486a5a3128d389a036bbf81c2b2a4a756da0cfe68a121297e5ba848645e",
+  "elapsed_seconds": 6.085,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta sinais claros de instabilidade hemodinâmica (TA 90/60 mmHg, FC 128 bpm) e hipoxemia grave (SatO2 89%), associados a um achado físico sugestivo de pneumotórax hipertensivo (murmúrio vesicular muito diminuído em todo o hemitórax esquerdo, apesar de não haver desvio de traqueia ou estase jugular, o quadro clínico é de emergência). O pneumotórax hipertensivo é uma emergência médica que requer descompressão imediata para reverter a hipoxemia e a instabilidade hemodinâmica. A drenagem fechada de tórax (descompressão com agulha ou sistema de drenagem) é a medida salvadora de vida imediata, precedendo exames de imagem (radiografia) ou procedimentos mais invasivos como toracocentese (que seria mais indicada para efusão, não para hipertensão) ou checagem de tubo (que já foi estabelecido o suporte ventilatório).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta sinais claros de instabilidade hemodinâmica (TA 90/60 mmHg, FC 128 bpm) e hipoxemia grave (SatO2 89%), associados a um achado físico sugestivo de pneumotórax hipertensivo (murmúrio vesicular muito diminuído em todo o hemitórax esquerdo, apesar de não haver desvio de traqueia ou estase jugular, o quadro clínico é de emergência). O pneumotórax hipertensivo é uma emergência médica que requer descompressão imediata para reverter a hipoxemia e a instabilidade hemodinâmica. A drenagem fechada de tórax (descompressão com agulha ou sistema de drenagem) é a medida salvadora de vida imediata, precedendo exames de imagem (radiografia) ou procedimentos mais invasivos como toracocentese (que seria mais indicada para efusão, não para hipertensão) ou checagem de tubo (que já foi estabelecido o suporte ventilatório).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e7b62124-def0-40f0-8d77-12d998b80d2f",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 376,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

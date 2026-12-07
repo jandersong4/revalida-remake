@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:20:46.706571+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "45fa2d490d3a5e7027a1ffcec319615c99c6437484ec5eef04eae9c8b49d6731",
+  "elapsed_seconds": 2.102,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico de DPOC (Doença Pulmonar Obstrutiva Crônica) é confirmado pela presença de obstrução bronquial persistente. Segundo as diretrizes atuais (GOLD), a espirometria deve demonstrar uma relação VEF1/CVF (Taxa de Fluxo Forçado no 1º Segundo) inferior a 0,7 (ou 70%) do valor previsto, e esse resultado deve ser obtido tanto antes quanto após o uso de broncodilatador. A obstrução deve ser irreversível ou parcialmente reversível, mas a presença da relação VEF1/CVF < 0,7 mesmo após broncodilatador é o critério essencial para confirmar o diagnóstico de DPOC, diferenciando-a de asma, onde a reversibilidade costuma ser maior. As outras alternativas não atendem ao critério diagnóstico padrão: A descreve um resultado normal ou hiperinflação isolada; B foca na reversibilidade (característica da asma); e C, embora descreva obstrução, não especifica a necessidade da confirmação pós-broncodilatador, que é fundamental para o diagnóstico de DPOC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico de DPOC (Doença Pulmonar Obstrutiva Crônica) é confirmado pela presença de obstrução bronquial persistente. Segundo as diretrizes atuais (GOLD), a espirometria deve demonstrar uma relação VEF1/CVF (Taxa de Fluxo Forçado no 1º Segundo) inferior a 0,7 (ou 70%) do valor previsto, e esse resultado deve ser obtido tanto antes quanto após o uso de broncodilatador. A obstrução deve ser irreversível ou parcialmente reversível, mas a presença da relação VEF1/CVF < 0,7 mesmo após broncodilatador é o critério essencial para confirmar o diagnóstico de DPOC, diferenciando-a de asma, onde a reversibilidade costuma ser maior. As outras alternativas não atendem ao critério diagnóstico padrão: A descreve um resultado normal ou hiperinflação isolada; B foca na reversibilidade (característica da asma); e C, embora descreva obstrução, não especifica a necessidade da confirmação pós-broncodilatador, que é fundamental para o diagnóstico de DPOC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e361aa17-3f98-47d5-8618-30a633c0f8f2",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 454,
+    "total_tokens": 718,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

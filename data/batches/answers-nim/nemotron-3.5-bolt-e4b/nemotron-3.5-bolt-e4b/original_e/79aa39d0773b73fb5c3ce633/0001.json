@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:08.636095+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "075d8a17a201656ae72240140659b88c80900a1ffc5c99bfb2826c427f8cc774",
+  "elapsed_seconds": 3.68,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta hipertensão (PA média $\\\\ge 140 \\\\times 90$ mmHg em múltiplas consultas) e albuminúria (50 mg/g de creatinina, $\\\\ge 30$ mg/g), sendo diabética (DM há 10 anos). De acordo com as diretrizes brasileiras para hipertensão em pacientes com diabetes e albuminúria (microalbuminúria/albuminúria), a classe de primeira linha preferencial é o Inibidor da Enzima Conversora de Angiotensina (IECA) ou o Bloqueador do Receptor de Angiotensina II (BRA), devido ao seu efeito nefroprotetor e anti-albuminúrico. Entre as opções listadas, o IECA (C) é a escolha mais adequada como terapia inicial neste cenário de comorbidades renais e diabetes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta hipertensão (PA média $\\ge 140 \\times 90$ mmHg em múltiplas consultas) e albuminúria (50 mg/g de creatinina, $\\ge 30$ mg/g), sendo diabética (DM há 10 anos). De acordo com as diretrizes brasileiras para hipertensão em pacientes com diabetes e albuminúria (microalbuminúria/albuminúria), a classe de primeira linha preferencial é o Inibidor da Enzima Conversora de Angiotensina (IECA) ou o Bloqueador do Receptor de Angiotensina II (BRA), devido ao seu efeito nefroprotetor e anti-albuminúrico. Entre as opções listadas, o IECA (C) é a escolha mais adequada como terapia inicial neste cenário de comorbidades renais e diabetes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0db645c0-5713-40c3-a3c1-607b62d11d5a",
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 409,
+    "total_tokens": 604,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

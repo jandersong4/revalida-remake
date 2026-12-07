@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:53.536070+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_12",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1890cc5cef763c1858660d8fcf92f8ad2535bb964dc80974ae58b5f9b6d03a2a",
+  "elapsed_seconds": 3.242,
+  "text": "{\"answer\":\"B\",\"justification\":\"O caso descreve um recém-nascido com obstrução alta do trato gastrointestinal, caracterizada por vômitos em jato, distensão abdominal e ausência de eliminação de mecônio. A radiografia mostra grande distensão gástrica com ausência de gás abaixo do nível da obstrução. Atresia gástrica é a causa mais provável, pois obstrui o estômago proximalmente, impedindo a passagem do conteúdo gástrico e o trânsito de gás para o intestino, resultando no quadro radiográfico descrito. As outras alternativas (atresia esofágica, intestinal ou pancreática) não se encaixam no padrão de distensão gástrica isolada com ausência de gás no resto do GI observado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O caso descreve um recém-nascido com obstrução alta do trato gastrointestinal, caracterizada por vômitos em jato, distensão abdominal e ausência de eliminação de mecônio. A radiografia mostra grande distensão gástrica com ausência de gás abaixo do nível da obstrução. Atresia gástrica é a causa mais provável, pois obstrui o estômago proximalmente, impedindo a passagem do conteúdo gástrico e o trânsito de gás para o intestino, resultando no quadro radiográfico descrito. As outras alternativas (atresia esofágica, intestinal ou pancreática) não se encaixam no padrão de distensão gástrica isolada com ausência de gás no resto do GI observado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2f2d54c8-15e5-4ff9-8f5d-f2350954b566",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 320,
+    "total_tokens": 498,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

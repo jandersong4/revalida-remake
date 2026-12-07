@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_43",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 20,
+  "attempt_in_pass": 9,
+  "max_tokens": 1200,
+  "prompt_sha256": "d38bde7b5a0951f3fa7dd976fbb32d5358c655bf2a9947c13583322e7413b659",
+  "timestamp": "2026-11-27T04:39:50.647756+00:00",
+  "raw_response": {
+    "id": "chatcmpl-08632856-4b0d-409d-96df-b0516b987b41",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente pediátrico com histórico de asma grave descompensada, apresentando dispneia intensa, taquipneia, sibilos audíveis e saturação de oxigênio de 88% em ar ambiente, necessitando de suporte imediato no pronto-socorro. Qual a conduta terapêutica inicial mais adequada?\\nA) internar o paciente; iniciar oxigenoterapia e antibioticoterapia de amplo espectro intravenosa;\\nB) internar o paciente; iniciar corticoterapia sistêmica; e realizar drenagem postural imediata com fisioterapia respiratória intensiva.\\nC) realizar nebulização com broncodilatadores; prescrever antibioticoterapia oral domiciliar; e agendar acompanhamento em ambulatório especializado.\\nD) realizar tomografia de tórax, gasometria arterial e exames séricos para avaliar melhor o grau de comprometimento pulmonar antes de iniciar tratamento.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795754390,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 190,
+      "prompt_tokens": 497,
+      "total_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 480
+      }
+    }
+  },
+  "response_id": "chatcmpl-08632856-4b0d-409d-96df-b0516b987b41",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente pediátrico com histórico de asma grave descompensada, apresentando dispneia intensa, taquipneia, sibilos audíveis e saturação de oxigênio de 88% em ar ambiente, necessitando de suporte imediato no pronto-socorro. Qual a conduta terapêutica inicial mais adequada?\\nA) internar o paciente; iniciar oxigenoterapia e antibioticoterapia de amplo espectro intravenosa;\\nB) internar o paciente; iniciar corticoterapia sistêmica; e realizar drenagem postural imediata com fisioterapia respiratória intensiva.\\nC) realizar nebulização com broncodilatadores; prescrever antibioticoterapia oral domiciliar; e agendar acompanhamento em ambulatório especializado.\\nD) realizar tomografia de tórax, gasometria arterial e exames séricos para avaliar melhor o grau de comprometimento pulmonar antes de iniciar tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 497,
+    "total_tokens": 687,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 480
+    }
+  }
+}

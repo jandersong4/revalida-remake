@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:37.984004+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7315ba5e23229d8efdab91ea8500df770dcf29a727d15715c8bf44fd91d2e919",
+  "elapsed_seconds": 3.332,
+  "text": "{\"answer\": \"B\", \"justification\": \"A questão fornece um critério diagnóstico específico: glicemia de jejum $\\\\geq 126 \\\\text{ mg/dL}$ em qualquer momento da gestação indica diabetes mellitus prévio. A paciente tem glicemia de jejum de $132 \\\\text{ mg/dL}$ ($\\\\geq 126 \\\\text{ mg/dL}$) em 13 semanas. Portanto, o diagnóstico é de diabetes mellitus prévio, e não apenas diabetes gestacional (que é tipicamente diagnosticado com testes de tolerância à glicose em períodos mais avançados, como 24-28 semanas, ou por critérios específicos de glicemia em gestação). O diabetes prévio, independentemente de ser diagnosticado na gestação, exige acompanhamento em pré-natal de alto risco. As opções C e D sugerem testes de tolerância oral (TTGO) em momentos inadequados, pois o diagnóstico já foi estabelecido pelo critério de glicemia de jejum elevada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A questão fornece um critério diagnóstico específico: glicemia de jejum $\\geq 126 \\text{ mg/dL}$ em qualquer momento da gestação indica diabetes mellitus prévio. A paciente tem glicemia de jejum de $132 \\text{ mg/dL}$ ($\\geq 126 \\text{ mg/dL}$) em 13 semanas. Portanto, o diagnóstico é de diabetes mellitus prévio, e não apenas diabetes gestacional (que é tipicamente diagnosticado com testes de tolerância à glicose em períodos mais avançados, como 24-28 semanas, ou por critérios específicos de glicemia em gestação). O diabetes prévio, independentemente de ser diagnosticado na gestação, exige acompanhamento em pré-natal de alto risco. As opções C e D sugerem testes de tolerância oral (TTGO) em momentos inadequados, pois o diagnóstico já foi estabelecido pelo critério de glicemia de jejum elevada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0e881bbe-9b37-49e0-867d-3366a299ff4f",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 476,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:29.197540+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1ff1dfcdb1959e993ae4486a2ee6e67d25b36587cd2a919665d3e3488939bf33",
+  "elapsed_seconds": 5.201,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico do paciente (dor lombar aguda após queda, retenção urinária, dor em hipogástrio, hipoestesia em coxa/perna direita e anestesia perineal bilateral) sugere Síndrome da Cauda Equina (SCE). No entanto, o exame neurológico é crucial: força muscular e reflexos estão preservados bilateralmente, e a alteração sensitiva é mais focada (hipoestesia em coxa/perna direita e anestesia perineal bilateral). A RM confirma estenose foraminal e protrusão discal L4-L5 à direita, mas não descreve compressão cauda equina franca (como perda de força motora ou anestesia em sela completa). A retenção urinária deve ser manejada inicialmente com sondagem vesical de alívio, mas a urgência cirúrgica (A) é reservada para sinais claros de compressão cauda equina (déficit motor grave, anestesia em sela completa). O tratamento inicial para radiculopatia/estenose foraminal sintomática, sem sinais de isquemia ou compressão cauda equina iminente, é conservador. O uso de anti-inflamatórios (já em uso) é a primeira linha. Opioides (B) não são a primeira escolha, e esteroides (C) são adjuvantes, mas não substituem a abordagem conservadora inicial. Portanto, tratamento conservador mantendo o anti-inflamatório é a conduta inicial mais adequada, monitorando a evolução da retenção urinária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico do paciente (dor lombar aguda após queda, retenção urinária, dor em hipogástrio, hipoestesia em coxa/perna direita e anestesia perineal bilateral) sugere Síndrome da Cauda Equina (SCE). No entanto, o exame neurológico é crucial: força muscular e reflexos estão preservados bilateralmente, e a alteração sensitiva é mais focada (hipoestesia em coxa/perna direita e anestesia perineal bilateral). A RM confirma estenose foraminal e protrusão discal L4-L5 à direita, mas não descreve compressão cauda equina franca (como perda de força motora ou anestesia em sela completa). A retenção urinária deve ser manejada inicialmente com sondagem vesical de alívio, mas a urgência cirúrgica (A) é reservada para sinais claros de compressão cauda equina (déficit motor grave, anestesia em sela completa). O tratamento inicial para radiculopatia/estenose foraminal sintomática, sem sinais de isquemia ou compressão cauda equina iminente, é conservador. O uso de anti-inflamatórios (já em uso) é a primeira linha. Opioides (B) não são a primeira escolha, e esteroides (C) são adjuvantes, mas não substituem a abordagem conservadora inicial. Portanto, tratamento conservador mantendo o anti-inflamatório é a conduta inicial mais adequada, monitorando a evolução da retenção urinária.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ed4bc960-a6e7-4bdb-b7d5-caf702e2b15f",
+  "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 504,
+    "total_tokens": 849,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

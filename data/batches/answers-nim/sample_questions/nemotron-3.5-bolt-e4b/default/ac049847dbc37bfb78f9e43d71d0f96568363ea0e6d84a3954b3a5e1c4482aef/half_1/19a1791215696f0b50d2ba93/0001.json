@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:35.125953+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "83770d38c72faf04a9eb6e4ec0a651ce6223f22c4d64541f28714ef4f5956a0f",
+  "elapsed_seconds": 2.116,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente já possui diagnóstico de Doença de Parkinson. Os sintomas apresentados (sonolência diurna excessiva, anosmia, fadiga e apatia) são manifestações não motoras comuns e bem documentadas da Doença de Parkinson, e não necessariamente indicam uma nova patologia (como infecção ou outra neurodegeneração) ou um efeito adverso medicamentoso (já que o histórico de uso não aponta para parkinsonismo secundário e exames estão normais). Portanto, a hipótese mais provável é que estes sejam sintomas inerentes à progressão da sua doença de base.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente já possui diagnóstico de Doença de Parkinson. Os sintomas apresentados (sonolência diurna excessiva, anosmia, fadiga e apatia) são manifestações não motoras comuns e bem documentadas da Doença de Parkinson, e não necessariamente indicam uma nova patologia (como infecção ou outra neurodegeneração) ou um efeito adverso medicamentoso (já que o histórico de uso não aponta para parkinsonismo secundário e exames estão normais). Portanto, a hipótese mais provável é que estes sejam sintomas inerentes à progressão da sua doença de base.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d3e4ca4a-b014-471f-851d-5e98a548e99f",
+  "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 386,
+    "total_tokens": 523,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

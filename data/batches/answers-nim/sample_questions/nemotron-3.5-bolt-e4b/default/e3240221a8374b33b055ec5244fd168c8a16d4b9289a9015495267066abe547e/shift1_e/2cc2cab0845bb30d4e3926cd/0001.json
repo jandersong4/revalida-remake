@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:56.042195+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e25e37dc83d044f6cf43bba4a04f450a71bd86985bf7aab54e134e177883618d",
+  "elapsed_seconds": 6.198,
+  "text": "{\"answer\": \"E\", \"justification\": \"O paciente apresenta queimaduras superficiais (primeiro grau ou segundo grau superficial) restritas a antebraço e perna, sem sinais de instabilidade hemodinâmica. A classificação é de queimadura superficial/superficial parcial (segundo grau superficial), e não moderada ou grave. A reposição volêmica em queimaduras de pequeno/médio porte (superficiais, <10-15% TBSA) é geralmente feita por via endovenosa, mas o cálculo de reposição (fórmulas como Parkland) é mais relevante para queimaduras extensas (>10-20% TBSA) ou de profundidade maior. Para este caso específico (pequena extensão, superficial), a hidratação oral pode ser suficiente, mas a conduta descrita nas alternativas A, B e C (cálculos volumosos e uso de coloides/Ringer em taxas elevadas) é inadequada para uma queimadura superficial de pequena área. A alternativa D sugere hidratação oral com 0,5 mL/kg/h por 48h, o que é um esquema de hidratação muito conservador e não padronizado para este cenário, e a classificação 'moderada' está incorreta. Portanto, nenhuma das alternativas A, B, C ou D descreve corretamente a classificação e a conduta mais apropriada para um paciente com queimaduras superficiais de pequena extensão sem sinais de choque.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O paciente apresenta queimaduras superficiais (primeiro grau ou segundo grau superficial) restritas a antebraço e perna, sem sinais de instabilidade hemodinâmica. A classificação é de queimadura superficial/superficial parcial (segundo grau superficial), e não moderada ou grave. A reposição volêmica em queimaduras de pequeno/médio porte (superficiais, <10-15% TBSA) é geralmente feita por via endovenosa, mas o cálculo de reposição (fórmulas como Parkland) é mais relevante para queimaduras extensas (>10-20% TBSA) ou de profundidade maior. Para este caso específico (pequena extensão, superficial), a hidratação oral pode ser suficiente, mas a conduta descrita nas alternativas A, B e C (cálculos volumosos e uso de coloides/Ringer em taxas elevadas) é inadequada para uma queimadura superficial de pequena área. A alternativa D sugere hidratação oral com 0,5 mL/kg/h por 48h, o que é um esquema de hidratação muito conservador e não padronizado para este cenário, e a classificação 'moderada' está incorreta. Portanto, nenhuma das alternativas A, B, C ou D descreve corretamente a classificação e a conduta mais apropriada para um paciente com queimaduras superficiais de pequena extensão sem sinais de choque.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-eb8a4964-2446-4413-a118-6aa05163bf5a",
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 527,
+    "total_tokens": 838,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 416
+    }
+  }
+}

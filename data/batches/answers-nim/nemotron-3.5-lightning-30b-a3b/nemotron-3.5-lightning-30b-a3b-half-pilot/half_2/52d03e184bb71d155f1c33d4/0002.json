@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-13T20:08:02.800100+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_49",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ba160594e07cf7319f9ab345f3830e38ce2fb6a7d8b45ae45a8fe0b71784198e",
+  "elapsed_seconds": 2.113,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente apresenta múltiplos fatores de risco para osteoporose: menopausa precoce há 8 anos, uso crônico de corticoides orais (fator de alto risco), obesidade e sedentarismo. O T-score de -2,7 confirma o diagnóstico de osteoporose. O tratamento de primeira linha para osteoporose estabelecida, especialmente em uso de corticoides, são os bisfosfonatos orais. Além da medicação específica, a conduta não farmacológica inclui a suplementação de cálcio e vitamina D e a recomendação de exercícios físicos de impacto ou de resistência para melhorar a densidade óssea e a força muscular, o que descarta as opções que sugerem restrição de atividade ou exercícios apenas leves/baixo impacto isoladamente. A associação de bisfosfonato, cálcio, vitamina D e exercícios físicos regulares é o padrão de conduta adequado para reduzir o risco de fraturas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta múltiplos fatores de risco para osteoporose: menopausa precoce há 8 anos, uso crônico de corticoides orais (fator de alto risco), obesidade e sedentarismo. O T-score de -2,7 confirma o diagnóstico de osteoporose. O tratamento de primeira linha para osteoporose estabelecida, especialmente em uso de corticoides, são os bisfosfonatos orais. Além da medicação específica, a conduta não farmacológica inclui a suplementação de cálcio e vitamina D e a recomendação de exercícios físicos de impacto ou de resistência para melhorar a densidade óssea e a força muscular, o que descarta as opções que sugerem restrição de atividade ou exercícios apenas leves/baixo impacto isoladamente. A associação de bisfosfonato, cálcio, vitamina D e exercícios físicos regulares é o padrão de conduta adequado para reduzir o risco de fraturas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-07b67817-a68e-408e-97ee-0db691787ad6",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 442,
+    "total_tokens": 667,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

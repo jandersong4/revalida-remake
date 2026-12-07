@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:55:15.872969+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e4073e2cbeb238fb73df12bd350ec0063326e3e495fa50a2b82312b5c83f9dda",
+  "elapsed_seconds": 1.784,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais de instabilidade hemodinâmica (choque hipovolêmico) e cianose, com respiração rápida e superficial após trauma de queda. O exame físico descarta pneumotórax aberto (sem trauma penetrante e sem enfisema subcutâneo) e o murmúrio vesicular bilateral sugere que a via aérea está permeável, mas há suspeita de lesão torácica fechada, como pneumotórax tensional ou hemotórax, que pode evoluir para insuficiência respiratória e piora do choque. A conduta inicial mais adequada é garantir a proteção da via aérea com entubação orotraqueal, seguida de avaliação imediata com ultrassonografia de tórax (FAST ou focada em tórax) para identificar a lesão e guiar a drenagem, se necessária. As outras alternativas propõem procedimentos específicos (toracocentese, pericardiocentese, cricotireoidostomia, toracotomia) que não são a conduta inicial padrão sem confirmação diagnóstica ou sem estabilização da via aérea primeiro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de instabilidade hemodinâmica (choque hipovolêmico) e cianose, com respiração rápida e superficial após trauma de queda. O exame físico descarta pneumotórax aberto (sem trauma penetrante e sem enfisema subcutâneo) e o murmúrio vesicular bilateral sugere que a via aérea está permeável, mas há suspeita de lesão torácica fechada, como pneumotórax tensional ou hemotórax, que pode evoluir para insuficiência respiratória e piora do choque. A conduta inicial mais adequada é garantir a proteção da via aérea com entubação orotraqueal, seguida de avaliação imediata com ultrassonografia de tórax (FAST ou focada em tórax) para identificar a lesão e guiar a drenagem, se necessária. As outras alternativas propõem procedimentos específicos (toracocentese, pericardiocentese, cricotireoidostomia, toracotomia) que não são a conduta inicial padrão sem confirmação diagnóstica ou sem estabilização da via aérea primeiro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f321253a-4094-48de-8ca2-c3bb6fd119b1",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 379,
+    "total_tokens": 643,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

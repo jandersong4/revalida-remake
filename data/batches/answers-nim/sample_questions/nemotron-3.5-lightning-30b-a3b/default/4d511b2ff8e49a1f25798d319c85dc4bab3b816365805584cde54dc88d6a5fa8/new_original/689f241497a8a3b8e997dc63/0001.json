@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:51:19.573886+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_90",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c9be49b4f67020fa4c0700c4704a4368021a3edafbd90dd854ce48a44c350025",
+  "elapsed_seconds": 2.642,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta fatores de risco para febre amarela: residência em zona urbana não endêmica, mas com achado de macaco morto próximo à residência, o que sugere possível circulação viral na região (sinal de alerta para epizootia). Embora o Brasil tenha áreas endêmicas e não endêmicas, o óbito de macaco é um indicador de risco e a imunização é a principal medida de prevenção. A orientação correta é indicar o reforço da vacina, pois a imunização confere proteção de longo prazo e, neste cenário de possível exposição ou risco iminente, a atualização do esquema vacinal é essencial, independentemente da data da última dose, especialmente se houver dúvida sobre a imunidade ou se a última dose foi há mais de 10 anos (o que não é especificado, mas a lógica da questão aponta para a necessidade de reforço diante do sinal de alerta). As outras alternativas estão incorretas: A é falsa (Brasil tem risco em diversas regiões); B é falsa (D está correta); C é incorreta (o tempo de espera pelo resultado do exame do animal atrasaria a proteção necessária, e o diagnóstico em humanos é clínico-epidemiológico, não dependendo exclusivamente do animal).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta fatores de risco para febre amarela: residência em zona urbana não endêmica, mas com achado de macaco morto próximo à residência, o que sugere possível circulação viral na região (sinal de alerta para epizootia). Embora o Brasil tenha áreas endêmicas e não endêmicas, o óbito de macaco é um indicador de risco e a imunização é a principal medida de prevenção. A orientação correta é indicar o reforço da vacina, pois a imunização confere proteção de longo prazo e, neste cenário de possível exposição ou risco iminente, a atualização do esquema vacinal é essencial, independentemente da data da última dose, especialmente se houver dúvida sobre a imunidade ou se a última dose foi há mais de 10 anos (o que não é especificado, mas a lógica da questão aponta para a necessidade de reforço diante do sinal de alerta). As outras alternativas estão incorretas: A é falsa (Brasil tem risco em diversas regiões); B é falsa (D está correta); C é incorreta (o tempo de espera pelo resultado do exame do animal atrasaria a proteção necessária, e o diagnóstico em humanos é clínico-epidemiológico, não dependendo exclusivamente do animal).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0f6012da-0238-4f54-855b-d339f3c07693",
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 332,
+    "total_tokens": 626,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

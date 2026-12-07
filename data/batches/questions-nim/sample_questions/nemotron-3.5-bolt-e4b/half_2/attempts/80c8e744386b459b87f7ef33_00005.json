@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_39",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 5,
+  "attempt_in_pass": 5,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "b3b6efb7d3e45097ba6fdc1250f0e731d1dc8f2b0640282d81bdced457c09dfb",
+  "timestamp": "2026-11-27T14:15:05.601979+00:00",
+  "raw_response": {
+    "id": "chatcmpl-f24be5bf-7860-4fab-abb9-1bf6bd21cf72",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente ginecológica, em consulta de rotina, apresenta queixas de corrimento vaginal com odor fétido, prurido vulvar intenso e dispareunia, sem sinais de inflamação cervical evidente. Refere que a secreção é amarelada, que sente ardor e dor, que piora na relação sexual.\\nAo exame ginecológico, é observada hiperemia de genitais externos e de parede vaginal, com presença de secreção amarelo-esverdeada com pequenas bolhas, não aderida à parede vaginal, além de colo uterino com colpite e “aspecto de morango”.\\nNesse caso, o exame a ser realizado e seu resultado mais provável são, respectivamente,\\nA) exame de secreção vaginal com coloração de Gram; observadas “Clue Cells”.\\nB) cultura de secreção vaginal; observado crescimento de Streptococcus agalactiae.\\nC) exame a fresco de secreção vaginal; observados parasitas flagelados com movimentos pendulares.\\nD) exame a fresco de secreção vaginal com hidróxido de potássio; observadas pseudo-hifas e esporos.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788906,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 250,
+      "prompt_tokens": 445,
+      "total_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 416
+      }
+    }
+  },
+  "response_id": "chatcmpl-f24be5bf-7860-4fab-abb9-1bf6bd21cf72",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente ginecológica, em consulta de rotina, apresenta queixas de corrimento vaginal com odor fétido, prurido vulvar intenso e dispareunia, sem sinais de inflamação cervical evidente. Refere que a secreção é amarelada, que sente ardor e dor, que piora na relação sexual.\\nAo exame ginecológico, é observada hiperemia de genitais externos e de parede vaginal, com presença de secreção amarelo-esverdeada com pequenas bolhas, não aderida à parede vaginal, além de colo uterino com colpite e “aspecto de morango”.\\nNesse caso, o exame a ser realizado e seu resultado mais provável são, respectivamente,\\nA) exame de secreção vaginal com coloração de Gram; observadas “Clue Cells”.\\nB) cultura de secreção vaginal; observado crescimento de Streptococcus agalactiae.\\nC) exame a fresco de secreção vaginal; observados parasitas flagelados com movimentos pendulares.\\nD) exame a fresco de secreção vaginal com hidróxido de potássio; observadas pseudo-hifas e esporos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 445,
+    "total_tokens": 695,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 416
+    }
+  }
+}

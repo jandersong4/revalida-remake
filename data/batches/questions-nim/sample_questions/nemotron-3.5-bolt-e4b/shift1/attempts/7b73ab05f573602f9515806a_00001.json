@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_81",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "d60f5b7e55fe1f463ba1f1a8e937e0771d70e9a7cfbf53f189f981fd36cb3ce4",
+  "timestamp": "2026-11-27T04:29:13.569899+00:00",
+  "raw_response": {
+    "id": "chatcmpl-ca931cbe-17e1-4bdd-971f-0d6e3df566a2",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 61 anos, hipertenso, com quadro inicial de pneumonia lobar direita complicada por derrame pleural, em tratamento ambulatorial com amoxicilina + clavulanato, apresenta melhora clínica, mas a análise do líquido pleural (neutrofilia, pH 7,3, glicose 60 mg/dL, LHD 300 U/L, proteína 4 g/L) sugere processo inflamatório/infeccioso, mas o Gram é negativo. Qual a conduta terapêutica mais apropriada neste momento, considerando a persistência de sintomas como tosse e hiporexia, apesar da melhora febril e respiratória?\\nA) referenciar o paciente para a assistência hospitalar para drenagem de tórax.\\nB) manter o tratamento com amoxicilina + clavulanato e repetir o estudo radiológico em 1 semana.\\nC) suspender a amoxicilina + clavulanato, prescrever levofloxacina e reavaliar o paciente em 3 dias.\\nD) manter o tratamento com amoxicilina + clavulanato, colher bacilos álcool-ácido resistente (BAAR) em escarro e reavaliar o paciente no final do tratamento.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753753,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 268,
+      "prompt_tokens": 912,
+      "total_tokens": 1180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-ca931cbe-17e1-4bdd-971f-0d6e3df566a2",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 61 anos, hipertenso, com quadro inicial de pneumonia lobar direita complicada por derrame pleural, em tratamento ambulatorial com amoxicilina + clavulanato, apresenta melhora clínica, mas a análise do líquido pleural (neutrofilia, pH 7,3, glicose 60 mg/dL, LHD 300 U/L, proteína 4 g/L) sugere processo inflamatório/infeccioso, mas o Gram é negativo. Qual a conduta terapêutica mais apropriada neste momento, considerando a persistência de sintomas como tosse e hiporexia, apesar da melhora febril e respiratória?\\nA) referenciar o paciente para a assistência hospitalar para drenagem de tórax.\\nB) manter o tratamento com amoxicilina + clavulanato e repetir o estudo radiológico em 1 semana.\\nC) suspender a amoxicilina + clavulanato, prescrever levofloxacina e reavaliar o paciente em 3 dias.\\nD) manter o tratamento com amoxicilina + clavulanato, colher bacilos álcool-ácido resistente (BAAR) em escarro e reavaliar o paciente no final do tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 912,
+    "total_tokens": 1180,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

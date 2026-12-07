@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:29.150172+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "24f4973e2ddb6f31da86a53b5c727d67dd69fb83e7b928a43e68a8b314bd8d6e",
+  "elapsed_seconds": 3.508,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta asma persistente (sintomas há 10 meses, piora com exercício, necessidade de medicação de resgate e função pulmonar alterada, VEF1 de 70% do previsto, indicando controle parcial ou moderado). O tratamento de manutenção da asma persistente, conforme diretrizes atuais (GINA/padrões brasileiros), deve incluir um Corticoide Inalatório (CI) como terapia de controle, associado a um Beta-agonista de Longa Duração (LABA) em casos mais persistentes ou moderados, dependendo da gravidade e controle. O uso de SABA (Salbutamol) deve ser mantido como resgate. A opção B (LABA + CI para controle, SABA para resgate) é o padrão ouro para asma persistente moderada a grave, visando o controle inflamatório crônico (CI) e broncodilatação sustentada (LABA). A opção A é incompleta (CI deve ser de manutenção, não apenas em exacerbações). A opção C (Corticoide oral) é inadequada para manutenção crônica devido aos efeitos colaterais sistêmicos. A opção D combina terapias inadequadas (CI oral não é padrão para manutenção, e brometo de ipratrópio não é a primeira linha de tratamento de manutenção).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta asma persistente (sintomas há 10 meses, piora com exercício, necessidade de medicação de resgate e função pulmonar alterada, VEF1 de 70% do previsto, indicando controle parcial ou moderado). O tratamento de manutenção da asma persistente, conforme diretrizes atuais (GINA/padrões brasileiros), deve incluir um Corticoide Inalatório (CI) como terapia de controle, associado a um Beta-agonista de Longa Duração (LABA) em casos mais persistentes ou moderados, dependendo da gravidade e controle. O uso de SABA (Salbutamol) deve ser mantido como resgate. A opção B (LABA + CI para controle, SABA para resgate) é o padrão ouro para asma persistente moderada a grave, visando o controle inflamatório crônico (CI) e broncodilatação sustentada (LABA). A opção A é incompleta (CI deve ser de manutenção, não apenas em exacerbações). A opção C (Corticoide oral) é inadequada para manutenção crônica devido aos efeitos colaterais sistêmicos. A opção D combina terapias inadequadas (CI oral não é padrão para manutenção, e brometo de ipratrópio não é a primeira linha de tratamento de manutenção).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-158062b8-eba6-465a-8b6c-290ca08bfe4d",
+  "usage": {
+    "completion_tokens": 297,
+    "prompt_tokens": 468,
+    "total_tokens": 765,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

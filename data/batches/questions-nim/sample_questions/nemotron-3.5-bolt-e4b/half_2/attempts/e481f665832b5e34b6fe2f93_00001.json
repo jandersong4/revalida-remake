@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_54",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "9c407837524b751e533509e49fbc29d656177caf29ddccaea7f268a829fc49dd",
+  "timestamp": "2026-11-27T14:18:07.521451+00:00",
+  "raw_response": {
+    "id": "chatcmpl-86adba34-ad5f-46ab-916e-f95eb5e5a3e8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente, de 32 anos, apresenta histórico de ciclos menstruais regulares, ausência de dor pélvica crônica e exames ginecológicos recentes sem alterações significativas. O casal relata tentativas de concepção sem sucesso há 1 ano. Relata também que o atual companheiro também tem um filho de união anterior, o qual tem 8 anos de idade. Relata também que seus ciclos são regulares e que o exame ginecológico não apresentou alterações significativas. Acrescenta que o atual companheiro também tem um filho de união anterior, o qual tem 8 anos de idade.\\n\\nNo projeto terapêutico direcionado ao casal, qual deverá ser a indicação inicial?\\nA) Encaminhar o casal para programa de adoção.\\nB) Prescrever indução de ovulação para reprodução assistida.\\nC) Encaminhar a paciente para cirurgia de recanalização tubária.\\nD) Solicitar exames para excluir outros fatores de infertilidade.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789087,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 216,
+      "prompt_tokens": 366,
+      "total_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-86adba34-ad5f-46ab-916e-f95eb5e5a3e8",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente, de 32 anos, apresenta histórico de ciclos menstruais regulares, ausência de dor pélvica crônica e exames ginecológicos recentes sem alterações significativas. O casal relata tentativas de concepção sem sucesso há 1 ano. Relata também que o atual companheiro também tem um filho de união anterior, o qual tem 8 anos de idade. Relata também que seus ciclos são regulares e que o exame ginecológico não apresentou alterações significativas. Acrescenta que o atual companheiro também tem um filho de união anterior, o qual tem 8 anos de idade.\\n\\nNo projeto terapêutico direcionado ao casal, qual deverá ser a indicação inicial?\\nA) Encaminhar o casal para programa de adoção.\\nB) Prescrever indução de ovulação para reprodução assistida.\\nC) Encaminhar a paciente para cirurgia de recanalização tubária.\\nD) Solicitar exames para excluir outros fatores de infertilidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 366,
+    "total_tokens": 582,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

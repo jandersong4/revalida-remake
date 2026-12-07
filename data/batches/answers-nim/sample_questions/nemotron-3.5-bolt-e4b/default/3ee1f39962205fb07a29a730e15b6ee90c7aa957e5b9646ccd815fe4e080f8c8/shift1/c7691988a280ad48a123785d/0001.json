@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:50.590505+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a953de6c120441ad5930a358389e5f4c33827352b25395c5b081cd9f9b726fa2",
+  "elapsed_seconds": 3.956,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta pH de 7,30 (acidemia), bicarbonato de 14 mEq/L (baixo, indicando acidose metabólica) e BE de -10 (negativo, confirmando acidose metabólica). A compensação respiratória é avaliada pela PaCO2: o valor de 28 mmHg está abaixo do esperado para uma acidose metabólica não compensada (que seria próximo ao normal ou ligeiramente elevado, dependendo da gravidade). A compensação esperada para uma acidose metabólica é a hiperventilação (diminuição da PaCO2). A fórmula de Winter sugere que a PaCO2 esperada seria $\\text{PaCO}_2 \\text{ esperada} = (1.5 \\times \\text{HCO}_3^-) + 8 \\text{ (ou } 1.5 \\times 14 + 8 = 29 \\text{ mmHg})$. Como a PaCO2 medida (28 mmHg) está próxima ou dentro da faixa esperada (29 mmHg), há uma compensação respiratória adequada (hiperventilação). Portanto, o diagnóstico correto é Acidose metabólica compensada por hiperventilação alveolar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta pH de 7,30 (acidemia), bicarbonato de 14 mEq/L (baixo, indicando acidose metabólica) e BE de -10 (negativo, confirmando acidose metabólica). A compensação respiratória é avaliada pela PaCO2: o valor de 28 mmHg está abaixo do esperado para uma acidose metabólica não compensada (que seria próximo ao normal ou ligeiramente elevado, dependendo da gravidade). A compensação esperada para uma acidose metabólica é a hiperventilação (diminuição da PaCO2). A fórmula de Winter sugere que a PaCO2 esperada seria $\text{PaCO}_2 \text{ esperada} = (1.5 \times \text{HCO}_3^-) + 8 \text{ (ou } 1.5 \times 14 + 8 = 29 \text{ mmHg})$. Como a PaCO2 medida (28 mmHg) está próxima ou dentro da faixa esperada (29 mmHg), há uma compensação respiratória adequada (hiperventilação). Portanto, o diagnóstico correto é Acidose metabólica compensada por hiperventilação alveolar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c9a4d098-2de1-42c6-aa29-45b9102b0a05",
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 349,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

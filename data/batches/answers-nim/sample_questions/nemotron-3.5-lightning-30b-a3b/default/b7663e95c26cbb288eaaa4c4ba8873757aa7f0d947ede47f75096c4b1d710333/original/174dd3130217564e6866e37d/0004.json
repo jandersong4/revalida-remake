@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:25:12.678478+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_87",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d4b31486a5a3128d389a036bbf81c2b2a4a756da0cfe68a121297e5ba848645e",
+  "elapsed_seconds": 2.175,
+  "text": "{\"answer\":\"B\",\"justification\":\"O quadro clínico descreve um paciente intubado e ventilado manualmente com sinais de obstrução ou deslocamento do tubo endotraqueal. A saturação de O₂ de 89% é crítica e, na ausculta, o murmúrio vesicular diminuído no hemitórax esquerdo, associada à ausculta normal à direita, sugere fortemente um problema no pulmão esquerdo ou na via aérea. No entanto, a ausência de desvio de traqueia e estase jugular torna o pneumotórax tensionante menos provável como causa primária imediata. O passo inicial obrigatório em qualquer paciente intubado com saturação inadequada é verificar a posição e a patência do tubo endotraqueal (confirmação da entubação, ausculta bilateral e capnografia), pois um tubo deslocado ou obstruído explicaria tanto a hipoxemia quanto os achados pulmonares assimétricos. Portanto, a primeira medida é checar a entubação traqueal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico descreve um paciente intubado e ventilado manualmente com sinais de obstrução ou deslocamento do tubo endotraqueal. A saturação de O₂ de 89% é crítica e, na ausculta, o murmúrio vesicular diminuído no hemitórax esquerdo, associada à ausculta normal à direita, sugere fortemente um problema no pulmão esquerdo ou na via aérea. No entanto, a ausência de desvio de traqueia e estase jugular torna o pneumotórax tensionante menos provável como causa primária imediata. O passo inicial obrigatório em qualquer paciente intubado com saturação inadequada é verificar a posição e a patência do tubo endotraqueal (confirmação da entubação, ausculta bilateral e capnografia), pois um tubo deslocado ou obstruído explicaria tanto a hipoxemia quanto os achados pulmonares assimétricos. Portanto, a primeira medida é checar a entubação traqueal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-792f81d1-5060-4c60-b55c-47939cf7c631",
+  "usage": {
+    "completion_tokens": 236,
+    "prompt_tokens": 399,
+    "total_tokens": 635,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

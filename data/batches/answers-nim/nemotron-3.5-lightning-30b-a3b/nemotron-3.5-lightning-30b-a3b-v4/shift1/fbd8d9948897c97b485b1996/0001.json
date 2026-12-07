@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:33.306739+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_43",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2ecf1117548d870f530ea4ee434bf984b7daf3f309c1451fcfedcc28d2cd755b",
+  "elapsed_seconds": 7.671,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta um quadro de exacerbação grave de asma, caracterizado por dispneia progressiva, incapacidade de falar frases completas, uso de musculatura acessória e saturação de oxigênio abaixo de 95% (92%). Esses sinais indicam insuficiência respiratória e risco de vida. O manejo inicial padrão-ouro para exacerbação grave de asma inclui internação hospitalar, oxigenoterapia para corrigir a hipoxemia e corticoterapia sistêmica (geralmente via oral ou intravenosa) para reduzir a inflamação brônquica. A opção B é a única que contempla a internação, a oxigenoterapia e o uso de corticoterapia sistêmica. A antibioticoterapia (opção A) não é indicada rotineiramente em exacerbações de asma, a menos que haja suspeita de infecção bacteriana secundária. A opção C subestima a gravidade, visto que o paciente necessita de tratamento hospitalar imediato, e não de manejo ambulatorial. A opção D sugere exames de imagem e gasometria como passos iniciais antes do tratamento, o que atrasa a intervenção necessária em um quadro de emergência respiratória.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de exacerbação grave de asma, caracterizado por dispneia progressiva, incapacidade de falar frases completas, uso de musculatura acessória e saturação de oxigênio abaixo de 95% (92%). Esses sinais indicam insuficiência respiratória e risco de vida. O manejo inicial padrão-ouro para exacerbação grave de asma inclui internação hospitalar, oxigenoterapia para corrigir a hipoxemia e corticoterapia sistêmica (geralmente via oral ou intravenosa) para reduzir a inflamação brônquica. A opção B é a única que contempla a internação, a oxigenoterapia e o uso de corticoterapia sistêmica. A antibioticoterapia (opção A) não é indicada rotineiramente em exacerbações de asma, a menos que haja suspeita de infecção bacteriana secundária. A opção C subestima a gravidade, visto que o paciente necessita de tratamento hospitalar imediato, e não de manejo ambulatorial. A opção D sugere exames de imagem e gasometria como passos iniciais antes do tratamento, o que atrasa a intervenção necessária em um quadro de emergência respiratória.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-70ba2e8d-3f97-4956-b9ff-8c6add9da1a6",
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 435,
+    "total_tokens": 726,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

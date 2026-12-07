@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:22.130337+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7fa29a937259d4e9d3692ee04e0180af49a8de8e53a05602d21217188ae612f0",
+  "elapsed_seconds": 3.539,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (febre alta, cefaleia intensa, vômitos, rigidez de nuca, sinais meníngeos positivos e petéquias) em um adulto jovem é altamente sugestivo de meningite bacteriana. Os achados laboratoriais corroboram isso: leucocitose com desvio à esquerda (18.000/mm³ com 90% neutrófilos), plaquetopenia (110.000/mm³) e VHS elevado (40 mm/h). O LCR é característico de infecção bacteriana: aspecto turvo, pleocitose acentuada (1.200 leucócitos/mm³), predominância de neutrófilos (90%), proteinorraquia elevada e hipoglicorraquia (glicose diminuída). A tinta nanquim negativa não exclui meningite bacteriana, mas o perfil laboratorial é clássico para etiologia bacteriana, diferenciando-a das outras opções (tuberculosa, criptocócica e viral, que tipicamente apresentam pleocitose linfocitária e glicose normal ou menos alterada).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (febre alta, cefaleia intensa, vômitos, rigidez de nuca, sinais meníngeos positivos e petéquias) em um adulto jovem é altamente sugestivo de meningite bacteriana. Os achados laboratoriais corroboram isso: leucocitose com desvio à esquerda (18.000/mm³ com 90% neutrófilos), plaquetopenia (110.000/mm³) e VHS elevado (40 mm/h). O LCR é característico de infecção bacteriana: aspecto turvo, pleocitose acentuada (1.200 leucócitos/mm³), predominância de neutrófilos (90%), proteinorraquia elevada e hipoglicorraquia (glicose diminuída). A tinta nanquim negativa não exclui meningite bacteriana, mas o perfil laboratorial é clássico para etiologia bacteriana, diferenciando-a das outras opções (tuberculosa, criptocócica e viral, que tipicamente apresentam pleocitose linfocitária e glicose normal ou menos alterada).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9075aceb-60f2-4d3a-96dd-045e9df1656d",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 390,
+    "total_tokens": 645,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

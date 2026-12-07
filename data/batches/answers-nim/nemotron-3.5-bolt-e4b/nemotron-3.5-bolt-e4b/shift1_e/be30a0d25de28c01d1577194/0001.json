@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:40.657192+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9ff37379cdbffa712ceeea1ca94baab23ca855596fbe0c2a7b2de87af16ad47c",
+  "elapsed_seconds": 4.079,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (tosse produtiva > 2 meses, febre vespertina, emagrecimento) é altamente sugestivo de tuberculose pulmonar, mesmo com TRM negativo. O TRM, embora rápido, não é 100% sensível e pode ser falso negativo, especialmente em casos de baixa baciloscopia ou infecção inicial. Portanto, a conduta inicial de encaminhamento ao ambulatório de referência é correta, pois o caso necessita de investigação especializada. No entanto, o resultado negativo do TRM não exclui a doença. É fundamental solicitar a baciloscopia (escarro) para avaliação microscópica, que é um exame básico e essencial no diagnóstico de TB. O encaminhamento deve ser mantido para acompanhamento especializado, mas a investigação laboratorial deve ser complementada com baciloscopia, e não cancelada ou substituída apenas por novo TRM (opção C) ou apenas pela baciloscopia sem manter o encaminhamento (opção A). A combinação de suspeita clínica alta + TRM negativo + necessidade de confirmação especializada (ambulatório) exige a solicitação de baciloscopia junto ao encaminhamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (tosse produtiva > 2 meses, febre vespertina, emagrecimento) é altamente sugestivo de tuberculose pulmonar, mesmo com TRM negativo. O TRM, embora rápido, não é 100% sensível e pode ser falso negativo, especialmente em casos de baixa baciloscopia ou infecção inicial. Portanto, a conduta inicial de encaminhamento ao ambulatório de referência é correta, pois o caso necessita de investigação especializada. No entanto, o resultado negativo do TRM não exclui a doença. É fundamental solicitar a baciloscopia (escarro) para avaliação microscópica, que é um exame básico e essencial no diagnóstico de TB. O encaminhamento deve ser mantido para acompanhamento especializado, mas a investigação laboratorial deve ser complementada com baciloscopia, e não cancelada ou substituída apenas por novo TRM (opção C) ou apenas pela baciloscopia sem manter o encaminhamento (opção A). A combinação de suspeita clínica alta + TRM negativo + necessidade de confirmação especializada (ambulatório) exige a solicitação de baciloscopia junto ao encaminhamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7feb1a67-01e9-4af3-9605-599d261b1b3f",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 451,
+    "total_tokens": 709,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

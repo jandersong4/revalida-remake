@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:04:43.759231+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_51",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1e5215f870f8f87769c17cffd1c09282bfee18dbffacbb11fd3c5d3054eb0181",
+  "elapsed_seconds": 1.841,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de pneumotórax tensão no hemito direito, que é a causa imediata da parada cardiorrespiratória. O abaulamento do hemitórax, ausência de murmúrio vesicular, timpanismo à percussão e turgência jugular são clássicos desse quadro. A fibrilação atrial em alta resposta ventricular é uma consequência da hipóxia e do estresse hemodinâmico, não a causa primária. A toracocentese imediata é o tratamento definitivo para reexpansão pulmonar e restauração da pressão intratorácica, permitindo a recuperação do débito cardíaco. A cardioversão (A) e a amiodarona (C) não resolvem a obstrução mecânica. A esternotomia (D) não é o procedimento de primeira escolha para pneumotórax tensão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de pneumotórax tensão no hemito direito, que é a causa imediata da parada cardiorrespiratória. O abaulamento do hemitórax, ausência de murmúrio vesicular, timpanismo à percussão e turgência jugular são clássicos desse quadro. A fibrilação atrial em alta resposta ventricular é uma consequência da hipóxia e do estresse hemodinâmico, não a causa primária. A toracocentese imediata é o tratamento definitivo para reexpansão pulmonar e restauração da pressão intratorácica, permitindo a recuperação do débito cardíaco. A cardioversão (A) e a amiodarona (C) não resolvem a obstrução mecânica. A esternotomia (D) não é o procedimento de primeira escolha para pneumotórax tensão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5d2a575d-220d-448f-8a1e-74322e3443cb",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 393,
+    "total_tokens": 596,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

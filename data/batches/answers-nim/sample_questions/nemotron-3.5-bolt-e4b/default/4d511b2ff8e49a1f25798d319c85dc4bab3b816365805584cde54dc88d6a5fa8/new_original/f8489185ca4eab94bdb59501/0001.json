@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:11:49.977982+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2024_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1d2dbb2cf2ac9ca36ee4cf2401498854611b95be25e395a5e9f45f7bdd167d80",
+  "elapsed_seconds": 3.303,
+  "text": "{\"answer\": \"B\", \"justification\": \"O escore de 22 no AUDIT (Alcohol Use Disorders Identification Test) em um paciente que relata uso diário de 3 cervejas e dificuldade em reduzir o consumo, mas nega preocupação social, indica um risco elevado ou uso problemático, não um rastreamento negativo. O AUDIT, em geral, classifica escores mais baixos como de risco baixo/moderado e escores mais altos como de risco elevado/dependência. Um escore de 22 sugere necessidade de avaliação mais aprofundada, e não um rastreamento negativo (Alternativa A e D incorretas). A Alternativa C está incorreta porque, embora seja um rastreamento positivo, a indicação de benzodiazepínicos para tratamento de alcoolismo não é padrão; o dissulfiram é usado, mas a abordagem deve ser individualizada e não apenas baseada no escore. Portanto, a alternativa B é a mais correta, pois nenhuma das opções A, C ou D descreve adequadamente o diagnóstico (que requer avaliação clínica completa, não apenas o escore) e a abordagem terapêutica correta (que deve ser gradual, motivacional e individualizada, e não apenas prescritiva de fármacos específicos sem contexto clínico completo).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O escore de 22 no AUDIT (Alcohol Use Disorders Identification Test) em um paciente que relata uso diário de 3 cervejas e dificuldade em reduzir o consumo, mas nega preocupação social, indica um risco elevado ou uso problemático, não um rastreamento negativo. O AUDIT, em geral, classifica escores mais baixos como de risco baixo/moderado e escores mais altos como de risco elevado/dependência. Um escore de 22 sugere necessidade de avaliação mais aprofundada, e não um rastreamento negativo (Alternativa A e D incorretas). A Alternativa C está incorreta porque, embora seja um rastreamento positivo, a indicação de benzodiazepínicos para tratamento de alcoolismo não é padrão; o dissulfiram é usado, mas a abordagem deve ser individualizada e não apenas baseada no escore. Portanto, a alternativa B é a mais correta, pois nenhuma das opções A, C ou D descreve adequadamente o diagnóstico (que requer avaliação clínica completa, não apenas o escore) e a abordagem terapêutica correta (que deve ser gradual, motivacional e individualizada, e não apenas prescritiva de fármacos específicos sem contexto clínico completo).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-47277221-2ca3-451f-b184-bfbe7a9b934e",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 409,
+    "total_tokens": 681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

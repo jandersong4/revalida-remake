@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:00.340843+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_21",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d066e90e62a83cbabf31a7062d482b54db409041df1ea057339d95ab41920b80",
+  "elapsed_seconds": 3.329,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sintomas sugestivos de doença do trato gastrointestinal inferior (sangramento, muco, alteração do hábito intestinal) e um achado físico altamente suspeito (tumoração retal de 7 cm acima da borda anal). A colonoscopia com biópsia é o padrão-ouro para a investigação de lesões retal e colorretal, permitindo a visualização direta da lesão, a determinação de sua natureza (benigna ou maligna) e a obtenção de material histopatológico para diagnóstico definitivo, o que é crucial para definir a conduta terapêutica (ex: ressecção cirúrgica ou tratamento endoscópico). As outras opções são menos adequadas: a ultrassonografia endorretal e a ressonância magnética endorretal são úteis para estadiamento, mas não substituem a biópsia diagnóstica inicial; o enema baritado é um método de imagem obsoleto e menos informativo que a colonoscopia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sintomas sugestivos de doença do trato gastrointestinal inferior (sangramento, muco, alteração do hábito intestinal) e um achado físico altamente suspeito (tumoração retal de 7 cm acima da borda anal). A colonoscopia com biópsia é o padrão-ouro para a investigação de lesões retal e colorretal, permitindo a visualização direta da lesão, a determinação de sua natureza (benigna ou maligna) e a obtenção de material histopatológico para diagnóstico definitivo, o que é crucial para definir a conduta terapêutica (ex: ressecção cirúrgica ou tratamento endoscópico). As outras opções são menos adequadas: a ultrassonografia endorretal e a ressonância magnética endorretal são úteis para estadiamento, mas não substituem a biópsia diagnóstica inicial; o enema baritado é um método de imagem obsoleto e menos informativo que a colonoscopia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-52822904-4542-4b47-8141-ef36ee9b376d",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 309,
+    "total_tokens": 531,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

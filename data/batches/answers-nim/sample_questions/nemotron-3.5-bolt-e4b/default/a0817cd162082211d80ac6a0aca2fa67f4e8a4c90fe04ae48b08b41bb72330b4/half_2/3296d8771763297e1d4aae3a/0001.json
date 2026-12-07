@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:57.032728+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a08fa14fb036a4f7541eab92ce38e6e091435ecaf9f7da3a95013c6281d92714",
+  "elapsed_seconds": 4.255,
+  "text": "{\"answer\": \"C\", \"justification\": \"O ECG inicial mostra supradesnível em D2, D3, aVF (indicativo de infarto inferior/inferoposterior) e supradesnível em V1 (indicativo de infarto anterior/septal). A presença de supradesnível em D2, D3 e aVF, juntamente com a hipotensão (PA 90x60 mmHg) e jugulares distendidas, sugere envolvimento do ventrículo direito (VD). O VD é altamente sensível a vasodilatadores como nitratos, que causam hipotensão e podem levar a choque. A piora clínica subsequente (PA 80x46 mmHg) após a administração de nitrato sublingual, em um contexto de provável infarto do VD, é a complicação mais provável. A opção D (choque cardiogênico por disfunção ventricular esquerda) é menos provável como causa *imediata* da piora, pois o quadro inicial sugere mais comprometimento do VD (hipotensão com sinais de sobrecarga direita, como jugulares distendidas, e ECG inferior/inferoposterior). A opção B (rotura de septo) é uma complicação tardia, não imediata após a medicação. A opção A (hipercalemia pelo AAS) não é um mecanismo conhecido de piora hemodinâmica aguda neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O ECG inicial mostra supradesnível em D2, D3, aVF (indicativo de infarto inferior/inferoposterior) e supradesnível em V1 (indicativo de infarto anterior/septal). A presença de supradesnível em D2, D3 e aVF, juntamente com a hipotensão (PA 90x60 mmHg) e jugulares distendidas, sugere envolvimento do ventrículo direito (VD). O VD é altamente sensível a vasodilatadores como nitratos, que causam hipotensão e podem levar a choque. A piora clínica subsequente (PA 80x46 mmHg) após a administração de nitrato sublingual, em um contexto de provável infarto do VD, é a complicação mais provável. A opção D (choque cardiogênico por disfunção ventricular esquerda) é menos provável como causa *imediata* da piora, pois o quadro inicial sugere mais comprometimento do VD (hipotensão com sinais de sobrecarga direita, como jugulares distendidas, e ECG inferior/inferoposterior). A opção B (rotura de septo) é uma complicação tardia, não imediata após a medicação. A opção A (hipercalemia pelo AAS) não é um mecanismo conhecido de piora hemodinâmica aguda neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fc235fde-905a-4763-b26f-3a5f37d7f3fa",
+  "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 619,
+    "total_tokens": 923,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

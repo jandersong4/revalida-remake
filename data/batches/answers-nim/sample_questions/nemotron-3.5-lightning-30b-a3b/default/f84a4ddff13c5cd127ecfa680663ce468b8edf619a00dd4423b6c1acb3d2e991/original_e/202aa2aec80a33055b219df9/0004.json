@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:34:15.466482+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "db065049393ec193a2fee0012ef98641176fd6174be4efbd1f35cfe306d403e2",
+  "elapsed_seconds": 2.108,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro de meningoencefalite subaguda com sinais de meninge (cefaleia, febre, alteração do nível de consciência). O LCR mostra pleocitose linfocítica predominante (78%), elevação da proteína e redução da glicose, com tinta de Ziehl-Neelsen negativa. A combinação de linfocitose no LCR com hipoglicorraquia e hiperproteinorraquia é clássica para meningite tuberculosa. Além disso, o histórico de tabagismo e consumo de álcool são fatores de risco para tuberculose. A tinta de Ziehl-Neelsen tem baixa sensibilidade, sendo o diagnóstico confirmado por cultura ou PCR, mas o perfil sorológico e citológico do LCR é altamente sugestivo. As outras alternativas são menos prováveis: meningite bacteriana teria predominância de neutrófilos e glicose normal ou levemente reduzida; neurocriptococose geralmente apresenta glicose normal ou levemente reduzida e predominância de macrófagos; meningite viral geralmente tem glicose normal e predominância de linfócitos com contagem menor. Portanto, a hipótese diagnóstica pertinente é meningite tuberculosa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro de meningoencefalite subaguda com sinais de meninge (cefaleia, febre, alteração do nível de consciência). O LCR mostra pleocitose linfocítica predominante (78%), elevação da proteína e redução da glicose, com tinta de Ziehl-Neelsen negativa. A combinação de linfocitose no LCR com hipoglicorraquia e hiperproteinorraquia é clássica para meningite tuberculosa. Além disso, o histórico de tabagismo e consumo de álcool são fatores de risco para tuberculose. A tinta de Ziehl-Neelsen tem baixa sensibilidade, sendo o diagnóstico confirmado por cultura ou PCR, mas o perfil sorológico e citológico do LCR é altamente sugestivo. As outras alternativas são menos prováveis: meningite bacteriana teria predominância de neutrófilos e glicose normal ou levemente reduzida; neurocriptococose geralmente apresenta glicose normal ou levemente reduzida e predominância de macrófagos; meningite viral geralmente tem glicose normal e predominância de linfócitos com contagem menor. Portanto, a hipótese diagnóstica pertinente é meningite tuberculosa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8f8f1678-478c-4b48-96cc-69cae3bfe1ec",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 542,
+    "total_tokens": 824,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

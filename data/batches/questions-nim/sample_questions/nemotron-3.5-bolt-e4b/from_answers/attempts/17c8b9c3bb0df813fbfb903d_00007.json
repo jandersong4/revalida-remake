@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_40",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 7,
+  "attempt_in_pass": 7,
+  "max_tokens": 1200,
+  "prompt_sha256": "9bcd3b57380e650e269239a41cce5a01209ea470522dd153c05a5b08637ecf5f",
+  "timestamp": "2026-11-27T05:03:23.380900+00:00",
+  "raw_response": {
+    "id": "chatcmpl-de561510-3855-48ca-9b2b-3ad7a78ad205",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 35 anos, assintomático em relação a sinais de alerta (como perda de controle esfincteriano, fraqueza progressiva ou febre), procura atendimento médico com queixa de dor lombar inespecífica há 3 meses, sem irradiação significativa para membros inferiores. Qual conduta clínica é a mais adequada inicialmente?\\nA) Solicitar ressonância magnética da coluna lombar, devido à irradiação da dor; prescrever anti- inflamatório não esteroide associado a paracetamol.\\nB) Solicitar radiografia de coluna lombar, devido à duração e à irradiação da dor; prescrever corticoide sistêmico associado a paracetamol; encaminhar o paciente à fisioterapia.\\nC) Não solicitar exames complementares, devido à duração da dor e reflexos preservados; prescrever corticoide sistêmico associado a relaxante muscular; orientar repouso por 5 dias.\\nD) Não solicitar exames complementares, devido à ausência de sinais de alerta; orientar a prática de exercício físico; prescrever anti-inflamatório não esteroide associado a relaxante muscular.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755803,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 254,
+      "prompt_tokens": 409,
+      "total_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 384
+      }
+    }
+  },
+  "response_id": "chatcmpl-de561510-3855-48ca-9b2b-3ad7a78ad205",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 35 anos, assintomático em relação a sinais de alerta (como perda de controle esfincteriano, fraqueza progressiva ou febre), procura atendimento médico com queixa de dor lombar inespecífica há 3 meses, sem irradiação significativa para membros inferiores. Qual conduta clínica é a mais adequada inicialmente?\\nA) Solicitar ressonância magnética da coluna lombar, devido à irradiação da dor; prescrever anti- inflamatório não esteroide associado a paracetamol.\\nB) Solicitar radiografia de coluna lombar, devido à duração e à irradiação da dor; prescrever corticoide sistêmico associado a paracetamol; encaminhar o paciente à fisioterapia.\\nC) Não solicitar exames complementares, devido à duração da dor e reflexos preservados; prescrever corticoide sistêmico associado a relaxante muscular; orientar repouso por 5 dias.\\nD) Não solicitar exames complementares, devido à ausência de sinais de alerta; orientar a prática de exercício físico; prescrever anti-inflamatório não esteroide associado a relaxante muscular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 409,
+    "total_tokens": 663,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

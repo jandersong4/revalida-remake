@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:49:35.964459+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3487fcea0a3a56ddff8978d12f83d45a8e5849a18bdc5a7d55b008f41f07fc59",
+  "elapsed_seconds": 2.517,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente sofreu queimadura elétrica de baixa voltagem, mas o quadro clínico exige atenção específica. Embora a lesão cutânea seja pequena, as queimaduras elétricas podem causar danos significativos tecidos profundos, incluindo miopatia renal (devido à liberação de mioglobina) e arritmias cardíacas, que nem sempre são evidentes no exame físico inicial. A estabilidade hemodinâmica atual não descarta complicações tardias. A conduta padrão para queimaduras elétricas inclui reposição hídrica endovenosa para prevenir insuficiência renal aguda, monitorização eletrocardiográfica para detectar alterações cardíacas e transferência para centro especializado, pois essas lesões frequentemente requerem manejo especializado e observação prolongada, mesmo que a superfície corpórea queimada pareça pequena. As outras opções são inadequadas: a fasciotomia (A) não é indicada sem sinais de comprometimento isquêmico; a sondagem vesical e pesquisa de mioglobina (B) são procedimentos específicos que podem ser realizados, mas não são a conduta inicial global; a avaliação de superfície corpórea de 9% (C) é incorreta para queimadura elétrica, que foca em danos internos; e a observação simples ou analgesia isolada (não listada como correta) não atendem às necessidades de monitoramento e risco de complicações sistêmicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente sofreu queimadura elétrica de baixa voltagem, mas o quadro clínico exige atenção específica. Embora a lesão cutânea seja pequena, as queimaduras elétricas podem causar danos significativos tecidos profundos, incluindo miopatia renal (devido à liberação de mioglobina) e arritmias cardíacas, que nem sempre são evidentes no exame físico inicial. A estabilidade hemodinâmica atual não descarta complicações tardias. A conduta padrão para queimaduras elétricas inclui reposição hídrica endovenosa para prevenir insuficiência renal aguda, monitorização eletrocardiográfica para detectar alterações cardíacas e transferência para centro especializado, pois essas lesões frequentemente requerem manejo especializado e observação prolongada, mesmo que a superfície corpórea queimada pareça pequena. As outras opções são inadequadas: a fasciotomia (A) não é indicada sem sinais de comprometimento isquêmico; a sondagem vesical e pesquisa de mioglobina (B) são procedimentos específicos que podem ser realizados, mas não são a conduta inicial global; a avaliação de superfície corpórea de 9% (C) é incorreta para queimadura elétrica, que foca em danos internos; e a observação simples ou analgesia isolada (não listada como correta) não atendem às necessidades de monitoramento e risco de complicações sistêmicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d21e050c-9426-4ce7-8bc0-93bb07c34e4d",
+  "usage": {
+    "completion_tokens": 326,
+    "prompt_tokens": 430,
+    "total_tokens": 756,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

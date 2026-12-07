@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:00:07.909902+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_37",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "93f3bdae7ec46fa1c0294c5f1be8992cec7f5d46534d4d3c58293efb2535e00b",
+  "elapsed_seconds": 3.022,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um lactente com infecção urinária recorrente (duas internações por infecção urinária alta aos 20 dias e 3 meses, mais um episódio aos 5 meses). O padrão-ouro para investigação de anomalias do trato urinário superior em lactentes com infecção urinária recorrente é a uretrocistografia miccional (VCUG - Voiding Cystourethrogram). Este exame permite visualizar o refluxo vesicoureteral (RUV) e as anomalias da anatomia do trato urinário, que são causas comuns de infecções urinárias recorrentes nesse grupo etário. A ultrassonografia realizada anteriormente não mostrou alterações, mas a uretrocistografia miccional é o próximo passo padrão para avaliar o refluxo e a dinâmica miccional. As outras alternativas são inadequadas: a urografia excretora tem papel menor na investigação de RUV; a ressonância magnética não é o exame de primeira linha para esta indicação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um lactente com infecção urinária recorrente (duas internações por infecção urinária alta aos 20 dias e 3 meses, mais um episódio aos 5 meses). O padrão-ouro para investigação de anomalias do trato urinário superior em lactentes com infecção urinária recorrente é a uretrocistografia miccional (VCUG - Voiding Cystourethrogram). Este exame permite visualizar o refluxo vesicoureteral (RUV) e as anomalias da anatomia do trato urinário, que são causas comuns de infecções urinárias recorrentes nesse grupo etário. A ultrassonografia realizada anteriormente não mostrou alterações, mas a uretrocistografia miccional é o próximo passo padrão para avaliar o refluxo e a dinâmica miccional. As outras alternativas são inadequadas: a urografia excretora tem papel menor na investigação de RUV; a ressonância magnética não é o exame de primeira linha para esta indicação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-88e51fed-b8c9-4cef-943d-1922ee30c71d",
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 388,
+    "total_tokens": 640,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

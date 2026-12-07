@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:49.329542+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_67",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "30ac54c313dafb578f60abe16f23e0adf264c902fa4c5bafc7832e9d22c9b161",
+  "elapsed_seconds": 3.03,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta lesão ureteral distal com comprometimento intramural e da junção ureterovesical (JUV), resultando em extravasamento urinário (saída de urina pelo dreno) e hidronefrose. O manejo ideal para lesões ureterais complexas, especialmente com envolvimento da JUV, é a correção cirúrgica. A reabordagem da laparotomia permite a visualização adequada, a realização da vesicorrafia (reparo da bexiga) e o reimplante ureteral (reconexão do ureter à bexiga ou ao segmento proximal), visando a correção definitiva do extravasamento e a resolução da hidronefrose. As outras opções são incompletas ou inadequadas: B ignora a necessidade de reparo vesical (vesicorrafia); C (nefrostomia) é um manejo temporário para drenagem, não corrige a lesão primária; D (fistulorrafia transvaginal) é uma técnica menos indicada para reparo primário de JUV em contexto de trauma abdominal aberto, sendo a correção cirúrgica direta (A) o padrão-ouro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta lesão ureteral distal com comprometimento intramural e da junção ureterovesical (JUV), resultando em extravasamento urinário (saída de urina pelo dreno) e hidronefrose. O manejo ideal para lesões ureterais complexas, especialmente com envolvimento da JUV, é a correção cirúrgica. A reabordagem da laparotomia permite a visualização adequada, a realização da vesicorrafia (reparo da bexiga) e o reimplante ureteral (reconexão do ureter à bexiga ou ao segmento proximal), visando a correção definitiva do extravasamento e a resolução da hidronefrose. As outras opções são incompletas ou inadequadas: B ignora a necessidade de reparo vesical (vesicorrafia); C (nefrostomia) é um manejo temporário para drenagem, não corrige a lesão primária; D (fistulorrafia transvaginal) é uma técnica menos indicada para reparo primário de JUV em contexto de trauma abdominal aberto, sendo a correção cirúrgica direta (A) o padrão-ouro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c92ccd22-c0e8-4655-956f-78f57052526e",
+  "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 330,
+    "total_tokens": 589,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

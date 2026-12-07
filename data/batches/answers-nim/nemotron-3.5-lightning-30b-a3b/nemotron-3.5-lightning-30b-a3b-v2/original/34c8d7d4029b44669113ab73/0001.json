@@ -1,0 +1,36 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T01:38:48.832767+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_11",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b18daea049f462901ae5bd27f7fc97f119bb1ac1d02d6d42e5a615f44062855f",
+  "elapsed_seconds": 22.449,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta dependência de nicotina com sintomas de abstinência (irritabilidade e ansiedade) e histórico de múltiplas tentativas de cessação fracassadas. As diretrizes do SUS e do Revalida recomendam o tratamento combinado de dependência de tabaco como primeira linha: terapia comportamental associada à reposição",
+  "finish_reason": "length",
+  "refusal": null,
+  "answer": null,
+  "justification": null,
+  "accepted": false,
+  "error": {
+    "type": "ValueError",
+    "message": "conclusão não normal: length"
+  },
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-db5b65b0-16a0-4968-b986-4a9dacfbbd73",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 327,
+    "total_tokens": 1351,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 941,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

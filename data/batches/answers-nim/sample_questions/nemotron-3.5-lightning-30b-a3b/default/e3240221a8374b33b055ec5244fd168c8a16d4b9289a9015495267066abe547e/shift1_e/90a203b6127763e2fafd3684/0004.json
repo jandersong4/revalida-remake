@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:03.433008+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_76",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3f516d83d8592c5405e642e952b842916260e732e93deeab0c97b6387ec81040",
+  "elapsed_seconds": 1.187,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta história de úlcera genital indolor que cicatrizou espontaneamente (sífilis primária) e parceira diagnosticada com sífilis. O teste rápido positivo (reagente) para sífilis é geralmente um teste não treponêmico (VDRL/RLS). Como o paciente está assintomático com lesão cicatrizada, encontra-se na fase latente. O esquema de tratamento para sífilis latente tardia (mais de 1 ano de evolução) é diferente da sífilis primária ou secundária. Portanto, o correto é solicitar um teste treponêmico confirmatório e iniciar tratamento com esquema para sífilis latente tardia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta história de úlcera genital indolor que cicatrizou espontaneamente (sífilis primária) e parceira diagnosticada com sífilis. O teste rápido positivo (reagente) para sífilis é geralmente um teste não treponêmico (VDRL/RLS). Como o paciente está assintomático com lesão cicatrizada, encontra-se na fase latente. O esquema de tratamento para sífilis latente tardia (mais de 1 ano de evolução) é diferente da sífilis primária ou secundária. Portanto, o correto é solicitar um teste treponêmico confirmatório e iniciar tratamento com esquema para sífilis latente tardia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-764a962c-6456-45da-9b42-2752d5f0299f",
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 352,
+    "total_tokens": 515,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

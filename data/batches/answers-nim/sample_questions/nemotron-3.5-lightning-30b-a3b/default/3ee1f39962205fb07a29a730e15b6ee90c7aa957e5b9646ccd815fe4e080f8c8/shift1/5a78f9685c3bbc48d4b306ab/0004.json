@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:48.932124+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_55",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4cb51e2de294b5b5e2703478f6833c8c025cf13ec25d712bfb7da499d7ea7747",
+  "elapsed_seconds": 2.698,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro clássico de meningoencefalite (cefaleia intensa, rigidez de nuca, vômitos, confusão mental) em contexto de imunossupressão por HIV há 2 anos. A toxoplasmose é uma das principais causas de meningoencefalite em pacientes soropositivos, especialmente quando há baixa contagem de linfócitos CD4. Embora a toxoplasmose cerebral clássica se manifeste como lesões múltiplas por imagem, a apresentação meníngea pode ocorrer. Diante da alta incidência da doença na região e do quadro neurológico, os exames complementares adequados para o diagnóstico são a tomografia (para avaliar lesões cerebrais), a imununofluorescência indireta e o teste imunoenzimático (ELISA) para detecção de anticorpos ou antígenos. As outras alternativas são menos adequadas: a criptococose (A) seria diagnosticada por sorologia ou cultura, mas a alternativa associa-a apenas a sorologia sem o contexto de imagem; a paracoccidioidomicose (B) e a tuberculose (D) têm manifestações diferentes e os exames solicitados não são os mais específicos para o quadro meníngeo descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clássico de meningoencefalite (cefaleia intensa, rigidez de nuca, vômitos, confusão mental) em contexto de imunossupressão por HIV há 2 anos. A toxoplasmose é uma das principais causas de meningoencefalite em pacientes soropositivos, especialmente quando há baixa contagem de linfócitos CD4. Embora a toxoplasmose cerebral clássica se manifeste como lesões múltiplas por imagem, a apresentação meníngea pode ocorrer. Diante da alta incidência da doença na região e do quadro neurológico, os exames complementares adequados para o diagnóstico são a tomografia (para avaliar lesões cerebrais), a imununofluorescência indireta e o teste imunoenzimático (ELISA) para detecção de anticorpos ou antígenos. As outras alternativas são menos adequadas: a criptococose (A) seria diagnosticada por sorologia ou cultura, mas a alternativa associa-a apenas a sorologia sem o contexto de imagem; a paracoccidioidomicose (B) e a tuberculose (D) têm manifestações diferentes e os exames solicitados não são os mais específicos para o quadro meníngeo descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3c1526f8-586e-487b-834c-5bd1104cf9a8",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 391,
+    "total_tokens": 673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_49",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "fb9aa96e9910efa55ffd45861eef8275db0277f066c42128f8510e99a23c79e5",
+  "timestamp": "2026-11-27T04:16:40.633462+00:00",
+  "raw_response": {
+    "id": "chatcmpl-48ec1419-320f-4ba4-99c7-cb4619601c23",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma paciente de 35 anos, nuligesta, com quadro de dor pélvica crônica, dismenorreia progressiva e hematoquezia menstrual, associada a constipação e achados de dor à mobilização do colo uterino e nódulos endurecidos em fórnice vaginal posterior, qual exame é o mais indicado para a investigação inicial, considerando a suspeita de endometriose profunda?\\nA) tomografia do abdome para a identificação das lesões profundas de endometriose.\\nB) laparoscopia para visualização da distorção da anatomia pélvica causada pela endometriose.\\nC) histerossonossalpingografia para avaliação da distorção da anatomia pélvica pela endometriose.\\nD) ressonância magnética da pelve para mapeamento das lesões profundas de endometriose.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753000,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 187,
+      "prompt_tokens": 542,
+      "total_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-48ec1419-320f-4ba4-99c7-cb4619601c23",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma paciente de 35 anos, nuligesta, com quadro de dor pélvica crônica, dismenorreia progressiva e hematoquezia menstrual, associada a constipação e achados de dor à mobilização do colo uterino e nódulos endurecidos em fórnice vaginal posterior, qual exame é o mais indicado para a investigação inicial, considerando a suspeita de endometriose profunda?\\nA) tomografia do abdome para a identificação das lesões profundas de endometriose.\\nB) laparoscopia para visualização da distorção da anatomia pélvica causada pela endometriose.\\nC) histerossonossalpingografia para avaliação da distorção da anatomia pélvica pela endometriose.\\nD) ressonância magnética da pelve para mapeamento das lesões profundas de endometriose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 542,
+    "total_tokens": 729,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

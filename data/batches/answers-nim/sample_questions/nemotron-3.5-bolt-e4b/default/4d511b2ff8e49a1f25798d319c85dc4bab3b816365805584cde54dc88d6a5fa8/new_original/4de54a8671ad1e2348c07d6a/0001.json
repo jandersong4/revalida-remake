@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:03.199054+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c609671b15b881cb841fc9a2e4303587888d415afb04a7d5761d1e5a539763af",
+  "elapsed_seconds": 3.19,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, mal-estar, disgeusia/anosmia, diarreia, dor em hipocôndrio direito, icterícia, elevação acentuada de TGO/ALT, predomínio de bilirrubina direta, leucopenia e linfocitose) em um usuário de drogas injetáveis é altamente sugestivo de hepatite aguda, sendo a hepatite B ou C as mais prováveis em este contexto de risco. No entanto, a alternativa A (Hepatite C) não é a única causa comum, e a alternativa B (Hepatite Autoimune) é improvável em um quadro agudo com fatores de risco infecciosos. A alternativa D (Leptospirose) não se encaixa tão bem com o perfil de uso de drogas injetáveis e a apresentação hepática tão proeminente com esse perfil laboratorial. Dado que o quadro é complexo e não há dados de sorologia (HBsAg, anti-HCV, etc.), nenhuma das alternativas A, B ou D oferece o diagnóstico mais provável e completo. Portanto, a alternativa C é a mais correta, pois o diagnóstico definitivo requer investigação etiológica (sorologias) e não pode ser inferido apenas pelos dados apresentados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, mal-estar, disgeusia/anosmia, diarreia, dor em hipocôndrio direito, icterícia, elevação acentuada de TGO/ALT, predomínio de bilirrubina direta, leucopenia e linfocitose) em um usuário de drogas injetáveis é altamente sugestivo de hepatite aguda, sendo a hepatite B ou C as mais prováveis em este contexto de risco. No entanto, a alternativa A (Hepatite C) não é a única causa comum, e a alternativa B (Hepatite Autoimune) é improvável em um quadro agudo com fatores de risco infecciosos. A alternativa D (Leptospirose) não se encaixa tão bem com o perfil de uso de drogas injetáveis e a apresentação hepática tão proeminente com esse perfil laboratorial. Dado que o quadro é complexo e não há dados de sorologia (HBsAg, anti-HCV, etc.), nenhuma das alternativas A, B ou D oferece o diagnóstico mais provável e completo. Portanto, a alternativa C é a mais correta, pois o diagnóstico definitivo requer investigação etiológica (sorologias) e não pode ser inferido apenas pelos dados apresentados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5c407786-8a2d-4be8-a8c3-98395c432f8c",
+  "usage": {
+    "completion_tokens": 277,
+    "prompt_tokens": 749,
+    "total_tokens": 1026,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

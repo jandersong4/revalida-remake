@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_94",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "f6a711c28197b3f98bfb8a4bbc42bea82dd22e167e517c91e0a5490270a993cc",
+  "timestamp": "2026-11-27T05:22:58.885632+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d77c132c-33b9-46fb-ba79-1f9b9f9b5874",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um procedimento cirúrgico para tratamento de lesões cervicais de alto grau, qual técnica é a mais indicada para garantir a remoção completa da área afetada, minimizando o risco de recidiva local?\\nA) exérese da zona de transformação com alça de alta frequência.\\nB) conização a frio do colo uterino com margem de segurança.\\nC) repetição da coleta da citologia oncótica em 6 meses.\\nD) amputação do colo uterino com eletrocauterização.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756979,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 297,
+      "total_tokens": 412,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-d77c132c-33b9-46fb-ba79-1f9b9f9b5874",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um procedimento cirúrgico para tratamento de lesões cervicais de alto grau, qual técnica é a mais indicada para garantir a remoção completa da área afetada, minimizando o risco de recidiva local?\\nA) exérese da zona de transformação com alça de alta frequência.\\nB) conização a frio do colo uterino com margem de segurança.\\nC) repetição da coleta da citologia oncótica em 6 meses.\\nD) amputação do colo uterino com eletrocauterização.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 297,
+    "total_tokens": 412,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

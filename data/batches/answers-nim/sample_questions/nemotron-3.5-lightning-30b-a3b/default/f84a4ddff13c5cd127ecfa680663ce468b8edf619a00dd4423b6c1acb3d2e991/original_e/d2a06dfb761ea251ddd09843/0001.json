@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:48:47.739736+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "42bdb7e568bb75ecad0388645be9155cc65609c6a69529b3f16ac1f80dbc07ce",
+  "elapsed_seconds": 2.709,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta um cenário clássico de câncer colorretal esporádico. Embora tenha história familiar de câncer (pai com próstata, mãe com colo de útero, avô e primo com câncer de cólon), a idade dos familiares (60 e 80 anos) e a ausência de câncer de endometriose ou síndrome de Lynch típica não configuram o padrão genético esperado para síndromes hereditárias. A colonoscopia revelou lesões adenomatosas múltiplas (pólipos tubulares e túbulo-vilosos), mas o padrão de adenomas isolados e a idade dos familiares não atendem aos critérios para Polipose Adenomatosa Familiar (que requer centenas de pólipos) ou Síndrome de Lynch (que geralmente associa câncer de endométrio e tumores de alto grau). A combinação de adenocarcinoma moderadamente diferenciado com pólipos adenomatizados dispersos, sem o número excessivo ou o padrão genético característico, leva ao diagnóstico de câncer esporádico, que é o tipo mais comum de câncer colorretal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um cenário clássico de câncer colorretal esporádico. Embora tenha história familiar de câncer (pai com próstata, mãe com colo de útero, avô e primo com câncer de cólon), a idade dos familiares (60 e 80 anos) e a ausência de câncer de endometriose ou síndrome de Lynch típica não configuram o padrão genético esperado para síndromes hereditárias. A colonoscopia revelou lesões adenomatosas múltiplas (pólipos tubulares e túbulo-vilosos), mas o padrão de adenomas isolados e a idade dos familiares não atendem aos critérios para Polipose Adenomatosa Familiar (que requer centenas de pólipos) ou Síndrome de Lynch (que geralmente associa câncer de endométrio e tumores de alto grau). A combinação de adenocarcinoma moderadamente diferenciado com pólipos adenomatizados dispersos, sem o número excessivo ou o padrão genético característico, leva ao diagnóstico de câncer esporádico, que é o tipo mais comum de câncer colorretal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ea72845f-7682-4545-a9e7-931b4f1cac0a",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 447,
+    "total_tokens": 702,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

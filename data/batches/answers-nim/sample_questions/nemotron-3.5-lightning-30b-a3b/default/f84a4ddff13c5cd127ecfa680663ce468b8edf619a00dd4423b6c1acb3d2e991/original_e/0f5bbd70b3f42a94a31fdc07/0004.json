@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:34:49.393699+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "df8176aaaf03234c4b8ef927292bb283ad7a2bc73facc8e60ae76754b9f0b1b5",
+  "elapsed_seconds": 1.349,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente tem 53 anos, é ex-tabagista há 15 anos e tem pólipo hiperplásico de baixo risco (0,5 cm no reto), sem história familiar de câncer colorretal. Conforme as diretrizes brasileiras (CONITEC/INCA), pólipos hiperplásicos simples, especialmente os menores que 1 cm e localizados no reto, são considerados lesões de baixo risco. Nesse cenário, o paciente não se enquadra nos critérios de risco moderado ou alto (que exigiriam vigilância mais intensiva, como colonoscopia a cada 3 anos). A estratégia de rastreamento recomendada para indivíduos de risco baixo é a pesquisa anual de sangue oculto nas fezes (SOFF), e não a colonoscopia de vigilância, que é indicada para casos de pólipos adenomatosos ou histórico familiar. Portanto, a alternativa correta é risco baixo com pesquisa anual de SOFF.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente tem 53 anos, é ex-tabagista há 15 anos e tem pólipo hiperplásico de baixo risco (0,5 cm no reto), sem história familiar de câncer colorretal. Conforme as diretrizes brasileiras (CONITEC/INCA), pólipos hiperplásicos simples, especialmente os menores que 1 cm e localizados no reto, são considerados lesões de baixo risco. Nesse cenário, o paciente não se enquadra nos critérios de risco moderado ou alto (que exigiriam vigilância mais intensiva, como colonoscopia a cada 3 anos). A estratégia de rastreamento recomendada para indivíduos de risco baixo é a pesquisa anual de sangue oculto nas fezes (SOFF), e não a colonoscopia de vigilância, que é indicada para casos de pólipos adenomatosos ou histórico familiar. Portanto, a alternativa correta é risco baixo com pesquisa anual de SOFF.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9841799e-4fb7-431f-8850-473c7e3517e6",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 410,
+    "total_tokens": 632,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

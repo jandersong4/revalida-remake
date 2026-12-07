@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:05.934640+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c35921d6eeb1db8b8ab2659ab651b6c6539f5363344310e50210100cd5a81894",
+  "elapsed_seconds": 3.157,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta um quadro de dor em fossa ilíaca esquerda, atraso menstrual (45 dias) e teste de gravidez positivo. A dor em contexto de gravidez precoce, especialmente unilateral, levanta fortemente a suspeita de gravidez ectópica. Embora a ausência de sinais de irritação peritoneal sugira que não está rompida, a confirmação diagnóstica requer a dosagem quantitativa do Beta HCG e a avaliação morfológica por ultrassonografia transvaginal para localizar a gestação (intrauterina vs. ectópica). As outras opções são menos prováveis: B (torção anexial) geralmente causa dor mais aguda e intensa, e C (DIP) é mais provável em pacientes com histórico de DSTs e corrimento, mas o teste de gravidez positivo direciona o foco para complicações gestacionais. D (cisto roto) é possível, mas a gravidez positiva torna a ectópica a prioridade diagnóstica imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta um quadro de dor em fossa ilíaca esquerda, atraso menstrual (45 dias) e teste de gravidez positivo. A dor em contexto de gravidez precoce, especialmente unilateral, levanta fortemente a suspeita de gravidez ectópica. Embora a ausência de sinais de irritação peritoneal sugira que não está rompida, a confirmação diagnóstica requer a dosagem quantitativa do Beta HCG e a avaliação morfológica por ultrassonografia transvaginal para localizar a gestação (intrauterina vs. ectópica). As outras opções são menos prováveis: B (torção anexial) geralmente causa dor mais aguda e intensa, e C (DIP) é mais provável em pacientes com histórico de DSTs e corrimento, mas o teste de gravidez positivo direciona o foco para complicações gestacionais. D (cisto roto) é possível, mas a gravidez positiva torna a ectópica a prioridade diagnóstica imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-904d4296-fd9f-488d-82ad-461e5fc7120f",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 355,
+    "total_tokens": 575,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

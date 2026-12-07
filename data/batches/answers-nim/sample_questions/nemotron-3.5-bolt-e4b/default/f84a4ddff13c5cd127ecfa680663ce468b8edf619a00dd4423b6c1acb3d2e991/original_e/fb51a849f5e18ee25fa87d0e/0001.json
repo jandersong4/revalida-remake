@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:33.909437+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_25",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "706155386ec9051e92a8a541d2e484b38ff0a63c49f34242160d00cf48d60ced",
+  "elapsed_seconds": 3.749,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sangramento uterino recorrente, associado a uma lesão polipoide de 2 cm no colo uterino, visível apenas parcialmente ao exame especular. Em casos de lesões cervicais visíveis, mas de difícil avaliação completa ou que necessitam de diagnóstico histopatológico preciso para definir a natureza (benigna ou maligna), a histeroscopia diagnóstica é o método de escolha. Ela permite a visualização completa da lesão dentro da cavidade uterina/colo, facilita a biópsia direcionada (polipectomia/biópsia) e é menos invasiva que a exérese completa imediata, permitindo um diagnóstico definitivo antes de qualquer tratamento definitivo (como exérese ou cauterização). As opções B, C e D são tratamentos ou procedimentos diagnósticos menos adequados como primeira conduta, pois o diagnóstico histológico da lesão é prioritário, especialmente em uma paciente com queixa de sangramento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sangramento uterino recorrente, associado a uma lesão polipoide de 2 cm no colo uterino, visível apenas parcialmente ao exame especular. Em casos de lesões cervicais visíveis, mas de difícil avaliação completa ou que necessitam de diagnóstico histopatológico preciso para definir a natureza (benigna ou maligna), a histeroscopia diagnóstica é o método de escolha. Ela permite a visualização completa da lesão dentro da cavidade uterina/colo, facilita a biópsia direcionada (polipectomia/biópsia) e é menos invasiva que a exérese completa imediata, permitindo um diagnóstico definitivo antes de qualquer tratamento definitivo (como exérese ou cauterização). As opções B, C e D são tratamentos ou procedimentos diagnósticos menos adequados como primeira conduta, pois o diagnóstico histológico da lesão é prioritário, especialmente em uma paciente com queixa de sangramento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7f7c9d33-8ea2-42b6-b183-282ddcdea1c2",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 390,
+    "total_tokens": 604,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

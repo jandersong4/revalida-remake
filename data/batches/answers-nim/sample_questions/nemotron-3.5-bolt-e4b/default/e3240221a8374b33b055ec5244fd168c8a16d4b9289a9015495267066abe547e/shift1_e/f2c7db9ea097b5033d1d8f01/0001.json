@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:54.744099+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b5cc37568e509a1f03928c9b4a675c1cd249e0cf25e4de31cfcc7157b32e7b2b",
+  "elapsed_seconds": 2.946,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente tem HIV/AIDS e está em acompanhamento na UBS. A presença de HIV não contraindica o tratamento da tuberculose (TB); na verdade, o tratamento concomitante é padrão. A carga viral de 95.000 cópias/mL indica replicação viral detectável, mas não necessariamente falha terapêutica, especialmente se o esquema antirretroviral (ARV) estiver sendo seguido corretamente. No entanto, antes de iniciar o tratamento da TB, é crucial avaliar a possível resistência do HIV aos ARVs, pois isso pode influenciar o manejo imunossupressor e a eficácia do tratamento da TB. Essa avaliação (ex: teste de resistência) deve ser feita concomitantemente ou logo antes do início do tratamento da TB, sem atrasar o início do tratamento da TB, que deve ser iniciado conforme os protocolos vigentes para coinfecção TB/HIV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente tem HIV/AIDS e está em acompanhamento na UBS. A presença de HIV não contraindica o tratamento da tuberculose (TB); na verdade, o tratamento concomitante é padrão. A carga viral de 95.000 cópias/mL indica replicação viral detectável, mas não necessariamente falha terapêutica, especialmente se o esquema antirretroviral (ARV) estiver sendo seguido corretamente. No entanto, antes de iniciar o tratamento da TB, é crucial avaliar a possível resistência do HIV aos ARVs, pois isso pode influenciar o manejo imunossupressor e a eficácia do tratamento da TB. Essa avaliação (ex: teste de resistência) deve ser feita concomitantemente ou logo antes do início do tratamento da TB, sem atrasar o início do tratamento da TB, que deve ser iniciado conforme os protocolos vigentes para coinfecção TB/HIV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0df7aab6-a87d-49f2-81e8-fd838dcbb25e",
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 351,
+    "total_tokens": 546,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

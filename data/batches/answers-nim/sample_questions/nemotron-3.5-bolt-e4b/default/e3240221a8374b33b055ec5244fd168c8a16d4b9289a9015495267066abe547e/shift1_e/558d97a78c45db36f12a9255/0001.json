@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:11.122953+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9f9468c939f1952131173e40fb8cb47116206a8c448d0f66609876d6360127f6",
+  "elapsed_seconds": 3.462,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um aumento de volume indolor e de consistência duvidosa na região glútea, 10 dias após um trauma (queda), sem sinais flogísticos. A principal dúvida diagnóstica é se é uma coleção líquida (ex: hematoma, seroma) ou uma massa sólida. A ultrassonografia de partes moles é o método de imagem de primeira linha, não invasivo, rápido e custo-efetivo, que permite diferenciar com alta precisão entre coleções líquidas, sólidos, e avaliar a extensão do processo, orientando a conduta subsequente (seja observação, drenagem ou biópsia). As outras opções são inadequadas: A) Drenagem é invasiva e prematura sem confirmação da natureza da lesão. C) Punção com agulha fina é mais indicada para caracterização celular/histológica, não para diferenciação inicial líquida/sólida. D) Antibioticoterapia é desnecessária na ausência de sinais flogísticos ou infecção comprovada. E) A ultrassonografia é a conduta diagnóstica inicial correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um aumento de volume indolor e de consistência duvidosa na região glútea, 10 dias após um trauma (queda), sem sinais flogísticos. A principal dúvida diagnóstica é se é uma coleção líquida (ex: hematoma, seroma) ou uma massa sólida. A ultrassonografia de partes moles é o método de imagem de primeira linha, não invasivo, rápido e custo-efetivo, que permite diferenciar com alta precisão entre coleções líquidas, sólidos, e avaliar a extensão do processo, orientando a conduta subsequente (seja observação, drenagem ou biópsia). As outras opções são inadequadas: A) Drenagem é invasiva e prematura sem confirmação da natureza da lesão. C) Punção com agulha fina é mais indicada para caracterização celular/histológica, não para diferenciação inicial líquida/sólida. D) Antibioticoterapia é desnecessária na ausência de sinais flogísticos ou infecção comprovada. E) A ultrassonografia é a conduta diagnóstica inicial correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-59136aec-8423-481c-b0cb-bc40ea1cfe2d",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 299,
+    "total_tokens": 546,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

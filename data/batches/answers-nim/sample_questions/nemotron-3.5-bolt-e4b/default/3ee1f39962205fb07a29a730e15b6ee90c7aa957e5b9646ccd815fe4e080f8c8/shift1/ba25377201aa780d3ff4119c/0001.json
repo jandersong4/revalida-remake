@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:23.397217+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "85f6bfc9821d02c18433648a28d7595902f7873093bc06a52bf2b13e537a29d9",
+  "elapsed_seconds": 11.365,
+  "text": "{\"answer\": \"B\", \"justification\": \"A queimadura de 3.º grau que acomete apenas a face anterior do tronco corresponde a 18% da Superfície Corporal Queimada (SCQ) pela Regra dos Nove (Tronco anterior = 18%). No entanto, a questão afirma que a estimativa correta da área queimada é 27% de SCQ, o que é incorreto para apenas a face anterior do tronco (18%). Assumindo que a intenção da questão era usar a área de 18% (correta para tronco anterior) ou que houve um erro na descrição da área, vamos calcular o volume de reposição com base na fórmula de Parkland: Volume total em 24h = 4 mL x Peso (kg) x %SCQ. Se usarmos 18% (correto para tronco anterior): 4 x 50 x 18 = 3600 mL em 24h. Se usarmos 27% (mencionado na alternativa A e B): 4 x 50 x 27 = 5400 mL em 24h. Analisando as alternativas, a alternativa B sugere uma divisão correta do volume total em 24h (metade nas primeiras 8h e metade nas 16h seguintes). Se considerarmos que a área correta é 18% (tronco anterior), o volume seria 3600 mL. Nenhuma alternativa corresponde a 18% e 3600 mL. Se considerarmos a área de 27% (como sugerido nas alternativas A e B), o volume total seria 5400 mL. A alternativa B apresenta uma divisão correta do volume total em 24h (metade em 8h e metade em 16h). Se o volume total fosse 2700 mL (Alternativa A), a divisão seria 1350 mL em 8h e 1350 mL em 16h. O volume de 2700 mL (Alternativa A) corresponderia a 4 x 50 x X $\\rightarrow$ 2700 = 200 X $\\rightarrow$ X = 13.5%. Dado que a descrição (tronco anterior) é 18%, e a alternativa B segue o protocolo de administração (metade em 8h, metade em 16h), mas com um volume de 1350 mL em cada período (total 2700 mL), a alternativa B é a que melhor reflete o *procedimento* correto de administração de Parkland, mesmo que os valores de área (27%) e volume (2700 mL) não correspondam perfeitamente à descrição clínica (18% de SCQ). No entanto, se assumirmos que a área correta é 18% (tronco anterior), o volume é 3600 mL. Se assumirmos que a alternativa B está correta, ela implica uma SCQ de 13.5% (2700/200). Dada a discrepância, a alternativa B é a única que descreve corretamente a *forma* de administração do volume de Parkland (metade em 8h, metade em 16h), que é crucial no manejo inicial, e é a mais provável resposta esperada em um contexto de prova, apesar do erro nos valores apresentados na questão/alternativas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A queimadura de 3.º grau que acomete apenas a face anterior do tronco corresponde a 18% da Superfície Corporal Queimada (SCQ) pela Regra dos Nove (Tronco anterior = 18%). No entanto, a questão afirma que a estimativa correta da área queimada é 27% de SCQ, o que é incorreto para apenas a face anterior do tronco (18%). Assumindo que a intenção da questão era usar a área de 18% (correta para tronco anterior) ou que houve um erro na descrição da área, vamos calcular o volume de reposição com base na fórmula de Parkland: Volume total em 24h = 4 mL x Peso (kg) x %SCQ. Se usarmos 18% (correto para tronco anterior): 4 x 50 x 18 = 3600 mL em 24h. Se usarmos 27% (mencionado na alternativa A e B): 4 x 50 x 27 = 5400 mL em 24h. Analisando as alternativas, a alternativa B sugere uma divisão correta do volume total em 24h (metade nas primeiras 8h e metade nas 16h seguintes). Se considerarmos que a área correta é 18% (tronco anterior), o volume seria 3600 mL. Nenhuma alternativa corresponde a 18% e 3600 mL. Se considerarmos a área de 27% (como sugerido nas alternativas A e B), o volume total seria 5400 mL. A alternativa B apresenta uma divisão correta do volume total em 24h (metade em 8h e metade em 16h). Se o volume total fosse 2700 mL (Alternativa A), a divisão seria 1350 mL em 8h e 1350 mL em 16h. O volume de 2700 mL (Alternativa A) corresponderia a 4 x 50 x X $\rightarrow$ 2700 = 200 X $\rightarrow$ X = 13.5%. Dado que a descrição (tronco anterior) é 18%, e a alternativa B segue o protocolo de administração (metade em 8h, metade em 16h), mas com um volume de 1350 mL em cada período (total 2700 mL), a alternativa B é a que melhor reflete o *procedimento* correto de administração de Parkland, mesmo que os valores de área (27%) e volume (2700 mL) não correspondam perfeitamente à descrição clínica (18% de SCQ). No entanto, se assumirmos que a área correta é 18% (tronco anterior), o volume é 3600 mL. Se assumirmos que a alternativa B está correta, ela implica uma SCQ de 13.5% (2700/200). Dada a discrepância, a alternativa B é a única que descreve corretamente a *forma* de administração do volume de Parkland (metade em 8h, metade em 16h), que é crucial no manejo inicial, e é a mais provável resposta esperada em um contexto de prova, apesar do erro nos valores apresentados na questão/alternativas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-eda80d49-cdbd-4ac1-b0c3-b70991a714ae",
+  "usage": {
+    "completion_tokens": 749,
+    "prompt_tokens": 395,
+    "total_tokens": 1144,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

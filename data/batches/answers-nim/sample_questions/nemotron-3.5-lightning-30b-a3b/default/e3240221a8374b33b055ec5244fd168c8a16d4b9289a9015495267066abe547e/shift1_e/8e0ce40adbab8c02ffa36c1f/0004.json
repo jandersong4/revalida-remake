@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:50:32.386450+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_16",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f3b3fa7150eb750ac9b8c5b31403dd55fcd389b97bca1ee9b300a0355284d853",
+  "elapsed_seconds": 3.03,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta o triângulo clássico para o diagnóstico de Síndrome Antifosfolipídica (SAF): trombose venosa profunda recorrente (especialmente em localções incomuns ou sem fatores de risco óbvios), histórico de abortos espontâneos de repetição e achado laboratorial de TTPa prolongado. A SAF é caracterizada pela presença de anticorpos antifosfolipídios. Os anticorpos anticardiolipina (IgG e IgM) são os principais marcadores laboratoriais para o diagnóstico definitivo, conforme os critérios da SAF. Embora os anticorpos anti-beta-2 glicoproteína 1 também sejam importantes, a presença de TTPa prolongado e o contexto clínico apontam fortemente para a SAF, sendo os anticorpos anticardiolipina o primeiro passo e o marcador mais diretamente associado ao nome da síndrome e ao prolongamento do TTPa. As outras alternativas (proteínas C e S, fator V Leiden) investigam deficiências hereditárias de coagulação, que não explicam o quadro de abortos e o TTPa prolongado de forma tão direta quanto a SAF.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta o triângulo clássico para o diagnóstico de Síndrome Antifosfolipídica (SAF): trombose venosa profunda recorrente (especialmente em localções incomuns ou sem fatores de risco óbvios), histórico de abortos espontâneos de repetição e achado laboratorial de TTPa prolongado. A SAF é caracterizada pela presença de anticorpos antifosfolipídios. Os anticorpos anticardiolipina (IgG e IgM) são os principais marcadores laboratoriais para o diagnóstico definitivo, conforme os critérios da SAF. Embora os anticorpos anti-beta-2 glicoproteína 1 também sejam importantes, a presença de TTPa prolongado e o contexto clínico apontam fortemente para a SAF, sendo os anticorpos anticardiolipina o primeiro passo e o marcador mais diretamente associado ao nome da síndrome e ao prolongamento do TTPa. As outras alternativas (proteínas C e S, fator V Leiden) investigam deficiências hereditárias de coagulação, que não explicam o quadro de abortos e o TTPa prolongado de forma tão direta quanto a SAF.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-36d42185-5ecc-4cfd-a114-b01fc14c5c16",
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 373,
+    "total_tokens": 642,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

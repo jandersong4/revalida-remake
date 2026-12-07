@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:18:15.867411+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_44",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0cc742f5b23c174fe89fb4f308a59139c9288935a568d48657e4fbea35f136c5",
+  "elapsed_seconds": 1.361,
+  "text": "{\"answer\":\"C\",\"justification\":\"A fenitoína é um indutor enzimático potente do CYP3A4 e outras isoenzimas hepáticas, acelerando o metabolismo dos estrógenos nos anticoncepcionais orais combinados (CHO). Isso reduz drasticamente os níveis plasmáticos de estrógeno, aumentando o risco de sangramento intermenstrual e falha contraceptiva. Embora o acetato de ciproterona seja um progestativo, a alternativa C (DIU) é a mais segura e eficaz, pois não depende da absorção gastrointestinal ou do metabolismo hepático, sendo imune às interações farmacológicas da fenitoína. As outras opções são inadequadas: a B falha devido à indução enzimática; A trata sintomas e não a causa; e a D incorretamente sugere mudar de progestativo sem resolver o problema central da interação medicamentosa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A fenitoína é um indutor enzimático potente do CYP3A4 e outras isoenzimas hepáticas, acelerando o metabolismo dos estrógenos nos anticoncepcionais orais combinados (CHO). Isso reduz drasticamente os níveis plasmáticos de estrógeno, aumentando o risco de sangramento intermenstrual e falha contraceptiva. Embora o acetato de ciproterona seja um progestativo, a alternativa C (DIU) é a mais segura e eficaz, pois não depende da absorção gastrointestinal ou do metabolismo hepático, sendo imune às interações farmacológicas da fenitoína. As outras opções são inadequadas: a B falha devido à indução enzimática; A trata sintomas e não a causa; e a D incorretamente sugere mudar de progestativo sem resolver o problema central da interação medicamentosa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e3b0449e-ae64-43c7-a8c3-5501f35be2de",
+  "usage": {
+    "completion_tokens": 200,
+    "prompt_tokens": 551,
+    "total_tokens": 751,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

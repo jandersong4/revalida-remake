@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:23.620823+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4a467c8caa933aa8e109bd6300791018648afc1b95502d36a5d4365eab105e6c",
+  "elapsed_seconds": 3.63,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta queimaduras elétricas de alta voltagem com instabilidade hemodinâmica e mioglobinúria. A prioridade absoluta em qualquer paciente instável é a estabilização hemodinâmica, o que exige reposição volêmica endovenosa imediata, e não apenas oral (A e C). A monitorização eletrocardiográfica é crucial em queimaduras elétricas devido ao risco de arritmias cardíacas. Dada a gravidade (lesão extensa, instabilidade, mioglobinúria), a conduta inicial deve ser a estabilização no PS, seguida de transferência imediata para um centro especializado em queimados, pois o manejo avançado (incluindo monitorização contínua e suporte avançado) não é adequado em um PS comum. A opção B é incompleta, pois foca apenas em exames e analgesia sem priorizar a estabilização hemodinâmica com fluidos EV. A opção C ignora a instabilidade hemodinâmica e a via de reposição inadequada (oral).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta queimaduras elétricas de alta voltagem com instabilidade hemodinâmica e mioglobinúria. A prioridade absoluta em qualquer paciente instável é a estabilização hemodinâmica, o que exige reposição volêmica endovenosa imediata, e não apenas oral (A e C). A monitorização eletrocardiográfica é crucial em queimaduras elétricas devido ao risco de arritmias cardíacas. Dada a gravidade (lesão extensa, instabilidade, mioglobinúria), a conduta inicial deve ser a estabilização no PS, seguida de transferência imediata para um centro especializado em queimados, pois o manejo avançado (incluindo monitorização contínua e suporte avançado) não é adequado em um PS comum. A opção B é incompleta, pois foca apenas em exames e analgesia sem priorizar a estabilização hemodinâmica com fluidos EV. A opção C ignora a instabilidade hemodinâmica e a via de reposição inadequada (oral).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8450a617-660a-4e19-920f-6f572d47db74",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 338,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

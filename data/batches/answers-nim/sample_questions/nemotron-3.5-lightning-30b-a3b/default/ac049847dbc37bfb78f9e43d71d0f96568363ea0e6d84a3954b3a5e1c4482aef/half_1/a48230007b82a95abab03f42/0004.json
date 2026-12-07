@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:30.806374+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_73",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a1c1a98d20b89be20571e6a691e769ff37f28deb21495b19fb9f488b9c2e8e3e",
+  "elapsed_seconds": 3.742,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico mais provável é a doença de Kawasaki. A apresentação clássica inclui febre prolongada (5 dias ou mais), hiperemia conjuntival bilateral não purulenta, exantema polimorfo, lábios secos e fissurados (estomatite exsudativa ou lábios rachados) e língua em aspecto de 'morango' (lingua geográfica). A linfadenopatia cervical também é um achado comum. Embora a escarlatina possa apresentar febre, exantema e língua de morango, ela geralmente apresenta faringite intensa com exsudado branco e linhas de Pastia, o que não foi descrito no caso. A mononucleose e o eritema infeccioso não se encaixam no conjunto de sinais descritos, especialmente a combinação de lábios fissurados e língua de morango.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico mais provável é a doença de Kawasaki. A apresentação clássica inclui febre prolongada (5 dias ou mais), hiperemia conjuntival bilateral não purulenta, exantema polimorfo, lábios secos e fissurados (estomatite exsudativa ou lábios rachados) e língua em aspecto de 'morango' (lingua geográfica). A linfadenopatia cervical também é um achado comum. Embora a escarlatina possa apresentar febre, exantema e língua de morango, ela geralmente apresenta faringite intensa com exsudado branco e linhas de Pastia, o que não foi descrito no caso. A mononucleose e o eritema infeccioso não se encaixam no conjunto de sinais descritos, especialmente a combinação de lábios fissurados e língua de morango.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-150185f7-5a54-4ddc-b83c-e84537bcc5e7",
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 273,
+    "total_tokens": 466,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_8",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "60c9d0b41ece72272aebc174277db617bfd9340698cf7287948721278cbe62d1",
+  "timestamp": "2026-11-27T05:26:04.580776+00:00",
+  "raw_response": {
+    "id": "chatcmpl-3ce50a77-e4bc-4e54-9711-9a4f0ab6081b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente adulto com crise asmática moderada a grave em ambiente de emergência, qual conduta terapêutica inicial e plano de seguimento é o mais adequado, de acordo com as diretrizes clínicas vigentes?\\nA) ser liberada do serviço de emergência com prescrição de salbutamol inalatório a cada 6 horas e com beclometasona inalatória, reavaliar na unidade básica.\\nB) receber 4 jatos de salbutamol inalatório a cada 20 minutos e 40 mg de prednisona via oral, reavaliar após 1 hora.\\nC) receber 4 jatos de salbutamol inalatório a cada 2 horas e 500 mg de hidrocortisona endovenosa, reavaliar após 24 horas.\\nD) ser liberada do serviço de emergência com prescrição de salbutamol inalatório a cada 4 horas e com prednisona 40 mg oral, reavaliar na unidade básica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795757164,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 225,
+      "prompt_tokens": 406,
+      "total_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-3ce50a77-e4bc-4e54-9711-9a4f0ab6081b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente adulto com crise asmática moderada a grave em ambiente de emergência, qual conduta terapêutica inicial e plano de seguimento é o mais adequado, de acordo com as diretrizes clínicas vigentes?\\nA) ser liberada do serviço de emergência com prescrição de salbutamol inalatório a cada 6 horas e com beclometasona inalatória, reavaliar na unidade básica.\\nB) receber 4 jatos de salbutamol inalatório a cada 20 minutos e 40 mg de prednisona via oral, reavaliar após 1 hora.\\nC) receber 4 jatos de salbutamol inalatório a cada 2 horas e 500 mg de hidrocortisona endovenosa, reavaliar após 24 horas.\\nD) ser liberada do serviço de emergência com prescrição de salbutamol inalatório a cada 4 horas e com prednisona 40 mg oral, reavaliar na unidade básica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 406,
+    "total_tokens": 631,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:14:23.330730+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4e78d0789560b6aeb377f1d0aa64439e704d5cc42b721305ac1bf79ee6e43993",
+  "elapsed_seconds": 3.262,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico/distributivo (PA 60 mmHg, FC 140 bpm, inconsciência) secundário a trauma toracoabdominal. A distensão venosa cervical sugere aumento da pressão intratorácica ou choque grave. O murmúrio vesicular presente bilateralmente, apesar da instabilidade hemodinâmica, torna a pneumotórax hipertensivo (que causaria ausência de MV em um hemitórax) menos provável como causa primária da instabilidade imediata, embora não possa ser descartado. O manejo inicial em trauma instável (hipotensão refratária) é garantir a via aérea (entubação orotraqueal) e identificar rapidamente a causa da instabilidade com ultrassonografia de tórax (FAST/POCUS), que é rápida e não invasiva, para guiar a ressuscitação e intervenções definitivas (ex: descompressão de pneumotórax hipertensivo, se confirmado). As opções A e D são procedimentos invasivos definitivos, não o manejo inicial. A opção C prioriza a estabilização da via aérea e o diagnóstico rápido, que é o pilar do manejo inicial em trauma instável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico/distributivo (PA 60 mmHg, FC 140 bpm, inconsciência) secundário a trauma toracoabdominal. A distensão venosa cervical sugere aumento da pressão intratorácica ou choque grave. O murmúrio vesicular presente bilateralmente, apesar da instabilidade hemodinâmica, torna a pneumotórax hipertensivo (que causaria ausência de MV em um hemitórax) menos provável como causa primária da instabilidade imediata, embora não possa ser descartado. O manejo inicial em trauma instável (hipotensão refratária) é garantir a via aérea (entubação orotraqueal) e identificar rapidamente a causa da instabilidade com ultrassonografia de tórax (FAST/POCUS), que é rápida e não invasiva, para guiar a ressuscitação e intervenções definitivas (ex: descompressão de pneumotórax hipertensivo, se confirmado). As opções A e D são procedimentos invasivos definitivos, não o manejo inicial. A opção C prioriza a estabilização da via aérea e o diagnóstico rápido, que é o pilar do manejo inicial em trauma instável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-77b2d516-fe87-4d50-9041-77365f1abba5",
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 341,
+    "total_tokens": 611,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:40.666544+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9b73935c71aebd02b7c8ea5384b76033578edeecc173cc045394c8c76e0840c0",
+  "elapsed_seconds": 3.739,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, cefaleia, confusão mental, letargia, rigidez de nuca) em um paciente com perda de peso e imunossupressão implícita (embora não explicitada, a apresentação crônica e a natureza das lesões sugerem infecção oportunista) é altamente sugestivo de meningite fúngica ou tuberculosa. A tomografia com hidrocefalia e lesões na base do encéfalo, combinada com líquor pleocitário linfocitário, aumento de proteínas e diminuição de glicose, mas *ausência de crescimento bacteriano* nas culturas convencionais, afasta a meningite bacteriana (B) e a viral (D) como mais prováveis. A meningite tuberculosa (A) é possível, mas a neurocriptococose (C) é classicamente associada a esse perfil laboratorial (linfocitária, hipoglicorraquia) e radiológico (lesões na base do encéfalo/meníngea) em pacientes com fatores de risco, sendo o diagnóstico mais provável neste contexto de infecção crônica/oportunista.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, cefaleia, confusão mental, letargia, rigidez de nuca) em um paciente com perda de peso e imunossupressão implícita (embora não explicitada, a apresentação crônica e a natureza das lesões sugerem infecção oportunista) é altamente sugestivo de meningite fúngica ou tuberculosa. A tomografia com hidrocefalia e lesões na base do encéfalo, combinada com líquor pleocitário linfocitário, aumento de proteínas e diminuição de glicose, mas *ausência de crescimento bacteriano* nas culturas convencionais, afasta a meningite bacteriana (B) e a viral (D) como mais prováveis. A meningite tuberculosa (A) é possível, mas a neurocriptococose (C) é classicamente associada a esse perfil laboratorial (linfocitária, hipoglicorraquia) e radiológico (lesões na base do encéfalo/meníngea) em pacientes com fatores de risco, sendo o diagnóstico mais provável neste contexto de infecção crônica/oportunista.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0d2f5d4b-d5c7-4ef9-b760-4c77dedab75b",
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 398,
+    "total_tokens": 651,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

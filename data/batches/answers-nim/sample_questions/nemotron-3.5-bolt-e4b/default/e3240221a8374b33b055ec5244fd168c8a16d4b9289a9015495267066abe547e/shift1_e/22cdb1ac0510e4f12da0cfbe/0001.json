@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:48.042691+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "27e4fa3efa0632489c49e7df525d510e1c2b8acd6982bb61a6ddb0d30d83637a",
+  "elapsed_seconds": 3.48,
+  "text": "{\"answer\": \"B\", \"justification\": \"A profilaxia antibiótica cirúrgica é indicada para procedimentos com risco de infecção, geralmente classificados como limpos-contaminados ou sujos, dependendo das diretrizes (ex: CDC, ANVISA). A exérese de um pequeno lipoma subcutâneo em regime ambulatorial, sob anestesia local, é classificada como um procedimento de baixo risco, tipicamente classificado como 'limpo'. Para procedimentos limpos, a profilaxia antibiótica não é rotineiramente indicada, a menos que haja fatores de risco específicos (ex: diabetes descontrolado, imunossupressão, contaminação evidente no ato cirúrgico). As alternativas A, C e D estão incorretas: a hipertensão não é um fator de risco para infecção cirúrgica, a anestesia local não dispensa a avaliação do risco, e o regime ambulatorial não indica profilaxia por si só. Portanto, a cirurgia é considerada limpa e não necessita de antibioticoprofilaxia profilática.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A profilaxia antibiótica cirúrgica é indicada para procedimentos com risco de infecção, geralmente classificados como limpos-contaminados ou sujos, dependendo das diretrizes (ex: CDC, ANVISA). A exérese de um pequeno lipoma subcutâneo em regime ambulatorial, sob anestesia local, é classificada como um procedimento de baixo risco, tipicamente classificado como 'limpo'. Para procedimentos limpos, a profilaxia antibiótica não é rotineiramente indicada, a menos que haja fatores de risco específicos (ex: diabetes descontrolado, imunossupressão, contaminação evidente no ato cirúrgico). As alternativas A, C e D estão incorretas: a hipertensão não é um fator de risco para infecção cirúrgica, a anestesia local não dispensa a avaliação do risco, e o regime ambulatorial não indica profilaxia por si só. Portanto, a cirurgia é considerada limpa e não necessita de antibioticoprofilaxia profilática.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1b88445c-44be-4efd-b3f7-7481854b650f",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 319,
+    "total_tokens": 545,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

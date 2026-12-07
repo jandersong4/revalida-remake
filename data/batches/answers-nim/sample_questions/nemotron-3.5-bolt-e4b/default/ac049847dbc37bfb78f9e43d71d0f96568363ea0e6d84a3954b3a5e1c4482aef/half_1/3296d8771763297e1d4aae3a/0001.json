@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:37.771899+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "aea9153ca039a916d51495c93f7982aabc9161b1ed0dc8dda918b30754845a2b",
+  "elapsed_seconds": 4.212,
+  "text": "{\"answer\": \"C\", \"justification\": \"O eletrocardiograma (supradesnivelamento de ST em DII, DIII e aVF) é sugestivo de infarto agudo do miocárdio (IAM) de parede inferior, que classicamente envolve o ventrículo direito (VD). A nitroglicerina é um potente vasodilatador, principalmente venoso, mas também arterial. Em pacientes com IAM de VD, a pré-carga (volume) é crucial para a perfusão do VD. A vasodilatação excessiva induzida pela nitroglicerina pode levar a uma queda abrupta da pressão arterial (hipotensão), piora do débito cardíaco e agravamento do quadro, sendo, portanto, uma medicação inadequada inicialmente para este tipo de IAM, que requer manejo mais cauteloso da pré-carga.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O eletrocardiograma (supradesnivelamento de ST em DII, DIII e aVF) é sugestivo de infarto agudo do miocárdio (IAM) de parede inferior, que classicamente envolve o ventrículo direito (VD). A nitroglicerina é um potente vasodilatador, principalmente venoso, mas também arterial. Em pacientes com IAM de VD, a pré-carga (volume) é crucial para a perfusão do VD. A vasodilatação excessiva induzida pela nitroglicerina pode levar a uma queda abrupta da pressão arterial (hipotensão), piora do débito cardíaco e agravamento do quadro, sendo, portanto, uma medicação inadequada inicialmente para este tipo de IAM, que requer manejo mais cauteloso da pré-carga.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f3fafddf-a30c-4e65-8b71-b4d41c406342",
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 533,
+    "total_tokens": 712,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_69",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "271b2540849f1ea5c245b65a311878c1ba8220be30c4571d0dd4d6e6c6c27afa",
+  "timestamp": "2026-11-27T13:49:22.916959+00:00",
+  "raw_response": {
+    "id": "chatcmpl-e20e857c-9445-4404-8247-4421fe665003",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente secundigesta, com 25 anos de idade, 28 semanas de amenorreia, vem à Unidade Básica de Saúde para receber as vacinas que viu em uma campanha na televisão. Em seu cartão vacinal consta registro de vacinação contra dTpa há mais de 5 anos e não há registro de vacinação contra influenza na gestação atual. De acordo com o calendário vacinal brasileiro para gestantes, qual conduta é a mais adequada?\\nA) realizar a vacinação contra influenza em dose única imediata e administrar nova dose de dTpa.\\nB) administrar nova dose de dTpa, não havendo necessidade de nova vacinação contra influenza.\\nC) realizar vacinação contra influenza em 2 doses (imediata e após 30 dias) e administrar nova dose de dTpa.\\nD) realizar vacinação contra influenza em dose única imediata, não havendo indicação de nova dose da dTpa.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787364,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 201,
+      "prompt_tokens": 386,
+      "total_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-e20e857c-9445-4404-8247-4421fe665003",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente secundigesta, com 25 anos de idade, 28 semanas de amenorreia, vem à Unidade Básica de Saúde para receber as vacinas que viu em uma campanha na televisão. Em seu cartão vacinal consta registro de vacinação contra dTpa há mais de 5 anos e não há registro de vacinação contra influenza na gestação atual. De acordo com o calendário vacinal brasileiro para gestantes, qual conduta é a mais adequada?\\nA) realizar a vacinação contra influenza em dose única imediata e administrar nova dose de dTpa.\\nB) administrar nova dose de dTpa, não havendo necessidade de nova vacinação contra influenza.\\nC) realizar vacinação contra influenza em 2 doses (imediata e após 30 dias) e administrar nova dose de dTpa.\\nD) realizar vacinação contra influenza em dose única imediata, não havendo indicação de nova dose da dTpa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 386,
+    "total_tokens": 587,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

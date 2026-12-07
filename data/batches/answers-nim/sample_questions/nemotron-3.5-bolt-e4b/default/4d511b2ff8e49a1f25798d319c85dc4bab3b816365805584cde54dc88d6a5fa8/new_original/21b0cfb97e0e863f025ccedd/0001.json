@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:09:02.149878+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b96c67a92d2dcadd046c3b69dbe82b813a2049f067aa0ab485dfdd8fc7020696",
+  "elapsed_seconds": 2.772,
+  "text": "{\"answer\": \"D\", \"justification\": \"A frequência cardíaca fetal (FCF) de 100 bpm, mesmo em linha de base por 10 minutos, dentro de um contexto de cardiotocografia (CTG) com parâmetros normais (ausência de desacelerações significativas ou variabilidade alterada), não configura sofrimento fetal agudo. A FCF normal varia tipicamente entre 110 e 160 bpm. Uma linha de base em torno de 102 bpm é considerada bradicardia leve, mas se o restante da CTG for normal, o feto está bem tolerando o trabalho de parto. Não há indicação imediata de cesariana (A) ou uso de ocitocina (B) com base apenas nesse achado. Tocolíticos (C) são usados para interromper contrações, não para tratar FCF baixa isolada em trabalho de parto ativo sem outras indicações. A conduta adequada seria monitorização contínua, reavaliação clínica e obstétrica, e não intervenção imediata baseada apenas nesse dado isolado, tornando a alternativa D a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A frequência cardíaca fetal (FCF) de 100 bpm, mesmo em linha de base por 10 minutos, dentro de um contexto de cardiotocografia (CTG) com parâmetros normais (ausência de desacelerações significativas ou variabilidade alterada), não configura sofrimento fetal agudo. A FCF normal varia tipicamente entre 110 e 160 bpm. Uma linha de base em torno de 102 bpm é considerada bradicardia leve, mas se o restante da CTG for normal, o feto está bem tolerando o trabalho de parto. Não há indicação imediata de cesariana (A) ou uso de ocitocina (B) com base apenas nesse achado. Tocolíticos (C) são usados para interromper contrações, não para tratar FCF baixa isolada em trabalho de parto ativo sem outras indicações. A conduta adequada seria monitorização contínua, reavaliação clínica e obstétrica, e não intervenção imediata baseada apenas nesse dado isolado, tornando a alternativa D a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d2583cee-650c-4f67-8d84-0cc1692ba4d2",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 389,
+    "total_tokens": 632,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

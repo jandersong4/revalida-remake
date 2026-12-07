@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:12:09.821012+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_45",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "375eb2c5afba56cef112596bc07f73f83f7086e0f67c8df779062b54cbade2ff",
+  "elapsed_seconds": 1.922,
+  "text": "{\"answer\":\"D\",\"justification\":\"A conduta correta é iniciar o tratamento antituberculoso padrão (rifampicina, isoniazida, pirazinamida e etambutol) imediatamente, pois o paciente apresenta quadro clínico sugestivo de tuberculose (sintomas há 2 meses, infiltrado cavitário no ápice pulmonar, teste rápido molecular positivo) e já tentou tratamento empírico com antibióticos comuns sem melhora. O início precoce do tratamento é essencial para melhorar o prognóstico e reduzir a transmissão. Contudo, a cultura de escarro e o teste de sensibilidade devem ser realizados para confirmar o diagnóstico, identificar eventuais resistências (especialmente considerando o contexto de alta prevalência de tuberculose resistente na região) e adequar o esquema terapêutico se necessário. Portanto, iniciar o tratamento padrão e reavaliar após os resultados complementares é a conduta mais adequada e segura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A conduta correta é iniciar o tratamento antituberculoso padrão (rifampicina, isoniazida, pirazinamida e etambutol) imediatamente, pois o paciente apresenta quadro clínico sugestivo de tuberculose (sintomas há 2 meses, infiltrado cavitário no ápice pulmonar, teste rápido molecular positivo) e já tentou tratamento empírico com antibióticos comuns sem melhora. O início precoce do tratamento é essencial para melhorar o prognóstico e reduzir a transmissão. Contudo, a cultura de escarro e o teste de sensibilidade devem ser realizados para confirmar o diagnóstico, identificar eventuais resistências (especialmente considerando o contexto de alta prevalência de tuberculose resistente na região) e adequar o esquema terapêutico se necessário. Portanto, iniciar o tratamento padrão e reavaliar após os resultados complementares é a conduta mais adequada e segura.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-02b3ccf5-1a60-4d6c-b335-fe5ee59636e6",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 520,
+    "total_tokens": 730,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:38:09.425437+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5b275ee4a628b0df6123bc23c8d016569d7ec29c42c92af84dfbc784cfae54b6",
+  "elapsed_seconds": 2.352,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta critérios clínicos e laboratoriais que atendem aos critérios classificatórios do lúpus eritematoso sistêmico (LES), incluindo artralgia, alopecia, lesões mucosas (implicadas pelo padrão de alopecia), fotossensibilidade (sugerida pela etnia e sintomas), e manifestações renais (proteinúria e hematúria microscópica). Os achados sorológicos são altamente sugestivos de LES: FAN positivo em título alto (1:640) com padrão periférico, anti-DNAds positivo (1:240) e hipocomplementemia (C3 baixo). A presença de proteinúria e hematúria, associada ao achado de creatinina levemente elevada e ureia borderline, indica comprometimento renal, caracterizando nefrite lúpica. Embora haja positivos leves para anticorpos antifosfolipídicos (VDRL + e anticardiolipina borderline), o quadro clínico dominante é o da atividade da doença autoimune com comprometimento renal, e não uma síndrome antifosfolipídica clínica. O hipotireoidismo (TSH elevado) é um achado associado comum em LES, mas não explica o quadro renal e articular. Portanto, a melhor explicação diagnóstica é LES com nefrite lúpica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta critérios clínicos e laboratoriais que atendem aos critérios classificatórios do lúpus eritematoso sistêmico (LES), incluindo artralgia, alopecia, lesões mucosas (implicadas pelo padrão de alopecia), fotossensibilidade (sugerida pela etnia e sintomas), e manifestações renais (proteinúria e hematúria microscópica). Os achados sorológicos são altamente sugestivos de LES: FAN positivo em título alto (1:640) com padrão periférico, anti-DNAds positivo (1:240) e hipocomplementemia (C3 baixo). A presença de proteinúria e hematúria, associada ao achado de creatinina levemente elevada e ureia borderline, indica comprometimento renal, caracterizando nefrite lúpica. Embora haja positivos leves para anticorpos antifosfolipídicos (VDRL + e anticardiolipina borderline), o quadro clínico dominante é o da atividade da doença autoimune com comprometimento renal, e não uma síndrome antifosfolipídica clínica. O hipotireoidismo (TSH elevado) é um achado associado comum em LES, mas não explica o quadro renal e articular. Portanto, a melhor explicação diagnóstica é LES com nefrite lúpica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-123fba2d-68ec-4d18-ad87-4c9141c49685",
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 849,
+    "total_tokens": 1158,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:13.006537+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "663b679208f1297f72fdd94cb3d2f38a33cacd25da95a5dd38e61919bf26ac0e",
+  "elapsed_seconds": 10.061,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre alta, tosse, dor de garganta, mialgia/artralgia) em um contexto de surto em comunidade indígena, evoluindo para sinais de comprometimento pulmonar (estertores crepitantes na base pulmonar direita) e dispneia leve, sugere fortemente uma pneumonia adquirida na comunidade. Embora a etiologia possa ser viral ou bacteriana, a apresentação aguda e a necessidade de manejo inicial em um contexto de surto requerem a investigação e tratamento empírico para pneumonia bacteriana, sendo a combinação de ceftriaxona (antibiótico de amplo espectro para pneumonia comunitária) e amoxicilina (ou outra terapia combinada, dependendo do protocolo local) uma conduta inicial razoável para cobrir patógenos comuns. As outras opções são menos prováveis: A) Oseltamivir é específico para influenza, e o quadro não é classicamente pandêmico/sazonal, mas sim um surto local. B) Tuberculose tem um curso mais insidioso, não agudo em 36 horas. D) Resfriado comum não causa febre alta (39°C) nem estertores crepitantes significativos. Portanto, a hipótese de pneumonia bacteriana com tratamento empírico adequado (C) é a mais pertinente para a conduta inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre alta, tosse, dor de garganta, mialgia/artralgia) em um contexto de surto em comunidade indígena, evoluindo para sinais de comprometimento pulmonar (estertores crepitantes na base pulmonar direita) e dispneia leve, sugere fortemente uma pneumonia adquirida na comunidade. Embora a etiologia possa ser viral ou bacteriana, a apresentação aguda e a necessidade de manejo inicial em um contexto de surto requerem a investigação e tratamento empírico para pneumonia bacteriana, sendo a combinação de ceftriaxona (antibiótico de amplo espectro para pneumonia comunitária) e amoxicilina (ou outra terapia combinada, dependendo do protocolo local) uma conduta inicial razoável para cobrir patógenos comuns. As outras opções são menos prováveis: A) Oseltamivir é específico para influenza, e o quadro não é classicamente pandêmico/sazonal, mas sim um surto local. B) Tuberculose tem um curso mais insidioso, não agudo em 36 horas. D) Resfriado comum não causa febre alta (39°C) nem estertores crepitantes significativos. Portanto, a hipótese de pneumonia bacteriana com tratamento empírico adequado (C) é a mais pertinente para a conduta inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c357e1e6-afa1-406d-97b1-14d47b252db5",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 407,
+    "total_tokens": 703,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

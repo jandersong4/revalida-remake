@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:04.083807+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8c495f134b87fbd8a9984f2b2a548fd07da60d228fbcd5c84cf334162bf43291",
+  "elapsed_seconds": 6.238,
+  "text": "{\"answer\": \"D\", \"justification\": \"O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente confirmado por espirometria que demonstra obstrução do fluxo aéreo. A definição padrão de obstrução é uma relação VEF1/CVF < 0,7 (ou < 0,70) após a administração de broncodilatador (embora a obstrução seja geralmente presente antes, a reversibilidade parcial ou ausente é avaliada após). As outras opções estão incorretas: A) FEF25-75 baixo é característico de DPOC, não superior a 100% do previsto. B) Uma resposta broncodilatadora significativa (aumento de VEF1 > 12% e > 200 mL) sugere maior reversibilidade, o que é mais típico de asma, embora a DPOC possa ter alguma resposta. C) VEF1 < 80% do previsto é um critério de limitação, mas a obstrução (VEF1/CVF baixo) é o critério diagnóstico chave para DPOC, não apenas o VEF1 isoladamente. Portanto, a relação VEF1/CVF < 0,7 após broncodilatador é o achado indispensável para confirmar a obstrução característica da DPOC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente confirmado por espirometria que demonstra obstrução do fluxo aéreo. A definição padrão de obstrução é uma relação VEF1/CVF < 0,7 (ou < 0,70) após a administração de broncodilatador (embora a obstrução seja geralmente presente antes, a reversibilidade parcial ou ausente é avaliada após). As outras opções estão incorretas: A) FEF25-75 baixo é característico de DPOC, não superior a 100% do previsto. B) Uma resposta broncodilatadora significativa (aumento de VEF1 > 12% e > 200 mL) sugere maior reversibilidade, o que é mais típico de asma, embora a DPOC possa ter alguma resposta. C) VEF1 < 80% do previsto é um critério de limitação, mas a obstrução (VEF1/CVF baixo) é o critério diagnóstico chave para DPOC, não apenas o VEF1 isoladamente. Portanto, a relação VEF1/CVF < 0,7 após broncodilatador é o achado indispensável para confirmar a obstrução característica da DPOC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ed0298f2-16f6-44c5-ac17-8e6ef612572b",
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 477,
+    "total_tokens": 762,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_79",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "d29231671129438bc6bcc17d4d80bff98477b6198110d77809b1e0a72b17a9df",
+  "timestamp": "2026-11-27T13:49:56.544437+00:00",
+  "raw_response": {
+    "id": "chatcmpl-6657b5dc-870b-4305-8772-95c643a5af85",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente com 37 anos de idade, primigesta, em atendimento pré-natal em unidade ambulatorial secundária, apresenta amenorreia de 12 semanas. Tem história de hipertensão arterial crônica e refere uso irregular de captopril. **A avaliação inicial da pressão arterial da paciente, realizada em ambiente ambulatorial, revelou uma pressão sistólica de 145 mmHg e diastólica de 92 mmHg, sem sinais de emergência hipertensiva.**\\nA) solicitar internação e administração de hidralazina endovenosa.\\nB) orientar o uso regular do captopril e fazer curva pressórica.\\nC) orientar dieta hipossódica e iniciar metildopa via oral.\\nD) orientar dieta hipossódica e fazer curva pressórica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787397,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 175,
+      "prompt_tokens": 367,
+      "total_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-6657b5dc-870b-4305-8772-95c643a5af85",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente com 37 anos de idade, primigesta, em atendimento pré-natal em unidade ambulatorial secundária, apresenta amenorreia de 12 semanas. Tem história de hipertensão arterial crônica e refere uso irregular de captopril. **A avaliação inicial da pressão arterial da paciente, realizada em ambiente ambulatorial, revelou uma pressão sistólica de 145 mmHg e diastólica de 92 mmHg, sem sinais de emergência hipertensiva.**\\nA) solicitar internação e administração de hidralazina endovenosa.\\nB) orientar o uso regular do captopril e fazer curva pressórica.\\nC) orientar dieta hipossódica e iniciar metildopa via oral.\\nD) orientar dieta hipossódica e fazer curva pressórica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 367,
+    "total_tokens": 542,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

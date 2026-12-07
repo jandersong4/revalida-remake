@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:20:29.831566+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "21cd4b8c2ddcef17b0a1d84195b22bef7659e7a9445479cdeed70f1183b18397",
+  "elapsed_seconds": 2.446,
+  "text": "{\"answer\": \"C\", \"justification\": \"A presença de IgG e IgM reagentes para toxoplasmose em uma gestante, sem histórico prévio, requer a avaliação do teste de avidez de IgG. Um resultado de 'avidez forte' (ou alta avidez) indica que os anticorpos IgG foram adquiridos há tempo suficiente para se tornarem de alta afinidade, caracterizando imunidade remota (infecção prévia e controlada, não ativa durante a gestação). Nesses casos, a conduta padrão é monitorar a gestação, repetindo a sorologia (geralmente no terceiro trimestre ou no parto) para confirmar a persistência da imunidade, sem necessidade de tratamento antiparasitário, que é reservado para infecção recente (baixa avidez) ou IgM positivo isolado/recente, pois o tratamento durante a gestação pode ter riscos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A presença de IgG e IgM reagentes para toxoplasmose em uma gestante, sem histórico prévio, requer a avaliação do teste de avidez de IgG. Um resultado de 'avidez forte' (ou alta avidez) indica que os anticorpos IgG foram adquiridos há tempo suficiente para se tornarem de alta afinidade, caracterizando imunidade remota (infecção prévia e controlada, não ativa durante a gestação). Nesses casos, a conduta padrão é monitorar a gestação, repetindo a sorologia (geralmente no terceiro trimestre ou no parto) para confirmar a persistência da imunidade, sem necessidade de tratamento antiparasitário, que é reservado para infecção recente (baixa avidez) ou IgM positivo isolado/recente, pois o tratamento durante a gestação pode ter riscos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-62de5a4d-fcf4-493b-8231-202ed41dcd7a",
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 339,
+    "total_tokens": 525,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

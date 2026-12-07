@@ -1,0 +1,36 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T00:47:18.232192+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "274f0a97c79091f3dbeec85b23a6740bdac3652d92dad58d76621e3a71e2dd81",
+  "elapsed_seconds": 15.258,
+  "text": "{\"answer\":\"D\",\"justification\":\"The ultrasound describes a simple (anechoic, thin walls, regular contours, no septations, solid content, or vascularization) ovarian cyst in an asymptomatic 35-year-old with regular menstrual cycles. Current guidelines recommend expectant management with repeat transvaginal ultrasound in 6–12 weeks to confirm spontaneous resolution, as most functional cysts <10 cm resolve without intervention. Serum",
+  "finish_reason": "length",
+  "refusal": null,
+  "answer": null,
+  "justification": null,
+  "accepted": false,
+  "error": {
+    "type": "ValueError",
+    "message": "conclusão não normal: length"
+  },
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a2322498-2163-42b4-9c8e-971e41c9627d",
+  "usage": {
+    "completion_tokens": 912,
+    "prompt_tokens": 346,
+    "total_tokens": 1258,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 823,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

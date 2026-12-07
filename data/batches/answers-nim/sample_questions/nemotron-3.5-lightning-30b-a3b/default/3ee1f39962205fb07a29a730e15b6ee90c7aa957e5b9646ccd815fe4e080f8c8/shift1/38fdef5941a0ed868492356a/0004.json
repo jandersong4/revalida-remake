@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:39:47.480503+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_57",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1bd57465b7e0cbd0093a9ee2b3283fef3ea37956c9b57aaebbdef4cbe3c4087d",
+  "elapsed_seconds": 1.12,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso clínico descreve uma paciente idosa com dor abdominal aguda em fossa ilíaca esquerda, febre e alteração do hábito intestinal (fezes amolecidas). O exame físico revela sinais de irritação peritoneal localizada (dor à palpação profunda e defesa muscular) com sinal de descompressão brusca negativo. Esses achados são clássicos para diverticulite aguda, que frequentemente se manifesta na região sigmoide (fossa ilíaca esquerda), diferindo de tumor ou colites inflamatórias crônicas pela apresentação aguda com febre e sinais de inflamação local. A ausência de sangue nas fezes e a ausência de perda ponderal significativa também ajudam a diferenciar desse quadro. Portanto, o diagnóstico mais provável é diverticulite aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso clínico descreve uma paciente idosa com dor abdominal aguda em fossa ilíaca esquerda, febre e alteração do hábito intestinal (fezes amolecidas). O exame físico revela sinais de irritação peritoneal localizada (dor à palpação profunda e defesa muscular) com sinal de descompressão brusca negativo. Esses achados são clássicos para diverticulite aguda, que frequentemente se manifesta na região sigmoide (fossa ilíaca esquerda), diferindo de tumor ou colites inflamatórias crônicas pela apresentação aguda com febre e sinais de inflamação local. A ausência de sangue nas fezes e a ausência de perda ponderal significativa também ajudam a diferenciar desse quadro. Portanto, o diagnóstico mais provável é diverticulite aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7f7b17c5-0a1a-4f03-946f-340298ba6769",
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 331,
+    "total_tokens": 519,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

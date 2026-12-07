@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:11:51.082614+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_24",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "69da1cfc661d6e0f660cd3c15e6185f9c24b46724a00b7e9403aa7ef217d95fb",
+  "elapsed_seconds": 1.838,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente apresenta colelitíase assintomática, mas possui diabetes mellitus descompensada (HbA1c 9,2% e glicemia de jejum 180 mg/dL). Estudos demonstram que o controle glicêmico rigoroso melhora os desfechos em cirurgia eletiva e reduz complicações. A conduta adequada é compensar a glicemia e indicar tratamento operatório eletivo, pois a colelitíase em diabéticos tem maior risco de complicações e a cirurgia profilática é recomendada quando há fatores de risco metabólico descontrolado. As outras opções são inadequadas: a observação anual (B) ignora o risco diabético; o encaminhamento imediato ao pronto-socorro (C) é desnecessário para caso assintomático; e indicar cirurgia apenas se houver dor (A) descarta a profilaxia em paciente de risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta colelitíase assintomática, mas possui diabetes mellitus descompensada (HbA1c 9,2% e glicemia de jejum 180 mg/dL). Estudos demonstram que o controle glicêmico rigoroso melhora os desfechos em cirurgia eletiva e reduz complicações. A conduta adequada é compensar a glicemia e indicar tratamento operatório eletivo, pois a colelitíase em diabéticos tem maior risco de complicações e a cirurgia profilática é recomendada quando há fatores de risco metabólico descontrolado. As outras opções são inadequadas: a observação anual (B) ignora o risco diabético; o encaminhamento imediato ao pronto-socorro (C) é desnecessário para caso assintomático; e indicar cirurgia apenas se houver dor (A) descarta a profilaxia em paciente de risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3ac03e88-182b-40a5-aa3b-1d1b1a5e500c",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 405,
+    "total_tokens": 619,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

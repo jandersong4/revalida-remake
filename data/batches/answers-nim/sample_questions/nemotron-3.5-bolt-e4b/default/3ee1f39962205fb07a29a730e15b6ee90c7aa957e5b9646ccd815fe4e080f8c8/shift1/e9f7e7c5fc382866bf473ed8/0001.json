@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:37.881702+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a1f8f09fb389cee2b4f2c2bab862f4f046f5582b15912d2932873118d514f71d",
+  "elapsed_seconds": 4.185,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sinais e sintomas de pré-eclâmpsia grave (PA $\\\\ge$ 160/110 mmHg, cefaleia intensa, dor epigástrica, proteinúria, em gestação tardia). A hidralazina falhou em controlar a PA. Em casos de pré-eclâmpsia grave, a principal urgência terapêutica, além do controle pressórico adequado (que pode exigir outras drogas como labetalol ou nifedipino, dependendo da resposta), é a profilaxia de convulsões (eclâmpsia). O sulfato de magnésio é o anticonvulsivante de escolha na gestação para prevenir e tratar convulsões associadas à pré-eclâmpsia grave. Embora o sulfato de magnésio também possa ter um efeito vasodilatador leve, sua indicação primária e mais crítica neste cenário é a prevenção de eclâmpsia. As outras opções são incompletas ou inadequadas: B está incorreta pois o foco primário do sulfato de magnésio é a prevenção de convulsões, não o controle primário da PA; C é inadequada pois não prioriza a prevenção de eclâmpsia; D é perigosa por não tratar a emergência neurológica/convulsiva.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sinais e sintomas de pré-eclâmpsia grave (PA $\\ge$ 160/110 mmHg, cefaleia intensa, dor epigástrica, proteinúria, em gestação tardia). A hidralazina falhou em controlar a PA. Em casos de pré-eclâmpsia grave, a principal urgência terapêutica, além do controle pressórico adequado (que pode exigir outras drogas como labetalol ou nifedipino, dependendo da resposta), é a profilaxia de convulsões (eclâmpsia). O sulfato de magnésio é o anticonvulsivante de escolha na gestação para prevenir e tratar convulsões associadas à pré-eclâmpsia grave. Embora o sulfato de magnésio também possa ter um efeito vasodilatador leve, sua indicação primária e mais crítica neste cenário é a prevenção de eclâmpsia. As outras opções são incompletas ou inadequadas: B está incorreta pois o foco primário do sulfato de magnésio é a prevenção de convulsões, não o controle primário da PA; C é inadequada pois não prioriza a prevenção de eclâmpsia; D é perigosa por não tratar a emergência neurológica/convulsiva.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b2809344-287e-4840-a936-d80faa72f005",
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 356,
+    "total_tokens": 640,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

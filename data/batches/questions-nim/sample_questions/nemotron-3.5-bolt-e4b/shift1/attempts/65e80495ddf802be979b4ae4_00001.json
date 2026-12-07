@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_48",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "0938a1a91ddeaf0e8fedf43df038e4a280f7fec5a1a25bfdb543ad6799cbaec0",
+  "timestamp": "2026-11-27T04:32:22.401949+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d2829927-55df-4826-89d6-9d00fe37ca83",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Considerando o perfil de mortalidade da população brasileira, especialmente em faixas etárias mais avançadas, e a necessidade de estratégias de Atenção Primária que abordem determinantes sociais e agravos evitáveis, quais ações possuem maior potencial de impacto na redução de óbitos relacionados a fatores externos e comportamentais na população de 50 anos e mais?\\nA) controle da hipertensão arterial e do diabetes mellitus.\\nB) educação no trânsito e de denúncia e prevenção de violência.\\nC) orientação aos trabalhadores, visando reduzir acidentes de trabalho e doenças ocupacionais.\\nD) rastreamento de câncer de mama e câncer de próstata.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753942,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 145,
+      "prompt_tokens": 427,
+      "total_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-d2829927-55df-4826-89d6-9d00fe37ca83",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Considerando o perfil de mortalidade da população brasileira, especialmente em faixas etárias mais avançadas, e a necessidade de estratégias de Atenção Primária que abordem determinantes sociais e agravos evitáveis, quais ações possuem maior potencial de impacto na redução de óbitos relacionados a fatores externos e comportamentais na população de 50 anos e mais?\\nA) controle da hipertensão arterial e do diabetes mellitus.\\nB) educação no trânsito e de denúncia e prevenção de violência.\\nC) orientação aos trabalhadores, visando reduzir acidentes de trabalho e doenças ocupacionais.\\nD) rastreamento de câncer de mama e câncer de próstata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 427,
+    "total_tokens": 572,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

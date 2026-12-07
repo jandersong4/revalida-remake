@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:37.013563+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c3576895df77bb49878567e97e4a7d0aa28dbfc509dcedbe08883156bbfc0fb2",
+  "elapsed_seconds": 5.292,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (parada cardiorrespiratória, dessaturação, apneia, turgência jugular, ausência de expansibilidade em hemitórax direito e timpanismo à percussão) é altamente sugestivo de pneumotórax hipertensivo. O pneumotórax hipertensivo é uma emergência médica que causa colapso pulmonar e impede o retorno venoso adequado ao coração, levando à instabilidade hemodinâmica e parada cardiorrespiratória, mesmo em FA com alta resposta ventricular. A conduta imediata e salvadora de vidas é a descompressão do tórax, realizada por toracocentese de alívio (geralmente no 2º espaço intercostal na linha hemiclavicular ou, conforme a descrição, no 5º EIC direito, embora o local clássico seja o 2º EIC). A cardioversão (A) é inadequada pois a causa da PCR não é primariamente a FA, mas sim a compressão mecânica. A amiodarona (C) não trata a causa mecânica. A esternotomia (D) é um procedimento invasivo de último recurso, não a primeira linha. Portanto, a toracocentese imediata é a conduta correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (parada cardiorrespiratória, dessaturação, apneia, turgência jugular, ausência de expansibilidade em hemitórax direito e timpanismo à percussão) é altamente sugestivo de pneumotórax hipertensivo. O pneumotórax hipertensivo é uma emergência médica que causa colapso pulmonar e impede o retorno venoso adequado ao coração, levando à instabilidade hemodinâmica e parada cardiorrespiratória, mesmo em FA com alta resposta ventricular. A conduta imediata e salvadora de vidas é a descompressão do tórax, realizada por toracocentese de alívio (geralmente no 2º espaço intercostal na linha hemiclavicular ou, conforme a descrição, no 5º EIC direito, embora o local clássico seja o 2º EIC). A cardioversão (A) é inadequada pois a causa da PCR não é primariamente a FA, mas sim a compressão mecânica. A amiodarona (C) não trata a causa mecânica. A esternotomia (D) é um procedimento invasivo de último recurso, não a primeira linha. Portanto, a toracocentese imediata é a conduta correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9907184f-bfee-4af0-9efb-647282d17526",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 434,
+    "total_tokens": 713,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

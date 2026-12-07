@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:05.402025+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1e42c6601c139351cc23ae81639f3f648c3df5fc563c50146ef3358130d29f5a",
+  "elapsed_seconds": 4.45,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro de exacerbação de asma moderada a grave, evidenciado por dispneia progressiva, taquipneia (28 irpm), taquicardia (110 bpm), hipoxemia (SatO2 92% em ar ambiente), uso de musculatura acessória e sibilos difusos, além de ter interrompido o uso de corticoide inalatório. A conduta inicial em emergência para exacerbação asmática moderada/grave inclui broncodilatadores de ação rápida (Salbutamol) em doses repetidas (ex: 4 jatos a cada 20 minutos) e corticosteroide sistêmico (Prednisona oral ou Hidrocortisona IV) para controle da inflamação. A alternativa B (4 jatos de salbutamol a cada 20 minutos e 40 mg de prednisona via oral, reavaliar após 1 hora) representa o manejo padrão inicial para estabilização em ambiente de emergência, visando melhora clínica rápida e reavaliação imediata. As outras opções são inadequadas: A e D sugerem alta precoce sem tratamento sistêmico adequado para a gravidade do quadro. C sugere hidrocortisona IV, mas o esquema de reavaliação de 24h é muito tardio para um quadro instável. A reavaliação em 1 hora é crucial para monitorar a resposta ao tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de exacerbação de asma moderada a grave, evidenciado por dispneia progressiva, taquipneia (28 irpm), taquicardia (110 bpm), hipoxemia (SatO2 92% em ar ambiente), uso de musculatura acessória e sibilos difusos, além de ter interrompido o uso de corticoide inalatório. A conduta inicial em emergência para exacerbação asmática moderada/grave inclui broncodilatadores de ação rápida (Salbutamol) em doses repetidas (ex: 4 jatos a cada 20 minutos) e corticosteroide sistêmico (Prednisona oral ou Hidrocortisona IV) para controle da inflamação. A alternativa B (4 jatos de salbutamol a cada 20 minutos e 40 mg de prednisona via oral, reavaliar após 1 hora) representa o manejo padrão inicial para estabilização em ambiente de emergência, visando melhora clínica rápida e reavaliação imediata. As outras opções são inadequadas: A e D sugerem alta precoce sem tratamento sistêmico adequado para a gravidade do quadro. C sugere hidrocortisona IV, mas o esquema de reavaliação de 24h é muito tardio para um quadro instável. A reavaliação em 1 hora é crucial para monitorar a resposta ao tratamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-10fc6428-fe62-47ef-92e0-b9bda2b50f91",
+  "usage": {
+    "completion_tokens": 331,
+    "prompt_tokens": 513,
+    "total_tokens": 844,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 416
+    }
+  }
+}

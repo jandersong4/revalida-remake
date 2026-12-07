@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_19",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "12c13e39c78828e4cfe5f7bce8b81b378cc55534aba98909693ba06531dd265e",
+  "timestamp": "2026-11-27T04:20:29.179594+00:00",
+  "raw_response": {
+    "id": "chatcmpl-cf301546-b186-4dd3-9e36-78a04b7c8930",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 30 anos, G1P1, em acompanhamento ginecológico, apresenta ultrassonografia transvaginal com útero em anteversoflexão, miométrio com pequenos miomas intramurais (maior medindo 1,5 x 1,2 cm) e volume uterino de 180 cm³ (percentil 90 para a idade/paridade). A paciente é assintomática, com ciclos regulares de 28 dias, fluxo moderado, e nega dor pélvica ou dismenorreia. Qual a conduta mais indicada neste cenário?\\nA) manter acompanhamento clínico e ultrassonográfico, para monitorar queixas, volume e crescimento dos miomas.\\nB) proceder à miomectomia por via laparoscópica, dada a presença de miomas subserosos e intramurais concomitantes.\\nC) realizar histerectomia com salpingectomia bilateral, dado o tamanho do útero, o histórico de gestações e a idade da paciente.\\nD) indicar uso de antifibrinolítico no período da menstruação, para prevenir sangramentos abundantes devido aos miomas intramurais.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753229,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 253,
+      "prompt_tokens": 590,
+      "total_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-cf301546-b186-4dd3-9e36-78a04b7c8930",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 30 anos, G1P1, em acompanhamento ginecológico, apresenta ultrassonografia transvaginal com útero em anteversoflexão, miométrio com pequenos miomas intramurais (maior medindo 1,5 x 1,2 cm) e volume uterino de 180 cm³ (percentil 90 para a idade/paridade). A paciente é assintomática, com ciclos regulares de 28 dias, fluxo moderado, e nega dor pélvica ou dismenorreia. Qual a conduta mais indicada neste cenário?\\nA) manter acompanhamento clínico e ultrassonográfico, para monitorar queixas, volume e crescimento dos miomas.\\nB) proceder à miomectomia por via laparoscópica, dada a presença de miomas subserosos e intramurais concomitantes.\\nC) realizar histerectomia com salpingectomia bilateral, dado o tamanho do útero, o histórico de gestações e a idade da paciente.\\nD) indicar uso de antifibrinolítico no período da menstruação, para prevenir sangramentos abundantes devido aos miomas intramurais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 590,
+    "total_tokens": 843,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

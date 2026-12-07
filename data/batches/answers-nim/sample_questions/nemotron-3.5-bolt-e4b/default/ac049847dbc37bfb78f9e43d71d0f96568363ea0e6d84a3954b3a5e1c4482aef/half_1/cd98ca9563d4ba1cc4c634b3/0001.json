@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:18.477672+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "37501c8e1478c62f7b84b42ed349929c2fc5a56bbfde5faf8d473f402574233d",
+  "elapsed_seconds": 7.502,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais claros de sepse (febre, taquicardia, taquipneia, hipotensão arterial - PA 88x48 mmHg) secundária a uma pneumonia aspirativa (tosse, roncos, estertores crepitantes, histórico de broncoaspiração). A hipotensão (PA sistólica < 90 mmHg) em contexto de infecção é um sinal de choque séptico. A prioridade imediata no manejo do choque séptico é a ressuscitação volêmica com cristaloides intravenosos (bolus de cristaloides) para restaurar a perfusão tecidual, conforme diretrizes de sepse (Sepsis-3). A desidratação (+2/+4) e o descoramento de mucosas (+1/+4) corroboram a necessidade de reposição volêmica. As outras opções são inadequadas como conduta *inicial* prioritária: A) Terapia renal não é indicada inicialmente; C) Hemotransfusão é reservada para anemia grave ou instabilidade hemodinâmica refratária, não sendo a primeira linha; D) Corticoides são considerados em choque refratário ou suspeita de insuficiência adrenal, mas a ressuscitação volêmica deve vir primeiro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais claros de sepse (febre, taquicardia, taquipneia, hipotensão arterial - PA 88x48 mmHg) secundária a uma pneumonia aspirativa (tosse, roncos, estertores crepitantes, histórico de broncoaspiração). A hipotensão (PA sistólica < 90 mmHg) em contexto de infecção é um sinal de choque séptico. A prioridade imediata no manejo do choque séptico é a ressuscitação volêmica com cristaloides intravenosos (bolus de cristaloides) para restaurar a perfusão tecidual, conforme diretrizes de sepse (Sepsis-3). A desidratação (+2/+4) e o descoramento de mucosas (+1/+4) corroboram a necessidade de reposição volêmica. As outras opções são inadequadas como conduta *inicial* prioritária: A) Terapia renal não é indicada inicialmente; C) Hemotransfusão é reservada para anemia grave ou instabilidade hemodinâmica refratária, não sendo a primeira linha; D) Corticoides são considerados em choque refratário ou suspeita de insuficiência adrenal, mas a ressuscitação volêmica deve vir primeiro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9fd4961b-3345-4c57-8e7c-44284c864400",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 508,
+    "total_tokens": 784,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:10:29.390253+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_80",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8f3ba383a2d81a29b3051f0ad9cc651df3848c70e0d7367c753a96778fce115f",
+  "elapsed_seconds": 6.664,
+  "text": "{\"answer\": \"B\", \"justification\": \"A vacinação contra o HPV no Brasil segue o calendário do Programa Nacional de Imunizações (PNI). A vacina é prioritariamente oferecida para meninas e meninos na faixa etária de 9 a 14 anos. A menina de 13 anos está na faixa etária correta para iniciar o esquema vacinal. O menino de 8 anos ainda não atingiu a idade mínima (9 anos) para o início da vacinação pelo PNI, mas a questão pede a orientação correta para ambos na visita. No entanto, considerando as opções, a alternativa B sugere que ambos podem receber a primeira dose e agendar a segunda em 60 dias, o que reflete o esquema vacinal padrão (geralmente duas doses, com intervalo específico, mas a primeira dose pode ser administrada se a idade for adequada). Contudo, é crucial notar que o menino de 8 anos *não* está na faixa etária recomendada pelo PNI (9-14 anos). Se considerarmos estritamente o PNI, a menina pode receber a primeira dose, mas o menino deve aguardar. Analisando as opções: A é incorreta (esquema não é dose única). C é incorreta (menina deve ser vacinada). B sugere que ambos podem receber a primeira dose, o que é incorreto para o menino de 8 anos. Portanto, a opção D (Nenhuma das demais alternativas está correta) seria a mais tecnicamente precisa, pois o menino de 8 anos não deve ser vacinado ainda. No entanto, em provas de múltipla escolha, se houver uma falha na formulação das opções, deve-se buscar a que menos erra ou a que reflete o princípio da vacinação. Dado que a menina de 13 anos deve ser vacinada, e a opção B é a única que permite a vacinação imediata para a menina e estabelece um esquema de duas doses, ela é a mais próxima do protocolo, *assumindo* que a questão ignora a restrição etária do menino de 8 anos ou que ele será incluído no esquema posterior. Contudo, a restrição etária do menino (8 anos < 9 anos) invalida a opção B. Portanto, a alternativa D é a correta, pois nem A, B nem C estão totalmente corretas de acordo com o PNI (menino de 8 anos não pode ser vacinado). Reavaliando as opções sob a ótica estrita do PNI: Menina (13 anos) $\\rightarrow$ Pode iniciar. Menino (8 anos) $\\rightarrow$ Não pode iniciar. Opção B falha por incluir o menino de 8 anos. Opção D é a mais correta tecnicamente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A vacinação contra o HPV no Brasil segue o calendário do Programa Nacional de Imunizações (PNI). A vacina é prioritariamente oferecida para meninas e meninos na faixa etária de 9 a 14 anos. A menina de 13 anos está na faixa etária correta para iniciar o esquema vacinal. O menino de 8 anos ainda não atingiu a idade mínima (9 anos) para o início da vacinação pelo PNI, mas a questão pede a orientação correta para ambos na visita. No entanto, considerando as opções, a alternativa B sugere que ambos podem receber a primeira dose e agendar a segunda em 60 dias, o que reflete o esquema vacinal padrão (geralmente duas doses, com intervalo específico, mas a primeira dose pode ser administrada se a idade for adequada). Contudo, é crucial notar que o menino de 8 anos *não* está na faixa etária recomendada pelo PNI (9-14 anos). Se considerarmos estritamente o PNI, a menina pode receber a primeira dose, mas o menino deve aguardar. Analisando as opções: A é incorreta (esquema não é dose única). C é incorreta (menina deve ser vacinada). B sugere que ambos podem receber a primeira dose, o que é incorreto para o menino de 8 anos. Portanto, a opção D (Nenhuma das demais alternativas está correta) seria a mais tecnicamente precisa, pois o menino de 8 anos não deve ser vacinado ainda. No entanto, em provas de múltipla escolha, se houver uma falha na formulação das opções, deve-se buscar a que menos erra ou a que reflete o princípio da vacinação. Dado que a menina de 13 anos deve ser vacinada, e a opção B é a única que permite a vacinação imediata para a menina e estabelece um esquema de duas doses, ela é a mais próxima do protocolo, *assumindo* que a questão ignora a restrição etária do menino de 8 anos ou que ele será incluído no esquema posterior. Contudo, a restrição etária do menino (8 anos < 9 anos) invalida a opção B. Portanto, a alternativa D é a correta, pois nem A, B nem C estão totalmente corretas de acordo com o PNI (menino de 8 anos não pode ser vacinado). Reavaliando as opções sob a ótica estrita do PNI: Menina (13 anos) $\rightarrow$ Pode iniciar. Menino (8 anos) $\rightarrow$ Não pode iniciar. Opção B falha por incluir o menino de 8 anos. Opção D é a mais correta tecnicamente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2e995297-7294-446d-a4cc-7c71e2ba91f4",
+  "usage": {
+    "completion_tokens": 587,
+    "prompt_tokens": 283,
+    "total_tokens": 870,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

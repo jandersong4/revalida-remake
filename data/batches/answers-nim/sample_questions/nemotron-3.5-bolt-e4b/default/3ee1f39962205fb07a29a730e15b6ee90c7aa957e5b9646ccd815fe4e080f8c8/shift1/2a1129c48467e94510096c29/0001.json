@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:12.128906+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f2eb26dbd55ad22e5f534ff67df526114896d25b492d7733024a2b1d4eb762bd",
+  "elapsed_seconds": 2.447,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta TSH elevado (6,0 mUI/L) e T4 livre dentro da normalidade (0,8 ng/dL), caracterizando hipotireoidismo subclínico. O tratamento com levotiroxina em hipotireoidismo subclínico é geralmente reservado para pacientes com sintomas claros, fatores de risco cardiovascular significativos ou em gestação, o que não é o caso principal aqui (apenas fadiga discreta e ganho de peso, sem sinais clínicos francos). Além disso, o uso recente de amiodarona é um fator de risco conhecido para disfunção tireoidiana (hipotireoidismo induzido por medicamento), o que deve ser considerado na etiologia. Portanto, a conduta inicial correta é a observação e orientação, e não a insulinização imediata com levotiroxina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta TSH elevado (6,0 mUI/L) e T4 livre dentro da normalidade (0,8 ng/dL), caracterizando hipotireoidismo subclínico. O tratamento com levotiroxina em hipotireoidismo subclínico é geralmente reservado para pacientes com sintomas claros, fatores de risco cardiovascular significativos ou em gestação, o que não é o caso principal aqui (apenas fadiga discreta e ganho de peso, sem sinais clínicos francos). Além disso, o uso recente de amiodarona é um fator de risco conhecido para disfunção tireoidiana (hipotireoidismo induzido por medicamento), o que deve ser considerado na etiologia. Portanto, a conduta inicial correta é a observação e orientação, e não a insulinização imediata com levotiroxina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b851c285-06af-485b-b2f9-6206e82aa418",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 418,
+    "total_tokens": 608,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

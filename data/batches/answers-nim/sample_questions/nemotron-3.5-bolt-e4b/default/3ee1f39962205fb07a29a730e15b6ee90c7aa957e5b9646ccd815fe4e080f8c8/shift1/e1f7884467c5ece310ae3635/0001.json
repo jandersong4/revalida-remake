@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:41.539255+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "675f819e6317c986109913e70b490b25e822bf4e8f05a9686b320ba0082aebcd",
+  "elapsed_seconds": 4.811,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está em UTI após cirurgia abdominal e apresenta febre com instabilidade hemodinâmica. Em pacientes críticos, a sepse é a principal hipótese etiológica de febre. A fonte da infecção em um paciente pós-cirúrgico abdominal pode ser abdominal, pulmonar, urinária ou hematogênica. No entanto, diante de instabilidade hemodinâmica (sinais de sepse/choque séptico), a investigação inicial prioritária deve ser a identificação da fonte bacteriana no sangue, o que é feito pela hemocultura. Embora ultrassonografia de abdome (A) e radiografia de tórax (B) sejam importantes para localizar focar a infecção, a hemocultura (C) é essencial para guiar o tratamento antibiótico empírico imediato em um paciente instável. A urocultura (D) é menos provável como causa primária sem queixas urinárias e a hemocultura abrange a infecção sistêmica mais urgente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está em UTI após cirurgia abdominal e apresenta febre com instabilidade hemodinâmica. Em pacientes críticos, a sepse é a principal hipótese etiológica de febre. A fonte da infecção em um paciente pós-cirúrgico abdominal pode ser abdominal, pulmonar, urinária ou hematogênica. No entanto, diante de instabilidade hemodinâmica (sinais de sepse/choque séptico), a investigação inicial prioritária deve ser a identificação da fonte bacteriana no sangue, o que é feito pela hemocultura. Embora ultrassonografia de abdome (A) e radiografia de tórax (B) sejam importantes para localizar focar a infecção, a hemocultura (C) é essencial para guiar o tratamento antibiótico empírico imediato em um paciente instável. A urocultura (D) é menos provável como causa primária sem queixas urinárias e a hemocultura abrange a infecção sistêmica mais urgente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-624d680d-6e41-4edf-92a6-eed87baeedf7",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 264,
+    "total_tokens": 485,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

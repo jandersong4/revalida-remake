@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:37.601111+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e7613e2b525e2074352928cbf24f1bf7f6d4b9c9c4c8162baa42f6b7fec6059c",
+  "elapsed_seconds": 1.988,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com as diretrizes atuais de rastreamento do câncer do colo do útero (como as do Instituto Nacional de Câncer - INCA e diretrizes internacionais), o manejo para o resultado ASC-US (Atipias de Células Escamosas de Significado Indeterminado) em uma paciente de primeira consulta, assintomática e sem fatores de risco adicionais, é a repetição do exame citopatológico em 6 (ou 12) meses. Se a alteração persistir na repetição, então indica-se a colposcopia. A alternativa D descreve corretamente esse protocolo de vigilância inicial com repetição em 6 meses e colposcopia caso a alteração persista, ao contrário da alternativa B que sugere 12 meses como primeira repetição (embora o tempo possa variar, a sequência de repetição seguida de colposcopia é a conduta padrão). A alternativa C pularia a repetição inicial desnecessária, e a A não seria a conduta adequada para ASC-US sem outras indicações.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes atuais de rastreamento do câncer do colo do útero (como as do Instituto Nacional de Câncer - INCA e diretrizes internacionais), o manejo para o resultado ASC-US (Atipias de Células Escamosas de Significado Indeterminado) em uma paciente de primeira consulta, assintomática e sem fatores de risco adicionais, é a repetição do exame citopatológico em 6 (ou 12) meses. Se a alteração persistir na repetição, então indica-se a colposcopia. A alternativa D descreve corretamente esse protocolo de vigilância inicial com repetição em 6 meses e colposcopia caso a alteração persista, ao contrário da alternativa B que sugere 12 meses como primeira repetição (embora o tempo possa variar, a sequência de repetição seguida de colposcopia é a conduta padrão). A alternativa C pularia a repetição inicial desnecessária, e a A não seria a conduta adequada para ASC-US sem outras indicações.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-37c7ce30-3d09-4377-bdc1-66f3ce93f129",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 445,
+    "total_tokens": 689,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

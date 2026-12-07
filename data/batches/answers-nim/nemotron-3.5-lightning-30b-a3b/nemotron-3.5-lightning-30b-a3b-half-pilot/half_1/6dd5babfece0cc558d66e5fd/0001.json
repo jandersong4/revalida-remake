@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:03:24.548376+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_6",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "47bc0de3cf2e9634d1767fdf2bc4bbf622b1d4f1adac9d03b01278b1c4db07ea",
+  "elapsed_seconds": 2.883,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta deficiência congênita de IgA e histórico de alergia à penicilina, fatores de risco para reações adversas graves com antibióticos beta-lactâmicos. O tratamento falhou com o esquema padrão (omeprazol, amoxicilina e claritromicina). O esquema de resgate mais adequado para esse cenário, considerando alergia a penicilina e a necessidade de erradicação de H. pylori resistente, é o tratamento de quatro fármacos (subcitrato de bismuto coloidal, doxiciclina e metronidazol associados a um inibidor de bomba de prótons), conforme recomendações de diretrizes internacionais para falha de primeira linha, especialmente em pacientes com contraindicação a penicilinas. A alternativa C é a única que utiliza esse esquema quádruplo apropriado e evita o uso de amoxicilina/claritromicina, que já falharam e a paciente é alérgica à penicilina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta deficiência congênita de IgA e histórico de alergia à penicilina, fatores de risco para reações adversas graves com antibióticos beta-lactâmicos. O tratamento falhou com o esquema padrão (omeprazol, amoxicilina e claritromicina). O esquema de resgate mais adequado para esse cenário, considerando alergia a penicilina e a necessidade de erradicação de H. pylori resistente, é o tratamento de quatro fármacos (subcitrato de bismuto coloidal, doxiciclina e metronidazol associados a um inibidor de bomba de prótons), conforme recomendações de diretrizes internacionais para falha de primeira linha, especialmente em pacientes com contraindicação a penicilinas. A alternativa C é a única que utiliza esse esquema quádruplo apropriado e evita o uso de amoxicilina/claritromicina, que já falharam e a paciente é alérgica à penicilina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-dba5c486-753a-44c1-a501-17f2c2df7151",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 415,
+    "total_tokens": 654,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_55",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "fe50ee697c21f17e9770f2e0a834adc3d428a502bf1792ef99fc6648f531e9bb",
+  "timestamp": "2026-11-27T13:53:46.910655+00:00",
+  "raw_response": {
+    "id": "chatcmpl-05dc9872-33cf-4e99-b0b3-23be760b2a8f",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Quanto ao vírus HPV, suas formas de imunização e diagnóstico, em um contexto de avaliação de conhecimento sobre as vacinas e métodos diagnósticos disponíveis no Brasil, assinale a afirmativa correta.\\nA) a vacina anti-HPV quadrivalente consegue imunizar contra quatro tipos virais de alto grau, o que a torna indicada para pessoas de até 45 anos de idade.\\nB) a vacina anti-HPV quadrivalente, apesar de proteger contra os tipos não oncogênicos 6 e 11 do HPV, tem a mesma eficácia que a bivalente na prevenção das lesões intraepiteliais do colo uterino.\\nC) as mulheres vacinadas contra o HPV não têm mais a necessidade de realizar o exame de Papanicolau, pois, mesmo que tenham contato com o vírus, elas não desenvolvem a doença.\\nD) uma desvantagem da pesquisa do DNA-HPV é a necessidade de profissional treinado na coleta, o que dificultaria o acesso a mulheres com dificuldades geográficas e resistentes à coleta por profissional de saúde.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787628,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 229,
+      "prompt_tokens": 434,
+      "total_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-05dc9872-33cf-4e99-b0b3-23be760b2a8f",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Quanto ao vírus HPV, suas formas de imunização e diagnóstico, em um contexto de avaliação de conhecimento sobre as vacinas e métodos diagnósticos disponíveis no Brasil, assinale a afirmativa correta.\\nA) a vacina anti-HPV quadrivalente consegue imunizar contra quatro tipos virais de alto grau, o que a torna indicada para pessoas de até 45 anos de idade.\\nB) a vacina anti-HPV quadrivalente, apesar de proteger contra os tipos não oncogênicos 6 e 11 do HPV, tem a mesma eficácia que a bivalente na prevenção das lesões intraepiteliais do colo uterino.\\nC) as mulheres vacinadas contra o HPV não têm mais a necessidade de realizar o exame de Papanicolau, pois, mesmo que tenham contato com o vírus, elas não desenvolvem a doença.\\nD) uma desvantagem da pesquisa do DNA-HPV é a necessidade de profissional treinado na coleta, o que dificultaria o acesso a mulheres com dificuldades geográficas e resistentes à coleta por profissional de saúde.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 434,
+    "total_tokens": 663,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

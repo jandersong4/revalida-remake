@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:26.546994+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cbb824af2a2d26c875ba3a1451c7e51bb2c38067b6e49e09a590b8587813fb75",
+  "elapsed_seconds": 3.13,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais e sintomas de pré-eclâmpsia grave (PA $\\\\ge$ 160/100 mmHg, cefaleia intensa e escotomas/pontos pretos), com proteinúria. O tratamento inicial da hipertensão (hidralazina) é adequado, mas a conduta essencial e urgente em casos de pré-eclâmpsia grave, especialmente com sintomas neurológicos (cefaleia intensa, escotomas), é a profilaxia de convulsões (eclâmpsia) com sulfato de magnésio. O sulfato de magnésio não só previne convulsões, mas também possui efeitos anti-hipertensivos e sedativos, sendo o tratamento padrão ouro para este quadro. Analgésicos e benzodiazepínicos (opção C) não substituem o sulfato de magnésio como profilaxia de eclâmpsia. Aguardar o efeito do anti-hipertensivo (opção D) é insuficiente, pois o risco de eclâmpsia é imediato. Portanto, a prescrição de sulfato de magnésio é a conduta necessária e prioritária além do controle pressórico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas de pré-eclâmpsia grave (PA $\\ge$ 160/100 mmHg, cefaleia intensa e escotomas/pontos pretos), com proteinúria. O tratamento inicial da hipertensão (hidralazina) é adequado, mas a conduta essencial e urgente em casos de pré-eclâmpsia grave, especialmente com sintomas neurológicos (cefaleia intensa, escotomas), é a profilaxia de convulsões (eclâmpsia) com sulfato de magnésio. O sulfato de magnésio não só previne convulsões, mas também possui efeitos anti-hipertensivos e sedativos, sendo o tratamento padrão ouro para este quadro. Analgésicos e benzodiazepínicos (opção C) não substituem o sulfato de magnésio como profilaxia de eclâmpsia. Aguardar o efeito do anti-hipertensivo (opção D) é insuficiente, pois o risco de eclâmpsia é imediato. Portanto, a prescrição de sulfato de magnésio é a conduta necessária e prioritária além do controle pressórico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7f1ef337-11de-498e-80e5-f5dc52ab748c",
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 451,
+    "total_tokens": 707,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

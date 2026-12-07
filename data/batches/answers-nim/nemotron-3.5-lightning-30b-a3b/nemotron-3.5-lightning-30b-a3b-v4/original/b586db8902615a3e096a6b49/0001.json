@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:01:43.053053+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_59",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ce2be396510061e8b3dcc75e142df685a7c45c1bec898dc0d3f700eb2210323b",
+  "elapsed_seconds": 9.371,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente possui histórico familiar de câncer de mama em mãe diagnosticada antes dos 50 anos, o que a classifica como mulher de alto risco. Segundo as diretrizes de rastreamento de câncer de mama, o início da mamografia deve ser antecipado para 10 anos antes da idade em que o parente foi diagnosticado (ou seja, aos 35 anos) ou a partir dos 30-35 anos, com exames anuais. A conduta mais adequada é iniciar o rastreamento precoce, mantendo o acompanhamento clínico, mas priorizando a mamografia precoce devido ao fator de risco familiar. As outras alternativas não consideram adequadamente o histórico familiar como fator de risco para início precoce do rastreamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente possui histórico familiar de câncer de mama em mãe diagnosticada antes dos 50 anos, o que a classifica como mulher de alto risco. Segundo as diretrizes de rastreamento de câncer de mama, o início da mamografia deve ser antecipado para 10 anos antes da idade em que o parente foi diagnosticado (ou seja, aos 35 anos) ou a partir dos 30-35 anos, com exames anuais. A conduta mais adequada é iniciar o rastreamento precoce, mantendo o acompanhamento clínico, mas priorizando a mamografia precoce devido ao fator de risco familiar. As outras alternativas não consideram adequadamente o histórico familiar como fator de risco para início precoce do rastreamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d24102b6-8220-4c0c-8d03-d8f6217f725c",
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 439,
+    "total_tokens": 619,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

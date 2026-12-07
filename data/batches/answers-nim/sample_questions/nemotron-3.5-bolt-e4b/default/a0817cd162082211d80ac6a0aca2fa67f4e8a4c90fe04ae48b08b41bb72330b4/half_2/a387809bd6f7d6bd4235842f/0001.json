@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:43.948487+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9e1bcc3cb2bee5fd59af5f1e9fe5abcd1f951ae52335c0eecb18aec4b640adec",
+  "elapsed_seconds": 3.774,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (dor em QID, febre, leucocitose, PCR elevada) é altamente sugestivo de apendicite aguda, apesar da ultrassonografia ser inconclusiva. O sinal de Blumberg (dor à descompressão brusca) não está presente, mas o sinal de Rovsing (dor em QID com palpação no quadrante inferior esquerdo) ou a dor à flexão da coxa direita (sinal de Psoas positivo) são sugestivos de inflamação apendicular. Dada a alta suspeita clínica e a falha do exame de imagem inicial (USG), a Tomografia Computadorizada (TC) abdominal com contraste é o padrão-ouro para confirmar ou excluir apendicite aguda e outras patologias abdominais, sendo superior à radiografia (que é pouco sensível para apendicite não complicada) e mais informativa que a simples observação após 24 horas sem confirmação diagnóstica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (dor em QID, febre, leucocitose, PCR elevada) é altamente sugestivo de apendicite aguda, apesar da ultrassonografia ser inconclusiva. O sinal de Blumberg (dor à descompressão brusca) não está presente, mas o sinal de Rovsing (dor em QID com palpação no quadrante inferior esquerdo) ou a dor à flexão da coxa direita (sinal de Psoas positivo) são sugestivos de inflamação apendicular. Dada a alta suspeita clínica e a falha do exame de imagem inicial (USG), a Tomografia Computadorizada (TC) abdominal com contraste é o padrão-ouro para confirmar ou excluir apendicite aguda e outras patologias abdominais, sendo superior à radiografia (que é pouco sensível para apendicite não complicada) e mais informativa que a simples observação após 24 horas sem confirmação diagnóstica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0c4fc02c-777c-45b0-bae9-1f4190661521",
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 406,
+    "total_tokens": 623,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

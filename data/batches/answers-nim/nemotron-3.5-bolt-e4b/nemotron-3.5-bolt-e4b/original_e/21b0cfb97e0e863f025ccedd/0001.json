@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:42:26.906912+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c96c8deb34f817ac39da6285ba05e85c87a7b39c56fd461d6f428907e4fb3d50",
+  "elapsed_seconds": 4.509,
+  "text": "{\"answer\": \"D\", \"justification\": \"A frequência cardíaca fetal (FCF) de 100 bpm, mesmo em um período de 10 minutos, está na faixa de bradicardia (abaixo de 110 bpm, sendo 110-160 bpm o normal). No entanto, a cardiotocografia (CTG) mostrou parâmetros normais, exceto a linha de base em 102 bpm por 10 minutos. A bradicardia isolada, sem alterações nos padrões de variabilidade ou desacelerações, e na ausência de outros sinais de sofrimento fetal (como acidose, hipóxia ou alterações na CTG), geralmente não indica sofrimento fetal agudo que exija intervenção imediata drástica (como cesariana ou tocolíticos). A conduta inicial para bradicardia transitória ou discreta, sem sinais de estresse fetal, é otimizar a oxigenação materna e mudar a posição da gestante (que pode melhorar o fluxo uteroplacentário), seguida de reavaliação em curto prazo. As opções A e B são inadequadas pois tratam como sofrimento agudo sem evidência clara. A opção C (tocolíticos) é reservada para hiperatividade uterina, não para bradicardia isolada. Portanto, a monitorização otimizada (oxigênio e mudança de posição) é a conduta mais segura e apropriada inicialmente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A frequência cardíaca fetal (FCF) de 100 bpm, mesmo em um período de 10 minutos, está na faixa de bradicardia (abaixo de 110 bpm, sendo 110-160 bpm o normal). No entanto, a cardiotocografia (CTG) mostrou parâmetros normais, exceto a linha de base em 102 bpm por 10 minutos. A bradicardia isolada, sem alterações nos padrões de variabilidade ou desacelerações, e na ausência de outros sinais de sofrimento fetal (como acidose, hipóxia ou alterações na CTG), geralmente não indica sofrimento fetal agudo que exija intervenção imediata drástica (como cesariana ou tocolíticos). A conduta inicial para bradicardia transitória ou discreta, sem sinais de estresse fetal, é otimizar a oxigenação materna e mudar a posição da gestante (que pode melhorar o fluxo uteroplacentário), seguida de reavaliação em curto prazo. As opções A e B são inadequadas pois tratam como sofrimento agudo sem evidência clara. A opção C (tocolíticos) é reservada para hiperatividade uterina, não para bradicardia isolada. Portanto, a monitorização otimizada (oxigênio e mudança de posição) é a conduta mais segura e apropriada inicialmente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5856b039-aade-4ef7-ac72-704845ebe3c3",
+  "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 420,
+    "total_tokens": 727,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

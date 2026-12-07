@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:37.614598+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0d04c32fb157cc5248358595bef85fee837e782df67a88a3ff6a36ae0f654c1d",
+  "elapsed_seconds": 4.521,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta um quadro de síndrome coronariana aguda (dor torácica, ECG com supradesnível de ST em V2-V6, que indica infarto de parede anterior/anterolateral). Os sinais vitais (PA 85/50 mmHg, FC 110 bpm) e os achados físicos (crepitações bibasais, terceira bulha) indicam insuficiência cardíaca aguda e choque. A administração de terapia antiplaquetária e anticoagulante, seguida de trombólise, não reverteu o quadro, e houve piora com rebaixamento do nível de consciência e hipotensão persistente. O supradesnível de ST em V2-V6 sugere infarto extenso do ventrículo esquerdo (VE). A disfunção grave do VE leva à incapacidade de bombear sangue eficientemente para a circulação sistêmica, resultando em choque cardiogênico (hipotensão refratária e sinais de congestão pulmonar - crepitações). As outras opções são menos prováveis: A) AAS não causa hipercalemia. B) Rotura de septo interventricular geralmente causa insuficiência cardíaca direita aguda e desvio de fluxo, não o quadro predominante de insuficiência esquerda com congestão pulmonar. C) A medicação inicial (AAS, clopidogrel, heparina) é padrão para IAM de parede anterior/anterolateral, e não há indicação clara de IAM de VD que justifique a piora com essa terapia. Portanto, a instalação de choque cardiogênico secundário à disfunção ventricular esquerda é a melhor explicação para a deterioração clínica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um quadro de síndrome coronariana aguda (dor torácica, ECG com supradesnível de ST em V2-V6, que indica infarto de parede anterior/anterolateral). Os sinais vitais (PA 85/50 mmHg, FC 110 bpm) e os achados físicos (crepitações bibasais, terceira bulha) indicam insuficiência cardíaca aguda e choque. A administração de terapia antiplaquetária e anticoagulante, seguida de trombólise, não reverteu o quadro, e houve piora com rebaixamento do nível de consciência e hipotensão persistente. O supradesnível de ST em V2-V6 sugere infarto extenso do ventrículo esquerdo (VE). A disfunção grave do VE leva à incapacidade de bombear sangue eficientemente para a circulação sistêmica, resultando em choque cardiogênico (hipotensão refratária e sinais de congestão pulmonar - crepitações). As outras opções são menos prováveis: A) AAS não causa hipercalemia. B) Rotura de septo interventricular geralmente causa insuficiência cardíaca direita aguda e desvio de fluxo, não o quadro predominante de insuficiência esquerda com congestão pulmonar. C) A medicação inicial (AAS, clopidogrel, heparina) é padrão para IAM de parede anterior/anterolateral, e não há indicação clara de IAM de VD que justifique a piora com essa terapia. Portanto, a instalação de choque cardiogênico secundário à disfunção ventricular esquerda é a melhor explicação para a deterioração clínica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1ca6578b-b170-4153-bed1-d7a9f23008a0",
+  "usage": {
+    "completion_tokens": 362,
+    "prompt_tokens": 428,
+    "total_tokens": 790,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

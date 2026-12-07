@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:45.159047+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_3",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b5eb85e8ec7fbeb7438fb9653c1fd0e1d478bfc3ec59976b602bfdb6383b6f89",
+  "elapsed_seconds": 2.711,
+  "text": "{\"answer\": \"B\", \"justification\": \"Os achados clínicos (palidez, língua lisa) e laboratoriais (anemia macrocítica, neutropenia com hipersegmentação de neutrófilos e plaquetopenia) são altamente sugestivos de anemia megaloblástica. A causa mais provável, dado o relato de uso exclusivo de leite de cabra in natura, é deficiência de vitamina B12 ou folato, pois esses nutrientes são essenciais para a síntese de DNA e maturação celular. O mielograma normal ajuda a diferenciar de síndromes mielodisplásicas. O tratamento padrão para reverter a anemia megaloblástica é a suplementação de vitamina B12 e/ou folato. As outras opções não correspondem ao quadro clínico/laboratorial (ex: ferro para anemia ferropriva, zinco/ácido ascórbico para deficiências específicas, vitamina E/iodo não são o tratamento primário para megaloblastose).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Os achados clínicos (palidez, língua lisa) e laboratoriais (anemia macrocítica, neutropenia com hipersegmentação de neutrófilos e plaquetopenia) são altamente sugestivos de anemia megaloblástica. A causa mais provável, dado o relato de uso exclusivo de leite de cabra in natura, é deficiência de vitamina B12 ou folato, pois esses nutrientes são essenciais para a síntese de DNA e maturação celular. O mielograma normal ajuda a diferenciar de síndromes mielodisplásicas. O tratamento padrão para reverter a anemia megaloblástica é a suplementação de vitamina B12 e/ou folato. As outras opções não correspondem ao quadro clínico/laboratorial (ex: ferro para anemia ferropriva, zinco/ácido ascórbico para deficiências específicas, vitamina E/iodo não são o tratamento primário para megaloblastose).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fef183ba-c638-4ea2-83d4-a97136c570dd",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 337,
+    "total_tokens": 546,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

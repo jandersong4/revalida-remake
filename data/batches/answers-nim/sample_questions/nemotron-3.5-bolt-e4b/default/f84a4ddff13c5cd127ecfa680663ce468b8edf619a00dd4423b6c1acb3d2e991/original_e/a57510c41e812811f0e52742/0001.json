@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:46.187443+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1969fd741e1da26fa407b273354658a8483777b067dc01f3ca1914759fbd8306",
+  "elapsed_seconds": 3.876,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta lesão de alto grau (ASCUS/HSIL) detectada por citologia, confirmada por colposcopia com área de mosaico grosseiro (sugestivo de displasia/neoplasia intraepitelial cervical - NIC). O tratamento padrão para lesões de alto grau, especialmente quando bem delimitadas e de pequeno tamanho (0,7 cm), é a exérese da zona de transformação (EZT) com alça de alta frequência (LEEP - Loop Electrosurgical Excision Procedure). Este procedimento permite a remoção da lesão com margem de segurança adequada e é menos invasivo que a conização a frio (que é mais indicada para lesões maiores ou quando a LEEP não é viável) ou a amputação. A repetição da citologia (C) é inadequada, pois a lesão é clinicamente significativa e requer tratamento imediato. A conização a frio (B) é uma opção, mas a LEEP (A) é o método preferencial para lesões de baixo volume e bem definidas. A amputação (D) é um tratamento extremo e não indicado neste caso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta lesão de alto grau (ASCUS/HSIL) detectada por citologia, confirmada por colposcopia com área de mosaico grosseiro (sugestivo de displasia/neoplasia intraepitelial cervical - NIC). O tratamento padrão para lesões de alto grau, especialmente quando bem delimitadas e de pequeno tamanho (0,7 cm), é a exérese da zona de transformação (EZT) com alça de alta frequência (LEEP - Loop Electrosurgical Excision Procedure). Este procedimento permite a remoção da lesão com margem de segurança adequada e é menos invasivo que a conização a frio (que é mais indicada para lesões maiores ou quando a LEEP não é viável) ou a amputação. A repetição da citologia (C) é inadequada, pois a lesão é clinicamente significativa e requer tratamento imediato. A conização a frio (B) é uma opção, mas a LEEP (A) é o método preferencial para lesões de baixo volume e bem definidas. A amputação (D) é um tratamento extremo e não indicado neste caso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a0dfef58-ba57-4909-9d82-3a76c146c32d",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 371,
+    "total_tokens": 622,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

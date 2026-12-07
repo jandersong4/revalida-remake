@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:20.974124+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_4",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e04c585340ba72693523fd31413f1abb885ae791701c685b82017daca092d786",
+  "elapsed_seconds": 2.583,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta atraso menstrual de 7 semanas e um nível de beta-hCG de 23.400 mIU/mL, indicando uma gestação intrauterina viável. O sangramento vaginal vermelho vivo em pequena quantidade, associado a dor abdominal leve e intermitente, sem sinais de instabilidade hemodinâmica, é característico de ameaça de aborto. O colo uterino fechado e a ausência de expulsão de tecido confirmam que não é um aborto incompleto ou em evolução. A conduta inicial para ameaça de aborto, na ausência de sinais de complicação (como dor intensa ou instabilidade), é o repouso relativo e acompanhamento clínico com monitoramento do hCG e da evolução do sangramento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta atraso menstrual de 7 semanas e um nível de beta-hCG de 23.400 mIU/mL, indicando uma gestação intrauterina viável. O sangramento vaginal vermelho vivo em pequena quantidade, associado a dor abdominal leve e intermitente, sem sinais de instabilidade hemodinâmica, é característico de ameaça de aborto. O colo uterino fechado e a ausência de expulsão de tecido confirmam que não é um aborto incompleto ou em evolução. A conduta inicial para ameaça de aborto, na ausência de sinais de complicação (como dor intensa ou instabilidade), é o repouso relativo e acompanhamento clínico com monitoramento do hCG e da evolução do sangramento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-43e3f1bc-00b1-4c5e-965a-8440f545accd",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 393,
+    "total_tokens": 566,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

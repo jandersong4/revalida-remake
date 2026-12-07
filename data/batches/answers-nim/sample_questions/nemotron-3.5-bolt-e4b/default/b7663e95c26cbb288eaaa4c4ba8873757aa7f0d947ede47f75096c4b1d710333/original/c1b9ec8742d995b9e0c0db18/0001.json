@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:29.620326+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c653a092dd8a001769a761c0c5a548982331c39f57a4ec4fd9579052b1021461",
+  "elapsed_seconds": 3.022,
+  "text": "{\"answer\": \"D\", \"justification\": \"De acordo com as diretrizes atuais do rastreamento do câncer de colo uterino (como as do Ministério da Saúde e protocolos clínicos), a presença de ASCUS (Células Escamosas Atípicas de Significado Indeterminado) em mulheres na faixa etária apresentada (32 anos) não exige, inicialmente, uma repetição imediata em 12 meses (opção B) ou um encaminhamento direto para colposcopia (opção C), a menos que haja outros fatores de risco ou persistência da alteração. O manejo padrão para ASCUS em mulheres jovens é a repetição do exame citopatológico em um intervalo mais curto, geralmente 6 meses. Se a alteração persistir após este segundo exame, o próximo passo é a colposcopia para investigação mais detalhada. A repetição imediata no momento da consulta (opção A) não é prática clínica recomendada, pois o resultado já foi obtido e a conduta deve ser baseada em protocolos de seguimento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes atuais do rastreamento do câncer de colo uterino (como as do Ministério da Saúde e protocolos clínicos), a presença de ASCUS (Células Escamosas Atípicas de Significado Indeterminado) em mulheres na faixa etária apresentada (32 anos) não exige, inicialmente, uma repetição imediata em 12 meses (opção B) ou um encaminhamento direto para colposcopia (opção C), a menos que haja outros fatores de risco ou persistência da alteração. O manejo padrão para ASCUS em mulheres jovens é a repetição do exame citopatológico em um intervalo mais curto, geralmente 6 meses. Se a alteração persistir após este segundo exame, o próximo passo é a colposcopia para investigação mais detalhada. A repetição imediata no momento da consulta (opção A) não é prática clínica recomendada, pois o resultado já foi obtido e a conduta deve ser baseada em protocolos de seguimento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6ba20bb7-a592-4d91-8bcf-f098d93bef63",
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 470,
+    "total_tokens": 693,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

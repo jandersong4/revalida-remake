@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:37.458507+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7834dbe274aba75f98d6e30cb7d4dacc2337b779452f31f800d4f528328472a7",
+  "elapsed_seconds": 2.373,
+  "text": "{\"answer\": \"B\", \"justification\": \"A prioridade inicial no atendimento a vítimas de inalação de fumaça (evidenciada por rouquidão, fuligem no escarro e queimaduras faciais/respiratórias) é a avaliação das vias aéreas (ABC - Airway, Breathing, Circulation). A presença de sinais de lesão por inalação (rouquidão, fuligem) indica risco iminente de edema de via aérea superior, que pode levar à obstrução e morte. Portanto, a prioridade absoluta é garantir a permeabilidade das vias aéreas e a oxigenação, o que pode exigir intubação precoce, e não apenas o resfriamento da queimadura (A), cobertura estéril (C) ou acesso venoso (D) como primeira medida. As medidas de tratamento de queimadura (resfriamento, cobertura) são secundárias à estabilização respiratória em casos de inalação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A prioridade inicial no atendimento a vítimas de inalação de fumaça (evidenciada por rouquidão, fuligem no escarro e queimaduras faciais/respiratórias) é a avaliação das vias aéreas (ABC - Airway, Breathing, Circulation). A presença de sinais de lesão por inalação (rouquidão, fuligem) indica risco iminente de edema de via aérea superior, que pode levar à obstrução e morte. Portanto, a prioridade absoluta é garantir a permeabilidade das vias aéreas e a oxigenação, o que pode exigir intubação precoce, e não apenas o resfriamento da queimadura (A), cobertura estéril (C) ou acesso venoso (D) como primeira medida. As medidas de tratamento de queimadura (resfriamento, cobertura) são secundárias à estabilização respiratória em casos de inalação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f47f2910-0e15-4bcc-821e-a4cb56c580a6",
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 355,
+    "total_tokens": 560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

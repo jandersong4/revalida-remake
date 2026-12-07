@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:43.410171+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "84a87864a42fe5b9d3cbb609e34192793150d6af958760509083fab9595f607a",
+  "elapsed_seconds": 3.015,
+  "text": "{\"answer\": \"D\", \"justification\": \"A colestiramina é um sequestrante de ácidos biliares que, ao se ligar a eles, impede a reabsorção intestinal (circulação entero-hepática) de hormônios tireoidianos (T4 e T3), promovendo sua excreção fecal. Isso é útil em casos de tireotoxicose grave refratária ao metimazol, especialmente antes de cirurgia, como a tireoidectomia. O radioiodo (A) é usado para destruição tecidual, não para controle rápido da tireotoxicose. A dexametasona (B) é um corticosteroide, não o agente específico para inibir a circulação entero-hepática de hormônios tireoidianos. O metimazol (C) foi explicitamente contraindicado/ineficaz no caso apresentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A colestiramina é um sequestrante de ácidos biliares que, ao se ligar a eles, impede a reabsorção intestinal (circulação entero-hepática) de hormônios tireoidianos (T4 e T3), promovendo sua excreção fecal. Isso é útil em casos de tireotoxicose grave refratária ao metimazol, especialmente antes de cirurgia, como a tireoidectomia. O radioiodo (A) é usado para destruição tecidual, não para controle rápido da tireotoxicose. A dexametasona (B) é um corticosteroide, não o agente específico para inibir a circulação entero-hepática de hormônios tireoidianos. O metimazol (C) foi explicitamente contraindicado/ineficaz no caso apresentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4118da73-89a1-4be8-a7c4-dd96bd756e07",
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 316,
+    "total_tokens": 501,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_3",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 12,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "b696c307c7cf089bf13f6ff294523b9235be7eee830cd90a3f249285094f626b",
+  "timestamp": "2026-11-27T05:01:28.066014+00:00",
+  "raw_response": {
+    "id": "chatcmpl-7ab63b3b-5ea7-442c-92ac-9620d2d49c7a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma paciente pediátrica, a avaliação do desenvolvimento puberal revelou crescimento mamário precoce associado a avanço da idade óssea. Qual a correta classificação desse quadro?\\nA) Puberdade precoce central, pois o crescimento das mamas está associado a avanço da idade óssea.\\nB) Telarca isolada precoce, pois a diferença entre a idade óssea e a idade cronológica não é significativa.\\nC) Telarca isolada precoce, pois o crescimento das mamas foi um achado isolado na investigação da paciente.\\nD) Puberdade precoce central, pois, além da telarca, há também sinais de pubarca, o que sugere ativação do eixo hormonal.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755688,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 160,
+      "prompt_tokens": 347,
+      "total_tokens": 507,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-7ab63b3b-5ea7-442c-92ac-9620d2d49c7a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma paciente pediátrica, a avaliação do desenvolvimento puberal revelou crescimento mamário precoce associado a avanço da idade óssea. Qual a correta classificação desse quadro?\\nA) Puberdade precoce central, pois o crescimento das mamas está associado a avanço da idade óssea.\\nB) Telarca isolada precoce, pois a diferença entre a idade óssea e a idade cronológica não é significativa.\\nC) Telarca isolada precoce, pois o crescimento das mamas foi um achado isolado na investigação da paciente.\\nD) Puberdade precoce central, pois, além da telarca, há também sinais de pubarca, o que sugere ativação do eixo hormonal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 347,
+    "total_tokens": 507,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

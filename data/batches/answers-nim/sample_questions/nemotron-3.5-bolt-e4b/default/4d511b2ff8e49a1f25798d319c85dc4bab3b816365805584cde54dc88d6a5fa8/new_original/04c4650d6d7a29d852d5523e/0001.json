@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:20:18.772758+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "842eb69f8ef64adfab2f9cc2c45dba23c914bc8e1fd281c2882155da22ce5893",
+  "elapsed_seconds": 3.285,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é Rh negativo (O-) e o parceiro é Rh positivo (A+). Em gestações com fator Rh incompatível, a profilaxia com imunoglobulina anti-D (RhoGAM) deve ser administrada, idealmente, na primeira consulta ou no terceiro trimestre (geralmente entre 28 e 32 semanas), para prevenir a sensibilização materna. No entanto, como a paciente não possui histórico pré-natal e exames, o primeiro passo é realizar os exames laboratoriais necessários, incluindo a tipagem sanguínea e, crucialmente, a pesquisa de anticorpos irregulares (screening e teste de Coombs indireto) para determinar se houve sensibilização prévia. A administração da imunoglobulina anti-D deve ser feita *após* a avaliação laboratorial inicial, e não apenas com base no risco teórico. Portanto, a conduta correta é realizar a imunização e, simultaneamente, encaminhar para o acompanhamento pré-natal completo, incluindo a dosagem dos anticorpos irregulares, para monitorar a situação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é Rh negativo (O-) e o parceiro é Rh positivo (A+). Em gestações com fator Rh incompatível, a profilaxia com imunoglobulina anti-D (RhoGAM) deve ser administrada, idealmente, na primeira consulta ou no terceiro trimestre (geralmente entre 28 e 32 semanas), para prevenir a sensibilização materna. No entanto, como a paciente não possui histórico pré-natal e exames, o primeiro passo é realizar os exames laboratoriais necessários, incluindo a tipagem sanguínea e, crucialmente, a pesquisa de anticorpos irregulares (screening e teste de Coombs indireto) para determinar se houve sensibilização prévia. A administração da imunoglobulina anti-D deve ser feita *após* a avaliação laboratorial inicial, e não apenas com base no risco teórico. Portanto, a conduta correta é realizar a imunização e, simultaneamente, encaminhar para o acompanhamento pré-natal completo, incluindo a dosagem dos anticorpos irregulares, para monitorar a situação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9604837b-fa76-4859-94b2-4c08c85e49ef",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 370,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

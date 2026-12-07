@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:06.135080+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "703260071fde6ee582ec6664e668cf4e2028a29115bd0539dce6b8cb8d3d7250",
+  "elapsed_seconds": 5.176,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta instabilidade hemodinâmica (PA 90/60 mmHg, FC 120 bpm, extremidades frias) secundária a sangramento digestivo alto ativo (Forrest Ia), mesmo após estabilização inicial. O sangramento ativo e a instabilidade exigem manejo agressivo e imediato. A conduta mais adequada em um cenário onde o tratamento endoscópico imediato não está disponível é a estabilização em Terapia Intensiva (UTI), uso de Inibidor de Bomba de Prótons (IBP) em dose alta (IV) para controle da coagulação e preparação imediata para intervenção cirúrgica, que é o tratamento definitivo para sangramento ativo refratário ou instável. A opção C (angiografia/embolização) é uma alternativa, mas a instabilidade hemodinâmica grave e o sangramento ativo em um serviço sem capacidade endoscópica imediata priorizam a estabilização máxima (UTI) e a via cirúrgica como plano B imediato, enquanto a opção B engloba a estabilização crítica e a via definitiva (cirurgia) quando a endoscopia falha ou não é possível.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta instabilidade hemodinâmica (PA 90/60 mmHg, FC 120 bpm, extremidades frias) secundária a sangramento digestivo alto ativo (Forrest Ia), mesmo após estabilização inicial. O sangramento ativo e a instabilidade exigem manejo agressivo e imediato. A conduta mais adequada em um cenário onde o tratamento endoscópico imediato não está disponível é a estabilização em Terapia Intensiva (UTI), uso de Inibidor de Bomba de Prótons (IBP) em dose alta (IV) para controle da coagulação e preparação imediata para intervenção cirúrgica, que é o tratamento definitivo para sangramento ativo refratário ou instável. A opção C (angiografia/embolização) é uma alternativa, mas a instabilidade hemodinâmica grave e o sangramento ativo em um serviço sem capacidade endoscópica imediata priorizam a estabilização máxima (UTI) e a via cirúrgica como plano B imediato, enquanto a opção B engloba a estabilização crítica e a via definitiva (cirurgia) quando a endoscopia falha ou não é possível.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7405a1a5-9ece-4176-964f-07675edd427f",
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 362,
+    "total_tokens": 625,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

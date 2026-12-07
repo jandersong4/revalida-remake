@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:00:19.201049+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b7c3a6a731d8b02275343e5f04209e909e194211dbd078a27f6f2102767b574c",
+  "elapsed_seconds": 2.078,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta anemia megaloblástica, evidenciada pela hemoglobina baixa, hematócrito e hemácias reduzidos, associada a um volume corpuscular médio (VCM) aumentado (113 fL), caracterizando anemia macrocítica. A presença de plurissegmentação dos neutrófilos na hematoscopia é um achado clássico de deficiência de ácido fólico (ou vitamina B12). Embora o paciente tenha hipotireoidismo de Hashimoto, a endocrinologista confirmou o controle euthyroidiano, descartando a tireoidose como causa da anemia. A anemia hemolítica autoimune (alternativa B) seria caracterizada por anemia normocítica ou hipercromica, com possíveis achados como esferócitos e aumento da bilirrubina, mas não pela macrocitose e plurissegmentação. Portanto, a etiologia mais provável é a deficiência de ácido fólico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta anemia megaloblástica, evidenciada pela hemoglobina baixa, hematócrito e hemácias reduzidos, associada a um volume corpuscular médio (VCM) aumentado (113 fL), caracterizando anemia macrocítica. A presença de plurissegmentação dos neutrófilos na hematoscopia é um achado clássico de deficiência de ácido fólico (ou vitamina B12). Embora o paciente tenha hipotireoidismo de Hashimoto, a endocrinologista confirmou o controle euthyroidiano, descartando a tireoidose como causa da anemia. A anemia hemolítica autoimune (alternativa B) seria caracterizada por anemia normocítica ou hipercromica, com possíveis achados como esferócitos e aumento da bilirrubina, mas não pela macrocitose e plurissegmentação. Portanto, a etiologia mais provável é a deficiência de ácido fólico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6b08145a-a1c9-4c05-9cc8-0a046ab25511",
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 747,
+    "total_tokens": 964,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

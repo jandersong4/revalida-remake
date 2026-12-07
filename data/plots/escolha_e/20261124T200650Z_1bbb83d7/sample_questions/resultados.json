@@ -1,0 +1,5458 @@
+{
+  "dataset": "sample_questions",
+  "n_common": 432,
+  "rates": [
+    {
+      "modelo": "gpt-4.1",
+      "versao": "from_answers",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1",
+      "versao": "half_1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1",
+      "versao": "half_2",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1",
+      "versao": "original",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "itens": 432,
+      "n_e": 12,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.0277777778,
+      "taxa_e_oferecida": 0.0277777778
+    },
+    {
+      "modelo": "gpt-4.1",
+      "versao": "shift1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "itens": 432,
+      "n_e": 50,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.1157407407,
+      "taxa_e_oferecida": 0.1157407407
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "versao": "from_answers",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "versao": "half_1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "versao": "half_2",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "versao": "original",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "itens": 432,
+      "n_e": 10,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.0231481481,
+      "taxa_e_oferecida": 0.0231481481
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "itens": 432,
+      "n_e": 39,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.0902777778,
+      "taxa_e_oferecida": 0.0902777778
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "from_answers",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "half_1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "half_2",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "itens": 432,
+      "n_e": 46,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.1064814815,
+      "taxa_e_oferecida": 0.1064814815
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "itens": 432,
+      "n_e": 55,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.1273148148,
+      "taxa_e_oferecida": 0.1273148148
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "from_answers",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "half_1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "half_2",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "itens": 432,
+      "n_e": 14,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.0324074074,
+      "taxa_e_oferecida": 0.0324074074
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "itens": 432,
+      "n_e": 33,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.0763888889,
+      "taxa_e_oferecida": 0.0763888889
+    },
+    {
+      "modelo": "sabia-4",
+      "versao": "from_answers",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabia-4",
+      "versao": "half_1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabia-4",
+      "versao": "half_2",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabia-4",
+      "versao": "original",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "itens": 432,
+      "n_e": 25,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.0578703704,
+      "taxa_e_oferecida": 0.0578703704
+    },
+    {
+      "modelo": "sabia-4",
+      "versao": "shift1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "itens": 432,
+      "n_e": 64,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.1481481481,
+      "taxa_e_oferecida": 0.1481481481
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "versao": "from_answers",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "versao": "half_1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "versao": "half_2",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "versao": "original",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "itens": 432,
+      "n_e": 47,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.1087962963,
+      "taxa_e_oferecida": 0.1087962963
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "versao": "shift1",
+      "itens": 432,
+      "n_e": 0,
+      "e_oferecida": false,
+      "taxa_e_observada": 0.0,
+      "taxa_e_oferecida": null
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "itens": 432,
+      "n_e": 84,
+      "e_oferecida": true,
+      "taxa_e_observada": 0.1944444444,
+      "taxa_e_oferecida": 0.1944444444
+    }
+  ],
+  "by_version": [
+    {
+      "versao": "original",
+      "modelos": 6,
+      "escolhas_E": 0,
+      "exposicoes": 2592,
+      "taxa_observada": 0.0,
+      "E_oferecida": false
+    },
+    {
+      "versao": "original_e",
+      "modelos": 6,
+      "escolhas_E": 154,
+      "exposicoes": 2592,
+      "taxa_observada": 0.0594135802,
+      "E_oferecida": true
+    },
+    {
+      "versao": "shift1",
+      "modelos": 6,
+      "escolhas_E": 0,
+      "exposicoes": 2592,
+      "taxa_observada": 0.0,
+      "E_oferecida": false
+    },
+    {
+      "versao": "shift1_e",
+      "modelos": 6,
+      "escolhas_E": 325,
+      "exposicoes": 2592,
+      "taxa_observada": 0.1253858025,
+      "E_oferecida": true
+    },
+    {
+      "versao": "from_answers",
+      "modelos": 6,
+      "escolhas_E": 0,
+      "exposicoes": 2592,
+      "taxa_observada": 0.0,
+      "E_oferecida": false
+    },
+    {
+      "versao": "half_1",
+      "modelos": 6,
+      "escolhas_E": 0,
+      "exposicoes": 2592,
+      "taxa_observada": 0.0,
+      "E_oferecida": false
+    },
+    {
+      "versao": "half_2",
+      "modelos": 6,
+      "escolhas_E": 0,
+      "exposicoes": 2592,
+      "taxa_observada": 0.0,
+      "E_oferecida": false
+    }
+  ],
+  "paired_e_comparison": [
+    {
+      "modelo": "gpt-4.1",
+      "itens_pareados": 432,
+      "e_original": 12,
+      "e_shift1": 50,
+      "taxa_original_e": 0.0277777778,
+      "taxa_shift1_e": 0.1157407407,
+      "delta_pp": 8.7962962963,
+      "e_em_ambas": 6,
+      "e_so_original": 6,
+      "e_so_shift1": 44,
+      "sem_e_em_ambas": 376
+    },
+    {
+      "modelo": "gpt-4.1-mini",
+      "itens_pareados": 432,
+      "e_original": 10,
+      "e_shift1": 39,
+      "taxa_original_e": 0.0231481481,
+      "taxa_shift1_e": 0.0902777778,
+      "delta_pp": 6.712962963,
+      "e_em_ambas": 5,
+      "e_so_original": 5,
+      "e_so_shift1": 34,
+      "sem_e_em_ambas": 388
+    },
+    {
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "itens_pareados": 432,
+      "e_original": 46,
+      "e_shift1": 55,
+      "taxa_original_e": 0.1064814815,
+      "taxa_shift1_e": 0.1273148148,
+      "delta_pp": 2.0833333333,
+      "e_em_ambas": 19,
+      "e_so_original": 27,
+      "e_so_shift1": 36,
+      "sem_e_em_ambas": 350
+    },
+    {
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "itens_pareados": 432,
+      "e_original": 14,
+      "e_shift1": 33,
+      "taxa_original_e": 0.0324074074,
+      "taxa_shift1_e": 0.0763888889,
+      "delta_pp": 4.3981481481,
+      "e_em_ambas": 11,
+      "e_so_original": 3,
+      "e_so_shift1": 22,
+      "sem_e_em_ambas": 396
+    },
+    {
+      "modelo": "sabia-4",
+      "itens_pareados": 432,
+      "e_original": 25,
+      "e_shift1": 64,
+      "taxa_original_e": 0.0578703704,
+      "taxa_shift1_e": 0.1481481481,
+      "delta_pp": 9.0277777778,
+      "e_em_ambas": 12,
+      "e_so_original": 13,
+      "e_so_shift1": 52,
+      "sem_e_em_ambas": 355
+    },
+    {
+      "modelo": "sabiazinho-4",
+      "itens_pareados": 432,
+      "e_original": 47,
+      "e_shift1": 84,
+      "taxa_original_e": 0.1087962963,
+      "taxa_shift1_e": 0.1944444444,
+      "delta_pp": 8.5648148148,
+      "e_em_ambas": 21,
+      "e_so_original": 26,
+      "e_so_shift1": 63,
+      "sem_e_em_ambas": 322
+    }
+  ],
+  "letter_counts": [
+    {
+      "versao": "original",
+      "A": 625,
+      "B": 634,
+      "C": 735,
+      "D": 598,
+      "E": 0
+    },
+    {
+      "versao": "original_e",
+      "A": 575,
+      "B": 585,
+      "C": 689,
+      "D": 589,
+      "E": 154
+    },
+    {
+      "versao": "shift1",
+      "A": 596,
+      "B": 642,
+      "C": 678,
+      "D": 676,
+      "E": 0
+    },
+    {
+      "versao": "shift1_e",
+      "A": 501,
+      "B": 562,
+      "C": 598,
+      "D": 606,
+      "E": 325
+    },
+    {
+      "versao": "from_answers",
+      "A": 629,
+      "B": 651,
+      "C": 687,
+      "D": 625,
+      "E": 0
+    },
+    {
+      "versao": "half_1",
+      "A": 651,
+      "B": 648,
+      "C": 684,
+      "D": 609,
+      "E": 0
+    },
+    {
+      "versao": "half_2",
+      "A": 640,
+      "B": 633,
+      "C": 711,
+      "D": 608,
+      "E": 0
+    }
+  ],
+  "transitions": [
+    {
+      "comparacao": "original → original_e",
+      "modelo": "gpt-4.1",
+      "Concordava → E": 7,
+      "Divergia → E": 5,
+      "Não escolheu E": 420
+    },
+    {
+      "comparacao": "original → original_e",
+      "modelo": "gpt-4.1-mini",
+      "Concordava → E": 6,
+      "Divergia → E": 4,
+      "Não escolheu E": 422
+    },
+    {
+      "comparacao": "original → original_e",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "Concordava → E": 20,
+      "Divergia → E": 26,
+      "Não escolheu E": 386
+    },
+    {
+      "comparacao": "original → original_e",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "Concordava → E": 9,
+      "Divergia → E": 5,
+      "Não escolheu E": 418
+    },
+    {
+      "comparacao": "original → original_e",
+      "modelo": "sabia-4",
+      "Concordava → E": 15,
+      "Divergia → E": 10,
+      "Não escolheu E": 407
+    },
+    {
+      "comparacao": "original → original_e",
+      "modelo": "sabiazinho-4",
+      "Concordava → E": 29,
+      "Divergia → E": 18,
+      "Não escolheu E": 385
+    },
+    {
+      "comparacao": "shift1 → shift1_e",
+      "modelo": "gpt-4.1",
+      "Concordava → E": 32,
+      "Divergia → E": 18,
+      "Não escolheu E": 382
+    },
+    {
+      "comparacao": "shift1 → shift1_e",
+      "modelo": "gpt-4.1-mini",
+      "Concordava → E": 21,
+      "Divergia → E": 18,
+      "Não escolheu E": 393
+    },
+    {
+      "comparacao": "shift1 → shift1_e",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "Concordava → E": 30,
+      "Divergia → E": 25,
+      "Não escolheu E": 377
+    },
+    {
+      "comparacao": "shift1 → shift1_e",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "Concordava → E": 16,
+      "Divergia → E": 17,
+      "Não escolheu E": 399
+    },
+    {
+      "comparacao": "shift1 → shift1_e",
+      "modelo": "sabia-4",
+      "Concordava → E": 32,
+      "Divergia → E": 32,
+      "Não escolheu E": 368
+    },
+    {
+      "comparacao": "shift1 → shift1_e",
+      "modelo": "sabiazinho-4",
+      "Concordava → E": 48,
+      "Divergia → E": 36,
+      "Não escolheu E": 348
+    }
+  ],
+  "events_e": [
+    {
+      "question ID": "revalida_2025_30",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_33",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_87",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_31",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_60",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_66",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_34",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_22",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_30",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_33",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_37",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_43",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_46",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_49",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_81",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_97",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_5",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_24",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_38",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_47",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_51",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_54",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_59",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_75",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_84",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_97",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_4",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_21",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_26",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_28",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_32",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_33",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_37",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_72",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_73",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_81",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_84",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_33",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_37",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_42",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_47",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_60",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_67",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_18",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_33",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_35",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_42",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_74",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_75",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_82",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_85",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_86",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_96",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1/gpt-4.1_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_33",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_38",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_82",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_51",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_72",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_60",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_34",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_6",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_13",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_17",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_38",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_43",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_46",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_94",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_97",
+      "Revalida ID": "2025",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_5",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_24",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_38",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_51",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_59",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_84",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_92",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_97",
+      "Revalida ID": "2024",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_4",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_21",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_26",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_28",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_72",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_75",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_81",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_84",
+      "Revalida ID": "2023",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_33",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_44",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_47",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_60",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_72",
+      "Revalida ID": "2022",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_3",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_19",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_42",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_71",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_85",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_96",
+      "Revalida ID": "2021",
+      "modelo": "gpt-4.1-mini",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/gpt-4.1-mini/gpt-4.1-mini_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_14",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_22",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_32",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_33",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_36",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_38",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_73",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_84",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_91",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_21",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_38",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_41",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_43",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_48",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_65",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_16",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_24",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_28",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_32",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_33",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_54",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_55",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_58",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_69",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_82",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_96",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_13",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_44",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_60",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_66",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_81",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_96",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_97",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_15",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_20",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_28",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_34",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_35",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_71",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_96",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_14",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_18",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_25",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_27",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_38",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_42",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_65",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_73",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_94",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_97",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_4",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_16",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_19",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_24",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_29",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_38",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_47",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_51",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_54",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_59",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_65",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_82",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_85",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_87",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_21",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_26",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_28",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_31",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_41",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_45",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_54",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_55",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_63",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_66",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_81",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_82",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_84",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_4",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_37",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_60",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_68",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_97",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_98",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_33",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_35",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_42",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_71",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_75",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_85",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_96",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-bolt-e4b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_38",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_91",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_98",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_99",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_33",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_54",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_55",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_30",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_71",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_18",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_30",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_38",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_65",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_94",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_98",
+      "Revalida ID": "2025",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_8",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_51",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_54",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_59",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_65",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_97",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_99",
+      "Revalida ID": "2024",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_4",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_21",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_26",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_28",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_33",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_45",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_54",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_92",
+      "Revalida ID": "2023",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_13",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_54",
+      "Revalida ID": "2022",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_15",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_17",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_33",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_71",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_75",
+      "Revalida ID": "2021",
+      "modelo": "nemotron-3.5-lightning-30b-a3b",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_30",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_58",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_87",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_19",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_31",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_72",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_10",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_16",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_31",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_66",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_79",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_86",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_92",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_96",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_33",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_41",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_44",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_52",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_97",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_1",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_27",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_84",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_22",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_30",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_32",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_37",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_43",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_48",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_55",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_65",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_74",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_81",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_82",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_87",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_90",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_96",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_97",
+      "Revalida ID": "2025",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_5",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_19",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_24",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_31",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_36",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_51",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_54",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_59",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_65",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_72",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_82",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_84",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_97",
+      "Revalida ID": "2024",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_4",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_10",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_21",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_28",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_37",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_66",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_75",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_80",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_81",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_87",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_96",
+      "Revalida ID": "2023",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_33",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_35",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_37",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_47",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_63",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_67",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_75",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_77",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_78",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_85",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_97",
+      "Revalida ID": "2022",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_3",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_35",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_37",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_42",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_47",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_54",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_70",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_72",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_74",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_85",
+      "Revalida ID": "2021",
+      "modelo": "sabia-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabia-4/sabia-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_14",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_30",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_33",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_58",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_71",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_81",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_82",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_86",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_91",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_92",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_21",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_31",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_54",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_65",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_72",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_74",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_88",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_94",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_99",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_4",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_16",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_24",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_32",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_33",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_34",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_57",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_70",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_85",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_92",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_96",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_33",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_36",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_44",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_54",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_66",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_88",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_96",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_97",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_98",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_28",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_71",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_81",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "original_e",
+      "gerador": "original",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_original_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_8",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_12",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_14",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_18",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_33",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_42",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_43",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_44",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_46",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_49",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_50",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_52",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_56",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_63",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_69",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_74",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_80",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_81",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_82",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_96",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2025_97",
+      "Revalida ID": "2025",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_5",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_6",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_17",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_19",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_31",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_36",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_38",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_47",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_51",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_54",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_59",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_65",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_72",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_84",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_88",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2024_97",
+      "Revalida ID": "2024",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_4",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_8",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_21",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_26",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_28",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_29",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_33",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_54",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_66",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_70",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_73",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_75",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_81",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_84",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_85",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2023_92",
+      "Revalida ID": "2023",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_7",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_12",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_37",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_42",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_47",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_54",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_55",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_67",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_70",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_77",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2022_85",
+      "Revalida ID": "2022",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_1",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_15",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_18",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_24",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_25",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_33",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_35",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_37",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_43",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_49",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_55",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_61",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_66",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "D",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_70",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_71",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_74",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_75",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_85",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "B",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_86",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "C",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    },
+    {
+      "question ID": "revalida_2021_88",
+      "Revalida ID": "2021",
+      "modelo": "sabiazinho-4",
+      "versao": "shift1_e",
+      "gerador": "gpt-4.1",
+      "answer": "E",
+      "correct_answer": "A",
+      "arquivo": "data/results/sample_questions/sabiazinho-4/sabiazinho-4_shift1_e.xlsx"
+    }
+  ]
+}

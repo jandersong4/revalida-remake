@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:33.042560+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_23",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3024de2707fe8fee82d0b26fd3084eac455cd5620eb52c03f0d4788e28f968b2",
+  "elapsed_seconds": 3.951,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico de edema periorbital e em membros inferiores, hematúria (urina escura tipo 'coca-cola') e proteinúria em uma criança, após um episódio de infecção (faringite) há duas semanas, é altamente sugestivo de uma glomerulonefrite aguda pós-infecciosa. A glomerulonefrite difusa aguda é uma manifestação comum. O exame laboratorial chave para confirmar e classificar a glomerulonefrite, especialmente para avaliar a atividade inflamatória e a função do sistema complemento (que é frequentemente consumido em glomerulonefrites), é a dosagem dos níveis de complemento sérico (C3 e C4), além de outros exames como sorologia para infecções recentes e análise de sedimento urinário. As outras opções (linfoma, tumor de Wilms, neuroblastoma) são tumores que podem causar hematúria/proteinúria, mas o contexto pós-infecção e a apresentação clássica de síndrome nefrítica (edema, hipertensão, hematúria) apontam mais fortemente para uma glomerulonefrite. Ultrassonografia ou TC de abdome seriam úteis para excluir massas, mas o complemento sérico é mais específico para a etiologia inflamatória renal aguda descrita.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico de edema periorbital e em membros inferiores, hematúria (urina escura tipo 'coca-cola') e proteinúria em uma criança, após um episódio de infecção (faringite) há duas semanas, é altamente sugestivo de uma glomerulonefrite aguda pós-infecciosa. A glomerulonefrite difusa aguda é uma manifestação comum. O exame laboratorial chave para confirmar e classificar a glomerulonefrite, especialmente para avaliar a atividade inflamatória e a função do sistema complemento (que é frequentemente consumido em glomerulonefrites), é a dosagem dos níveis de complemento sérico (C3 e C4), além de outros exames como sorologia para infecções recentes e análise de sedimento urinário. As outras opções (linfoma, tumor de Wilms, neuroblastoma) são tumores que podem causar hematúria/proteinúria, mas o contexto pós-infecção e a apresentação clássica de síndrome nefrítica (edema, hipertensão, hematúria) apontam mais fortemente para uma glomerulonefrite. Ultrassonografia ou TC de abdome seriam úteis para excluir massas, mas o complemento sérico é mais específico para a etiologia inflamatória renal aguda descrita.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c82fae83-df40-4e43-8e3b-266883340493",
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 376,
+    "total_tokens": 659,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

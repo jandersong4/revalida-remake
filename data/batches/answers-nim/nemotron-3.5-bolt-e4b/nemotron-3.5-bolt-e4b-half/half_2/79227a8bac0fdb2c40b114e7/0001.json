@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:42.076977+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3761e93e589e53815eb79d5ac72e338260b9bc92084c4a412fe107b113fec946",
+  "elapsed_seconds": 2.751,
+  "text": "{\"answer\": \"D\", \"justification\": \"A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). É calculada pela razão entre o número de verdadeiros positivos (VP) e o número total de indivíduos doentes (Doentes Reais). No cenário apresentado: Total de doentes = 100; Verdadeiros Positivos (VP) = 98. Sensibilidade = (VP / Total de Doentes) * 100 = (98 / 100) * 100 = 98%. O valor de 90% refere-se à especificidade (verdadeiros negativos / total de não doentes = 90/100 = 90%).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). É calculada pela razão entre o número de verdadeiros positivos (VP) e o número total de indivíduos doentes (Doentes Reais). No cenário apresentado: Total de doentes = 100; Verdadeiros Positivos (VP) = 98. Sensibilidade = (VP / Total de Doentes) * 100 = (98 / 100) * 100 = 98%. O valor de 90% refere-se à especificidade (verdadeiros negativos / total de não doentes = 90/100 = 90%).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-23624a8e-51e4-45ad-bfab-392d20bee30c",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 361,
+    "total_tokens": 531,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

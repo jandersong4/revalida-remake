@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:26.009394+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cdb375a1eec820654967a240c484e043906d0b86d69321c23cf19955d1e28c77",
+  "elapsed_seconds": 3.33,
+  "text": "{\"answer\": \"B\", \"justification\": \"O ultrassom classificou a lesão como BI-RADS 2, o que indica achado benigno (cisto ou lesão simples). A descrição ultrassonográfica (lesão anecoica circunscrita, reforço acústico posterior, sem septações, sem fluxo ao Doppler) é altamente sugestiva de cisto simples. A conduta primária para BI-RADS 2 é o acompanhamento clínico e ultrassonográfico, não necessitando de intervenções mais complexas como ressonância ou mamografia imediata, especialmente em uma lesão pequena (2 cm). A paciente deve ser orientada sobre os fatores de risco (tabagismo) e cuidados gerais. As outras opções estão incorretas: A) Ressonância não é indicada para BI-RADS 2. C) As mamas não estão normais, há uma lesão detectada. D) O achado não é primariamente um adensamento mamário, mas sim uma lesão cística específica (BI-RADS 2). A orientação principal deve ser baseada no achado ultrassonográfico benigno, e não apenas em fatores de risco ou rastreamento geral, embora a cessação do tabagismo seja importante.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O ultrassom classificou a lesão como BI-RADS 2, o que indica achado benigno (cisto ou lesão simples). A descrição ultrassonográfica (lesão anecoica circunscrita, reforço acústico posterior, sem septações, sem fluxo ao Doppler) é altamente sugestiva de cisto simples. A conduta primária para BI-RADS 2 é o acompanhamento clínico e ultrassonográfico, não necessitando de intervenções mais complexas como ressonância ou mamografia imediata, especialmente em uma lesão pequena (2 cm). A paciente deve ser orientada sobre os fatores de risco (tabagismo) e cuidados gerais. As outras opções estão incorretas: A) Ressonância não é indicada para BI-RADS 2. C) As mamas não estão normais, há uma lesão detectada. D) O achado não é primariamente um adensamento mamário, mas sim uma lesão cística específica (BI-RADS 2). A orientação principal deve ser baseada no achado ultrassonográfico benigno, e não apenas em fatores de risco ou rastreamento geral, embora a cessação do tabagismo seja importante.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8ca9c56b-e609-4b41-b94d-caa3dda1b8ee",
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 671,
+    "total_tokens": 939,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

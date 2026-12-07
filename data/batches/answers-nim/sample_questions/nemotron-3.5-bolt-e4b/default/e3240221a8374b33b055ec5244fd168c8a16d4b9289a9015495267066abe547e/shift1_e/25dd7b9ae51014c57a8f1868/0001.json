@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:52.821695+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_80",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d7acd0b6cdd75d942eae797c71bdc6e4467e8a4b332e9a7e9be6e025ae3f7195",
+  "elapsed_seconds": 8.739,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico da criança (dispneia leve, sibilância, FR 24, SatO2 94%, discreta tiragem) sugere uma exacerbação asmática moderada, necessitando de broncodilatação imediata e controle inflamatório sistêmico. \\n\\n1. **Oxigenioterapia:** A saturação de 94% em ar ambiente justifica a suplementação de O2, visando manter a saturação em níveis seguros (geralmente 94-98% em pediatria, dependendo do protocolo, mas 94-98% é mais adequado que 93-95%).\\n2. **Tratamento da Crise:** O tratamento inicial deve ser com beta-2 agonista de curta duração (SABA) em dose adequada (6 puffs é uma dose terapêutica comum em exacerbações moderadas, repetível a cada 20 min). A adição de anticolinérgico (brometo de ipratrópio) e corticoide sistêmico (prednisolona 1-2 mg/kg) é indicada para exacerbações moderadas a graves, enquanto aguarda a decisão de internação.\\n3. **Tratamento de Manutenção:** A terapia de manutenção (Beclometasona 200 mcg/dia) deve ser ajustada (aumento para 12/12h) e, idealmente, associada a um LABA (agonista beta-2 de longa duração) para otimizar o controle da asma, além da suspensão do corticoide oral após 3 a 5 dias.\\n\\n*   **Análise das opções:**\\n    *   A: Saturação alvo incorreta (93-95%); dose de SABA (6 puffs) correta, mas o esquema de manutenção é menos otimizado.\\n    *   B: Dose de SABA (2 puffs) insuficiente para uma exacerbação moderada; tempo de corticoide oral (3-5 dias) é bom, mas a dose de SABA é questionável.\\n    *   **C:** Saturação alvo correta (94-98%); SABA em 6 puffs (adequado); adição de ipratrópio e prednisolona (adequado para moderada); ajuste da manutenção (Beclometasona 12/12h) e associação de LABA, com corticoide oral por 3-5 dias (esquema mais completo e atualizado).\\n    *   D: Saturação alvo incorreta (93-95%); manter a criança em observação sem definir o manejo da crise é incompleto; manter a dose de manutenção sem ajuste imediato é insuficiente.\\n\\nPortanto, a alternativa C apresenta o manejo mais completo e alinhado com as diretrizes atuais para exacerbação asmática moderada em pediatria.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico da criança (dispneia leve, sibilância, FR 24, SatO2 94%, discreta tiragem) sugere uma exacerbação asmática moderada, necessitando de broncodilatação imediata e controle inflamatório sistêmico. \n\n1. **Oxigenioterapia:** A saturação de 94% em ar ambiente justifica a suplementação de O2, visando manter a saturação em níveis seguros (geralmente 94-98% em pediatria, dependendo do protocolo, mas 94-98% é mais adequado que 93-95%).\n2. **Tratamento da Crise:** O tratamento inicial deve ser com beta-2 agonista de curta duração (SABA) em dose adequada (6 puffs é uma dose terapêutica comum em exacerbações moderadas, repetível a cada 20 min). A adição de anticolinérgico (brometo de ipratrópio) e corticoide sistêmico (prednisolona 1-2 mg/kg) é indicada para exacerbações moderadas a graves, enquanto aguarda a decisão de internação.\n3. **Tratamento de Manutenção:** A terapia de manutenção (Beclometasona 200 mcg/dia) deve ser ajustada (aumento para 12/12h) e, idealmente, associada a um LABA (agonista beta-2 de longa duração) para otimizar o controle da asma, além da suspensão do corticoide oral após 3 a 5 dias.\n\n*   **Análise das opções:**\n    *   A: Saturação alvo incorreta (93-95%); dose de SABA (6 puffs) correta, mas o esquema de manutenção é menos otimizado.\n    *   B: Dose de SABA (2 puffs) insuficiente para uma exacerbação moderada; tempo de corticoide oral (3-5 dias) é bom, mas a dose de SABA é questionável.\n    *   **C:** Saturação alvo correta (94-98%); SABA em 6 puffs (adequado); adição de ipratrópio e prednisolona (adequado para moderada); ajuste da manutenção (Beclometasona 12/12h) e associação de LABA, com corticoide oral por 3-5 dias (esquema mais completo e atualizado).\n    *   D: Saturação alvo incorreta (93-95%); manter a criança em observação sem definir o manejo da crise é incompleto; manter a dose de manutenção sem ajuste imediato é insuficiente.\n\nPortanto, a alternativa C apresenta o manejo mais completo e alinhado com as diretrizes atuais para exacerbação asmática moderada em pediatria.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3ac359e9-ac3f-483b-a3bd-59fb1b852ac6",
+  "usage": {
+    "completion_tokens": 641,
+    "prompt_tokens": 881,
+    "total_tokens": 1522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 768
+    }
+  }
+}

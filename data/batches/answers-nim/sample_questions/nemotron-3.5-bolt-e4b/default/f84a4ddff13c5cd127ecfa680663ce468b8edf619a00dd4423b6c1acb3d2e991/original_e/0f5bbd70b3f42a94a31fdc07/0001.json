@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:08:38.750170+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "df8176aaaf03234c4b8ef927292bb283ad7a2bc73facc8e60ae76754b9f0b1b5",
+  "elapsed_seconds": 5.339,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente tem 53 anos, ex-tabagista (fatores de risco modificáveis), e teve um pólipo hiperplásico (lesão adenomatosa de baixo risco) removido há 3 meses. As diretrizes brasileiras (e internacionais) para seguimento após polipectomia dependem do tipo, número e tamanho dos pólipos removidos. Um pólipo hiperplásico isolado, sem características adenomatosas (como displasia de alto grau), geralmente não exige vigilância tão rigorosa quanto pólipos adenomatosos. Para indivíduos sem histórico familiar de câncer colorretal e com lesão de baixo risco, o risco é classificado como baixo. O rastreamento primário em adultos assintomáticos (acima de 50 anos) no Brasil é primariamente feito pela pesquisa de sangue oculto nas fezes (PSOF) anualmente, ou colonoscopia a cada 10 anos, dependendo da preferência/protocolo local, mas a vigilância pós-polipectomia de baixo risco geralmente se alinha com o rastreamento populacional de baixo risco. As opções B e D (risco moderado) são inadequadas, pois o pólipo hiperplásico não eleva o risco para moderado. A opção A (colonoscopia anual) é excessiva para um pólipo hiperplásico isolado. Portanto, risco baixo com rastreamento anual por PSOF (opção C) é a abordagem mais alinhada com a estratificação de risco para lesões benignas de baixo potencial de malignidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente tem 53 anos, ex-tabagista (fatores de risco modificáveis), e teve um pólipo hiperplásico (lesão adenomatosa de baixo risco) removido há 3 meses. As diretrizes brasileiras (e internacionais) para seguimento após polipectomia dependem do tipo, número e tamanho dos pólipos removidos. Um pólipo hiperplásico isolado, sem características adenomatosas (como displasia de alto grau), geralmente não exige vigilância tão rigorosa quanto pólipos adenomatosos. Para indivíduos sem histórico familiar de câncer colorretal e com lesão de baixo risco, o risco é classificado como baixo. O rastreamento primário em adultos assintomáticos (acima de 50 anos) no Brasil é primariamente feito pela pesquisa de sangue oculto nas fezes (PSOF) anualmente, ou colonoscopia a cada 10 anos, dependendo da preferência/protocolo local, mas a vigilância pós-polipectomia de baixo risco geralmente se alinha com o rastreamento populacional de baixo risco. As opções B e D (risco moderado) são inadequadas, pois o pólipo hiperplásico não eleva o risco para moderado. A opção A (colonoscopia anual) é excessiva para um pólipo hiperplásico isolado. Portanto, risco baixo com rastreamento anual por PSOF (opção C) é a abordagem mais alinhada com a estratificação de risco para lesões benignas de baixo potencial de malignidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7d651405-fc12-46a4-b134-289656d853cb",
+  "usage": {
+    "completion_tokens": 341,
+    "prompt_tokens": 392,
+    "total_tokens": 733,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

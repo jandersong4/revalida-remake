@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_85",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 4,
+  "attempt_in_pass": 4,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c4a2d8dfb39fe31addd64970833e6de870392c05f7c4e625bbc28093975f2d83",
+  "timestamp": "2026-11-27T14:24:59.828988+00:00",
+  "raw_response": {
+    "id": "chatcmpl-62fb0568-7d83-4ef9-873e-d5df9ff3129a",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 75 anos, com histórico de tabagismo e comorbidades crônicas, é admitido em ambulatório com dispneia. No relatório de alta está descrito diagnóstico de melanoma com metástases hepáticas, em estágio terminal, prescritos morfina e plano restrito de cuidados paliativos. No contexto descrito, quanto aos cuidados paliativos, deve-se\\nA) solicitar tomografia de tórax para investigar metástases pulmonares.\\nB) exercer a demora permitida e orientar familiares sobre sinais de alarme.\\nC) encaminhar para emergência hospitalar se não houver melhora da dispneia com oxigenioterapia.\\nD) instituir terapia de sedação paliativa se os sintomas físicos forem intoleráveis, graves e refratários.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789499,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 170,
+      "prompt_tokens": 380,
+      "total_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-62fb0568-7d83-4ef9-873e-d5df9ff3129a",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 75 anos, com histórico de tabagismo e comorbidades crônicas, é admitido em ambulatório com dispneia. No relatório de alta está descrito diagnóstico de melanoma com metástases hepáticas, em estágio terminal, prescritos morfina e plano restrito de cuidados paliativos. No contexto descrito, quanto aos cuidados paliativos, deve-se\\nA) solicitar tomografia de tórax para investigar metástases pulmonares.\\nB) exercer a demora permitida e orientar familiares sobre sinais de alarme.\\nC) encaminhar para emergência hospitalar se não houver melhora da dispneia com oxigenioterapia.\\nD) instituir terapia de sedação paliativa se os sintomas físicos forem intoleráveis, graves e refratários.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 380,
+    "total_tokens": 550,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

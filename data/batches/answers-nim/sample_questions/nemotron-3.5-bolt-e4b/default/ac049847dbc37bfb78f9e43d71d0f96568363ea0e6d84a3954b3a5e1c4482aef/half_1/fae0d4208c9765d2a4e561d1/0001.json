@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:25.547117+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_57",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e778ee218f8ce1cb3e027f6f86ef91c9651b905f2fb010c4724f39cd8889db93",
+  "elapsed_seconds": 3.028,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta carcinoma de esôfago avançado, sem possibilidade de ressecção cirúrgica curativa, e desnutrição grave com dificuldade de ingestão oral. O objetivo primário é garantir suporte nutricional paliativo. A esofagectomia (A) e a tunelização (B) são procedimentos curativos ou de ressecção, inadequados para um quadro avançado sem possibilidade de cura. A esofagostomia (C) visa a passagem de material (como sonda) através do esôfago, mas a gastrostomia (D) é o método mais seguro, eficaz e padrão-ouro para garantir nutrição enteral em pacientes com obstrução esofágica avançada e disfagia grave, minimizando riscos associados à passagem de sondas esofágicas em lesões malignas avançadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta carcinoma de esôfago avançado, sem possibilidade de ressecção cirúrgica curativa, e desnutrição grave com dificuldade de ingestão oral. O objetivo primário é garantir suporte nutricional paliativo. A esofagectomia (A) e a tunelização (B) são procedimentos curativos ou de ressecção, inadequados para um quadro avançado sem possibilidade de cura. A esofagostomia (C) visa a passagem de material (como sonda) através do esôfago, mas a gastrostomia (D) é o método mais seguro, eficaz e padrão-ouro para garantir nutrição enteral em pacientes com obstrução esofágica avançada e disfagia grave, minimizando riscos associados à passagem de sondas esofágicas em lesões malignas avançadas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-10b7ba54-bfb0-43ce-8a73-5919c66bc7e2",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 344,
+    "total_tokens": 531,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

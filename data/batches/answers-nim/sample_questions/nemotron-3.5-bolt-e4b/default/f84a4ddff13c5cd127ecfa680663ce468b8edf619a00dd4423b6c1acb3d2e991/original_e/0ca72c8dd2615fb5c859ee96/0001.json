@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:00.405772+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "caba325ac1c4546711c94fdb964f9540dde32fda1da277c15573cdb7f0ad067d",
+  "elapsed_seconds": 4.607,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro clínico altamente sugestivo de Acidente Vascular Cerebral (AVC) isquêmico agudo (disartria e hemiparesia direita de início súbito há 3 horas). O fator de risco principal é a hipertensão arterial. A tomografia computadorizada (TC) de crânio negativa para sangramento é o critério inicial para elegibilidade ao tratamento trombolítico. Como o tempo de início dos sintomas é de 3 horas (dentro da janela terapêutica de 4,5 horas para Alteplase), a administração de Alteplase (rtPA) intravenosa é a conduta imediata padrão-ouro para reperfusão em AVC isquêmico agudo, desde que não haja contraindicações. As outras opções são inadequadas: A) Tratamento endovascular é reservado para grandes oclusões (LVOs) e geralmente é considerado após a avaliação inicial de trombolisadores. B) UTI é para instabilidade hemodinâmica grave, não para um quadro inicial estável. D) AAS é usado em AVC isquêmico, mas não substitui a terapia trombolítica na janela de 3 horas, e a observação em semi-intensiva é insuficiente para um evento agudo com potencial de dano cerebral significativo. Portanto, a administração de Alteplase é a conduta mais urgente e indicada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro clínico altamente sugestivo de Acidente Vascular Cerebral (AVC) isquêmico agudo (disartria e hemiparesia direita de início súbito há 3 horas). O fator de risco principal é a hipertensão arterial. A tomografia computadorizada (TC) de crânio negativa para sangramento é o critério inicial para elegibilidade ao tratamento trombolítico. Como o tempo de início dos sintomas é de 3 horas (dentro da janela terapêutica de 4,5 horas para Alteplase), a administração de Alteplase (rtPA) intravenosa é a conduta imediata padrão-ouro para reperfusão em AVC isquêmico agudo, desde que não haja contraindicações. As outras opções são inadequadas: A) Tratamento endovascular é reservado para grandes oclusões (LVOs) e geralmente é considerado após a avaliação inicial de trombolisadores. B) UTI é para instabilidade hemodinâmica grave, não para um quadro inicial estável. D) AAS é usado em AVC isquêmico, mas não substitui a terapia trombolítica na janela de 3 horas, e a observação em semi-intensiva é insuficiente para um evento agudo com potencial de dano cerebral significativo. Portanto, a administração de Alteplase é a conduta mais urgente e indicada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-69af49ba-7e5f-4852-a503-d85d79db293f",
+  "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 469,
+    "total_tokens": 770,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:46:03.292779+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_35",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "94504b10c9d44b979bd6da22b9351d57b563ba849b29d7e79c6d11ffc55fa41d",
+  "elapsed_seconds": 1.347,
+  "text": "{\"answer\":\"B\",\"justification\":\"De acordo com as diretrizes atuais de rastreamento de câncer de próstata, a realização de exames de PSA (Antígeno Prostático Específico) em homens assintomáticos não é recomendada rotineiramente, especialmente em indivíduos com mais de 70 anos ou com expectativa de vida limitada. Embora o paciente tenha histórico familiar (fator de risco), aos 68 anos, os potenciais danos dos exames de rastreamento (falsos positivos, sobrediagnóstico e tratamento desnecessário) geralmente superam os benefícios. A recomendação é evitar o rastreamento com PSA neste contexto. As outras alternativas sugerem exames de rotina ou procedimentos invasivos que não são indicados para este paciente assintomático com essa idade e perfil de risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "De acordo com as diretrizes atuais de rastreamento de câncer de próstata, a realização de exames de PSA (Antígeno Prostático Específico) em homens assintomáticos não é recomendada rotineiramente, especialmente em indivíduos com mais de 70 anos ou com expectativa de vida limitada. Embora o paciente tenha histórico familiar (fator de risco), aos 68 anos, os potenciais danos dos exames de rastreamento (falsos positivos, sobrediagnóstico e tratamento desnecessário) geralmente superam os benefícios. A recomendação é evitar o rastreamento com PSA neste contexto. As outras alternativas sugerem exames de rotina ou procedimentos invasivos que não são indicados para este paciente assintomático com essa idade e perfil de risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ae790fa0-4785-462c-97d6-a0cb324065af",
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 284,
+    "total_tokens": 469,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

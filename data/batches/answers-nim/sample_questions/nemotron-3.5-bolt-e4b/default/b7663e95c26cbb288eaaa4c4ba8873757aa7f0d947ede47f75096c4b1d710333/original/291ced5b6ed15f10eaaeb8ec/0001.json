@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:11.665246+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "84e1103060d5c69257d11ee5f5d3fb825f03a1a57ab1a38a083f9958ca9d563e",
+  "elapsed_seconds": 4.915,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente é histerectomizada, o que elimina a necessidade de proteção endometrial (contra câncer de endométrio), tornando a Terapia Hormonal Combinada (opção C) desnecessária e potencialmente mais arriscada. O raloxifeno (opção A) é um modulador seletivo do receptor de estrogênio (SERM) e não é a primeira linha para sintomas climatéricos intensos, nem há evidência robusta de benefício cognitivo primário que justifique sua escolha isolada. A opção D é incorreta, pois a histerectomia não contraindica a TH, e o uso de anti-inflamatórios para osteoartrite não é uma contraindicação absoluta para TH. A melhor abordagem, dado o histórico de risco cardiovascular baixo (nega HAS, DM, dislipidemia) e a ausência de contraindicações absolutas, é a terapia com estrogênio (como estradiol) por via transdérmica, que possui menor metabolização hepática e menor risco de eventos tromboembólicos em comparação com vias orais, sendo eficaz na redução dos sintomas climatéricos e na prevenção da osteoporose, que é uma preocupação comum na menopausa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é histerectomizada, o que elimina a necessidade de proteção endometrial (contra câncer de endométrio), tornando a Terapia Hormonal Combinada (opção C) desnecessária e potencialmente mais arriscada. O raloxifeno (opção A) é um modulador seletivo do receptor de estrogênio (SERM) e não é a primeira linha para sintomas climatéricos intensos, nem há evidência robusta de benefício cognitivo primário que justifique sua escolha isolada. A opção D é incorreta, pois a histerectomia não contraindica a TH, e o uso de anti-inflamatórios para osteoartrite não é uma contraindicação absoluta para TH. A melhor abordagem, dado o histórico de risco cardiovascular baixo (nega HAS, DM, dislipidemia) e a ausência de contraindicações absolutas, é a terapia com estrogênio (como estradiol) por via transdérmica, que possui menor metabolização hepática e menor risco de eventos tromboembólicos em comparação com vias orais, sendo eficaz na redução dos sintomas climatéricos e na prevenção da osteoporose, que é uma preocupação comum na menopausa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f9be8c67-526b-4dce-8f7a-7cfaf02a0424",
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 389,
+    "total_tokens": 655,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

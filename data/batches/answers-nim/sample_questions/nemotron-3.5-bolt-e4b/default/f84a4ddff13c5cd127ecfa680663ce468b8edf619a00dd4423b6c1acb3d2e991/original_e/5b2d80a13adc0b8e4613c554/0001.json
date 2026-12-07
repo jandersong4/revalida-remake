@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:07.560901+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d02ae4875250f7001a7489aa8e3a71a678ac59e33a99d5b2b53100e30fc241d6",
+  "elapsed_seconds": 3.425,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro de dor abdominal aguda em baixo ventre, náuseas/vômitos, sinais de instabilidade hemodinâmica (PA 100x55 mmHg, FC 110 bpm) e dor à descompressão brusca em fossa ilíaca direita. O histórico menstrual (DUM há 7 semanas) indica uma gestação. A presença de dor intensa, instabilidade e localização da dor em baixo ventre, associada a um histórico de DIP, torna a gestação ectópica rota a principal hipótese diagnóstica, sendo uma emergência cirúrgica. Embora a DIP seja um diagnóstico diferencial, a idade gestacional e os sinais de irritação peritoneal (descompressão brusca) em um contexto de gestação tornam a ectópica rota mais provável e urgente. A conduta correta para gestação ectópica rota é a intervenção cirúrgica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de dor abdominal aguda em baixo ventre, náuseas/vômitos, sinais de instabilidade hemodinâmica (PA 100x55 mmHg, FC 110 bpm) e dor à descompressão brusca em fossa ilíaca direita. O histórico menstrual (DUM há 7 semanas) indica uma gestação. A presença de dor intensa, instabilidade e localização da dor em baixo ventre, associada a um histórico de DIP, torna a gestação ectópica rota a principal hipótese diagnóstica, sendo uma emergência cirúrgica. Embora a DIP seja um diagnóstico diferencial, a idade gestacional e os sinais de irritação peritoneal (descompressão brusca) em um contexto de gestação tornam a ectópica rota mais provável e urgente. A conduta correta para gestação ectópica rota é a intervenção cirúrgica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9d58f973-7b44-4857-8c30-395e86c6318a",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 591,
+    "total_tokens": 795,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 480
+    }
+  }
+}

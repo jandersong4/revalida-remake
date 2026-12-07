@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:24.198123+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "aa60e65eb67b1148bcba3cbed41dac46a780be3613fc86596565ab65d764ae08",
+  "elapsed_seconds": 2.405,
+  "text": "{\"answer\": \"D\", \"justification\": \"A presença de IgG e IgM reagentes para toxoplasmose em gestante, sem histórico prévio, sugere infecção recente ou ativa. A avidez baixa do IgG é um forte indicativo de infecção recente (adquirida durante a gestação ou muito próxima dela), pois anticorpos mais antigos (imunidade remota) geralmente apresentam alta avidez. A infecção congênita por toxoplasmose é grave e requer tratamento imediato com a tríade pirimetamina + sulfadiazina + ácido folínico, conforme protocolos clínicos. Além disso, a gestante deve ser encaminhada para acompanhamento em serviço de referência em gestação de risco devido à gravidade da infecção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A presença de IgG e IgM reagentes para toxoplasmose em gestante, sem histórico prévio, sugere infecção recente ou ativa. A avidez baixa do IgG é um forte indicativo de infecção recente (adquirida durante a gestação ou muito próxima dela), pois anticorpos mais antigos (imunidade remota) geralmente apresentam alta avidez. A infecção congênita por toxoplasmose é grave e requer tratamento imediato com a tríade pirimetamina + sulfadiazina + ácido folínico, conforme protocolos clínicos. Além disso, a gestante deve ser encaminhada para acompanhamento em serviço de referência em gestação de risco devido à gravidade da infecção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8c7f362e-2690-47b3-b733-ce96b4355088",
+  "usage": {
+    "completion_tokens": 157,
+    "prompt_tokens": 343,
+    "total_tokens": 500,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

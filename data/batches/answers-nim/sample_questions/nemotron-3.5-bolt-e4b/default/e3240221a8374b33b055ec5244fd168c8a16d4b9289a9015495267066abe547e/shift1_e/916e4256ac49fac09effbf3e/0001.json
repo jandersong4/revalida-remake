@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:33.241383+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1adc7a596775fc63875c19886befd27ec2de1bfa34139b9275884d8cc4acae9c",
+  "elapsed_seconds": 3.325,
+  "text": "{\"answer\": \"D\", \"justification\": \"A laceração foi causada por uma faca de cozinha doméstica em ambiente domiciliar. Feridas em ambiente doméstico, mesmo que não apresentem sinais visíveis de infecção (como eritema, calor, dor intensa ou secreção purulenta) no momento do exame, são consideradas potencialmente contaminadas devido à presença de microrganismos ambientais (pó, utensílios, etc.). Elas não são classificadas como 'limpas' (que seriam cirurgias estéreis ou lesões muito controladas), nem 'infectadas' (que requerem sinais clínicos de infecção estabelecida). 'Contaminada' é um termo mais forte, geralmente reservado para feridas com alto risco de contaminação (ex: perfurocortantes sujos, solo). Portanto, 'potencialmente contaminada' é a classificação mais precisa para uma lesão doméstica recente sem sinais inflamatórios evidentes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A laceração foi causada por uma faca de cozinha doméstica em ambiente domiciliar. Feridas em ambiente doméstico, mesmo que não apresentem sinais visíveis de infecção (como eritema, calor, dor intensa ou secreção purulenta) no momento do exame, são consideradas potencialmente contaminadas devido à presença de microrganismos ambientais (pó, utensílios, etc.). Elas não são classificadas como 'limpas' (que seriam cirurgias estéreis ou lesões muito controladas), nem 'infectadas' (que requerem sinais clínicos de infecção estabelecida). 'Contaminada' é um termo mais forte, geralmente reservado para feridas com alto risco de contaminação (ex: perfurocortantes sujos, solo). Portanto, 'potencialmente contaminada' é a classificação mais precisa para uma lesão doméstica recente sem sinais inflamatórios evidentes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-059a33b5-5b27-4401-a99a-8cf4c3aba2ac",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 264,
+    "total_tokens": 468,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 160
+    }
+  }
+}

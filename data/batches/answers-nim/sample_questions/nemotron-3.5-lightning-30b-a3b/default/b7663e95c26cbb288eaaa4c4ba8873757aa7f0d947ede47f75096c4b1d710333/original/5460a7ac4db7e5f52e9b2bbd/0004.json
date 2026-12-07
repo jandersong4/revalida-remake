@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:24:22.057313+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "61d8afc15408875c6162ee977755192b4ce282890b6c70002a4607a979161419",
+  "elapsed_seconds": 1.563,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com as diretrizes de reanimação neonatal, quando o recém-nascido continua em apneia após a realização dos passos iniciais (posição, via aérea e estimulação) em até 30 segundos, a conduta adequada é iniciar imediatamente a ventilação com pressão positiva (VPP) por máscara. O oxigênio inalatório (A) não deve ser administrado antes da ventilação. O estímulo tátil (C) já foi realizado nos passos iniciais. A entubação traqueal (B) é indicada apenas se a ventilação por máscara falhar ou estiver contraindicada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes de reanimação neonatal, quando o recém-nascido continua em apneia após a realização dos passos iniciais (posição, via aérea e estimulação) em até 30 segundos, a conduta adequada é iniciar imediatamente a ventilação com pressão positiva (VPP) por máscara. O oxigênio inalatório (A) não deve ser administrado antes da ventilação. O estímulo tátil (C) já foi realizado nos passos iniciais. A entubação traqueal (B) é indicada apenas se a ventilação por máscara falhar ou estiver contraindicada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-15a71adb-4075-483d-94b0-41b6e729e63a",
+  "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 338,
+    "total_tokens": 492,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

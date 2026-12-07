@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:33:29.720304+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_40",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "344baedd7e47411484b60e35844d4b5e6e799c55aca1d78d7c241864ebd626d2",
+  "elapsed_seconds": 1.654,
+  "text": "{\"answer\":\"D\",\"justification\":\"Os resultados dos exames da paciente (AgHBs não reagente, Anti-HBc total não reagente e Anti-HBs reagente) são clássicos para o sorotipo de imunidade protetora contra o vírus da hepatite B. A presença de Anti-HBs indica a presença de anticorpos contra a superfície do vírus, que podem ter sido gerados por uma vacinação prévia ou por uma infecção resolvida anteriormente. Como a paciente não apresenta marcadores de infecção ativa ou recente (AgHBs e Anti-HBc total são negativos), não há indicação de hepatite aguda ou crônica. Portanto, a conduta correta é esclarecer a paciente de que ela é imune e não corre risco de infecção, mantendo o acompanhamento pré-natal rotineiro na USF.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Os resultados dos exames da paciente (AgHBs não reagente, Anti-HBc total não reagente e Anti-HBs reagente) são clássicos para o sorotipo de imunidade protetora contra o vírus da hepatite B. A presença de Anti-HBs indica a presença de anticorpos contra a superfície do vírus, que podem ter sido gerados por uma vacinação prévia ou por uma infecção resolvida anteriormente. Como a paciente não apresenta marcadores de infecção ativa ou recente (AgHBs e Anti-HBc total são negativos), não há indicação de hepatite aguda ou crônica. Portanto, a conduta correta é esclarecer a paciente de que ela é imune e não corre risco de infecção, mantendo o acompanhamento pré-natal rotineiro na USF.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-477aa05d-06d2-4354-9e7e-cb695e06beee",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 540,
+    "total_tokens": 732,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

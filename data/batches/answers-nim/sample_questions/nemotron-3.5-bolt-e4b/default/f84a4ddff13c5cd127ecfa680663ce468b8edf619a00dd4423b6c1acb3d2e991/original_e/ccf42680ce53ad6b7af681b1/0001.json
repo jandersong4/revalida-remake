@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:12.628771+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_13",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "77e004d7585ccfbe0b5538a020b3ee12f356e0de2ae5c1d43f15d14669d92aaa",
+  "elapsed_seconds": 5.063,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta uma emergência hipertensiva com sinais neurológicos focais (confusão mental, amaurose bilateral, cefaleia holocraniana) e hipertensão grave (240x160 mmHg). A TC e a RM mostram lesões isquêmicas/edema nos lobos occipitais, compatíveis com encefalopatia hipertensiva ou acidente vascular cerebral (AVC) hipertensivo. O tratamento inicial visa a redução controlada e segura da pressão arterial. A meta de redução da PA em emergências hipertensivas é gradual, não imediata em 2 horas (alternativa A incorreta). O sopro abdominal sugere feocromocitoma (tumor adrenal secretor), mas o quadro agudo é de encefalopatia hipertensiva, e a ressecção cirúrgica (alternativa B) não é o tratamento imediato da crise hipertensiva. A RM não indica trombose da artéria basilar (alternativa D incorreta), e a anticoagulação não é indicada em AVC hipertensivo agudo sem indicação clara de trombose ou embolia. Nicardipina (bloqueador de canal de cálcio) e Labetalol (alfa e beta bloqueador) são drogas de primeira linha, eficazes e seguras para redução intravenosa da PA em emergências hipertensivas, sendo excelentes escolhas (alternativa C correta).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta uma emergência hipertensiva com sinais neurológicos focais (confusão mental, amaurose bilateral, cefaleia holocraniana) e hipertensão grave (240x160 mmHg). A TC e a RM mostram lesões isquêmicas/edema nos lobos occipitais, compatíveis com encefalopatia hipertensiva ou acidente vascular cerebral (AVC) hipertensivo. O tratamento inicial visa a redução controlada e segura da pressão arterial. A meta de redução da PA em emergências hipertensivas é gradual, não imediata em 2 horas (alternativa A incorreta). O sopro abdominal sugere feocromocitoma (tumor adrenal secretor), mas o quadro agudo é de encefalopatia hipertensiva, e a ressecção cirúrgica (alternativa B) não é o tratamento imediato da crise hipertensiva. A RM não indica trombose da artéria basilar (alternativa D incorreta), e a anticoagulação não é indicada em AVC hipertensivo agudo sem indicação clara de trombose ou embolia. Nicardipina (bloqueador de canal de cálcio) e Labetalol (alfa e beta bloqueador) são drogas de primeira linha, eficazes e seguras para redução intravenosa da PA em emergências hipertensivas, sendo excelentes escolhas (alternativa C correta).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dfcc11b6-5482-4598-9266-86aa84aa3baf",
+  "usage": {
+    "completion_tokens": 312,
+    "prompt_tokens": 683,
+    "total_tokens": 995,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 576
+    }
+  }
+}

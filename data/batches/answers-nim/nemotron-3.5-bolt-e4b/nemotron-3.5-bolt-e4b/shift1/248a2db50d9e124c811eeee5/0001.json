@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:30.386938+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "947c10cda33c2aefbdc1dc99f7eff2ac01c10d2ad7468b6c53eade97d7f19836",
+  "elapsed_seconds": 2.129,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de mordedura de cão desconhecido em área rural, sem possibilidade de observação do animal, o risco de raiva é considerado alto. A profilaxia pós-exposição (PEP) deve ser iniciada imediatamente, que inclui a limpeza da ferida e o esquema vacinal antirrábico (geralmente com doses seriadas, conforme protocolo nacional). A observação do animal (A) não é possível. Dispensar a vacina (B) é inadequado devido ao risco. A administração de soro antirrábico (D) é reservada para casos de alto risco e geralmente é administrada em conjunto com a vacinação, mas a vacinação é o pilar primário da PEP em humanos, e a opção C reflete a conduta imediata e essencial para prevenção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de mordedura de cão desconhecido em área rural, sem possibilidade de observação do animal, o risco de raiva é considerado alto. A profilaxia pós-exposição (PEP) deve ser iniciada imediatamente, que inclui a limpeza da ferida e o esquema vacinal antirrábico (geralmente com doses seriadas, conforme protocolo nacional). A observação do animal (A) não é possível. Dispensar a vacina (B) é inadequado devido ao risco. A administração de soro antirrábico (D) é reservada para casos de alto risco e geralmente é administrada em conjunto com a vacinação, mas a vacinação é o pilar primário da PEP em humanos, e a opção C reflete a conduta imediata e essencial para prevenção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-67bef446-4ec8-4a44-8a37-f87dbf1b092f",
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 329,
+    "total_tokens": 510,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

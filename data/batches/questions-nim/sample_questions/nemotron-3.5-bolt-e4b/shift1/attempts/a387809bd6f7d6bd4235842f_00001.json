@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_22",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "2c07f4b78ecd9dc77b604bba618f55e88211c15f91d4bf9cba179a6a4f31b26c",
+  "timestamp": "2026-11-27T04:31:25.256475+00:00",
+  "raw_response": {
+    "id": "chatcmpl-309b9c49-6ac0-401c-8c3d-1a0da7bd2b5c",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente cirúrgico com suspeita de complicação pós-operatória abdominal, a primeira conduta diagnóstica mais adequada para avaliar a presença de coleções ou abscesso, considerando a estabilidade clínica inicial, é:\\nA) Solicitar radiografia do abdome em pé e deitado.\\nB) Substituir os antibióticos prescritos.\\nC) Manter os antibióticos prescritos e avaliar novos exames após 24 horas.\\nD) Solicitar tomografia computadorizada do abdome.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753885,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 557,
+      "total_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-309b9c49-6ac0-401c-8c3d-1a0da7bd2b5c",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente cirúrgico com suspeita de complicação pós-operatória abdominal, a primeira conduta diagnóstica mais adequada para avaliar a presença de coleções ou abscesso, considerando a estabilidade clínica inicial, é:\\nA) Solicitar radiografia do abdome em pé e deitado.\\nB) Substituir os antibióticos prescritos.\\nC) Manter os antibióticos prescritos e avaliar novos exames após 24 horas.\\nD) Solicitar tomografia computadorizada do abdome.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 557,
+    "total_tokens": 671,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

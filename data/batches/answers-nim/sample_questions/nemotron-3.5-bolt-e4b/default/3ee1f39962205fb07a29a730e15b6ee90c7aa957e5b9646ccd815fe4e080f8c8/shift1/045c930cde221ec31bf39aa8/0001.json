@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:12.206254+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_64",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5ca0615f0fd55f591111534f2874106c72323f38bcce0aa288567ae6ad96633c",
+  "elapsed_seconds": 2.8,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em gestantes HIV positivas com carga viral desconhecida e sem tempo hábil para iniciar TARV antes do parto, a conduta recomendada é a programação de parto cesariana em torno da 38ª semana de gestação. A profilaxia com zidovudina (AZT) deve ser administrada intravenosamente pelo menos 3 horas antes do procedimento cirúrgico para garantir a concentração adequada no feto. As outras opções estão incorretas: A) Indução tardia (38ª semana) sem programação cirúrgica pode ser menos ideal que a cesariana programada; C) Esperar até 40 semanas e administrar 1 hora antes é insuficiente; D) Aguardar o parto espontâneo sem profilaxia adequada ou programação não é o padrão de cuidado para reduzir a transmissão vertical.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em gestantes HIV positivas com carga viral desconhecida e sem tempo hábil para iniciar TARV antes do parto, a conduta recomendada é a programação de parto cesariana em torno da 38ª semana de gestação. A profilaxia com zidovudina (AZT) deve ser administrada intravenosamente pelo menos 3 horas antes do procedimento cirúrgico para garantir a concentração adequada no feto. As outras opções estão incorretas: A) Indução tardia (38ª semana) sem programação cirúrgica pode ser menos ideal que a cesariana programada; C) Esperar até 40 semanas e administrar 1 hora antes é insuficiente; D) Aguardar o parto espontâneo sem profilaxia adequada ou programação não é o padrão de cuidado para reduzir a transmissão vertical.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-96816b0e-5ea6-4bb1-8aff-9ce8436c5c39",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 384,
+    "total_tokens": 566,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

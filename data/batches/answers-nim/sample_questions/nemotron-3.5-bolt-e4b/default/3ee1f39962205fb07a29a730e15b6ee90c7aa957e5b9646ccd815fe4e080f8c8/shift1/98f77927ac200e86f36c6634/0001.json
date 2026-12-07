@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:39.110388+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5c261507a71a6ec81ef7cbdb41f061e88eded128da1086115755225d02704a5a",
+  "elapsed_seconds": 3.623,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta anemia macrocítica (VCM 112 fL) com hipersegmentação de neutrófilos, quadro compatível com megaloblastose. Os sintomas (cansaço, palidez, irritabilidade) e a história de dieta restrita em vegetais verdes e leguminosas sugerem deficiência de vitaminas B9 (ácido fólico) ou B12. A deficiência de ácido fólico é mais diretamente associada à ingestão inadequada de vegetais verdes e leguminosas. Embora a anemia perniciosa (C) cause deficiência de B12, a história dietética aponta mais fortemente para deficiência de ácido fólico (D). A anemia hemolítica autoimune (B) geralmente não causa macrocitose e a hipotireoidismo (A) pode causar anemia, mas não tipicamente macrocítica com hipersegmentação. A combinação de macrocitose, hipersegmentação e histórico dietético restrito em fontes de folato torna a deficiência de ácido fólico a etiologia mais provável neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta anemia macrocítica (VCM 112 fL) com hipersegmentação de neutrófilos, quadro compatível com megaloblastose. Os sintomas (cansaço, palidez, irritabilidade) e a história de dieta restrita em vegetais verdes e leguminosas sugerem deficiência de vitaminas B9 (ácido fólico) ou B12. A deficiência de ácido fólico é mais diretamente associada à ingestão inadequada de vegetais verdes e leguminosas. Embora a anemia perniciosa (C) cause deficiência de B12, a história dietética aponta mais fortemente para deficiência de ácido fólico (D). A anemia hemolítica autoimune (B) geralmente não causa macrocitose e a hipotireoidismo (A) pode causar anemia, mas não tipicamente macrocítica com hipersegmentação. A combinação de macrocitose, hipersegmentação e histórico dietético restrito em fontes de folato torna a deficiência de ácido fólico a etiologia mais provável neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c634435f-2e0f-4d30-89f2-e4df9b0d14b2",
+  "usage": {
+    "completion_tokens": 236,
+    "prompt_tokens": 452,
+    "total_tokens": 688,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

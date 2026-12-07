@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:27.628432+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3ada904e54322f6a7d5a0c9b4ab272d398678d611a770bb746c0d29d85d9bafc",
+  "elapsed_seconds": 4.244,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sintomas clássicos de cistite aguda (disúria, polaciúria e urgência urinária) sem sinais de infecção mais grave (ausência de febre, dor lombar, corrimento vaginal) e exame físico predominantemente normal, exceto por dor em hipogástrio, compatível com inflamação vesical. Em casos de sintomas urinários baixos (cistite) em mulheres jovens e sem sinais de infecção complicada, o tratamento empírico com antibiótico é a conduta padrão, pois a probabilidade de infecção bacteriana é alta e o atraso no tratamento pode piorar o quadro. A urocultura (A) é útil para confirmar o agente, mas não deve atrasar o início do tratamento empírico. Antifúngicos (C) são indicados para candidíase, que geralmente apresenta corrimento e prurido, ausentes aqui. Bacterioscopia vaginal (D) é mais indicada para investigar vaginites (corrimento), e não a causa primária dos sintomas urinários baixos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sintomas clássicos de cistite aguda (disúria, polaciúria e urgência urinária) sem sinais de infecção mais grave (ausência de febre, dor lombar, corrimento vaginal) e exame físico predominantemente normal, exceto por dor em hipogástrio, compatível com inflamação vesical. Em casos de sintomas urinários baixos (cistite) em mulheres jovens e sem sinais de infecção complicada, o tratamento empírico com antibiótico é a conduta padrão, pois a probabilidade de infecção bacteriana é alta e o atraso no tratamento pode piorar o quadro. A urocultura (A) é útil para confirmar o agente, mas não deve atrasar o início do tratamento empírico. Antifúngicos (C) são indicados para candidíase, que geralmente apresenta corrimento e prurido, ausentes aqui. Bacterioscopia vaginal (D) é mais indicada para investigar vaginites (corrimento), e não a causa primária dos sintomas urinários baixos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-34517b18-fc0c-4710-806b-c3c7ab84a7bd",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 272,
+    "total_tokens": 509,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

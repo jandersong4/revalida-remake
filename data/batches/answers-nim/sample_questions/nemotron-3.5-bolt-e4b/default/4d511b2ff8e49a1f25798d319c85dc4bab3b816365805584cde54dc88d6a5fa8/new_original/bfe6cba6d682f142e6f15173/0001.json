@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:16:00.409898+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_2",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "dbd327f6d40683635a769a55e35fe005c8a05ad3d60df61c69d10d3ecd4e5daf",
+  "elapsed_seconds": 2.971,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (icterícia progressiva, acolia, colúria, prurido, massa palpável no hipocôndrio direito) em um paciente idoso tabagista é altamente sugestivo de neoplasia biliar. A presença de uma massa palpável, amolecida e indolor no ponto cístico, associada à colestase obstrutiva (bilirrubina total de 32 mg/dL, predominantemente direta - 24 mg/dL), aponta mais fortemente para um tumor primário da vesícula biliar (adenocarcinoma de vesícula biliar) do que para uma coledocolitíase (que geralmente causa dor mais aguda e não tipicamente uma massa palpável progressiva). Embora o colangiocarcinoma (D) também cause colestase obstrutiva, a localização da massa no ponto cístico favorece o tumor vesicular (B). A coledocolitíase (A) é menos provável devido à massa palpável e à progressão insidiosa sem dor típica de cólica biliar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (icterícia progressiva, acolia, colúria, prurido, massa palpável no hipocôndrio direito) em um paciente idoso tabagista é altamente sugestivo de neoplasia biliar. A presença de uma massa palpável, amolecida e indolor no ponto cístico, associada à colestase obstrutiva (bilirrubina total de 32 mg/dL, predominantemente direta - 24 mg/dL), aponta mais fortemente para um tumor primário da vesícula biliar (adenocarcinoma de vesícula biliar) do que para uma coledocolitíase (que geralmente causa dor mais aguda e não tipicamente uma massa palpável progressiva). Embora o colangiocarcinoma (D) também cause colestase obstrutiva, a localização da massa no ponto cístico favorece o tumor vesicular (B). A coledocolitíase (A) é menos provável devido à massa palpável e à progressão insidiosa sem dor típica de cólica biliar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-57c8fc40-d542-405a-aaa2-6731d584d1fe",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 376,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

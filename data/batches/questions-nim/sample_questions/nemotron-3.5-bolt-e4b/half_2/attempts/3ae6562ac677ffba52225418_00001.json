@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_78",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "99eeda909f126760fffe52d35940b4af25b37b309a15ebbab5eea0ef20064cb3",
+  "timestamp": "2026-11-27T14:43:28.034908+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d7fed1b4-de37-463b-aa78-41113d8d4903",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão apresenta histórico de uso prévio de contraceptivos orais combinados e queixa-se de atrofia vulvovaginal leve, sem sinais de infecção ativa. A vulva apresenta hiperemia leve e a vagina hipotrófica. O útero tinha tamanho normal ao toque, com sua mobilidade preservada e indolor. Gesta 3; para 3 (partos normais). Nesse caso, o melhor esquema terapêutico para essa mulher é utilizar\\nA) terapias hormonais locais.\\nB) antifúngico oral.\\nC) creme vaginal antifúngico.\\nD) estradiol via transdérmica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790608,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 143,
+      "prompt_tokens": 333,
+      "total_tokens": 476,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-d7fed1b4-de37-463b-aa78-41113d8d4903",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão apresenta histórico de uso prévio de contraceptivos orais combinados e queixa-se de atrofia vulvovaginal leve, sem sinais de infecção ativa. A vulva apresenta hiperemia leve e a vagina hipotrófica. O útero tinha tamanho normal ao toque, com sua mobilidade preservada e indolor. Gesta 3; para 3 (partos normais). Nesse caso, o melhor esquema terapêutico para essa mulher é utilizar\\nA) terapias hormonais locais.\\nB) antifúngico oral.\\nC) creme vaginal antifúngico.\\nD) estradiol via transdérmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 143,
+    "prompt_tokens": 333,
+    "total_tokens": 476,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

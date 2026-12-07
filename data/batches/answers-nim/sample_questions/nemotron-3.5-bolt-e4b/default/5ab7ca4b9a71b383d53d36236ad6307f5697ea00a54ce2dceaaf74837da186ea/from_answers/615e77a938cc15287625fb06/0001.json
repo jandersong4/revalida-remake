@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:29:38.864994+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a665f2cd0bd599e4d087d62626c3b6939862b8ddcabf7bf98f5cf287f5551fe1",
+  "elapsed_seconds": 3.4,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (tosse metálica, rouquidão, estridor inspiratório, retrações subcostais, batimento de asa de nariz) é altamente sugestivo de crupe. O crupe moderado requer tratamento sintomático e anti-inflamatório. O salbutamol inalatório (beta-2 agonista) é usado para broncodilatação e alívio do broncoespasmo associado, enquanto a metilprednisolona (corticosteroide sistêmico) é fundamental para reduzir a inflamação da laringe e traqueia. As outras opções são inadequadas: A) Claritromicina não é tratamento primário para crupe; C) Epinefrina nebulizada não é o tratamento de primeira linha para crupe (é mais usada em anafilaxia ou obstrução grave imediata, mas não é o padrão inicial para crupe moderado); D) Prednisolona é um corticoide, mas a combinação com apenas soro fisiológico não aborda o componente inflamatório e broncoespasmo de forma otimizada como a opção B.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (tosse metálica, rouquidão, estridor inspiratório, retrações subcostais, batimento de asa de nariz) é altamente sugestivo de crupe. O crupe moderado requer tratamento sintomático e anti-inflamatório. O salbutamol inalatório (beta-2 agonista) é usado para broncodilatação e alívio do broncoespasmo associado, enquanto a metilprednisolona (corticosteroide sistêmico) é fundamental para reduzir a inflamação da laringe e traqueia. As outras opções são inadequadas: A) Claritromicina não é tratamento primário para crupe; C) Epinefrina nebulizada não é o tratamento de primeira linha para crupe (é mais usada em anafilaxia ou obstrução grave imediata, mas não é o padrão inicial para crupe moderado); D) Prednisolona é um corticoide, mas a combinação com apenas soro fisiológico não aborda o componente inflamatório e broncoespasmo de forma otimizada como a opção B.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7cbc8a67-6714-47a6-84b9-9fe49dcf6921",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 296,
+    "total_tokens": 545,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

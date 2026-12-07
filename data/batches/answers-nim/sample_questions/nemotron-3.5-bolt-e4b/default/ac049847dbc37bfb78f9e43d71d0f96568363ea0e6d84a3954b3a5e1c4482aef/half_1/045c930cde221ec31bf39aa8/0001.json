@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:14.023247+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_64",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "77fb919e9da1b4fc1844f3901c0b842f40a5b20511124ca243981313a0e6692d",
+  "elapsed_seconds": 3.077,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes atuais (como as do Ministério da Saúde do Brasil e recomendações internacionais) para gestantes HIV positivas com carga viral detectável (2000 cópias/mL) e em uso de TARV, visam prevenir a transmissão vertical. Para gestações a termo (35 semanas, com boa evolução), a via de parto preferencial é a cesariana eletiva, geralmente programada por volta da 38ª semana, para minimizar o risco de exposição intraparto. A profilaxia com Zidovudina (AZT) deve ser administrada intravenosamente (IV) antes do procedimento cirúrgico (pelo menos 3 horas antes) para garantir níveis plasmáticos adequados durante o parto. As opções A e D sugerem parto vaginal, o que não é a conduta mais segura neste cenário. A opção C sugere parto na 40ª semana e administração 1 hora antes, o que é tardio e inadequado em relação ao tempo de pré-medicação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes atuais (como as do Ministério da Saúde do Brasil e recomendações internacionais) para gestantes HIV positivas com carga viral detectável (2000 cópias/mL) e em uso de TARV, visam prevenir a transmissão vertical. Para gestações a termo (35 semanas, com boa evolução), a via de parto preferencial é a cesariana eletiva, geralmente programada por volta da 38ª semana, para minimizar o risco de exposição intraparto. A profilaxia com Zidovudina (AZT) deve ser administrada intravenosamente (IV) antes do procedimento cirúrgico (pelo menos 3 horas antes) para garantir níveis plasmáticos adequados durante o parto. As opções A e D sugerem parto vaginal, o que não é a conduta mais segura neste cenário. A opção C sugere parto na 40ª semana e administração 1 hora antes, o que é tardio e inadequado em relação ao tempo de pré-medicação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-41b45a0a-ef0e-4ce5-8ea1-07f32533f0e9",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 448,
+    "total_tokens": 670,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

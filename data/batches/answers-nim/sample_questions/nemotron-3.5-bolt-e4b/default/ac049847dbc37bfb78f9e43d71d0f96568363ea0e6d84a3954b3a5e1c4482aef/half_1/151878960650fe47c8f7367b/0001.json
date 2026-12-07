@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:34.057974+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_38",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5d90c37289642874d36ca9ae99929a3e7bf4d6c1e81353ed891528afb43a0389",
+  "elapsed_seconds": 3.169,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico descrito (febre > 5 dias, conjuntivite não exsudativa, hiperemia de orofaringe com fissuras labiais, língua em 'framboesa', linfadenopatia cervical não supurativa, exantema polimorfo e edema de extremidades) é altamente sugestivo de Doença de Kawasaki. A principal complicação grave associada à Doença de Kawasaki é a vasculite coronariana, que pode levar ao aneurisma coronariano. As outras opções são menos prováveis: Escarlatina geralmente cursa com exantema escarlatiniforme e língua em framboesa, mas o quadro completo é mais sugestivo de Kawasaki; Mononucleose não apresenta tipicamente esse conjunto de sinais mucocutâneos e edema de extremidades; Sarampo e Panencefalite Esclerosante Subaguda não se encaixam neste quadro agudo pediátrico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico descrito (febre > 5 dias, conjuntivite não exsudativa, hiperemia de orofaringe com fissuras labiais, língua em 'framboesa', linfadenopatia cervical não supurativa, exantema polimorfo e edema de extremidades) é altamente sugestivo de Doença de Kawasaki. A principal complicação grave associada à Doença de Kawasaki é a vasculite coronariana, que pode levar ao aneurisma coronariano. As outras opções são menos prováveis: Escarlatina geralmente cursa com exantema escarlatiniforme e língua em framboesa, mas o quadro completo é mais sugestivo de Kawasaki; Mononucleose não apresenta tipicamente esse conjunto de sinais mucocutâneos e edema de extremidades; Sarampo e Panencefalite Esclerosante Subaguda não se encaixam neste quadro agudo pediátrico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e69c3734-c4df-4dcd-a257-23dbe1d00e42",
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 403,
+    "total_tokens": 608,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

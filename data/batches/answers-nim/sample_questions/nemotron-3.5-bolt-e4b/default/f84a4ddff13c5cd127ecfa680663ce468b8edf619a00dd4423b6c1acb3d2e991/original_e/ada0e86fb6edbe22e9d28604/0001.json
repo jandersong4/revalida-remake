@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:55.817359+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7f4dd04b0063d9f6bac8cb38082038c4dd8133a8aa0d872daf220e5c47971c71",
+  "elapsed_seconds": 4.225,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais e sintomas de toxicidade por sulfato de magnésio (mal-estar, tonturas, sonolência, reflexo patelar ausente) e sinais de hipomagnesemia/depressão neuromuscular (reflexo patelar ausente). Além disso, apresenta oligúria (70 mL em 4 horas), indicando possível depressão renal induzida pelo magnésio. A toxicidade por sulfato de magnésio é caracterizada por depressão neuromuscular e respiratória. O tratamento de escolha para a toxicidade por sulfato de magnésio é a administração de cálcio intravenoso (gluconato de cálcio), pois o cálcio antagoniza os efeitos do magnésio no músculo liso e neuromuscular, revertendo a toxicidade, sem necessitar de ajuste da dose de magnésio ou aumento de fluidos/diuréticos. Aumentar a dose (A) é perigoso. Aumentar cristaloides/furosemida (C) pode piorar a depleção de magnésio ou não resolver a toxicidade aguda. Hidralazina (D) é um anti-hipertensivo, mas não trata a intoxicação por magnésio. Portanto, a administração de gluconato de cálcio é a conduta imediata e correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas de toxicidade por sulfato de magnésio (mal-estar, tonturas, sonolência, reflexo patelar ausente) e sinais de hipomagnesemia/depressão neuromuscular (reflexo patelar ausente). Além disso, apresenta oligúria (70 mL em 4 horas), indicando possível depressão renal induzida pelo magnésio. A toxicidade por sulfato de magnésio é caracterizada por depressão neuromuscular e respiratória. O tratamento de escolha para a toxicidade por sulfato de magnésio é a administração de cálcio intravenoso (gluconato de cálcio), pois o cálcio antagoniza os efeitos do magnésio no músculo liso e neuromuscular, revertendo a toxicidade, sem necessitar de ajuste da dose de magnésio ou aumento de fluidos/diuréticos. Aumentar a dose (A) é perigoso. Aumentar cristaloides/furosemida (C) pode piorar a depleção de magnésio ou não resolver a toxicidade aguda. Hidralazina (D) é um anti-hipertensivo, mas não trata a intoxicação por magnésio. Portanto, a administração de gluconato de cálcio é a conduta imediata e correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6a1de3e1-11a2-4703-961b-bf199d327a01",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 448,
+    "total_tokens": 738,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

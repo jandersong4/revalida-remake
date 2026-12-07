@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:42:46.111618+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c9f9a1b15dbf3588e7138b46c2dfb6ec1289b9c2f01ef6e82275afaeb4159557",
+  "elapsed_seconds": 1.606,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta quadro clínico sugestivo de gravidez ectópica tubária rompida ou em risco de ruptura, caracterizada por dor abdominal intensa, sinais de irritação peritoneal, líquido livre na cavidade pélvica e BHCG entre 1.000 e 5.000 mUI/mL. A estabilidade hemodinâmica e a ausência de comorbidades são favoráveis. Diante do desejo de preservar a fertilidade e considerando que o diagnóstico é de gravidez ectópica tubária sem ruptura evidente (massa anexial de 3,5 cm), a conduta de escolha é o tratamento medicamentoso com metotrexato, que permite a preservação da tuba e a manutenção da fertilidade futura. A cirurgia (opções A e D) seria indicada em casos de ruptura, instabilidade hemodinâmica ou falha do tratamento medicamentoso. A conduta expectante (opção B) não é recomendada diante da presença de sintomas e líquido livre, que indicam maior risco de complicações.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta quadro clínico sugestivo de gravidez ectópica tubária rompida ou em risco de ruptura, caracterizada por dor abdominal intensa, sinais de irritação peritoneal, líquido livre na cavidade pélvica e BHCG entre 1.000 e 5.000 mUI/mL. A estabilidade hemodinâmica e a ausência de comorbidades são favoráveis. Diante do desejo de preservar a fertilidade e considerando que o diagnóstico é de gravidez ectópica tubária sem ruptura evidente (massa anexial de 3,5 cm), a conduta de escolha é o tratamento medicamentoso com metotrexato, que permite a preservação da tuba e a manutenção da fertilidade futura. A cirurgia (opções A e D) seria indicada em casos de ruptura, instabilidade hemodinâmica ou falha do tratamento medicamentoso. A conduta expectante (opção B) não é recomendada diante da presença de sintomas e líquido livre, que indicam maior risco de complicações.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-75ad365c-1fe9-416b-9ce1-5141274ea2c4",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 352,
+    "total_tokens": 592,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

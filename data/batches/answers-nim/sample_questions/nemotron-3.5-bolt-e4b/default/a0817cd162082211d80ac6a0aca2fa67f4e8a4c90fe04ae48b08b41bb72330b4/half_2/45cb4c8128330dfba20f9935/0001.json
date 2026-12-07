@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:54.300720+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "13a40ab769da6cd32d5bf763b90c95865d0385dba0af1a67e818f97e5b9bc3d6",
+  "elapsed_seconds": 4.859,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável (deformidade e instabilidade à palpação). Em casos de instabilidade hemodinâmica com suspeita de fratura pélvica grave, a prioridade absoluta é o controle imediato da hemorragia e a estabilização do paciente, antes de exames de imagem que possam atrasar o tratamento. A estabilização pélvica com cinta ou lençol é crucial para prevenir lesões adicionais e controlar a perda sanguínea. A ressuscitação inicial deve ser agressiva, incluindo a reposição volêmica com cristaloides, mas dada a gravidade e a suspeita de sangramento maciço (pelve), a indicação precoce de hemocomponentes (transfusão) é fundamental, seguindo protocolos de trauma (ex: ATLS). A opção B combina a medida de controle imediato (estabilização pélvica) com a conduta de ressuscitação avançada necessária para choque grave, sendo mais completa e urgente que as outras opções. A radiografia (A) é tardia; o tratamento cirúrgico (C) é reservado após estabilização inicial e avaliação mais completa; e apenas soluções cristaloides (D) são insuficientes para um choque hipovolêmico grave por trauma pélvico, necessitando de hemocomponentes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais claros de choque hipovolêmico (PA 80/40 mmHg, FC 124 bpm, tempo de enchimento capilar > 2s) secundário a trauma pélvico instável (deformidade e instabilidade à palpação). Em casos de instabilidade hemodinâmica com suspeita de fratura pélvica grave, a prioridade absoluta é o controle imediato da hemorragia e a estabilização do paciente, antes de exames de imagem que possam atrasar o tratamento. A estabilização pélvica com cinta ou lençol é crucial para prevenir lesões adicionais e controlar a perda sanguínea. A ressuscitação inicial deve ser agressiva, incluindo a reposição volêmica com cristaloides, mas dada a gravidade e a suspeita de sangramento maciço (pelve), a indicação precoce de hemocomponentes (transfusão) é fundamental, seguindo protocolos de trauma (ex: ATLS). A opção B combina a medida de controle imediato (estabilização pélvica) com a conduta de ressuscitação avançada necessária para choque grave, sendo mais completa e urgente que as outras opções. A radiografia (A) é tardia; o tratamento cirúrgico (C) é reservado após estabilização inicial e avaliação mais completa; e apenas soluções cristaloides (D) são insuficientes para um choque hipovolêmico grave por trauma pélvico, necessitando de hemocomponentes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-822b4f43-cde2-4503-a0b8-dffa54c1f93c",
+  "usage": {
+    "completion_tokens": 334,
+    "prompt_tokens": 412,
+    "total_tokens": 746,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

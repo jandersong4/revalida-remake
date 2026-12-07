@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_55",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "53092e1589ef5e6f88c5cc67453aa467b38e1847f049407ef76d15d8c338120c",
+  "timestamp": "2026-11-27T14:18:10.348353+00:00",
+  "raw_response": {
+    "id": "chatcmpl-e02693ec-acc3-4d17-bd58-76bf9affe9f8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 35 anos, residente em uma área endêmica com alta prevalência de tuberculose, apresenta tosse crônica, expectoração purulenta e infiltrados radiológicos em lobo superior direito. A prova tuberculínica é positiva e a baciloscopia de escarro revela BAAR. A região onde se encontra a USF apresenta índices elevados de Tuberculose, Paracoccidioidomicose, Criptococose e Toxoplasmose. Diante do quadro apresentado, o novo diagnóstico e os exames complementares adequados para comprová-lo são, respectivamente,\\nA) criptococose; sorologia.\\nB) paracocciodioidomicose; exame a fresco de escarro.\\nC) toxoplasmose; tomografia, imununofluorescência indireta e teste imunoenzimático (ELISA).\\nD) tuberculose pulmonar; teste rápido molecular para tuberculose (TRM-TB), cultura de escarro e teste de sensibilidade.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789090,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 217,
+      "prompt_tokens": 435,
+      "total_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-e02693ec-acc3-4d17-bd58-76bf9affe9f8",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 35 anos, residente em uma área endêmica com alta prevalência de tuberculose, apresenta tosse crônica, expectoração purulenta e infiltrados radiológicos em lobo superior direito. A prova tuberculínica é positiva e a baciloscopia de escarro revela BAAR. A região onde se encontra a USF apresenta índices elevados de Tuberculose, Paracoccidioidomicose, Criptococose e Toxoplasmose. Diante do quadro apresentado, o novo diagnóstico e os exames complementares adequados para comprová-lo são, respectivamente,\\nA) criptococose; sorologia.\\nB) paracocciodioidomicose; exame a fresco de escarro.\\nC) toxoplasmose; tomografia, imununofluorescência indireta e teste imunoenzimático (ELISA).\\nD) tuberculose pulmonar; teste rápido molecular para tuberculose (TRM-TB), cultura de escarro e teste de sensibilidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 435,
+    "total_tokens": 652,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:50:50.923576+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_73",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e0c368759d407021bd8db687d5b98e4145fb1c3998aa05a6b7a9b38683328b0c",
+  "elapsed_seconds": 2.521,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente é um menino de 10 meses, que se enquadra na faixa etária de 'menor de 1 ano'. O quadro clínico descrito (febre alta com picos diários e exantema maculopapular) é altamente sugestivo de sarampo, uma doença que exige notificação obrigatória e tem manejo específico. A alternativa B está correta porque, neste grupo etário, a anamnese e o exame físico devem ser seguidos de descarte laboratorial para confirmar ou excluir o diagnóstico de sarampo, dada a gravidade e a necessidade de controle epidemiológico. As outras alternativas estão incorretas: A) A síndrome mão-pé-boca geralmente apresenta vesículas características e febre baixa/moderada; D) A escarlatina se caracteriza por febre alta, exantema difuso e faringite, mas não é o diagnóstico mais provável neste contexto etário e clínico sem sinais de faringite; C) A alternativa B está correta, logo C está errada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente é um menino de 10 meses, que se enquadra na faixa etária de 'menor de 1 ano'. O quadro clínico descrito (febre alta com picos diários e exantema maculopapular) é altamente sugestivo de sarampo, uma doença que exige notificação obrigatória e tem manejo específico. A alternativa B está correta porque, neste grupo etário, a anamnese e o exame físico devem ser seguidos de descarte laboratorial para confirmar ou excluir o diagnóstico de sarampo, dada a gravidade e a necessidade de controle epidemiológico. As outras alternativas estão incorretas: A) A síndrome mão-pé-boca geralmente apresenta vesículas características e febre baixa/moderada; D) A escarlatina se caracteriza por febre alta, exantema difuso e faringite, mas não é o diagnóstico mais provável neste contexto etário e clínico sem sinais de faringite; C) A alternativa B está correta, logo C está errada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-36d1033c-fe24-4996-a3cb-d181d32c6240",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 387,
+    "total_tokens": 624,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

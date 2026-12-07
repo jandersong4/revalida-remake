@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:26.703555+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6a5eda667f6b52054599c9176fa940d298f2773b2118d485b9e33758c523b830",
+  "elapsed_seconds": 5.02,
+  "text": "{\"answer\": \"C\", \"justification\": \"O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os resultados do Teste Oral de Tolerância à Glicose (TOTG) de 75g preenchem os critérios diagnósticos. De acordo com as diretrizes brasileiras (e internacionais), um resultado de jejum $\\\\ge 92 \\\\text{ mg/dL}$, 1 hora $\\\\ge 180 \\\\text{ mg/dL}$ ou 2 horas $\\\\ge 153 \\\\text{ mg/dL}$ (ou combinações que ultrapassem os limites) configura DMG. Neste caso, os valores (Jejum: 92 mg/dL; 1h: 185 mg/dL; 2h: 156 mg/dL) confirmam o DMG. O manejo inicial do DMG, especialmente em pacientes assintomáticas sem comorbidades, envolve monitoramento rigoroso e acompanhamento especializado. Embora o tratamento inicial possa ser dietoterapia e exercícios, o DMG é uma condição que exige vigilância contínua, e o acompanhamento deve ser feito em um nível de cuidado que garanta o manejo adequado, o que geralmente implica o encaminhamento para pré-natal de alto risco, mesmo que a paciente esteja clinicamente estável no momento, para otimizar o controle glicêmico e monitorar complicações materno-fetais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os resultados do Teste Oral de Tolerância à Glicose (TOTG) de 75g preenchem os critérios diagnósticos. De acordo com as diretrizes brasileiras (e internacionais), um resultado de jejum $\\ge 92 \\text{ mg/dL}$, 1 hora $\\ge 180 \\text{ mg/dL}$ ou 2 horas $\\ge 153 \\text{ mg/dL}$ (ou combinações que ultrapassem os limites) configura DMG. Neste caso, os valores (Jejum: 92 mg/dL; 1h: 185 mg/dL; 2h: 156 mg/dL) confirmam o DMG. O manejo inicial do DMG, especialmente em pacientes assintomáticas sem comorbidades, envolve monitoramento rigoroso e acompanhamento especializado. Embora o tratamento inicial possa ser dietoterapia e exercícios, o DMG é uma condição que exige vigilância contínua, e o acompanhamento deve ser feito em um nível de cuidado que garanta o manejo adequado, o que geralmente implica o encaminhamento para pré-natal de alto risco, mesmo que a paciente esteja clinicamente estável no momento, para otimizar o controle glicêmico e monitorar complicações materno-fetais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f65e69a9-d2aa-49eb-94a4-4c7c2f3df7c2",
+  "usage": {
+    "completion_tokens": 302,
+    "prompt_tokens": 475,
+    "total_tokens": 777,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

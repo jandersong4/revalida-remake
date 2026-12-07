@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:30.199798+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f7c3d4d1b9297a3d76e928ad524fc4884e2fcf9a3f4d1b0c7ed39cf310e3d6bf",
+  "elapsed_seconds": 5.385,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (dor abdominal superior irradiando para dorso, náuseas/vômitos, piora após gordura) em um etilista crônico é altamente sugestivo de pancreatite aguda. Os exames laboratoriais corroboram isso: leucocitose (14.000/mm³), PCR elevada (8 mg/L) e, embora a lipase (130 U/L) não esteja marcadamente elevada (critério diagnóstico é >3x o limite superior normal, que varia, mas 130 U/L em um contexto de dor intensa é sugestivo), a amilase (238 U/L) está elevada. A gasometria mostra acidose metabólica (pH 7,32) com lactato elevado (27 mg/dL), indicando hipoperfusão/choque (TA 100/60 mmHg, FC 110 bpm), comum em pancreatite grave. A icterícia (+1/+4) pode ser secundária a pancreatite obstrutiva ou colestase associada. As outras opções são menos prováveis: A) Perfurativo geralmente causa dor súbita e sinais de irritação peritoneal (peritonite), ausentes aqui. C) Obstrutivo tipicamente causa distensão abdominal e vômitos biliosos/fecaloides, sem a dor irradiada para dorso típica. D) Isquêmico geralmente apresenta dor mais desproporcional e sinais mais francos de choque/hipoperfusão, mas o perfil laboratorial aponta mais para inflamação pancreática.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (dor abdominal superior irradiando para dorso, náuseas/vômitos, piora após gordura) em um etilista crônico é altamente sugestivo de pancreatite aguda. Os exames laboratoriais corroboram isso: leucocitose (14.000/mm³), PCR elevada (8 mg/L) e, embora a lipase (130 U/L) não esteja marcadamente elevada (critério diagnóstico é >3x o limite superior normal, que varia, mas 130 U/L em um contexto de dor intensa é sugestivo), a amilase (238 U/L) está elevada. A gasometria mostra acidose metabólica (pH 7,32) com lactato elevado (27 mg/dL), indicando hipoperfusão/choque (TA 100/60 mmHg, FC 110 bpm), comum em pancreatite grave. A icterícia (+1/+4) pode ser secundária a pancreatite obstrutiva ou colestase associada. As outras opções são menos prováveis: A) Perfurativo geralmente causa dor súbita e sinais de irritação peritoneal (peritonite), ausentes aqui. C) Obstrutivo tipicamente causa distensão abdominal e vômitos biliosos/fecaloides, sem a dor irradiada para dorso típica. D) Isquêmico geralmente apresenta dor mais desproporcional e sinais mais francos de choque/hipoperfusão, mas o perfil laboratorial aponta mais para inflamação pancreática.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7f1d3bcb-4a26-482a-923b-5d78eeb8c4ba",
+  "usage": {
+    "completion_tokens": 354,
+    "prompt_tokens": 492,
+    "total_tokens": 846,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

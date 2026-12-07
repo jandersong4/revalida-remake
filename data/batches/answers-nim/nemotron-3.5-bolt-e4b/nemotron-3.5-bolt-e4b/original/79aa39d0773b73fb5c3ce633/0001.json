@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:36.135368+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "54979b0a72a7706cf0dd52a5f26eb87ab6cf1282397b6cfdda8f14bcde5976cd",
+  "elapsed_seconds": 2.14,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta hipertensão (PA média $\\\\ge 140 \\\\times 90$ mmHg em 3 consultas) e albuminúria (50 mg/g de creatinina, $\\\\ge 30$ mg/g). De acordo com as diretrizes brasileiras para hipertensão em pacientes com diabetes e albuminúria (proteinúria), a terapia inicial de primeira linha deve ser um Inibidor da Enzima Conversora de Angiotensina (IECA) ou um Bloqueador do Receptor de Angiotensina II (BRA), devido ao seu efeito nefroprotetor e anti-albuminúrico. Entre as opções fornecidas, o IECA (C) é a escolha mais adequada para este perfil de risco cardiovascular e renal associado ao DM.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta hipertensão (PA média $\\ge 140 \\times 90$ mmHg em 3 consultas) e albuminúria (50 mg/g de creatinina, $\\ge 30$ mg/g). De acordo com as diretrizes brasileiras para hipertensão em pacientes com diabetes e albuminúria (proteinúria), a terapia inicial de primeira linha deve ser um Inibidor da Enzima Conversora de Angiotensina (IECA) ou um Bloqueador do Receptor de Angiotensina II (BRA), devido ao seu efeito nefroprotetor e anti-albuminúrico. Entre as opções fornecidas, o IECA (C) é a escolha mais adequada para este perfil de risco cardiovascular e renal associado ao DM.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6bf35b8b-7493-401d-9f10-f872f9e4bc9e",
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 393,
+    "total_tokens": 571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

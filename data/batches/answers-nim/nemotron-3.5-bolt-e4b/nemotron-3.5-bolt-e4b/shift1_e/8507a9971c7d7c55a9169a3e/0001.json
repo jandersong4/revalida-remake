@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:40.661153+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_32",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3feea713f56f1afc01fb8d2e62b3054fd58eac3f944da0db61fe66add255e671",
+  "elapsed_seconds": 3.091,
+  "text": "{\"answer\": \"D\", \"justification\": \"O Código de Ética Médica exige que o médico atue visando o bem-estar e a segurança do paciente. Diante de um quadro súbito e grave (dor torácica intensa e dispneia) no pós-operatório imediato, a conduta correta é reconhecer a gravidade, estabilizar o paciente o máximo possível no local (se possível, enquanto aguarda o transporte) e, crucialmente, garantir o transporte imediato para um serviço de pronto atendimento adequado para o manejo da complicação (que pode ser grave, como embolia pulmonar, miocardite, etc.). Solicitar aos familiares a rápida transferência é uma ação diligente e necessária para garantir o atendimento especializado urgente, e não uma falha ética ou técnica. As alternativas A, B e C sugerem falhas (imprudência, imperícia ou negligência) que não são comprovadas pelo cenário; o médico agiu reconhecendo a urgência e buscando o melhor cuidado para o paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O Código de Ética Médica exige que o médico atue visando o bem-estar e a segurança do paciente. Diante de um quadro súbito e grave (dor torácica intensa e dispneia) no pós-operatório imediato, a conduta correta é reconhecer a gravidade, estabilizar o paciente o máximo possível no local (se possível, enquanto aguarda o transporte) e, crucialmente, garantir o transporte imediato para um serviço de pronto atendimento adequado para o manejo da complicação (que pode ser grave, como embolia pulmonar, miocardite, etc.). Solicitar aos familiares a rápida transferência é uma ação diligente e necessária para garantir o atendimento especializado urgente, e não uma falha ética ou técnica. As alternativas A, B e C sugerem falhas (imprudência, imperícia ou negligência) que não são comprovadas pelo cenário; o médico agiu reconhecendo a urgência e buscando o melhor cuidado para o paciente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fc129486-1305-4e5b-85e3-51ddb9c94a45",
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 345,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

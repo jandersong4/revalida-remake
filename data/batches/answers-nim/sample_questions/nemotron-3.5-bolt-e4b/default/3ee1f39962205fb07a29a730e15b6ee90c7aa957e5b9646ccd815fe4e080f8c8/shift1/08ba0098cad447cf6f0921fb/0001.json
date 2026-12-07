@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:19.341384+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_85",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "08270d16fe4f9c84c54b2f0fd0dcc2d80ec2c3efe28631522aaf5a137fb54520",
+  "elapsed_seconds": 3.314,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente deseja engravidar e tem histórico de dieta restrita em vegetais verdes e leguminosas, que são fontes importantes de folato. A suplementação de ácido fólico (folato) é a principal medida preventiva contra defeitos do fechamento do tubo neural (DFNT), recomendada antes e no início da gestação. A dosagem sérica de folato não é o padrão ouro para *prevenção* (a suplementação é a conduta), mas a avaliação da necessidade de suplementação, dada a dieta inadequada, torna a prevenção do DFNT a prioridade imediata. As outras opções não são a conduta mais prioritária: A) Citopatológico é importante, mas não diretamente ligado à prevenção de DFNT. C) Teste de glicose é importante, mas a prevenção de DFNT é o foco da questão. D) Dosagens hormonais não são necessárias em uma consulta pré-concepcional sem queixas de irregularidade menstrual.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente deseja engravidar e tem histórico de dieta restrita em vegetais verdes e leguminosas, que são fontes importantes de folato. A suplementação de ácido fólico (folato) é a principal medida preventiva contra defeitos do fechamento do tubo neural (DFNT), recomendada antes e no início da gestação. A dosagem sérica de folato não é o padrão ouro para *prevenção* (a suplementação é a conduta), mas a avaliação da necessidade de suplementação, dada a dieta inadequada, torna a prevenção do DFNT a prioridade imediata. As outras opções não são a conduta mais prioritária: A) Citopatológico é importante, mas não diretamente ligado à prevenção de DFNT. C) Teste de glicose é importante, mas a prevenção de DFNT é o foco da questão. D) Dosagens hormonais não são necessárias em uma consulta pré-concepcional sem queixas de irregularidade menstrual.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c523ff5a-5389-40d1-b166-da9a55911fc5",
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 346,
+    "total_tokens": 560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

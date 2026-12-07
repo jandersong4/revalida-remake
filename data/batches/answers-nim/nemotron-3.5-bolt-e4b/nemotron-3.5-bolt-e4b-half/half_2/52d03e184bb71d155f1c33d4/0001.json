@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:58.556026+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ba160594e07cf7319f9ab345f3830e38ce2fb6a7d8b45ae45a8fe0b71784198e",
+  "elapsed_seconds": 2.756,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta osteoporose grave (T-score -2,7) e fatores de risco significativos, incluindo menopausa, obesidade, sedentarismo e, crucialmente, uso crônico de corticoides orais. O tratamento de primeira linha para osteoporose grave, especialmente em pacientes com alto risco (uso de corticoides), é o uso de agentes antirreabsortivos ósseos, como os bisfosfonatos orais. A conduta deve ser combinada com modificações no estilo de vida: suplementação de cálcio e vitamina D, e, fundamentalmente, início de exercícios físicos de baixo a moderado impacto (não de alto impacto, para evitar fraturas, mas estimulando a densidade óssea). As opções A e B são inadequadas (reposição hormonal não é a primeira linha em uso de corticoides e calcitonina tem eficácia limitada). A opção C é insuficiente, pois não aborda a necessidade de terapia farmacológica específica para osteoporose grave, dada a presença de corticoides e T-score baixo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta osteoporose grave (T-score -2,7) e fatores de risco significativos, incluindo menopausa, obesidade, sedentarismo e, crucialmente, uso crônico de corticoides orais. O tratamento de primeira linha para osteoporose grave, especialmente em pacientes com alto risco (uso de corticoides), é o uso de agentes antirreabsortivos ósseos, como os bisfosfonatos orais. A conduta deve ser combinada com modificações no estilo de vida: suplementação de cálcio e vitamina D, e, fundamentalmente, início de exercícios físicos de baixo a moderado impacto (não de alto impacto, para evitar fraturas, mas estimulando a densidade óssea). As opções A e B são inadequadas (reposição hormonal não é a primeira linha em uso de corticoides e calcitonina tem eficácia limitada). A opção C é insuficiente, pois não aborda a necessidade de terapia farmacológica específica para osteoporose grave, dada a presença de corticoides e T-score baixo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-afb20d1f-9a58-4baf-bd9a-9ec721252600",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 416,
+    "total_tokens": 653,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

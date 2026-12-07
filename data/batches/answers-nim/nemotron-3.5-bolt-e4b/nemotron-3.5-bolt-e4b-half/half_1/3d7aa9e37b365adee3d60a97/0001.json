@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:14.330412+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "90a349e94d867f5d7291990e77d9ad3595134eac67e207bd7a018116b332e31e",
+  "elapsed_seconds": 3.216,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sinais de exacerbação grave de DPOC (dispneia progressiva, aumento de expectoração purulenta) associada a infecção (febre 38,5°C) e instabilidade hemodinâmica/respiratória grave (FR 32 irpm, SatO2 86% em ar ambiente, PA 90/60 mmHg, confusão mental). A gasometria (pH 7,28, PaCO2 62 mmHg, PaO2 48 mmHg) confirma acidose respiratória e hipoxemia grave. A instabilidade hemodinâmica (hipotensão) e a hipoxemia grave (SatO2 < 90% e PaO2 < 55 mmHg) exigem suporte imediato e monitorização intensiva, o que indica a necessidade de internação hospitalar. A conduta inicial deve ser sistêmica (oxigenioterapia, broncodilatadores, corticoides, antibióticos, fluidos/vasopressores se necessário) e não apenas inalatória, devido à gravidade do quadro. Portanto, a opção D (sistêmica e internação hospitalar) é a mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais de exacerbação grave de DPOC (dispneia progressiva, aumento de expectoração purulenta) associada a infecção (febre 38,5°C) e instabilidade hemodinâmica/respiratória grave (FR 32 irpm, SatO2 86% em ar ambiente, PA 90/60 mmHg, confusão mental). A gasometria (pH 7,28, PaCO2 62 mmHg, PaO2 48 mmHg) confirma acidose respiratória e hipoxemia grave. A instabilidade hemodinâmica (hipotensão) e a hipoxemia grave (SatO2 < 90% e PaO2 < 55 mmHg) exigem suporte imediato e monitorização intensiva, o que indica a necessidade de internação hospitalar. A conduta inicial deve ser sistêmica (oxigenioterapia, broncodilatadores, corticoides, antibióticos, fluidos/vasopressores se necessário) e não apenas inalatória, devido à gravidade do quadro. Portanto, a opção D (sistêmica e internação hospitalar) é a mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5ca81975-b031-4a02-b617-78acd6ca488c",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 418,
+    "total_tokens": 685,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

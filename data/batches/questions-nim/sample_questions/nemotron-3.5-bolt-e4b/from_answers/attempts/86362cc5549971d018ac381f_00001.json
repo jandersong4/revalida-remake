@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_55",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "05c59f6e2cd8a4c057946d4cafd5d542c1549c94e0d2d5bd114a8378449b4a49",
+  "timestamp": "2026-11-27T05:07:47.331518+00:00",
+  "raw_response": {
+    "id": "chatcmpl-194ce090-0620-4bb1-b3a5-d8a1e9d8e96b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um programa de saúde pública focado na cessação do tabagismo, qual estratégia demonstra maior evidência científica e eficácia comprovada para promover a adesão e o sucesso na abstinência, considerando a necessidade de suporte social e comportamental inicial?\\nA) Implementar consultas individuais semanais para os fumantes, fornecendo orientações personalizadas.\\nB) Promover campanha semanal contra o tabagismo, ofertando palestras sobre seus malefícios.\\nC) Organizar grupo de apoio para cessação do tabagismo, com encontro semanal no primeiro mês.\\nD) Realizar visitas domiciliares semanais para incentivar o uso de adesivo e de medicamentos.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756067,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 145,
+      "prompt_tokens": 319,
+      "total_tokens": 464,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-194ce090-0620-4bb1-b3a5-d8a1e9d8e96b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um programa de saúde pública focado na cessação do tabagismo, qual estratégia demonstra maior evidência científica e eficácia comprovada para promover a adesão e o sucesso na abstinência, considerando a necessidade de suporte social e comportamental inicial?\\nA) Implementar consultas individuais semanais para os fumantes, fornecendo orientações personalizadas.\\nB) Promover campanha semanal contra o tabagismo, ofertando palestras sobre seus malefícios.\\nC) Organizar grupo de apoio para cessação do tabagismo, com encontro semanal no primeiro mês.\\nD) Realizar visitas domiciliares semanais para incentivar o uso de adesivo e de medicamentos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 319,
+    "total_tokens": 464,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

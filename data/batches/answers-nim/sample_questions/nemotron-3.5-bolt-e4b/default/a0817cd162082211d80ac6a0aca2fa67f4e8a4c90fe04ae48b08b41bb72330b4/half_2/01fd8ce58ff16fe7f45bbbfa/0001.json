@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:05.544923+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_88",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b804af4ec9698bc67a42899bcf21577a663bc754877a48fb6570bd946eae5832",
+  "elapsed_seconds": 3.637,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico sugere uma infecção/inflamação grave e progressiva na região mandibular e facial, com sinais de comprometimento respiratório e envolvimento de estruturas profundas (abscesso profundo de face). A Ressonância Magnética (RM) é o exame de escolha neste cenário, pois oferece excelente detalhamento de tecidos moles (músculos, gordura, ossos, seios paranasais) e é superior à TC para avaliar a extensão do edema, a presença de coleções purulentas (abscessos) em profundidade, e o envolvimento de estruturas neurovasculares adjacentes, o que é crucial para o manejo cirúrgico e diagnóstico diferencial em infecções faciais complexas. A TC é útil, mas a RM é mais sensível para tecidos moles. Endoscopia digestiva alta é irrelevante para o quadro facial/mandibular, e ultrassonografia tem limitação de profundidade para avaliar abscessos profundos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico sugere uma infecção/inflamação grave e progressiva na região mandibular e facial, com sinais de comprometimento respiratório e envolvimento de estruturas profundas (abscesso profundo de face). A Ressonância Magnética (RM) é o exame de escolha neste cenário, pois oferece excelente detalhamento de tecidos moles (músculos, gordura, ossos, seios paranasais) e é superior à TC para avaliar a extensão do edema, a presença de coleções purulentas (abscessos) em profundidade, e o envolvimento de estruturas neurovasculares adjacentes, o que é crucial para o manejo cirúrgico e diagnóstico diferencial em infecções faciais complexas. A TC é útil, mas a RM é mais sensível para tecidos moles. Endoscopia digestiva alta é irrelevante para o quadro facial/mandibular, e ultrassonografia tem limitação de profundidade para avaliar abscessos profundos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a6dc51fd-5a6d-4fda-9315-6e4d67e1eee6",
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 359,
+    "total_tokens": 574,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

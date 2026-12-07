@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:12.901724+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "25faf36ca2ac3589863b62a73e9d32a61a0aac1b389355d1a5d2f2baecc783f1",
+  "elapsed_seconds": 3.319,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes atuais do Ministério da Saúde para a suspeita de tuberculose pulmonar em adultos (tosse > 2 semanas, febre vespertina, perda de peso) recomendam a coleta de 3 amostras de escarro para análise (baciloscopia, TMR-TB e cultura), solicitação de radiografia de tórax, teste rápido para HIV, investigação de contatos e encaminhamento ao serviço de referência. A orientação de uso de máscara cirúrgica é a mais adequada para o paciente em ambiente ambulatorial, e não a máscara de tecido (A) ou N-95 (D) como medida inicial de isolamento/proteção para o paciente. A opção C está incorreta por sugerir apenas 2 amostras de escarro, enquanto a recomendação padrão é 3.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes atuais do Ministério da Saúde para a suspeita de tuberculose pulmonar em adultos (tosse > 2 semanas, febre vespertina, perda de peso) recomendam a coleta de 3 amostras de escarro para análise (baciloscopia, TMR-TB e cultura), solicitação de radiografia de tórax, teste rápido para HIV, investigação de contatos e encaminhamento ao serviço de referência. A orientação de uso de máscara cirúrgica é a mais adequada para o paciente em ambiente ambulatorial, e não a máscara de tecido (A) ou N-95 (D) como medida inicial de isolamento/proteção para o paciente. A opção C está incorreta por sugerir apenas 2 amostras de escarro, enquanto a recomendação padrão é 3.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d729c788-bf2f-4c94-847d-459d41981171",
+  "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 557,
+    "total_tokens": 741,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

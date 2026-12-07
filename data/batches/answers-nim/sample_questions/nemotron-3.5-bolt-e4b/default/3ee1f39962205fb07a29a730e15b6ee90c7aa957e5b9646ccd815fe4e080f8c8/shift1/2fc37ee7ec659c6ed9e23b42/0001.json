@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:12.364043+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d406805a5fbe4e9ffc7585ba714f7cf86b9834a2647bfde05a0014286fee7f47",
+  "elapsed_seconds": 3.652,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico descrito (fraqueza progressiva em membros inferiores, iniciando em coxas e glúteos, sem alterações sensoriais ou autonômicas) é característico de fraqueza muscular proximal. As opções A, C e D descrevem neuropatias periféricas (sensitivo-motoras, sensitivas ou autonômicas) que tipicamente se manifestam de forma distal (pés e mãos), e não proximal. A opção B, embora use o termo 'neuropatia periférica motora proximal', é a que melhor se alinha ao padrão de fraqueza proximal, distinguindo-se das outras opções que focam em padrões distais ou sensoriais. É importante notar que, clinicamente, a fraqueza proximal isolada (como em miopatias ou distrofias) é mais comum do que uma neuropatia periférica pura com esse padrão, mas entre as opções fornecidas, a descrição proximal é a chave para descartar A, C e D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico descrito (fraqueza progressiva em membros inferiores, iniciando em coxas e glúteos, sem alterações sensoriais ou autonômicas) é característico de fraqueza muscular proximal. As opções A, C e D descrevem neuropatias periféricas (sensitivo-motoras, sensitivas ou autonômicas) que tipicamente se manifestam de forma distal (pés e mãos), e não proximal. A opção B, embora use o termo 'neuropatia periférica motora proximal', é a que melhor se alinha ao padrão de fraqueza proximal, distinguindo-se das outras opções que focam em padrões distais ou sensoriais. É importante notar que, clinicamente, a fraqueza proximal isolada (como em miopatias ou distrofias) é mais comum do que uma neuropatia periférica pura com esse padrão, mas entre as opções fornecidas, a descrição proximal é a chave para descartar A, C e D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-69bb383b-9d3d-4ab2-9f45-c8bcf28cbf36",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 316,
+    "total_tokens": 536,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

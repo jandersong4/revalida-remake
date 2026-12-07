@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:15.409087+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "29957f0c9f797f667ff17c9b212807fcaa37f4749b2ce5a35638632eacc53c69",
+  "elapsed_seconds": 2.671,
+  "text": "{\"answer\": \"A\", \"justification\": \"De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) e do Ministério da Saúde do Brasil para o rastreamento do câncer de colo de útero, a presença de Lesão Intraepitelial Escamosa de Baixo Grau (LSIL) em mulheres com histórico de rastreamento adequado (como esta paciente, que está em acompanhamento) geralmente não requer colposcopia imediata. A conduta padrão é o acompanhamento com nova citologia em 6 meses para monitorar a regressão ou progressão da lesão. A colposcopia e biópsia (opção D) são reservadas para lesões de alto grau (HSIL) ou persistência/progressão da LSIL após o período de acompanhamento inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) e do Ministério da Saúde do Brasil para o rastreamento do câncer de colo de útero, a presença de Lesão Intraepitelial Escamosa de Baixo Grau (LSIL) em mulheres com histórico de rastreamento adequado (como esta paciente, que está em acompanhamento) geralmente não requer colposcopia imediata. A conduta padrão é o acompanhamento com nova citologia em 6 meses para monitorar a regressão ou progressão da lesão. A colposcopia e biópsia (opção D) são reservadas para lesões de alto grau (HSIL) ou persistência/progressão da LSIL após o período de acompanhamento inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0b9a7da3-4a30-4162-8d51-37400935413d",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 387,
+    "total_tokens": 560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

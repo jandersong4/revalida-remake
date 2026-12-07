@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:41.370920+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_99",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "79e5e53bf3f33b679d0b7913f8b1ca071cae639e67cb006ed87964a0f5902cad",
+  "elapsed_seconds": 3.02,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é secundigesta com histórico de prematuridade e apresenta colo uterino curto (20 mm) em 22 semanas, configurando risco de parto prematuro. Em gestações com risco de parto prematuro antes de 34 semanas, a administração de corticosteroides antenatais (betametasona) é indicada para promover a maturidade pulmonar fetal, sendo o tratamento padrão neste momento. A conduta correta é administrar a betametasona imediatamente e reavaliar o colo uterino em um momento posterior, como às 30 semanas, para definir a necessidade de intervenção (como cerclagem ou tocolise), mas a prioridade imediata é a maturação pulmonar. A cerclagem (A) é indicada para colo curto, mas a corticoide é prioritária em risco de prematuridade. A nifedipina (B) é um tocolítico, não o tratamento primário para prevenção de prematuridade em colo curto. A progesterona (D) é usada para prevenção, mas a betametasona é essencial em risco estabelecido antes de 34 semanas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é secundigesta com histórico de prematuridade e apresenta colo uterino curto (20 mm) em 22 semanas, configurando risco de parto prematuro. Em gestações com risco de parto prematuro antes de 34 semanas, a administração de corticosteroides antenatais (betametasona) é indicada para promover a maturidade pulmonar fetal, sendo o tratamento padrão neste momento. A conduta correta é administrar a betametasona imediatamente e reavaliar o colo uterino em um momento posterior, como às 30 semanas, para definir a necessidade de intervenção (como cerclagem ou tocolise), mas a prioridade imediata é a maturação pulmonar. A cerclagem (A) é indicada para colo curto, mas a corticoide é prioritária em risco de prematuridade. A nifedipina (B) é um tocolítico, não o tratamento primário para prevenção de prematuridade em colo curto. A progesterona (D) é usada para prevenção, mas a betametasona é essencial em risco estabelecido antes de 34 semanas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c00579f8-d03a-4bff-813e-be6acdb38a4e",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 310,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

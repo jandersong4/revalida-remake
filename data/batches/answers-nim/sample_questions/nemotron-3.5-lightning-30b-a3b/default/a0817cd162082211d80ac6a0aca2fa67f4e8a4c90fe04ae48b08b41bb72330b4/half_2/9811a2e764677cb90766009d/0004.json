@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:17:23.638697+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ca524a41fbb5355f12d67b78265b49756d6a795f256ae9f8a26543b2e36e8c64",
+  "elapsed_seconds": 3.306,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta trauma abdominal fechado hemodinamicamente estável após reposição volêmica. O exame inicial não mostra sinais de irritação peritoneal e a frequência cardíaca está dentro dos limites normais. A tomografia evidenciou lesões hepáticas (hematoma subcapsular e laceração) sem evidência de hemorragia ativa ou instabilidade hemodinâmica. Nesses casos de trauma hepático estável, a conduta padrão é o manejo não-operatório, com internação em UTI para monitorização hemodinâmica e controle serial de hemoglobina/hematócrito para detectar possíveis evoluções para instabilidade. A abordagem cirúrgica (opções A e B) é reservada para pacientes instáveis ou com lesões que não controlam o sangramento com medidas conservadoras. A repetição de tomografia a cada 48 horas (opção D) não é a conduta padrão inicial de monitorização, que se baseia em exames de sangue seriados e avaliação clínica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta trauma abdominal fechado hemodinamicamente estável após reposição volêmica. O exame inicial não mostra sinais de irritação peritoneal e a frequência cardíaca está dentro dos limites normais. A tomografia evidenciou lesões hepáticas (hematoma subcapsular e laceração) sem evidência de hemorragia ativa ou instabilidade hemodinâmica. Nesses casos de trauma hepático estável, a conduta padrão é o manejo não-operatório, com internação em UTI para monitorização hemodinâmica e controle serial de hemoglobina/hematócrito para detectar possíveis evoluções para instabilidade. A abordagem cirúrgica (opções A e B) é reservada para pacientes instáveis ou com lesões que não controlam o sangramento com medidas conservadoras. A repetição de tomografia a cada 48 horas (opção D) não é a conduta padrão inicial de monitorização, que se baseia em exames de sangue seriados e avaliação clínica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e68c1658-11eb-4e47-bc0b-683105dfc46d",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 465,
+    "total_tokens": 700,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

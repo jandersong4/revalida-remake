@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:10:14.056147+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_44",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "beb094a6453b36b7cb215544fe74fd766f5274e062f55526a679981af1577de2",
+  "elapsed_seconds": 3.547,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sangramentos intermenstruais após a troca de contraceptivo hormonal oral (CHO). A mudança foi de um CHO com etinilestradiol 35 mcg + acetato de ciproterona 2 mg para um com etinilestradiol 20 mcg + gestodeno 75 mcg. A redução da dose de estrogênio (de 35 para 20 mcg) e a troca para um progestágeno diferente (gestodeno) podem ter contribuído para o sangramento intermenstrual, especialmente considerando o histórico de tromboembolismo venoso profundo (TEV) de 2 anos atrás. O acetato de ciproterona é um progestágeno antiandrogênico frequentemente usado para controlar sangramentos disfuncionais. A conduta mais adequada é retornar ao CHO de dose maior anterior (etinilestradiol 35 mcg + acetato de ciproterona 2 mg), pois esse regime tem maior potência estrogênica e o ciproterona ajuda a regular o sangramento, além de ser uma opção segura considerando o histórico de TEV (desde que o episódio tenha sido no passado e a paciente esteja atualmente assintomática sem anticoagulantes). As outras alternativas são inadequadas: A não trata a causa; C é desnecessária pois a paciente já usa método hormonal e o DIU não é a primeira escolha para sangramento intermenstrual relacionado à troca de CHO; D é incorreta porque o gestodeno não é o responsável pelo sangramento intermenstrual neste contexto, e a troca para outro CHO com ciproterona não resolve a baixa dose de estrogênio que provavelmente está causando o sangramento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sangramentos intermenstruais após a troca de contraceptivo hormonal oral (CHO). A mudança foi de um CHO com etinilestradiol 35 mcg + acetato de ciproterona 2 mg para um com etinilestradiol 20 mcg + gestodeno 75 mcg. A redução da dose de estrogênio (de 35 para 20 mcg) e a troca para um progestágeno diferente (gestodeno) podem ter contribuído para o sangramento intermenstrual, especialmente considerando o histórico de tromboembolismo venoso profundo (TEV) de 2 anos atrás. O acetato de ciproterona é um progestágeno antiandrogênico frequentemente usado para controlar sangramentos disfuncionais. A conduta mais adequada é retornar ao CHO de dose maior anterior (etinilestradiol 35 mcg + acetato de ciproterona 2 mg), pois esse regime tem maior potência estrogênica e o ciproterona ajuda a regular o sangramento, além de ser uma opção segura considerando o histórico de TEV (desde que o episódio tenha sido no passado e a paciente esteja atualmente assintomática sem anticoagulantes). As outras alternativas são inadequadas: A não trata a causa; C é desnecessária pois a paciente já usa método hormonal e o DIU não é a primeira escolha para sangramento intermenstrual relacionado à troca de CHO; D é incorreta porque o gestodeno não é o responsável pelo sangramento intermenstrual neste contexto, e a troca para outro CHO com ciproterona não resolve a baixa dose de estrogênio que provavelmente está causando o sangramento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3bf5f7dc-fd4c-49ac-a9be-1004dbc1079b",
+  "usage": {
+    "completion_tokens": 386,
+    "prompt_tokens": 534,
+    "total_tokens": 920,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

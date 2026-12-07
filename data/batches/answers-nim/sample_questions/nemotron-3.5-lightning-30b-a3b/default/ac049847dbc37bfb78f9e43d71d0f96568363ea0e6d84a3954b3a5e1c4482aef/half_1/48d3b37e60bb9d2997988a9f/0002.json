@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:56:15.401724+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_40",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2667a1713f149a279a088edc6328e729983b9858ffda19a3d1ab38c3cadbcc00",
+  "elapsed_seconds": 1.72,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro clínico característico de pneumoconose ocupacional. A anamnese de 25 anos de trabalho na construção civil (exposição potencial a poeira) associada aos sintomas de dispneia progressiva, tosse seca e fadiga, aliados aos achados físicos de estertores crepitantes bibasais e baqueteamento digital, são altamente sugestivos. A radiografia de tórax com opacidades reticulares difusas predominantemente nos campos pulmonares inferiores é o padrão radiológico clássico da asbestose, uma doença pulmonar ocupacional causada pela inalação de fibras de amianto, amplamente utilizada na construção civil. As outras opções são menos prováveis: a paracoccidioidomicose geralmente apresenta sintomas subagudos ou crônicos com febre e afecção ganglionar; a intoxicação por chumbo não se manifesta predominantemente com opacidades reticulares no tórax; e a DPOC geralmente tem relação com tabagismo e apresenta padrão obstrutivo na função pulmonar, não descrito neste caso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro clínico característico de pneumoconose ocupacional. A anamnese de 25 anos de trabalho na construção civil (exposição potencial a poeira) associada aos sintomas de dispneia progressiva, tosse seca e fadiga, aliados aos achados físicos de estertores crepitantes bibasais e baqueteamento digital, são altamente sugestivos. A radiografia de tórax com opacidades reticulares difusas predominantemente nos campos pulmonares inferiores é o padrão radiológico clássico da asbestose, uma doença pulmonar ocupacional causada pela inalação de fibras de amianto, amplamente utilizada na construção civil. As outras opções são menos prováveis: a paracoccidioidomicose geralmente apresenta sintomas subagudos ou crônicos com febre e afecção ganglionar; a intoxicação por chumbo não se manifesta predominantemente com opacidades reticulares no tórax; e a DPOC geralmente tem relação com tabagismo e apresenta padrão obstrutivo na função pulmonar, não descrito neste caso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a892d284-a813-4ad0-a8f6-91ec18360ca7",
+  "usage": {
+    "completion_tokens": 252,
+    "prompt_tokens": 349,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

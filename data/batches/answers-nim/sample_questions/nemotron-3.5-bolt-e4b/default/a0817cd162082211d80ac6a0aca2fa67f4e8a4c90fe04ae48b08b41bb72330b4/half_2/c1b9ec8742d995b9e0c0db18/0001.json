@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:17.527533+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0b107e045baf59c00988504ebad6717cd69b3bc461873ae0d5c68b58f2219069",
+  "elapsed_seconds": 3.887,
+  "text": "{\"answer\": \"D\", \"justification\": \"O rastreamento do câncer de colo uterino segue diretrizes clínicas (como as do Ministério da Saúde e da Sociedade Brasileira de Ginecologia e Obstetrícia - SOGESP). A classificação ASCUS (Atipia Escamosa de Significado Indeterminado) em mulheres com histórico de rastreamento regular e sem fatores de risco adicionais, geralmente indica a necessidade de acompanhamento mais próximo do que 12 meses, mas sem pular diretamente para a colposcopia. A conduta recomendada para ASCUS, na ausência de lesões visíveis ou outros fatores de risco, é a repetição do exame citopatológico em 6 meses. Se a alteração persistir ou evoluir, a colposcopia é o próximo passo diagnóstico. As opções A (repetir na consulta) e B (esperar 12 meses) são inadequadas para ASCUS. A opção C (encaminhar diretamente para colposcopia) é excessiva para um primeiro achado de ASCUS sem outras evidências.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O rastreamento do câncer de colo uterino segue diretrizes clínicas (como as do Ministério da Saúde e da Sociedade Brasileira de Ginecologia e Obstetrícia - SOGESP). A classificação ASCUS (Atipia Escamosa de Significado Indeterminado) em mulheres com histórico de rastreamento regular e sem fatores de risco adicionais, geralmente indica a necessidade de acompanhamento mais próximo do que 12 meses, mas sem pular diretamente para a colposcopia. A conduta recomendada para ASCUS, na ausência de lesões visíveis ou outros fatores de risco, é a repetição do exame citopatológico em 6 meses. Se a alteração persistir ou evoluir, a colposcopia é o próximo passo diagnóstico. As opções A (repetir na consulta) e B (esperar 12 meses) são inadequadas para ASCUS. A opção C (encaminhar diretamente para colposcopia) é excessiva para um primeiro achado de ASCUS sem outras evidências.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-01ec60e1-d3ae-4acd-ada0-c5b88641aff6",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 455,
+    "total_tokens": 685,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

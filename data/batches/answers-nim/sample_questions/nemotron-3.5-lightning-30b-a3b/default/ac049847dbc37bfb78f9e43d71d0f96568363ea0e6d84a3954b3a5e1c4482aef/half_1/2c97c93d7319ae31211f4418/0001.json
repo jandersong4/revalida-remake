@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:50:46.058072+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_87",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "00df4e4c33a365f53520701e9ec6ba22e7b4e3da2f2142bb2de3773be023b1ed",
+  "elapsed_seconds": 1.253,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta anemia severa (hemoglobina 8,5 mg/dL) com sinais de sangramento gastrointestinal (hematoquezia). O exame físico revela uma massa palpável no flanco direito, indolor. A localização do sangramento (hematoquezia) e a presença de massa palpável no flanco direito são altamente sugestivas de um tumor no cólon direito, que pode apresentar sangramento occulto ou manifesto e, em estágios avançados, formar uma massa abdominal. As demais opções são menos prováveis: a tuberculose intestinal geralmente apresenta sintomas sistêmicos como febre e história de contato; a doença diverticular costuma causar dor cólica e sinais de obstrução ou infecção; e a doença inflamatória intestinal costuma ter história de diarreia crônica e sintomas constitucionais mais marcados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta anemia severa (hemoglobina 8,5 mg/dL) com sinais de sangramento gastrointestinal (hematoquezia). O exame físico revela uma massa palpável no flanco direito, indolor. A localização do sangramento (hematoquezia) e a presença de massa palpável no flanco direito são altamente sugestivas de um tumor no cólon direito, que pode apresentar sangramento occulto ou manifesto e, em estágios avançados, formar uma massa abdominal. As demais opções são menos prováveis: a tuberculose intestinal geralmente apresenta sintomas sistêmicos como febre e história de contato; a doença diverticular costuma causar dor cólica e sinais de obstrução ou infecção; e a doença inflamatória intestinal costuma ter história de diarreia crônica e sintomas constitucionais mais marcados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4c496dbf-8a37-4f77-a397-e4b8d5591170",
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 398,
+    "total_tokens": 594,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

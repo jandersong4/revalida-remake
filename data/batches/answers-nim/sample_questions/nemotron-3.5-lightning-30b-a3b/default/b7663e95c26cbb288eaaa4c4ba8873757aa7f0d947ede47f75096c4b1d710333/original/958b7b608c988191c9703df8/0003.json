@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:05:33.544749+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_34",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "270c487ea81255ce5ab1514a97fe2481546db7f0c0652795a2e38235210e38ef",
+  "elapsed_seconds": 3.876,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta fatores de risco para trombofilia gestacional: história de abortamento espontâneo na 8ª semana (primeiro trimestre) e mutação homozigótica do gene MTHFR, que é um fator de risco para hipercoagulabilidade. Embora a paciente não tenha história pessoal ou familiar de trombose, o abortamento de repetição e a mutação genética indicam a necessidade de investigação laboratorial para confirmar o diagnóstico de trombofilia. A conduta imediata é solicitar os exames específicos (anticoagulante lúpico, anticardiolipina e anti-beta-2 glicoproteína 1) para confirmar ou descartar a trombofilia, o que guiará o tratamento adequado no pré-natal de alto risco. A automedicação com ácido acetilsalicílico e enoxparina (alternativa C) não deve ser iniciada sem o diagnóstico confirmado, e o pré-natal habitual (alternativa A) não é suficiente diante dos fatores de risco apresentados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta fatores de risco para trombofilia gestacional: história de abortamento espontâneo na 8ª semana (primeiro trimestre) e mutação homozigótica do gene MTHFR, que é um fator de risco para hipercoagulabilidade. Embora a paciente não tenha história pessoal ou familiar de trombose, o abortamento de repetição e a mutação genética indicam a necessidade de investigação laboratorial para confirmar o diagnóstico de trombofilia. A conduta imediata é solicitar os exames específicos (anticoagulante lúpico, anticardiolipina e anti-beta-2 glicoproteína 1) para confirmar ou descartar a trombofilia, o que guiará o tratamento adequado no pré-natal de alto risco. A automedicação com ácido acetilsalicílico e enoxparina (alternativa C) não deve ser iniciada sem o diagnóstico confirmado, e o pré-natal habitual (alternativa A) não é suficiente diante dos fatores de risco apresentados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-759b6275-4431-47ba-949f-e50015cbd1db",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 365,
+    "total_tokens": 605,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

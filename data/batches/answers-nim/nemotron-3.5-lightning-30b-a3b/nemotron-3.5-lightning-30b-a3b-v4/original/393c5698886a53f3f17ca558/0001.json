@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:02:00.161949+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a4c098f483dc1ae6385cec7583b97b9bd631557351b4ab3bde1daadd1e796e22",
+  "elapsed_seconds": 2.243,
+  "text": "{\"answer\":\"C\",\"justification\":\"De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária ao chegada do paciente ao serviço de emergência é a avaliação e manutenção das vias aéreas (A). O paciente apresenta rebaixamento do nível de consciência (GCS 7) e já foi intubado no pré-hospitalar, o que indica comprometimento da via aérea e necessidade de proteção imediata. Embora a estabilização da coluna cervical (D) seja crucial em trauma, ela ocorre concomitantemente ou após a garantia da permeabilidade da via aérea. A realização de tomografia (A) e a administração de medicações (B) são condutas que ocorrem após a estabilização inicial do paciente. Portanto, a avaliação das vias aéreas é o passo inicial e prioritário segundo o ATLS.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária ao chegada do paciente ao serviço de emergência é a avaliação e manutenção das vias aéreas (A). O paciente apresenta rebaixamento do nível de consciência (GCS 7) e já foi intubado no pré-hospitalar, o que indica comprometimento da via aérea e necessidade de proteção imediata. Embora a estabilização da coluna cervical (D) seja crucial em trauma, ela ocorre concomitantemente ou após a garantia da permeabilidade da via aérea. A realização de tomografia (A) e a administração de medicações (B) são condutas que ocorrem após a estabilização inicial do paciente. Portanto, a avaliação das vias aéreas é o passo inicial e prioritário segundo o ATLS.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-32e8737f-4499-42c0-a47f-8bce1916c2bc",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 369,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

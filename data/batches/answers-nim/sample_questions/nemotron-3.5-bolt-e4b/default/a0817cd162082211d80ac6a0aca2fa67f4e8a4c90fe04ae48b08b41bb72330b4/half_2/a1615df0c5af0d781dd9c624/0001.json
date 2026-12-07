@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:39.712809+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_59",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "db7d1531421abfba39e7f21a8c9c6e73965f096491509228e0d4d1c5709dafee",
+  "elapsed_seconds": 3.708,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sinais e sintomas claros de hemorragia pós-parto (HPP) grave (sangramento intenso, instabilidade hemodinâmica: hipotensão 90x60 mmHg e taquicardia 120 bpm, palidez, sudorese fria). O exame físico revela útero amolecido, o principal sinal de atonias uterinas, causa mais comum de HPP. A conduta inicial na HPP é baseada no protocolo de ressuscitação volêmica imediata (cristaloides, como Ringer Lactato), tratamento da causa (massagem uterina e uso de uterotônicos, como ocitocina, se não estiver em uso ou se for necessário reforço) e monitorização. As opções B, C e D são inadequadas: B é tardia, pois a instabilidade hemodinâmica exige intervenção imediata, não apenas exames; C é um procedimento cirúrgico de último recurso, não a conduta inicial; D é incorreta, pois o quadro é de choque hipovolêmico, não de loquiação fisiológica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sinais e sintomas claros de hemorragia pós-parto (HPP) grave (sangramento intenso, instabilidade hemodinâmica: hipotensão 90x60 mmHg e taquicardia 120 bpm, palidez, sudorese fria). O exame físico revela útero amolecido, o principal sinal de atonias uterinas, causa mais comum de HPP. A conduta inicial na HPP é baseada no protocolo de ressuscitação volêmica imediata (cristaloides, como Ringer Lactato), tratamento da causa (massagem uterina e uso de uterotônicos, como ocitocina, se não estiver em uso ou se for necessário reforço) e monitorização. As opções B, C e D são inadequadas: B é tardia, pois a instabilidade hemodinâmica exige intervenção imediata, não apenas exames; C é um procedimento cirúrgico de último recurso, não a conduta inicial; D é incorreta, pois o quadro é de choque hipovolêmico, não de loquiação fisiológica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bc514ce5-fd21-44c9-a784-28ff1ef2493f",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 439,
+    "total_tokens": 683,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

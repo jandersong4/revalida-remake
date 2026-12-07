@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:11:20.040833+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "88ecd0dfb9235fc21e3f37fe0b8e40b25eb23799e733ae144ee76dcfe5f0d4c1",
+  "elapsed_seconds": 1.577,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente tem 52 anos e antecedente familiar de câncer colorretal no pai diagnosticado aos 65 anos. Segundo as diretrizes atuais (como as da Sociedade Americana de Gastroenterologia e do Ministério da Saúde do Brasil), a presença de câncer colorretal em primeiro grau de parente diagnosticado após os 50 anos classifica o paciente como de risco baixo/moderado, mas não como alto risco. Para indivíduos de risco médio/baixo, a recomendação padrão é a pesquisa anual de sangue oculto nas fezes (FOBT) ou teste imunológico fecal, ou a colonoscopia a cada 10 anos. Entre as opções apresentadas, a alternativa C corresponde à recomendação de rastreamento para risco baixo com o exame de sangue oculto nas fezes, que é um método validado e amplamente recomendado para esta população. As opções que sugerem colonoscopia anual são indicadas para alto risco ou presença de sintomas, o que não é o caso descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente tem 52 anos e antecedente familiar de câncer colorretal no pai diagnosticado aos 65 anos. Segundo as diretrizes atuais (como as da Sociedade Americana de Gastroenterologia e do Ministério da Saúde do Brasil), a presença de câncer colorretal em primeiro grau de parente diagnosticado após os 50 anos classifica o paciente como de risco baixo/moderado, mas não como alto risco. Para indivíduos de risco médio/baixo, a recomendação padrão é a pesquisa anual de sangue oculto nas fezes (FOBT) ou teste imunológico fecal, ou a colonoscopia a cada 10 anos. Entre as opções apresentadas, a alternativa C corresponde à recomendação de rastreamento para risco baixo com o exame de sangue oculto nas fezes, que é um método validado e amplamente recomendado para esta população. As opções que sugerem colonoscopia anual são indicadas para alto risco ou presença de sintomas, o que não é o caso descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7cf498fe-c018-49cb-982f-a8bca4cc18d7",
+  "usage": {
+    "completion_tokens": 231,
+    "prompt_tokens": 298,
+    "total_tokens": 529,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

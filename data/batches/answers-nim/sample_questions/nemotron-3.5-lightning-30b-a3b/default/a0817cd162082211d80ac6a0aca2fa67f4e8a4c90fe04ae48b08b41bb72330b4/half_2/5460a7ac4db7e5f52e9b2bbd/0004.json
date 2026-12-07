@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:15:55.162455+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "301301f2e7fded5f80c86363855d39fdfdfec71d4ba67932a2eb718f567d4878",
+  "elapsed_seconds": 1.484,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com o algoritmo de reanimação neonatal da OMS e da AAP, quando o recém-nascido permanece em apneia após a conclusão dos passos iniciais (posicionamento, via aérea livre e aspiração), a conduta adequada é iniciar imediatamente a ventilação com pressão positiva (VPP) por máscara. O estímulo tátil já foi realizado durante a secagem e posicionamento, e não resolve a apneia persistente. A entubação traqueal é indicada apenas se a ventilação por máscara falhar ou estiver contraindicada, e o oxigênio inalatório é administrado concomitantemente ou após o estabelecimento da ventilação, nunca como primeira medida isolada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com o algoritmo de reanimação neonatal da OMS e da AAP, quando o recém-nascido permanece em apneia após a conclusão dos passos iniciais (posicionamento, via aérea livre e aspiração), a conduta adequada é iniciar imediatamente a ventilação com pressão positiva (VPP) por máscara. O estímulo tátil já foi realizado durante a secagem e posicionamento, e não resolve a apneia persistente. A entubação traqueal é indicada apenas se a ventilação por máscara falhar ou estiver contraindicada, e o oxigênio inalatório é administrado concomitantemente ou após o estabelecimento da ventilação, nunca como primeira medida isolada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3b6e6522-912e-4e69-9de3-e06a2c00b7da",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 349,
+    "total_tokens": 519,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

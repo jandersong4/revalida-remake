@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:34.199992+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bf180cc8467973f98fdd402f92894ca09774ca5e840cacd8371e887bea90b870",
+  "elapsed_seconds": 3.529,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta quadro sugestivo de pneumonia comunitária adquirida na comunidade (CAP) com derrame pleural pequeno (2 cm), em melhora parcial após 48 horas de antibioticoterapia (amoxicilina + clavulanato). Ele não apresenta sinais de gravidade (hipoxemia significativa, instabilidade hemodinâmica, dificuldade respiratória grave) e está clinicamente estável. A drenagem torácica (A) é indicada para derrames maiores ou sintomáticos, o que não é o caso. Suspender o antibiótico (C) ou trocá-lo sem indicação clara é prematuro, visto que o tratamento inicial está funcionando parcialmente. A coleta de BAAR (D) é reservada para suspeita de tuberculose, o que não é o foco primário neste quadro agudo de CAP. A conduta mais adequada é manter o tratamento antibiótico instituído, monitorar a resposta clínica e radiológica, e repetir o exame em um período razoável (1 semana) para confirmar a resolução do infiltrado e do derrame, sem necessidade de intervenção imediata ou alteração terapêutica neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro sugestivo de pneumonia comunitária adquirida na comunidade (CAP) com derrame pleural pequeno (2 cm), em melhora parcial após 48 horas de antibioticoterapia (amoxicilina + clavulanato). Ele não apresenta sinais de gravidade (hipoxemia significativa, instabilidade hemodinâmica, dificuldade respiratória grave) e está clinicamente estável. A drenagem torácica (A) é indicada para derrames maiores ou sintomáticos, o que não é o caso. Suspender o antibiótico (C) ou trocá-lo sem indicação clara é prematuro, visto que o tratamento inicial está funcionando parcialmente. A coleta de BAAR (D) é reservada para suspeita de tuberculose, o que não é o foco primário neste quadro agudo de CAP. A conduta mais adequada é manter o tratamento antibiótico instituído, monitorar a resposta clínica e radiológica, e repetir o exame em um período razoável (1 semana) para confirmar a resolução do infiltrado e do derrame, sem necessidade de intervenção imediata ou alteração terapêutica neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d9b0016b-f620-4da2-852f-d330743dd2db",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 550,
+    "total_tokens": 799,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

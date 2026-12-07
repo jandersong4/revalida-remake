@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:54:21.230460+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8e4a7c493f056d6a23d985426f0fc3a1b67b74a5ffd14f676b1c56fcb196439b",
+  "elapsed_seconds": 3.316,
+  "text": "{\"answer\":\"D\",\"justification\":\"A ferida descrita é uma ferida traumática aguda causada por queda de skate no asfalto, ocorrida há 90 minutos. O asfalto é um ambiente externo sujo, e o mecanismo de lesão sugere contaminação por agentes externos (terra, poeira, bactérias). Embora o ferimento seja recente e ainda não haja sinais de infecção estabelecida (como pus, rubor, calor ou edema), ele não pode ser considerado 'limpa' (A) devido ao mecanismo e ao local. Tampouco é 'infectada' (B) pois não há sinais de infecção. A alternativa 'contaminada' (C) é tecnicamente possível, mas no contexto da classificação de feridas para tratamento cirúrgico e antibiótico, o termo mais preciso e comumente utilizado em protocolos de urgência para feridas agudas causadas por objetos sujos ou terrenos é 'potencialmente contaminada' (D), pois reconhece o risco de infecção sem afirmar que a infecção já está instalada. Portanto, a conduta adequada envolve limpeza, descontaminação e possível profilaxia antibiótica, tratando-a como ferida potencialmente contaminada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A ferida descrita é uma ferida traumática aguda causada por queda de skate no asfalto, ocorrida há 90 minutos. O asfalto é um ambiente externo sujo, e o mecanismo de lesão sugere contaminação por agentes externos (terra, poeira, bactérias). Embora o ferimento seja recente e ainda não haja sinais de infecção estabelecida (como pus, rubor, calor ou edema), ele não pode ser considerado 'limpa' (A) devido ao mecanismo e ao local. Tampouco é 'infectada' (B) pois não há sinais de infecção. A alternativa 'contaminada' (C) é tecnicamente possível, mas no contexto da classificação de feridas para tratamento cirúrgico e antibiótico, o termo mais preciso e comumente utilizado em protocolos de urgência para feridas agudas causadas por objetos sujos ou terrenos é 'potencialmente contaminada' (D), pois reconhece o risco de infecção sem afirmar que a infecção já está instalada. Portanto, a conduta adequada envolve limpeza, descontaminação e possível profilaxia antibiótica, tratando-a como ferida potencialmente contaminada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-cdd01451-b8b5-4fc0-b572-8c1f69718378",
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 293,
+    "total_tokens": 577,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

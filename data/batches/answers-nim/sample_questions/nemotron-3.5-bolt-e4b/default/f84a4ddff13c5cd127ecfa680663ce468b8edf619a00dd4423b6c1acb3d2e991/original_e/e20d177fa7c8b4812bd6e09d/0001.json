@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:58.543346+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "821308be507952865d66227cacb56764cfb6ec9ee5090139d22c0ee76f968f5b",
+  "elapsed_seconds": 4.414,
+  "text": "{\"answer\": \"C\", \"justification\": \"A úlcera gástrica de 5 mm é pequena e, na ausência de sinais de sangramento ativo, perfuração ou suspeita clínica/endoscópica de malignidade (como lesões atípicas ou tamanho maior), o tratamento inicial é medicamentoso. O tratamento padrão envolve inibidores de bomba de prótons (IBP) por 6 a 8 semanas. Após a cicatrização, é crucial testar a presença de Helicobacter pylori (geralmente por teste respiratório ou sorológico, dependendo do protocolo local) e repetir a endoscopia para confirmar a cicatrização e guiar o tratamento erradicador do H. pylori, se positivo. A alternativa A é excessiva (biópsias seriadas não são rotina para úlcera pequena sem suspeita), B é inadequada (tratamento clínico é a primeira linha), D é inadequada por tratar H. pylori empiricamente sem confirmação diagnóstica prévia, e C segue o algoritmo terapêutico mais seguro e baseado em evidências para úlceras gástricas pequenas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A úlcera gástrica de 5 mm é pequena e, na ausência de sinais de sangramento ativo, perfuração ou suspeita clínica/endoscópica de malignidade (como lesões atípicas ou tamanho maior), o tratamento inicial é medicamentoso. O tratamento padrão envolve inibidores de bomba de prótons (IBP) por 6 a 8 semanas. Após a cicatrização, é crucial testar a presença de Helicobacter pylori (geralmente por teste respiratório ou sorológico, dependendo do protocolo local) e repetir a endoscopia para confirmar a cicatrização e guiar o tratamento erradicador do H. pylori, se positivo. A alternativa A é excessiva (biópsias seriadas não são rotina para úlcera pequena sem suspeita), B é inadequada (tratamento clínico é a primeira linha), D é inadequada por tratar H. pylori empiricamente sem confirmação diagnóstica prévia, e C segue o algoritmo terapêutico mais seguro e baseado em evidências para úlceras gástricas pequenas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-83071594-bbb4-4f55-8b35-d37f618f5169",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 404,
+    "total_tokens": 647,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

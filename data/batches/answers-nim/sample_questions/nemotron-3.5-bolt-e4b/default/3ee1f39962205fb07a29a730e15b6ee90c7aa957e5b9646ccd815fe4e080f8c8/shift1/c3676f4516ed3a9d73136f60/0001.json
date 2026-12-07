@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:32.404015+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_25",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e2fbc9799f84e07fc0ad63be4a122af8c037b6f3013695d062c06b7c0f566f93",
+  "elapsed_seconds": 3.568,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de morte natural, sem suspeita de violência, suicídio ou causas não naturais, o atestado de óbito deve ser preenchido pelo médico que acompanha o paciente e atesta o óbito (neste caso, o médico de família, pois ele foi chamado e constatou o óbito). A causa básica é a doença que desencadeou o evento final (pneumonia/broncopneumonia), a causa antecedente é a condição crônica que predisponhou (DPOC), e as causas contribuintes são as comorbidades relevantes (HAS, hemiplegia e sequela de AVC) que influenciaram o curso da doença. As alternativas A e B sugerem o legista, o que é reservado para casos suspeitos ou não naturais. A alternativa D foca na parada cardiorrespiratória como causa básica, o que é um evento final, e não a etiologia primária da morte, que foi a infecção pulmonar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de morte natural, sem suspeita de violência, suicídio ou causas não naturais, o atestado de óbito deve ser preenchido pelo médico que acompanha o paciente e atesta o óbito (neste caso, o médico de família, pois ele foi chamado e constatou o óbito). A causa básica é a doença que desencadeou o evento final (pneumonia/broncopneumonia), a causa antecedente é a condição crônica que predisponhou (DPOC), e as causas contribuintes são as comorbidades relevantes (HAS, hemiplegia e sequela de AVC) que influenciaram o curso da doença. As alternativas A e B sugerem o legista, o que é reservado para casos suspeitos ou não naturais. A alternativa D foca na parada cardiorrespiratória como causa básica, o que é um evento final, e não a etiologia primária da morte, que foi a infecção pulmonar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-817261f2-93d4-4616-b661-9808a5f780cf",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 563,
+    "total_tokens": 779,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

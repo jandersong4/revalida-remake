@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:05:45.262268+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_57",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9e6e74bfc4fe99449b1c7fca567018918428231666658f28ef3b4fe2aa968b51",
+  "elapsed_seconds": 3.652,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais de pneumotórax aberto (orifício de entrada com saída de ar e sangue, cianose, enfisema subcutâneo) e hemopneumotórax, com hallago físico de ausência de murmúrio vesicular, macicez e ausência de frêmito tóraco-vocal no hemitórax direito. O ferimento está localizado no quinto espaço intercostal direito, entre a linha axilar anterior e média. A drenagem pleural no quinto espaço intercostal, entre a linha axilar anterior e média, é o procedimento adequado para decompressão e drenagem do ar e sangue acumulados, sendo o local recomendado para o manejo de pneumotórax e hemopneumotórax. A toracotomia (A) é cirúrgica e não o procedimento inicial. A toracocentese com agulha grossa no segundo espaço intercostal (B) é indicada para pneumotórax simples, mas o local e a configuração sugerem necessidade de drenagem mais baixa. A drenagem pelo orifício de entrada (D) não é o procedimento padrão de manejo inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de pneumotórax aberto (orifício de entrada com saída de ar e sangue, cianose, enfisema subcutâneo) e hemopneumotórax, com hallago físico de ausência de murmúrio vesicular, macicez e ausência de frêmito tóraco-vocal no hemitórax direito. O ferimento está localizado no quinto espaço intercostal direito, entre a linha axilar anterior e média. A drenagem pleural no quinto espaço intercostal, entre a linha axilar anterior e média, é o procedimento adequado para decompressão e drenagem do ar e sangue acumulados, sendo o local recomendado para o manejo de pneumotórax e hemopneumotórax. A toracotomia (A) é cirúrgica e não o procedimento inicial. A toracocentese com agulha grossa no segundo espaço intercostal (B) é indicada para pneumotórax simples, mas o local e a configuração sugerem necessidade de drenagem mais baixa. A drenagem pelo orifício de entrada (D) não é o procedimento padrão de manejo inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9dfd8945-1988-460c-99be-68fcd494b830",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 418,
+    "total_tokens": 682,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

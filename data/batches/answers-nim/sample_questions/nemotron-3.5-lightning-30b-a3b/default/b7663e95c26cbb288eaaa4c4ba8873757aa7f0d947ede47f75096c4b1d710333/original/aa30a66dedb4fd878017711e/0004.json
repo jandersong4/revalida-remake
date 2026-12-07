@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:28:24.676686+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d85893b7777146f58c8d3a2c0ee2dfc69ee65b2ebe47fb176dc44f106907a3e0",
+  "elapsed_seconds": 2.323,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta um quadro de exacerbação aguda de asma. Segundo as diretrizes de manejo da asma, o tratamento inicial para exacerbações moderadas a graves inclui a administração de broncodilatadores de ação rápida (salbutamol) e corticosteroides sistêmicos para reduzir a inflamação brônquica. A saturação de oxigênio de 95% e a frequência cardíaca de 102 bpm indicam gravidade moderada. A alternativa B descreve o protocolo padrão: 4 jatos de salbutamol a cada 20 minutos (primeira dose do tratamento agudo) e 40 mg de prednisona via oral, com reavaliação após 1 hora, que é o conduta recomendada para estabilizar o paciente em serviço de emergência antes da alta ou internação. As outras alternativas são inadequadas: A e D sugerem alta precoce sem tratamento agudo adequado; C utiliza hidrocortisona endovenosa em dose alta e intervalo de reavaliação excessivamente longo (24h) para um quadro que requer reavaliação mais próxima.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de exacerbação aguda de asma. Segundo as diretrizes de manejo da asma, o tratamento inicial para exacerbações moderadas a graves inclui a administração de broncodilatadores de ação rápida (salbutamol) e corticosteroides sistêmicos para reduzir a inflamação brônquica. A saturação de oxigênio de 95% e a frequência cardíaca de 102 bpm indicam gravidade moderada. A alternativa B descreve o protocolo padrão: 4 jatos de salbutamol a cada 20 minutos (primeira dose do tratamento agudo) e 40 mg de prednisona via oral, com reavaliação após 1 hora, que é o conduta recomendada para estabilizar o paciente em serviço de emergência antes da alta ou internação. As outras alternativas são inadequadas: A e D sugerem alta precoce sem tratamento agudo adequado; C utiliza hidrocortisona endovenosa em dose alta e intervalo de reavaliação excessivamente longo (24h) para um quadro que requer reavaliação mais próxima.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-77983fc1-3a31-470a-8a20-8aac1743eea0",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 565,
+    "total_tokens": 832,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:42:01.121465+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "36be05ba94d65e4990e6032e8ebfaa4315f06cd6308f8302da2c8fa780bd9258",
+  "elapsed_seconds": 2.241,
+  "text": "{\"answer\": \"B\", \"justification\": \"O princípio da autonomia do paciente é fundamental na bioética e na prática médica. Um paciente capaz tem o direito de recusar tratamentos, mesmo que a recusa possa levar a um prognóstico pior (como no caso de anemia grave por SMD). O papel do médico não é forçar o tratamento, mas sim respeitar a decisão, ao mesmo tempo em que deve garantir a informação completa e buscar alternativas terapêuticas compatíveis com as crenças do paciente (ex: eritropoietina, suplementação, manejo da anemia sem transfusão). As opções A e C violam a autonomia, e a opção D (comitê de ética para convencimento) é inadequada, pois o comitê não deve ser usado para coagir ou forçar a adesão a um tratamento contra a vontade expressa do paciente capaz.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O princípio da autonomia do paciente é fundamental na bioética e na prática médica. Um paciente capaz tem o direito de recusar tratamentos, mesmo que a recusa possa levar a um prognóstico pior (como no caso de anemia grave por SMD). O papel do médico não é forçar o tratamento, mas sim respeitar a decisão, ao mesmo tempo em que deve garantir a informação completa e buscar alternativas terapêuticas compatíveis com as crenças do paciente (ex: eritropoietina, suplementação, manejo da anemia sem transfusão). As opções A e C violam a autonomia, e a opção D (comitê de ética para convencimento) é inadequada, pois o comitê não deve ser usado para coagir ou forçar a adesão a um tratamento contra a vontade expressa do paciente capaz.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f5afdc6c-5bb7-423b-bdbc-5782835ca966",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 365,
+    "total_tokens": 547,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

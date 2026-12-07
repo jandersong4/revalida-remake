@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:15:12.784764+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8ee33bc5db82de42423359bc5da275c27387ec0ecd19e1612181294976aa1285",
+  "elapsed_seconds": 3.131,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, cefaleia, confusão mental, perda de peso) em um paciente com fatores de risco (tabagismo, etilismo) e alterações laboratoriais sugestivas de infecção crônica/subaguda (leucopenia, anemia microcítica, VHS muito elevado) aponta para uma infecção oportunista. A análise do LCR é crucial: 200 leucócitos/mm³ com predomínio linfocitário, proteinorraquia elevada e glicorraquia baixa é altamente sugestivo de meningite/meningoencefalite fúngica ou tuberculosa, e não de meningite bacteriana (que seria predominantemente neutrofílica e com glicose mais preservada) ou viral (que geralmente tem menor celularidade e proteína). A neurocriptococose é uma causa comum de meningoencefalite em pacientes imunocomprometidos ou com fatores de risco associados, apresentando esse perfil de LCR. A meningite bacteriana (B) é improvável devido ao predomínio linfocitário e à baixa glicose. A meningite viral (D) geralmente não causa tão baixa glicose e VHS tão elevado. Portanto, neurocriptococose (C) é a hipótese mais pertinente neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, cefaleia, confusão mental, perda de peso) em um paciente com fatores de risco (tabagismo, etilismo) e alterações laboratoriais sugestivas de infecção crônica/subaguda (leucopenia, anemia microcítica, VHS muito elevado) aponta para uma infecção oportunista. A análise do LCR é crucial: 200 leucócitos/mm³ com predomínio linfocitário, proteinorraquia elevada e glicorraquia baixa é altamente sugestivo de meningite/meningoencefalite fúngica ou tuberculosa, e não de meningite bacteriana (que seria predominantemente neutrofílica e com glicose mais preservada) ou viral (que geralmente tem menor celularidade e proteína). A neurocriptococose é uma causa comum de meningoencefalite em pacientes imunocomprometidos ou com fatores de risco associados, apresentando esse perfil de LCR. A meningite bacteriana (B) é improvável devido ao predomínio linfocitário e à baixa glicose. A meningite viral (D) geralmente não causa tão baixa glicose e VHS tão elevado. Portanto, neurocriptococose (C) é a hipótese mais pertinente neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-533a80e7-c6fc-4927-b4bb-4000431bda66",
+  "usage": {
+    "completion_tokens": 277,
+    "prompt_tokens": 508,
+    "total_tokens": 785,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

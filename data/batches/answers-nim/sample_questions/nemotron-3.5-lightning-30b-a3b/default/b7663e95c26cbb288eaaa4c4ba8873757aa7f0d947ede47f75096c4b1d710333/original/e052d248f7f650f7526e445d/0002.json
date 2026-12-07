@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:53:11.215578+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_54",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ddcb20e9f4c01d50d1c3d8443c850b50e0fb47805549c9f7adf19c96128ae50e",
+  "elapsed_seconds": 1.446,
+  "text": "{\"answer\":\"A\",\"justification\":\"A paciente apresenta glicemia de jejum de 110 mg/dL, o que se enquadra no diagnóstico de pré-diabetes (glicemia de jejum entre 100 e 125 mg/dL). Segundo as diretrizes de acompanhamento pré-natal, mulheres com fatores de risco ou glicemia alterada devem ser submetidas ao teste oral de tolerância à glicose (TOGT) entre 30 e 34 semanas de gestação para o rastreamento de diabetes gestacional. Portanto, a conduta adequada é realizar o teste nesse período, pois ela já apresenta pré-diabetes e necessita de monitoramento específico para o desenvolvimento da gestação. As outras alternativas estão incorretas: B sugere glicemia de jejum para confirmação, mas o padrão ouro para diagnóstico de diabetes gestacional é o TOGT; C e D iniciam tratamento indevido, pois o diagnóstico de diabetes gestacional não foi estabelecido e a glicemia de 110 mg/dL na jejum, isoladamente, não justifica início de insulina ou dieta restritiva sem confirmação do TOGT.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta glicemia de jejum de 110 mg/dL, o que se enquadra no diagnóstico de pré-diabetes (glicemia de jejum entre 100 e 125 mg/dL). Segundo as diretrizes de acompanhamento pré-natal, mulheres com fatores de risco ou glicemia alterada devem ser submetidas ao teste oral de tolerância à glicose (TOGT) entre 30 e 34 semanas de gestação para o rastreamento de diabetes gestacional. Portanto, a conduta adequada é realizar o teste nesse período, pois ela já apresenta pré-diabetes e necessita de monitoramento específico para o desenvolvimento da gestação. As outras alternativas estão incorretas: B sugere glicemia de jejum para confirmação, mas o padrão ouro para diagnóstico de diabetes gestacional é o TOGT; C e D iniciam tratamento indevido, pois o diagnóstico de diabetes gestacional não foi estabelecido e a glicemia de 110 mg/dL na jejum, isoladamente, não justifica início de insulina ou dieta restritiva sem confirmação do TOGT.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-aa5a4811-d254-4223-9f4c-eb68377fc172",
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 444,
+    "total_tokens": 707,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

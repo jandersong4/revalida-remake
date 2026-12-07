@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:54:28.590205+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3278254b1651faa158961cc5b1c242c07ae66877d18b71dff495556baf16f9d6",
+  "elapsed_seconds": 2.086,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta cianose progressiva logo após o nascimento, saturimetria baixa (50%) e diagnóstico de transposição simples das grandes artérias (TGA) com comunicação interatrial ampla. Na TGA, o sangue oxigenado retorna ao pulmão e o sangue desoxigenado é bombeado para a circulação sistêmica, causando cianose. A comunicação interatrial ampla permite o shunt direito-esquerdo de sangue desoxigenado, mas muitas vezes não é suficiente para sustentar a sobrevivência neonatal sem mistura adequada. A administração de prostaglandina E1 é a conduta imediata para manter a patência do ductus arterioso, aumentando o fluxo de sangue desoxigenado para a aorta e melhorando a saturação arterial, estabilizando o paciente até a realização de uma correção cirúrgica definitiva (como a atrial septectomia ou a operação de arterial switch). A atriosseptostomia por balão (Rashkind) é uma alternativa em alguns cenários, mas a prostaglandina é o primeiro passo crítico para garantir a perfusão sistêmica em recém-nascidos com TGA dependente do ducto. A ventilação com alta FiO2 não resolve o problema estrutural da TGA. A cirurgia corretiva não é a conduta imediata inicial. Portanto, a conduta correta é iniciar a administração de prostaglandina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta cianose progressiva logo após o nascimento, saturimetria baixa (50%) e diagnóstico de transposição simples das grandes artérias (TGA) com comunicação interatrial ampla. Na TGA, o sangue oxigenado retorna ao pulmão e o sangue desoxigenado é bombeado para a circulação sistêmica, causando cianose. A comunicação interatrial ampla permite o shunt direito-esquerdo de sangue desoxigenado, mas muitas vezes não é suficiente para sustentar a sobrevivência neonatal sem mistura adequada. A administração de prostaglandina E1 é a conduta imediata para manter a patência do ductus arterioso, aumentando o fluxo de sangue desoxigenado para a aorta e melhorando a saturação arterial, estabilizando o paciente até a realização de uma correção cirúrgica definitiva (como a atrial septectomia ou a operação de arterial switch). A atriosseptostomia por balão (Rashkind) é uma alternativa em alguns cenários, mas a prostaglandina é o primeiro passo crítico para garantir a perfusão sistêmica em recém-nascidos com TGA dependente do ducto. A ventilação com alta FiO2 não resolve o problema estrutural da TGA. A cirurgia corretiva não é a conduta imediata inicial. Portanto, a conduta correta é iniciar a administração de prostaglandina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3d0b4b4f-e020-4f6e-a10a-78c5642e2520",
+  "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 402,
+    "total_tokens": 717,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

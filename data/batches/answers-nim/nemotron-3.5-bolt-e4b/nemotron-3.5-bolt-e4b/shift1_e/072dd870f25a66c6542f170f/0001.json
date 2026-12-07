@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:02.284750+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "127a5dbac4a364f22a92db6ae24f093f8b398724d7cd070e89b0b5eceb1c0325",
+  "elapsed_seconds": 4.439,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico (dor no QSD, febre baixa, náuseas/vômitos) e os achados ultrassonográficos (cálculos na vesícula com paredes espessadas) são sugestivos de colecistite crônica ou colelitíase sintomática, mas o sinal de Murphy é negativo e não há sinais de inflamação aguda grave (como febre alta, dor intensa ou alteração laboratorial significativa, como elevação de enzimas hepáticas ou leucocitose acentuada). A ausência de icterícia e a normalidade das enzimas hepáticas e pancreáticas descartam obstrução biliar aguda ou pancreatite aguda. Em casos de colelitíase sintomática sem sinais de inflamação aguda (colecistite aguda) ou complicações (colangite/pancreatite), a conduta inicial é o manejo conservador (dieta, analgesia) e acompanhamento clínico. A colecistectomia é indicada para colelitíase sintomática persistente ou colecistite aguda confirmada. As opções B, C e D são prematuras: TC não é essencial neste momento, colecistectomia imediata é excessiva sem confirmação de inflamação aguda, e CPRE é para cálculos na via biliar principal, não sendo o foco primário aqui (que é a vesícula).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico (dor no QSD, febre baixa, náuseas/vômitos) e os achados ultrassonográficos (cálculos na vesícula com paredes espessadas) são sugestivos de colecistite crônica ou colelitíase sintomática, mas o sinal de Murphy é negativo e não há sinais de inflamação aguda grave (como febre alta, dor intensa ou alteração laboratorial significativa, como elevação de enzimas hepáticas ou leucocitose acentuada). A ausência de icterícia e a normalidade das enzimas hepáticas e pancreáticas descartam obstrução biliar aguda ou pancreatite aguda. Em casos de colelitíase sintomática sem sinais de inflamação aguda (colecistite aguda) ou complicações (colangite/pancreatite), a conduta inicial é o manejo conservador (dieta, analgesia) e acompanhamento clínico. A colecistectomia é indicada para colelitíase sintomática persistente ou colecistite aguda confirmada. As opções B, C e D são prematuras: TC não é essencial neste momento, colecistectomia imediata é excessiva sem confirmação de inflamação aguda, e CPRE é para cálculos na via biliar principal, não sendo o foco primário aqui (que é a vesícula).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-79505162-1b91-4b7e-b37c-0d9a006e3e8d",
+  "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 427,
+    "total_tokens": 727,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

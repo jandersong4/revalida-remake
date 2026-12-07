@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:32.796192+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d4d578234b2265c04d0524f1fc9ac049ced876478c50f1a96caa0963f8f02384",
+  "elapsed_seconds": 4.553,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sintomas sugestivos de tuberculose (tosse seca há 3 semanas, febre baixa vespertina e perda de peso), associados a um fator de risco epidemiológico relevante (história de tuberculose no pai com abandono de tratamento). A conduta inicial deve ser a investigação diagnóstica completa para TB, que inclui coleta de 3 amostras de escarro para baciloscopia, TMR-TB e cultura, além de radiografia de tórax. Dada a suspeita de TB, a investigação de HIV é mandatória. A orientação de uso de máscara deve ser a cirúrgica (ou equivalente) para o paciente em ambiente ambulatorial, e não a N-95 (reservada para procedimentos de alto risco ou por profissionais de saúde). É crucial investigar os contatos e encaminhar o paciente para o serviço de referência (controle de TB) para manejo adequado, conforme protocolos do Ministério da Saúde. A alternativa B engloba todos os exames necessários (3 amostras de escarro, TMR-TB, cultura, RX, HIV), a orientação correta (máscara cirúrgica), a investigação de contatos e o encaminhamento ao serviço de referência, sendo a mais completa e alinhada com as diretrizes epidemiológicas e clínicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sintomas sugestivos de tuberculose (tosse seca há 3 semanas, febre baixa vespertina e perda de peso), associados a um fator de risco epidemiológico relevante (história de tuberculose no pai com abandono de tratamento). A conduta inicial deve ser a investigação diagnóstica completa para TB, que inclui coleta de 3 amostras de escarro para baciloscopia, TMR-TB e cultura, além de radiografia de tórax. Dada a suspeita de TB, a investigação de HIV é mandatória. A orientação de uso de máscara deve ser a cirúrgica (ou equivalente) para o paciente em ambiente ambulatorial, e não a N-95 (reservada para procedimentos de alto risco ou por profissionais de saúde). É crucial investigar os contatos e encaminhar o paciente para o serviço de referência (controle de TB) para manejo adequado, conforme protocolos do Ministério da Saúde. A alternativa B engloba todos os exames necessários (3 amostras de escarro, TMR-TB, cultura, RX, HIV), a orientação correta (máscara cirúrgica), a investigação de contatos e o encaminhamento ao serviço de referência, sendo a mais completa e alinhada com as diretrizes epidemiológicas e clínicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f44a09e4-701a-4974-9693-c106fe1a925a",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 705,
+    "total_tokens": 986,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

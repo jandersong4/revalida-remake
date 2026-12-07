@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:33:45.695378+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "924771e11a3147a5faf48e9fc5bcc448a4c9d1f7d3075355620c3192ec6a78c7",
+  "elapsed_seconds": 2.406,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente apresenta quadro de sepse séptica secundária a perfuração gastrointestinal, provavelmente por tumor colorretal avançado (dados de emagrecimento, anemia oculta via sangramento retal e dor flanco). A radiografia confirma pneumoperitôneo. O estado geral grave (hipotensão, taquicardia, torpor) indica necessidade de controle da fonte de infecção. A abordagem cirúrgica adequada neste cenário é a ressecção do segmento do cólon afetado (colectomia segmentar) seguida de colostomia de Hartmann, que consiste na exteriorização do segmento proximal e ligadura do distal, permitindo controle da sepsis e recuperação do paciente para eventual anastomose secundária. A enterectomia (A) é menos específica para lesão colônica; a coloanastomose (B) está contraindicada em paciente instável com peritonite difusa; a limpeza e drenagem sozinhas (C) não resolvem a causa neoplásica subjacente; e a opção E é desnecessária, pois a D é a conduta correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta quadro de sepse séptica secundária a perfuração gastrointestinal, provavelmente por tumor colorretal avançado (dados de emagrecimento, anemia oculta via sangramento retal e dor flanco). A radiografia confirma pneumoperitôneo. O estado geral grave (hipotensão, taquicardia, torpor) indica necessidade de controle da fonte de infecção. A abordagem cirúrgica adequada neste cenário é a ressecção do segmento do cólon afetado (colectomia segmentar) seguida de colostomia de Hartmann, que consiste na exteriorização do segmento proximal e ligadura do distal, permitindo controle da sepsis e recuperação do paciente para eventual anastomose secundária. A enterectomia (A) é menos específica para lesão colônica; a coloanastomose (B) está contraindicada em paciente instável com peritonite difusa; a limpeza e drenagem sozinhas (C) não resolvem a causa neoplásica subjacente; e a opção E é desnecessária, pois a D é a conduta correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-334a37e5-6885-44aa-b763-622e75aefc9f",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 459,
+    "total_tokens": 710,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

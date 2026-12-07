@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:16:59.118630+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ea78b43c2cea22887ae23371b345c135906384deccbf0b41877aa7beddb50398",
+  "elapsed_seconds": 3.241,
+  "text": "{\"answer\": \"B\", \"justification\": \"A histerectomia total abdominal por doença benigna é classificada como cirurgia limpa ou limpa-contaminada, dependendo da fonte da doença, mas em geral, procedimentos ginecológicos eletivos são considerados limpos. No entanto, a questão pede a classificação da cirurgia e a conduta profilática. Para cirurgias limpas ou limpa-contaminadas, a profilaxia antibiótica é recomendada. A cefazolina é um antibiótico de escolha para prevenção de infecções do sítio cirúrgico (ISC). A dose padrão para profilaxia em cirurgias eletivas é de 2g IV administrada uma hora antes do início da incisão, garantindo níveis séricos adequados no momento da incisão. A febre baixa e hiperemia local no 10º dia de pós-operatório são sinais precoces de ISC, mas a conduta pré-operatória correta é a profilaxia adequada. A opção B descreve a classificação (Contaminada - embora limpa/limpa-contaminada seja mais precisa, a conduta é o foco) e a melhor conduta profilática (Cefazolina 2G IV 1h antes), que é o padrão ouro para profilaxia em cirurgias eletivas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A histerectomia total abdominal por doença benigna é classificada como cirurgia limpa ou limpa-contaminada, dependendo da fonte da doença, mas em geral, procedimentos ginecológicos eletivos são considerados limpos. No entanto, a questão pede a classificação da cirurgia e a conduta profilática. Para cirurgias limpas ou limpa-contaminadas, a profilaxia antibiótica é recomendada. A cefazolina é um antibiótico de escolha para prevenção de infecções do sítio cirúrgico (ISC). A dose padrão para profilaxia em cirurgias eletivas é de 2g IV administrada uma hora antes do início da incisão, garantindo níveis séricos adequados no momento da incisão. A febre baixa e hiperemia local no 10º dia de pós-operatório são sinais precoces de ISC, mas a conduta pré-operatória correta é a profilaxia adequada. A opção B descreve a classificação (Contaminada - embora limpa/limpa-contaminada seja mais precisa, a conduta é o foco) e a melhor conduta profilática (Cefazolina 2G IV 1h antes), que é o padrão ouro para profilaxia em cirurgias eletivas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-07fe2399-ad2e-43ba-a6e0-31e8581ef49e",
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 429,
+    "total_tokens": 713,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

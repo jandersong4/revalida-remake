@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:57.773225+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_33",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b7a3335d9b414b9820cdbb32c543cf5f0a7aee54018b3ca401376963f617db41",
+  "elapsed_seconds": 6.089,
+  "text": "{\"answer\": \"C\", \"justification\": \"A descrição clínica (tumoração indolor na linha média do pescoço, móvel, acima da cartilagem cricoide, que se move com a deglutição/protrusão da língua) é altamente sugestiva de Cisto do Conduto Tireoglosso. Este cisto é uma malformação congênita que se localiza tipicamente nessa região. A conduta padrão-ouro para cistos do conduto tireoglosso sintomáticos ou de crescimento é a ressecção cirúrgica completa, que deve incluir a ressecção de parte do osso hiode para garantir a remoção total do cisto e prevenir recidivas. As outras opções são menos prováveis: A) Higromas/linfangiomas são mais comuns em outras localizações e o tratamento com bleomicina é menos definitivo que a cirurgia para este tipo de lesão. B) Câncer de tireoide é improvável dada a idade (6 anos) e a natureza indolor e móvel da lesão. D) Cisto do 3º arco branquial (geralmente cisto branquial) pode estar na linha média, mas a localização específica acima da cricoide e a relação com a deglutição apontam mais para o conduto tireoglosso. A ressecção cirúrgica do cisto do conduto tireoglosso é o tratamento definitivo, e a secção do ramo clavicular do ECM não é o procedimento padrão para este cisto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A descrição clínica (tumoração indolor na linha média do pescoço, móvel, acima da cartilagem cricoide, que se move com a deglutição/protrusão da língua) é altamente sugestiva de Cisto do Conduto Tireoglosso. Este cisto é uma malformação congênita que se localiza tipicamente nessa região. A conduta padrão-ouro para cistos do conduto tireoglosso sintomáticos ou de crescimento é a ressecção cirúrgica completa, que deve incluir a ressecção de parte do osso hiode para garantir a remoção total do cisto e prevenir recidivas. As outras opções são menos prováveis: A) Higromas/linfangiomas são mais comuns em outras localizações e o tratamento com bleomicina é menos definitivo que a cirurgia para este tipo de lesão. B) Câncer de tireoide é improvável dada a idade (6 anos) e a natureza indolor e móvel da lesão. D) Cisto do 3º arco branquial (geralmente cisto branquial) pode estar na linha média, mas a localização específica acima da cricoide e a relação com a deglutição apontam mais para o conduto tireoglosso. A ressecção cirúrgica do cisto do conduto tireoglosso é o tratamento definitivo, e a secção do ramo clavicular do ECM não é o procedimento padrão para este cisto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-83332063-7b44-4ce8-99ca-8cd61293d431",
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 462,
+    "total_tokens": 791,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

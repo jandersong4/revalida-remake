@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:56.394139+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4b3f3923dcace25cb2170a4d46869918cb4b9cd5850b2235f180c90aa6553514",
+  "elapsed_seconds": 2.697,
+  "text": "{\"answer\": \"A\", \"justification\": \"Para rastreamento oportunístico de câncer colorretal em pacientes assintomáticos, sem fatores de risco significativos e sem histórico de rastreamento, a pesquisa de sangue oculto nas fezes (PSOF) é o método de rastreamento não invasivo mais recomendado pelas diretrizes atuais (como as do Ministério da Saúde e sociedades médicas brasileiras), sendo mais adequado para uma consulta de rotina em um paciente de 45 anos sem sintomas. A colonoscopia (D) é o padrão-ouro, mas geralmente reservada para rastreamento organizado ou em casos de risco aumentado/sintomas. Ultrassonografia (B) e Tomografia (C) não são métodos primários de rastreamento de CRC. A PSOF é o exame de rastreamento oportunístico mais apropriado neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Para rastreamento oportunístico de câncer colorretal em pacientes assintomáticos, sem fatores de risco significativos e sem histórico de rastreamento, a pesquisa de sangue oculto nas fezes (PSOF) é o método de rastreamento não invasivo mais recomendado pelas diretrizes atuais (como as do Ministério da Saúde e sociedades médicas brasileiras), sendo mais adequado para uma consulta de rotina em um paciente de 45 anos sem sintomas. A colonoscopia (D) é o padrão-ouro, mas geralmente reservada para rastreamento organizado ou em casos de risco aumentado/sintomas. Ultrassonografia (B) e Tomografia (C) não são métodos primários de rastreamento de CRC. A PSOF é o exame de rastreamento oportunístico mais apropriado neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-045339f9-0ed4-46a6-91c2-7d96e8f0a9d3",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 315,
+    "total_tokens": 497,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

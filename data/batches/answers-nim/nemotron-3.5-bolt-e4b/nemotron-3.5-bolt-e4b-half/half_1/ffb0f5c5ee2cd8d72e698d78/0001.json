@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:14:49.343445+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_68",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f9e23c2050441b445ec1c0127946a05720501534c39c76e366cc7a7024d836b5",
+  "elapsed_seconds": 2.658,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (tosse persistente > 3 semanas, febre baixa, cansaço) em uma criança, associado ao contato domiciliar com um paciente em tratamento de tuberculose pulmonar, levanta forte suspeita de infecção por Mycobacterium tuberculosis. A conduta inicial mais adequada não é o tratamento empírico (B), nem o uso indiscriminado de antibióticos (A), nem apenas o isolamento sem investigação (D). A investigação diagnóstica inicial deve ser feita com exames básicos para confirmar ou excluir a TB, sendo a radiografia de tórax e a prova tuberculínica (ou testes rápidos/IGRA, dependendo do protocolo local) essenciais. É crucial educar a família sobre a importância desses exames para o diagnóstico correto e manejo adequado da TB, que exige tratamento específico e não antibióticos comuns. O tratamento da TB deve ser guiado por diagnóstico, e não apenas por suspeita clínica e contato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (tosse persistente > 3 semanas, febre baixa, cansaço) em uma criança, associado ao contato domiciliar com um paciente em tratamento de tuberculose pulmonar, levanta forte suspeita de infecção por Mycobacterium tuberculosis. A conduta inicial mais adequada não é o tratamento empírico (B), nem o uso indiscriminado de antibióticos (A), nem apenas o isolamento sem investigação (D). A investigação diagnóstica inicial deve ser feita com exames básicos para confirmar ou excluir a TB, sendo a radiografia de tórax e a prova tuberculínica (ou testes rápidos/IGRA, dependendo do protocolo local) essenciais. É crucial educar a família sobre a importância desses exames para o diagnóstico correto e manejo adequado da TB, que exige tratamento específico e não antibióticos comuns. O tratamento da TB deve ser guiado por diagnóstico, e não apenas por suspeita clínica e contato.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-81755e67-21cb-4801-ac2e-d26e5ae8f8f1",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 422,
+    "total_tokens": 631,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

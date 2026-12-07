@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:06.700155+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2c5d7303fdb8af76f02a37a10b6cde271a4ae51dfc9b1bfd9552c1728dee0064",
+  "elapsed_seconds": 2.319,
+  "text": "{\"answer\": \"A\", \"justification\": \"Em recém-nascidos de risco para hipoglicemia (como filhos de mães diabéticas gestacionais), a conduta inicial não é a intervenção imediata (B, C ou D), mas sim a vigilância. O protocolo padrão é monitorar a glicemia capilar em intervalos definidos (geralmente nas primeiras 2-4 horas de vida) para confirmar a necessidade de intervenção. A reposição de glicose (C e D) só deve ser iniciada se houver hipoglicemia confirmada (glicemia $\\\\le 60 \\\\text{ mg/dL}$) ou sinais clínicos de hipoglicemia grave (letargia, convulsão). A alternativa A representa a etapa diagnóstica inicial correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Em recém-nascidos de risco para hipoglicemia (como filhos de mães diabéticas gestacionais), a conduta inicial não é a intervenção imediata (B, C ou D), mas sim a vigilância. O protocolo padrão é monitorar a glicemia capilar em intervalos definidos (geralmente nas primeiras 2-4 horas de vida) para confirmar a necessidade de intervenção. A reposição de glicose (C e D) só deve ser iniciada se houver hipoglicemia confirmada (glicemia $\\le 60 \\text{ mg/dL}$) ou sinais clínicos de hipoglicemia grave (letargia, convulsão). A alternativa A representa a etapa diagnóstica inicial correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-10bb52e4-26ae-4955-a227-f259219d5093",
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 325,
+    "total_tokens": 496,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

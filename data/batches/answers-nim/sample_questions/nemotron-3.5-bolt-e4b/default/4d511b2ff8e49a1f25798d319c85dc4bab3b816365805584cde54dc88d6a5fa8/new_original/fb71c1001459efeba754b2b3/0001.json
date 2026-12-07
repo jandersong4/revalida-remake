@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:40.462518+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7778501b4e849eb47b1c872c7d914244484de82a1dd31fe0ba59e285ebd4dd10",
+  "elapsed_seconds": 3.71,
+  "text": "{\"answer\": \"C\", \"justification\": \"A recomendação atual da Organização Mundial da Saúde (OMS) e diretrizes nacionais (como as do Ministério da Saúde do Brasil) para o diagnóstico de tuberculose pulmonar ativa em pacientes imunossuprimidos (como aqueles vivendo com HIV/AIDS) é o uso de testes moleculares rápidos, como o GeneXpert MTB/RIF ou outros testes de detecção molecular (ex: Xpert, TRUX), que detectam o DNA do *Mycobacterium tuberculosis* e, crucialmente, a resistência à rifampicina. A opção A (pesquisa de bacilo álcool-ácido resistente no escarro) é um método tradicional, mas não é o de 1ª linha recomendado atualmente devido à lentidão e à incapacidade de detectar resistência de forma rápida. A opção B (IGRA) é útil para diagnóstico de infecção latente ou para triagem, mas não é o teste de 1ª linha para doença pulmonar ativa, pois não confirma a baciloscopia ou a carga bacilar de forma imediata. A opção D (cultura em Lowenstein-Jensen) é o padrão ouro para isolamento, mas é demorado (semanas) e não é o teste de 1ª linha imediato recomendado para iniciar o manejo em casos suspeitos de doença ativa, especialmente em pacientes imunossuprimidos onde a rapidez é vital. Portanto, nenhuma das alternativas A, B ou D representa o teste molecular de 1ª linha recomendado pela OMS para doença pulmonar ativa com detecção de resistência.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A recomendação atual da Organização Mundial da Saúde (OMS) e diretrizes nacionais (como as do Ministério da Saúde do Brasil) para o diagnóstico de tuberculose pulmonar ativa em pacientes imunossuprimidos (como aqueles vivendo com HIV/AIDS) é o uso de testes moleculares rápidos, como o GeneXpert MTB/RIF ou outros testes de detecção molecular (ex: Xpert, TRUX), que detectam o DNA do *Mycobacterium tuberculosis* e, crucialmente, a resistência à rifampicina. A opção A (pesquisa de bacilo álcool-ácido resistente no escarro) é um método tradicional, mas não é o de 1ª linha recomendado atualmente devido à lentidão e à incapacidade de detectar resistência de forma rápida. A opção B (IGRA) é útil para diagnóstico de infecção latente ou para triagem, mas não é o teste de 1ª linha para doença pulmonar ativa, pois não confirma a baciloscopia ou a carga bacilar de forma imediata. A opção D (cultura em Lowenstein-Jensen) é o padrão ouro para isolamento, mas é demorado (semanas) e não é o teste de 1ª linha imediato recomendado para iniciar o manejo em casos suspeitos de doença ativa, especialmente em pacientes imunossuprimidos onde a rapidez é vital. Portanto, nenhuma das alternativas A, B ou D representa o teste molecular de 1ª linha recomendado pela OMS para doença pulmonar ativa com detecção de resistência.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-faa51803-103f-4cd7-8246-c05db55db7da",
+  "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 423,
+    "total_tokens": 753,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

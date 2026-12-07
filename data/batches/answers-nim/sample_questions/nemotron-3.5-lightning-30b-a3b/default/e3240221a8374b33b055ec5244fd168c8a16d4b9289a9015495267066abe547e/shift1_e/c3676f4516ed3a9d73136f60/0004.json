@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:48:08.641960+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_25",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2f924f143253b1bf8be19f34948761d52778c6002cfc362919c9c1025efb93f8",
+  "elapsed_seconds": 1.623,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C está correta porque o caso descreve um óbito ocorrido em contexto domiciliar, com o paciente acompanhado por médico de família, o que autoriza esse profissional a preencher o atestado de óbito. A causa básica é a broncopneumonia, que é a condição direta que levou ao óbito. Os antecedentes são os fatores de risco que facilitaram o desenvolvimento da pneumonia (neste caso, a DPOC). As causas contribuintes são as condições associadas que influenciaram o quadro clínico (HAS, hemiplegia e AVC). As alternativas A e B incorretamente designam o legista, que só é necessário em casos violentos ou suspeitos. A alternativa D incorretamente lista a parada cardiorrespiratória como causa básica, que é um desfecho final, e não a causa subjacente do óbito neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C está correta porque o caso descreve um óbito ocorrido em contexto domiciliar, com o paciente acompanhado por médico de família, o que autoriza esse profissional a preencher o atestado de óbito. A causa básica é a broncopneumonia, que é a condição direta que levou ao óbito. Os antecedentes são os fatores de risco que facilitaram o desenvolvimento da pneumonia (neste caso, a DPOC). As causas contribuintes são as condições associadas que influenciaram o quadro clínico (HAS, hemiplegia e AVC). As alternativas A e B incorretamente designam o legista, que só é necessário em casos violentos ou suspeitos. A alternativa D incorretamente lista a parada cardiorrespiratória como causa básica, que é um desfecho final, e não a causa subjacente do óbito neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-36f96b0d-7aa0-4fd6-b3c2-9ce0f0a62ffe",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 625,
+    "total_tokens": 834,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

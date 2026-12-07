@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:58.027397+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d7dab5c96e0a13f7c45d2d24436a874fe3fca87f42c71850d023edbedab98dc7",
+  "elapsed_seconds": 2.413,
+  "text": "{\"answer\": \"B\", \"justification\": \"A cólera, causada por Vibrio cholerae, é uma doença de notificação compulsória imediata no Brasil, conforme as normas do Ministério da Saúde (vigilância epidemiológica). A notificação imediata à autoridade de saúde municipal é o passo fundamental para iniciar as medidas de controle de surtos, como vigilância de contatos, saneamento, e orientação à comunidade, sendo mais prioritária que as ações específicas de isolamento (que é padrão para doenças infecciosas, mas não a medida de controle primária de saúde pública), testagem de contatos (que deve ser guiada pela vigilância), vacinação (não é rotina para contatos assintomáticos em surtos controlados) ou o isolamento específico (gotículas não é o modo de transmissão primário, que é fecal-oral).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A cólera, causada por Vibrio cholerae, é uma doença de notificação compulsória imediata no Brasil, conforme as normas do Ministério da Saúde (vigilância epidemiológica). A notificação imediata à autoridade de saúde municipal é o passo fundamental para iniciar as medidas de controle de surtos, como vigilância de contatos, saneamento, e orientação à comunidade, sendo mais prioritária que as ações específicas de isolamento (que é padrão para doenças infecciosas, mas não a medida de controle primária de saúde pública), testagem de contatos (que deve ser guiada pela vigilância), vacinação (não é rotina para contatos assintomáticos em surtos controlados) ou o isolamento específico (gotículas não é o modo de transmissão primário, que é fecal-oral).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-be065f7d-5d12-4c1c-9faa-f14a9c39bbea",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 376,
+    "total_tokens": 558,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

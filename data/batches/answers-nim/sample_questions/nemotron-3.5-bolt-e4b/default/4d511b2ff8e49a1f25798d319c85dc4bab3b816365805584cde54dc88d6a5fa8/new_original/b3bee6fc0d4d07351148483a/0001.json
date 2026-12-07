@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:16:50.789760+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "34a8dad5148677e75d7ab405f1f4b0af3454e3a9ead177c0549b4a084f8ebf0a",
+  "elapsed_seconds": 3.342,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente sofreu choque elétrico com lesões em mão direita (entrada) e joelho esquerdo (saída). A queixa de urina escura, associada a contratura e sinais de trombose, sugere lesão muscular grave (rabdomiólise). A rabdomiólise leva à liberação de mioglobina na urina, que pode causar insuficiência renal aguda. A conduta inicial prioritária é monitorizar sinais vitais (incluindo ECG, pois choques elétricos podem causar arritmias), realizar sondagem vesical para monitorar débito urinário e pesquisar mioglobina na urina. A reposição hídrica deve ser intravenosa, não apenas oral, em casos de suspeita de rabdomiólise. A fasciotomia (A) é um tratamento secundário para isquemia/compartimento, não a conduta inicial. A avaliação cirúrgica (C) é inadequada, pois a queimadura por choque elétrico é mais relacionada à lesão interna (muscular/vascular) do que à área de superfície corporal (ASC) como em queimaduras térmicas. Portanto, a monitorização, hidratação e investigação da rabdomiólise (B) são as prioridades imediatas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente sofreu choque elétrico com lesões em mão direita (entrada) e joelho esquerdo (saída). A queixa de urina escura, associada a contratura e sinais de trombose, sugere lesão muscular grave (rabdomiólise). A rabdomiólise leva à liberação de mioglobina na urina, que pode causar insuficiência renal aguda. A conduta inicial prioritária é monitorizar sinais vitais (incluindo ECG, pois choques elétricos podem causar arritmias), realizar sondagem vesical para monitorar débito urinário e pesquisar mioglobina na urina. A reposição hídrica deve ser intravenosa, não apenas oral, em casos de suspeita de rabdomiólise. A fasciotomia (A) é um tratamento secundário para isquemia/compartimento, não a conduta inicial. A avaliação cirúrgica (C) é inadequada, pois a queimadura por choque elétrico é mais relacionada à lesão interna (muscular/vascular) do que à área de superfície corporal (ASC) como em queimaduras térmicas. Portanto, a monitorização, hidratação e investigação da rabdomiólise (B) são as prioridades imediatas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ba5b3ebf-5475-4a85-b1c1-849834340e58",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 394,
+    "total_tokens": 673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

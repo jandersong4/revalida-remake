@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_14",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "592de87a7ee6b11c39d7cdf2d8f6f2ee36d904f024931a04577a8daf32986c33",
+  "timestamp": "2026-11-27T14:30:02.993500+00:00",
+  "raw_response": {
+    "id": "chatcmpl-0b2ada81-f84d-4fc3-a8f2-4253affec5ff",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário de comunicação de más notícias oncológicas, a ética médica e a humanização do cuidado exigem uma abordagem centrada no paciente. Considere o seguinte fragmento da questão:\\nA biópsia teve como resultado histopatológico adenocarcinoma gástrico pouco diferenciado. Os familiares agendaram consulta com o cirurgião, informando a ele que o paciente não tem conhecimento dos resultados desses exames. Como o cirurgião deve abordar o paciente e/ou seus familiares?\\nA) Manter apenas os familiares informados sobre o diagnóstico, pois, tais informações, além de não mudarem o prognóstico do paciente, podem desencadear quadro depressivo em um momento no qual ele deverá se manter otimista para lidar com sua doença. É conhecido o fato de que pacientes deprimidos têm menor sobrevida relacionada ao câncer.\\nB) Preparar o local e o momento adequados, perguntar ao paciente o que ele sabe e/ou percebe acerca de sua condição atual, perguntar ao paciente se ele deseja saber sobre o diagnóstico ou se prefere que seja comunicado a sua família em um primeiro momento. Caso deseje saber, o médico deve informar e acolher as reações do paciente.\\nC) Informar que, pelo fato de o paciente já possuir metástase à distância, nada pode ser feito do ponto de vista terapêutico. Informar que o paciente tem, baseado em dados estatísticos, cerca de 6 meses de vida. Tal informação é de suma importância para que o paciente possa tomar medidas legais acerca de seu falecimento.\\nD) Dizer inicialmente para o paciente que existem chances reais de cura no intuito de o manter engajado e otimista. Revelar ao paciente sobre seu prognóstico somente quando este vier apresentar sinais e/ou sintomas relacionados ao estágio avançado da doença. Quanto maior o período sem o paciente saber de sua doença, menor será o sofrimento.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789803,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 400,
+      "prompt_tokens": 593,
+      "total_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-0b2ada81-f84d-4fc3-a8f2-4253affec5ff",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário de comunicação de más notícias oncológicas, a ética médica e a humanização do cuidado exigem uma abordagem centrada no paciente. Considere o seguinte fragmento da questão:\\nA biópsia teve como resultado histopatológico adenocarcinoma gástrico pouco diferenciado. Os familiares agendaram consulta com o cirurgião, informando a ele que o paciente não tem conhecimento dos resultados desses exames. Como o cirurgião deve abordar o paciente e/ou seus familiares?\\nA) Manter apenas os familiares informados sobre o diagnóstico, pois, tais informações, além de não mudarem o prognóstico do paciente, podem desencadear quadro depressivo em um momento no qual ele deverá se manter otimista para lidar com sua doença. É conhecido o fato de que pacientes deprimidos têm menor sobrevida relacionada ao câncer.\\nB) Preparar o local e o momento adequados, perguntar ao paciente o que ele sabe e/ou percebe acerca de sua condição atual, perguntar ao paciente se ele deseja saber sobre o diagnóstico ou se prefere que seja comunicado a sua família em um primeiro momento. Caso deseje saber, o médico deve informar e acolher as reações do paciente.\\nC) Informar que, pelo fato de o paciente já possuir metástase à distância, nada pode ser feito do ponto de vista terapêutico. Informar que o paciente tem, baseado em dados estatísticos, cerca de 6 meses de vida. Tal informação é de suma importância para que o paciente possa tomar medidas legais acerca de seu falecimento.\\nD) Dizer inicialmente para o paciente que existem chances reais de cura no intuito de o manter engajado e otimista. Revelar ao paciente sobre seu prognóstico somente quando este vier apresentar sinais e/ou sintomas relacionados ao estágio avançado da doença. Quanto maior o período sem o paciente saber de sua doença, menor será o sofrimento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 400,
+    "prompt_tokens": 593,
+    "total_tokens": 993,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

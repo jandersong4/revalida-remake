@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:31.322563+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ac66a1bf0558860351baa5633c67a15a75cb2eb69e5363e77983b3f5570c3dd7",
+  "elapsed_seconds": 2.706,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta um bicarbonato (HCO3-) de 32 mEq/L (acima do normal de 22-28 mEq/L), indicando alcalose metabólica. O cloro (Cl-) está em 88 mEq/L (abaixo do normal de 98-106 mEq/L), caracterizando hipoclorêmica. A combinação de HCO3- elevado e Cl- baixo define alcalose metabólica hipoclorêmica. A clínica (vômitos persistentes, especialmente após mamadas, em lactente) é altamente sugestiva de obstrução intestinal (ex: atresia/íleo meconial), que causa perda de ácido gástrico (HCl), levando à alcalose metabólica hipoclorêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta um bicarbonato (HCO3-) de 32 mEq/L (acima do normal de 22-28 mEq/L), indicando alcalose metabólica. O cloro (Cl-) está em 88 mEq/L (abaixo do normal de 98-106 mEq/L), caracterizando hipoclorêmica. A combinação de HCO3- elevado e Cl- baixo define alcalose metabólica hipoclorêmica. A clínica (vômitos persistentes, especialmente após mamadas, em lactente) é altamente sugestiva de obstrução intestinal (ex: atresia/íleo meconial), que causa perda de ácido gástrico (HCl), levando à alcalose metabólica hipoclorêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-03d79c22-8c60-41d3-934e-0838a4399b94",
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 344,
+    "total_tokens": 521,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

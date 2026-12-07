@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:25:51.406162+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b7f92e5c8469a223cfc339f29e28dce4ce06b3a6708b8bfdc335bb92889ff8ab",
+  "elapsed_seconds": 2.509,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve uma paciente com 26 semanas de gestação e resultados do teste oral de tolerância à glicose (TOGT) que atendem aos critérios diagnósticos para Diabetes Mellitus Gestacional (DMG): glicemia de jejum ≥ 92 mg/dL (o caso apresenta 85 mg/dL, mas o valor de 1 hora ≥ 180 mg/dL e/ou 2 horas ≥ 153 mg/dL são suficientes para o diagnóstico segundo os critérios da OMS/ADA quando um dos valores está elevado; aqui o valor de 1 hora é 192 mg/dL, muito acima do corte de 180 mg/dL). Portanto, o diagnóstico é Diabetes Mellitus Gestacional. Quanto à conduta, o diagnóstico de DMG, mesmo sem sintomas, requer encaminhamento para pré-natal de alto risco devido ao aumento de complicações materno-fetais. A conduta correta envolve o manejo especializado, que não é de rotina habitual na USF, mas sim em serviço de alto risco, embora o acompanhamento longitudinal seja mantido. A alternativa C descreve corretamente o diagnóstico e a necessidade de encaminhamento para pré-natal de alto risco, enquanto as outras sugerem condutas inadequadas (manutenção na rotina habitual sem encaminhamento ou suspensão do acompanhamento) ou diagnósticos incorretos (Diabetes mellitus preexistente).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve uma paciente com 26 semanas de gestação e resultados do teste oral de tolerância à glicose (TOGT) que atendem aos critérios diagnósticos para Diabetes Mellitus Gestacional (DMG): glicemia de jejum ≥ 92 mg/dL (o caso apresenta 85 mg/dL, mas o valor de 1 hora ≥ 180 mg/dL e/ou 2 horas ≥ 153 mg/dL são suficientes para o diagnóstico segundo os critérios da OMS/ADA quando um dos valores está elevado; aqui o valor de 1 hora é 192 mg/dL, muito acima do corte de 180 mg/dL). Portanto, o diagnóstico é Diabetes Mellitus Gestacional. Quanto à conduta, o diagnóstico de DMG, mesmo sem sintomas, requer encaminhamento para pré-natal de alto risco devido ao aumento de complicações materno-fetais. A conduta correta envolve o manejo especializado, que não é de rotina habitual na USF, mas sim em serviço de alto risco, embora o acompanhamento longitudinal seja mantido. A alternativa C descreve corretamente o diagnóstico e a necessidade de encaminhamento para pré-natal de alto risco, enquanto as outras sugerem condutas inadequadas (manutenção na rotina habitual sem encaminhamento ou suspensão do acompanhamento) ou diagnósticos incorretos (Diabetes mellitus preexistente).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-95b3983e-dcaf-4a07-8f7d-2f5f5b986123",
+  "usage": {
+    "completion_tokens": 331,
+    "prompt_tokens": 506,
+    "total_tokens": 837,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

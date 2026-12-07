@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:44.478660+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "578b4f61237cf09fb337f60c861f265c4aacdd479085ec07f6f0b8e073fb8a92",
+  "elapsed_seconds": 6.575,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais de alteração de nível de consciência (perda de consciência, fala inapropriada) e déficits focais (localiza dor apenas com membros superiores), o que sugere uma lesão intracraniana, mesmo após um trauma de bicicleta. A Escala de Coma de Glasgow (ECG) deve ser calculada: Abertura ocular (Ao) = 3 (ao chamado); Resposta verbal (Rv) = 4 (palavras inapropriadas); Resposta motora (Rm) = 5 (localiza dor com membros superiores). ECG = 3 + 4 + 5 = 12. Uma ECG de 12 indica um traumatismo moderado (geralmente 9-12). No entanto, as diretrizes atuais para avaliação de TCE (Traumatismo Cranioencefálico) em pronto-socorro priorizam a avaliação clínica seriada e a neuroimagem (TC) em casos de alteração do nível de consciência ou déficits neurológicos focais, independentemente da pontuação inicial, ou se houver sinais de gravidade. A alternativa C reflete uma abordagem mais cautelosa e baseada em protocolos clínicos: iniciar a avaliação seriada e realizar a TC se houver piora (ECG < 15 após 2 horas, ou piora clínica), o que é uma estratégia de manejo seguro para TCE, especialmente quando há sinais de disfunção neurológica (ECG 12). As alternativas A e B classificam o trauma de forma categórica (leve/moderado) sem considerar a necessidade de investigação imediata baseada na alteração neurológica. A alternativa D sugere TC condicionalmente, mas a abordagem mais segura é monitorar a evolução clínica e realizar a TC se houver piora ou critérios de risco preenchidos. Dado que a ECG inicial é 12 (moderado), mas a condicionalidade da TC na alternativa C é mais alinhada com protocolos de vigilância em TCE, esta é a opção mais adequada, pois prioriza a observação clínica seriada e a TC em caso de deterioração, em vez de uma condicionalidade rígida baseada apenas na pontuação inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de alteração de nível de consciência (perda de consciência, fala inapropriada) e déficits focais (localiza dor apenas com membros superiores), o que sugere uma lesão intracraniana, mesmo após um trauma de bicicleta. A Escala de Coma de Glasgow (ECG) deve ser calculada: Abertura ocular (Ao) = 3 (ao chamado); Resposta verbal (Rv) = 4 (palavras inapropriadas); Resposta motora (Rm) = 5 (localiza dor com membros superiores). ECG = 3 + 4 + 5 = 12. Uma ECG de 12 indica um traumatismo moderado (geralmente 9-12). No entanto, as diretrizes atuais para avaliação de TCE (Traumatismo Cranioencefálico) em pronto-socorro priorizam a avaliação clínica seriada e a neuroimagem (TC) em casos de alteração do nível de consciência ou déficits neurológicos focais, independentemente da pontuação inicial, ou se houver sinais de gravidade. A alternativa C reflete uma abordagem mais cautelosa e baseada em protocolos clínicos: iniciar a avaliação seriada e realizar a TC se houver piora (ECG < 15 após 2 horas, ou piora clínica), o que é uma estratégia de manejo seguro para TCE, especialmente quando há sinais de disfunção neurológica (ECG 12). As alternativas A e B classificam o trauma de forma categórica (leve/moderado) sem considerar a necessidade de investigação imediata baseada na alteração neurológica. A alternativa D sugere TC condicionalmente, mas a abordagem mais segura é monitorar a evolução clínica e realizar a TC se houver piora ou critérios de risco preenchidos. Dado que a ECG inicial é 12 (moderado), mas a condicionalidade da TC na alternativa C é mais alinhada com protocolos de vigilância em TCE, esta é a opção mais adequada, pois prioriza a observação clínica seriada e a TC em caso de deterioração, em vez de uma condicionalidade rígida baseada apenas na pontuação inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-15d812b5-ec24-45c2-9d2e-fc49396bb642",
+  "usage": {
+    "completion_tokens": 474,
+    "prompt_tokens": 372,
+    "total_tokens": 846,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

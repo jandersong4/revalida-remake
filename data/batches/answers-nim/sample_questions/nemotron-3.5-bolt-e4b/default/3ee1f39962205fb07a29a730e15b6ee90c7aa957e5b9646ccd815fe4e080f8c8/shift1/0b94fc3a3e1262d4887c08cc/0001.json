@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:48.344766+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "359ae9287bf9720c9da4b57b551a12d9c90a71570b8c51ef2e2c4d7d66751eba",
+  "elapsed_seconds": 4.022,
+  "text": "{\"answer\": \"D\", \"justification\": \"A classificação de risco da OMS (e diretrizes clínicas baseadas nela) para contraceptivos orais combinados (COC) divide os riscos em categorias. A Categoria 3 indica um risco elevado, onde o uso não é recomendado, mas pode ser considerado se métodos alternativos não forem viáveis ou aceitáveis. As contraindicações absolutas (Categoria 4) incluem trombofilia conhecida e eventos trombóticos atuais (TVP/EP atual ou prévia). A opção D descreve corretamente a conduta da Categoria 3: não é recomendado, mas pode ser usado se métodos mais adequados não estiverem disponíveis ou aceitáveis, citando exemplos de alto risco (TVP ou EP atual ou prévia) que, embora sejam contraindicações fortes, a descrição da Categoria 3 foca na situação de 'último recurso' quando outros métodos falham, diferenciando-se das contraindicações absolutas (Categoria 4). As opções A e B descrevem contraindicações absolutas (Categoria 4), não a Categoria 3. A opção C cita câncer de mama, que não é o principal critério definidor da Categoria 3 no contexto de risco cardiovascular/trombótico da OMS.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A classificação de risco da OMS (e diretrizes clínicas baseadas nela) para contraceptivos orais combinados (COC) divide os riscos em categorias. A Categoria 3 indica um risco elevado, onde o uso não é recomendado, mas pode ser considerado se métodos alternativos não forem viáveis ou aceitáveis. As contraindicações absolutas (Categoria 4) incluem trombofilia conhecida e eventos trombóticos atuais (TVP/EP atual ou prévia). A opção D descreve corretamente a conduta da Categoria 3: não é recomendado, mas pode ser usado se métodos mais adequados não estiverem disponíveis ou aceitáveis, citando exemplos de alto risco (TVP ou EP atual ou prévia) que, embora sejam contraindicações fortes, a descrição da Categoria 3 foca na situação de 'último recurso' quando outros métodos falham, diferenciando-se das contraindicações absolutas (Categoria 4). As opções A e B descrevem contraindicações absolutas (Categoria 4), não a Categoria 3. A opção C cita câncer de mama, que não é o principal critério definidor da Categoria 3 no contexto de risco cardiovascular/trombótico da OMS.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e6215183-e8fb-4d63-917d-611b3009fe0b",
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 386,
+    "total_tokens": 659,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

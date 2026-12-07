@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:37.119297+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_88",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3245d2d604ecaa4b2832af41988dae227b087f844cf45986557fda8173734e8f",
+  "elapsed_seconds": 2.599,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em um paciente com sinais de sangramento digestivo alto (hematêmese e melena) e com comorbidades como cirrose hepática, a Endoscopia Digestiva Alta (EDA) é o exame de escolha primário e mais rápido para identificar a fonte exata do sangramento (ex: úlcera, varizes esofágicas/gástricas, esofagite) e, crucialmente, permitir a terapêutica imediata (ex: ligadura de varizes, injeção de substância esclerosante, clipagem). A estabilização hemodinâmica inicial é feita antes da EDA, mas a EDA é o padrão-ouro diagnóstico e terapêutico para sangramento digestivo alto, especialmente em pacientes cirróticos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em um paciente com sinais de sangramento digestivo alto (hematêmese e melena) e com comorbidades como cirrose hepática, a Endoscopia Digestiva Alta (EDA) é o exame de escolha primário e mais rápido para identificar a fonte exata do sangramento (ex: úlcera, varizes esofágicas/gástricas, esofagite) e, crucialmente, permitir a terapêutica imediata (ex: ligadura de varizes, injeção de substância esclerosante, clipagem). A estabilização hemodinâmica inicial é feita antes da EDA, mas a EDA é o padrão-ouro diagnóstico e terapêutico para sangramento digestivo alto, especialmente em pacientes cirróticos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-df2a42a9-180c-4408-a73f-5903d379e800",
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 306,
+    "total_tokens": 478,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

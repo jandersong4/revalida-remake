@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_56",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "6e87333bc0581bc70bf8a551dfbfd504b5caf2abc00648514a94da7488d69bf6",
+  "timestamp": "2026-11-27T14:09:08.353838+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d9d0e014-a960-4838-bc6e-9ad01b2be7e3",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente admitido no pronto-socorro com queixa de dor epigástrica há 24 horas, associada a náuseas e vômitos, e com histórico de uso irregular de AINEs. Ao exame físico, apresenta-se em bom estado geral, consciente, orientado, com mucosas anictéricas, hidratadas e hipocoradas (+1/+4), fácies atípica, tempo de enchimento capilar de 2 segundos, frequência cardíaca de 90 batimentos por minuto, pressão arterial de 120 × 80 mmHg, abdome flácido, com ruídos hidroaéreos aumentados, dor à palpação de epigástrio. Os resultados de seus exames complementares apresentaram: hemácias: 4.500.000; hemoglobina: 13%; hematócrito: 39%; leucócitos: 4.400; plaquetas: 220.000; INR: 1,2 (valor de referência [VR]: 1-1,4); ureia: 45 mg/dL (VR: 16-40), creatina: 1,2 mg/dL (VR: 0,7-1,3); Potássio: 5,4 mEq/L (VR: 3,5-5,5); tipagem sanguínea: A+, endoscopia digestiva alta com erosões agudas de mucosa gástrica em região de antro e bulbo. A conduta inicial mais adequada ao caso seria dieta zero e\\nA) transfusão de plaquetas e de plasma fresco congelado.\\nB) transfusão de concentrado de hemácias em até duas horas.\\nC) reposição volêmica com cristaloides e uso de inibidores da bomba protônica (IBP).\\nD) reposição volêmica com cristaloides e transfusão de concentrado de hemácias e plaquetas.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788548,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 428,
+      "prompt_tokens": 615,
+      "total_tokens": 1043,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 96
+      }
+    }
+  },
+  "response_id": "chatcmpl-d9d0e014-a960-4838-bc6e-9ad01b2be7e3",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente admitido no pronto-socorro com queixa de dor epigástrica há 24 horas, associada a náuseas e vômitos, e com histórico de uso irregular de AINEs. Ao exame físico, apresenta-se em bom estado geral, consciente, orientado, com mucosas anictéricas, hidratadas e hipocoradas (+1/+4), fácies atípica, tempo de enchimento capilar de 2 segundos, frequência cardíaca de 90 batimentos por minuto, pressão arterial de 120 × 80 mmHg, abdome flácido, com ruídos hidroaéreos aumentados, dor à palpação de epigástrio. Os resultados de seus exames complementares apresentaram: hemácias: 4.500.000; hemoglobina: 13%; hematócrito: 39%; leucócitos: 4.400; plaquetas: 220.000; INR: 1,2 (valor de referência [VR]: 1-1,4); ureia: 45 mg/dL (VR: 16-40), creatina: 1,2 mg/dL (VR: 0,7-1,3); Potássio: 5,4 mEq/L (VR: 3,5-5,5); tipagem sanguínea: A+, endoscopia digestiva alta com erosões agudas de mucosa gástrica em região de antro e bulbo. A conduta inicial mais adequada ao caso seria dieta zero e\\nA) transfusão de plaquetas e de plasma fresco congelado.\\nB) transfusão de concentrado de hemácias em até duas horas.\\nC) reposição volêmica com cristaloides e uso de inibidores da bomba protônica (IBP).\\nD) reposição volêmica com cristaloides e transfusão de concentrado de hemácias e plaquetas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 428,
+    "prompt_tokens": 615,
+    "total_tokens": 1043,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 96
+    }
+  }
+}

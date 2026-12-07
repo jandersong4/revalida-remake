@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:51:55.538353+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0b29599375395bccd5fee526b05e6066f2291171d25a42ce39a313de23ae5408",
+  "elapsed_seconds": 3.341,
+  "text": "{\"answer\":\"D\",\"justification\":\"O caso descreve uma menina de 6 anos com história de infecção viral recente, apresentando petéquias, equimoses e sangramento gengival, associada a trombocitopenia severa (plaquetas 8.000/mm³) com coagulograma normal. Esse quadro é altamente sugestivo de trombocitopenia imune idiopática (TII) aguda, a forma mais comum em crianças, frequentemente desencadeada por infecções virais. A conduta terapêutica inicial padrão para TII com sangramento mucoso ou risco de sangramento significativo é a administração de imunoglobulina intravenosa (IVIG), que promove um rápido aumento das plaquetas. Corticosteroides também são usados, mas a imunoglobulina tem início de ação mais rápido. A esplenectomia não é indicada como conduta inicial em TII aguda. Portanto, a administração de imunoglobulina é a conduta mais adequada entre as opções apresentadas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O caso descreve uma menina de 6 anos com história de infecção viral recente, apresentando petéquias, equimoses e sangramento gengival, associada a trombocitopenia severa (plaquetas 8.000/mm³) com coagulograma normal. Esse quadro é altamente sugestivo de trombocitopenia imune idiopática (TII) aguda, a forma mais comum em crianças, frequentemente desencadeada por infecções virais. A conduta terapêutica inicial padrão para TII com sangramento mucoso ou risco de sangramento significativo é a administração de imunoglobulina intravenosa (IVIG), que promove um rápido aumento das plaquetas. Corticosteroides também são usados, mas a imunoglobulina tem início de ação mais rápido. A esplenectomia não é indicada como conduta inicial em TII aguda. Portanto, a administração de imunoglobulina é a conduta mais adequada entre as opções apresentadas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-68811568-db73-4f8e-8b38-582470b4df6c",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 404,
+    "total_tokens": 638,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

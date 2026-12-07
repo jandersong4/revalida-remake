@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_70",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "5e65090bf947be8b8e22d2e76e98a9a35740660b75b417c1a41ae8b21d85abe6",
+  "timestamp": "2026-11-27T04:28:20.741582+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c4ca90d3-6d1f-4ea4-ba8c-f1cec3b1ebf9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em uma criança de 18 meses de idade, que recebeu todas as vacinas anteriores conforme o calendário do Ministério da Saúde, mas está com o esquema vacinal de 15 meses em atraso devido a restrições sanitárias, qual(is) vacina(s) deve(m) ser priorizada(s) de acordo com o calendário atual?\\nA) a tríplice viral juntamente com a tetraviral.\\nB) reforço da pneumocócica conjugada.\\nC) reforço da meningocócica C conjugada.\\nD) segunda dose da tríplice viral + varicela.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753700,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 386,
+      "total_tokens": 522,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c4ca90d3-6d1f-4ea4-ba8c-f1cec3b1ebf9",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em uma criança de 18 meses de idade, que recebeu todas as vacinas anteriores conforme o calendário do Ministério da Saúde, mas está com o esquema vacinal de 15 meses em atraso devido a restrições sanitárias, qual(is) vacina(s) deve(m) ser priorizada(s) de acordo com o calendário atual?\\nA) a tríplice viral juntamente com a tetraviral.\\nB) reforço da pneumocócica conjugada.\\nC) reforço da meningocócica C conjugada.\\nD) segunda dose da tríplice viral + varicela.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 136,
+    "prompt_tokens": 386,
+    "total_tokens": 522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

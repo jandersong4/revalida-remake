@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_9",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c68b34b6d672ca6cacef5a1bbb8d17ffeb32bee155d5fea7bd189ed126451d33",
+  "timestamp": "2026-11-27T13:36:44.418718+00:00",
+  "raw_response": {
+    "id": "chatcmpl-30d83d83-e7bc-4304-b15e-a973747b2f5e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 55 anos, histerectomizada, vai à consulta referindo sintomas climatéricos intensos há 2 anos. Ela relata fazer tratamento com anti-inflamatório para osteoartrite coxofemoral, nega ter hipertensão, diabetes e dislipidemia. Considerando o histórico de histerectomia e a principal indicação terapêutica para sintomas climatéricos em mulheres sem contraindicações cardiovasculares, qual conduta é mais apropriada?\\nA) Orientar a TH isolada com raloxifeno por via oral, devido aos seus benefícios para a cognição.\\nB) Indicar o uso de estradiol por via transdérmica, para a redução do risco de osteoporose.\\nC) Receitar a TH combinada, estradiol e progesterona, via oral, para proteção endometrial.\\nD) Prescrever tratamentos não hormonais, pois ela é histerectomizada e usuária crônica de anti-inflamatórios.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786605,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 211,
+      "prompt_tokens": 405,
+      "total_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-30d83d83-e7bc-4304-b15e-a973747b2f5e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 55 anos, histerectomizada, vai à consulta referindo sintomas climatéricos intensos há 2 anos. Ela relata fazer tratamento com anti-inflamatório para osteoartrite coxofemoral, nega ter hipertensão, diabetes e dislipidemia. Considerando o histórico de histerectomia e a principal indicação terapêutica para sintomas climatéricos em mulheres sem contraindicações cardiovasculares, qual conduta é mais apropriada?\\nA) Orientar a TH isolada com raloxifeno por via oral, devido aos seus benefícios para a cognição.\\nB) Indicar o uso de estradiol por via transdérmica, para a redução do risco de osteoporose.\\nC) Receitar a TH combinada, estradiol e progesterona, via oral, para proteção endometrial.\\nD) Prescrever tratamentos não hormonais, pois ela é histerectomizada e usuária crônica de anti-inflamatórios.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 405,
+    "total_tokens": 616,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

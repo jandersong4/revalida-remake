@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:41.587808+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7d2f822c62c5f82d088554b5afc7c8305c118ea03efc56f0f9913125b280c771",
+  "elapsed_seconds": 3.936,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta quadro de anemia (Hb 7,6 g/dL), com características de anemia macrocítica (VCM 113 fL, >100 fL), além de sintomas neurológicos (parestesias, dificuldade para caminhar, neuropatia periférica) e sinais orais (glossite). A dosagem de vitamina B12 está significativamente reduzida, enquanto o ácido fólico está normal. A anemia perniciosa é uma forma de anemia megaloblástica causada por deficiência de vitamina B12 devido à má absorção (falta de Fator Intrínseco), o que explica a combinação de anemia macrocítica, sintomas neurológicos e deficiência isolada de B12. As outras opções são improváveis: A) Hipotireoidismo foi descartado pela endocrinologista. B) Anemia hemolítica autoimune geralmente cursa com anemia normocítica/normocrômica e sinais de hemólise (esfregaço, LDH, bilirrubinas), não se encaixando no perfil macrocítico e neurológico. D) Deficiência de ácido fólico está descartada pelo exame laboratorial, que mostra ácido fólico dentro da normalidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro de anemia (Hb 7,6 g/dL), com características de anemia macrocítica (VCM 113 fL, >100 fL), além de sintomas neurológicos (parestesias, dificuldade para caminhar, neuropatia periférica) e sinais orais (glossite). A dosagem de vitamina B12 está significativamente reduzida, enquanto o ácido fólico está normal. A anemia perniciosa é uma forma de anemia megaloblástica causada por deficiência de vitamina B12 devido à má absorção (falta de Fator Intrínseco), o que explica a combinação de anemia macrocítica, sintomas neurológicos e deficiência isolada de B12. As outras opções são improváveis: A) Hipotireoidismo foi descartado pela endocrinologista. B) Anemia hemolítica autoimune geralmente cursa com anemia normocítica/normocrômica e sinais de hemólise (esfregaço, LDH, bilirrubinas), não se encaixando no perfil macrocítico e neurológico. D) Deficiência de ácido fólico está descartada pelo exame laboratorial, que mostra ácido fólico dentro da normalidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d2c403eb-f61a-499a-8b52-7a0d969e6fa4",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 637,
+    "total_tokens": 913,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

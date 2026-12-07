@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:49:37.807282+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_42",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7dfe0bdcf11cfc342d8cacbb8db40acdcd84168703819890d3f81f182418c9cc",
+  "elapsed_seconds": 1.707,
+  "text": "{\"answer\":\"B\",\"justification\":\"A cirurgia é classificada como 'contaminada' porque o intestino grosso foi ressecado devido a uma perfuração por diverticulite aguda, o que introduz conteúdo fecal e bactérias no campo cirúrgico. A melhor conduta pré-operatória para evitar infecção pós-operatória é a antibioticoprofilaxia com cefazolina administrada IV uma hora antes do ato cirúrgico, conforme as diretrizes de prevenção de infecção cirúrgica. A dose de 2G é adequada para profilaxia em adultos, e o timing uma hora antes da incisão garante concentrações terapêuticas no momento da contaminação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A cirurgia é classificada como 'contaminada' porque o intestino grosso foi ressecado devido a uma perfuração por diverticulite aguda, o que introduz conteúdo fecal e bactérias no campo cirúrgico. A melhor conduta pré-operatória para evitar infecção pós-operatória é a antibioticoprofilaxia com cefazolina administrada IV uma hora antes do ato cirúrgico, conforme as diretrizes de prevenção de infecção cirúrgica. A dose de 2G é adequada para profilaxia em adultos, e o timing uma hora antes da incisão garante concentrações terapêuticas no momento da contaminação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-420605f1-69a5-4fc4-a159-d13d53ea6b45",
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 464,
+    "total_tokens": 619,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

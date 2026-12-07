@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:42.572136+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a55d5011e0242e94b41b3013659d1d773371563d0f979acc0f7ad921f8ade1e3",
+  "elapsed_seconds": 2.656,
+  "text": "{\"answer\": \"B\", \"justification\": \"O diagnóstico de tuberculose pulmonar em paciente imunocomprometido (HIV positivo) com quadro clínico e radiológico sugestivo, além de baciloscopia positiva (BAAR positivo), é suficiente para iniciar o tratamento antituberculose imediatamente, sem aguardar o resultado da cultura, pois o atraso no tratamento pode levar à progressão da doença e resistência medicamentosa. O tratamento antirretroviral (TARV) para HIV deve ser mantido, pois a interrupção compromete o controle da infecção pelo HIV. A combinação de manter o TARV e iniciar o tratamento antituberculose é o manejo padrão neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O diagnóstico de tuberculose pulmonar em paciente imunocomprometido (HIV positivo) com quadro clínico e radiológico sugestivo, além de baciloscopia positiva (BAAR positivo), é suficiente para iniciar o tratamento antituberculose imediatamente, sem aguardar o resultado da cultura, pois o atraso no tratamento pode levar à progressão da doença e resistência medicamentosa. O tratamento antirretroviral (TARV) para HIV deve ser mantido, pois a interrupção compromete o controle da infecção pelo HIV. A combinação de manter o TARV e iniciar o tratamento antituberculose é o manejo padrão neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9d9a6268-7b22-439d-ae93-1f4a2275fc70",
+  "usage": {
+    "completion_tokens": 143,
+    "prompt_tokens": 340,
+    "total_tokens": 483,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

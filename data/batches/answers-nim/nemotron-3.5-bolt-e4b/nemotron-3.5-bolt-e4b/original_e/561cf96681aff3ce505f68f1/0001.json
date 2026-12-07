@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:38.148947+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a125e49938df486c9ba3832bb1a134596dbcb91796bfb089e7e4c19af9e8ad67",
+  "elapsed_seconds": 3.359,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sintomas clássicos de Hiperplasia Prostática Benigna (HPB) (dificuldade para urinar, jato fraco, noctúria) e achados compatíveis (próstata aumentada de 40g, sem nódulos no toque ou USG). O PSA (3,1 ng/mL) está dentro da faixa de normalidade ou levemente elevado, mas não é indicativo de câncer de próstata, especialmente na ausência de nódulos palpáveis ou alterações suspeitas na USG. O paciente já está em tratamento medicamentoso (finasterida e doxazosina) sem melhora sintomática. Quando o tratamento clínico inicial falha em alívio sintomático significativo em HPB sintomática, a conduta mais apropriada, após exclusão de malignidade (o que foi feito com toque e USG sem nódulos), é o tratamento intervencionista, sendo a Ressecção Transuretral da Próstata (RTUP) ou outras terapias minimamente invasivas (como a laser) a opção padrão para alívio sintomático persistente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sintomas clássicos de Hiperplasia Prostática Benigna (HPB) (dificuldade para urinar, jato fraco, noctúria) e achados compatíveis (próstata aumentada de 40g, sem nódulos no toque ou USG). O PSA (3,1 ng/mL) está dentro da faixa de normalidade ou levemente elevado, mas não é indicativo de câncer de próstata, especialmente na ausência de nódulos palpáveis ou alterações suspeitas na USG. O paciente já está em tratamento medicamentoso (finasterida e doxazosina) sem melhora sintomática. Quando o tratamento clínico inicial falha em alívio sintomático significativo em HPB sintomática, a conduta mais apropriada, após exclusão de malignidade (o que foi feito com toque e USG sem nódulos), é o tratamento intervencionista, sendo a Ressecção Transuretral da Próstata (RTUP) ou outras terapias minimamente invasivas (como a laser) a opção padrão para alívio sintomático persistente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-af1080a7-6e62-4b6d-8e55-8dc46a6b9b5e",
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 411,
+    "total_tokens": 660,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

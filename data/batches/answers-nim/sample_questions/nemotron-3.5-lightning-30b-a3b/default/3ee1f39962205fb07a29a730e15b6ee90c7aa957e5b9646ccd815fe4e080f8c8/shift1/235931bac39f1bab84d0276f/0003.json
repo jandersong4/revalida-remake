@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:07:08.836066+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ddea6f8f7dfe2b09905219dc6251aa7dcf3bc6c836e98cd6701475f147dbcbf2",
+  "elapsed_seconds": 1.871,
+  "text": "{\"answer\":\"A\",\"justification\":\"De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) e do Ministério da Saúde para mulheres entre 25 e 64 anos, o manejo inicial para lesão intraepitelial escamosa de baixo grau (LSIL) em mulheres com sistema imunológico intacto e sem lesão de alto grau (HSIL) ou câncer é a repetição da coleta de citologia em 6 meses. Isso ocorre porque a grande maioria das infecções pelo HPV e lesões LSIL são transitórias e se resolvem espontaneamente. O encaminhamento direto para colposcopia e biópsia (opção D) é reservado para casos de HSIL, câncer ou quando há persistência de LSIL após tratamento ou observação. A pesquisa do tipo viral (opção C) não é a conduta de primeira linha recomendada nas diretrizes atuais para esse cenário. Portanto, a conduta adequada é a repetição do exame em 6 meses.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) e do Ministério da Saúde para mulheres entre 25 e 64 anos, o manejo inicial para lesão intraepitelial escamosa de baixo grau (LSIL) em mulheres com sistema imunológico intacto e sem lesão de alto grau (HSIL) ou câncer é a repetição da coleta de citologia em 6 meses. Isso ocorre porque a grande maioria das infecções pelo HPV e lesões LSIL são transitórias e se resolvem espontaneamente. O encaminhamento direto para colposcopia e biópsia (opção D) é reservado para casos de HSIL, câncer ou quando há persistência de LSIL após tratamento ou observação. A pesquisa do tipo viral (opção C) não é a conduta de primeira linha recomendada nas diretrizes atuais para esse cenário. Portanto, a conduta adequada é a repetição do exame em 6 meses.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-53ecac10-b534-4674-9146-fc69e299de84",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 363,
+    "total_tokens": 593,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

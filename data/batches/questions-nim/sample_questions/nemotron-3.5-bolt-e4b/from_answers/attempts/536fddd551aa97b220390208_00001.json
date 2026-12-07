@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_32",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "62c0eb75ba9ae8cc6f4fceac4aa16266b48a6ec4f7047953c5f2512c8dc11e0a",
+  "timestamp": "2026-11-27T05:14:56.741088+00:00",
+  "raw_response": {
+    "id": "chatcmpl-9fc73cf6-035e-4551-a8b9-b84ab35d7d83",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário clínico de anestesia regional, qual par de agentes anestésicos locais é classicamente utilizado em bloqueios nervosos periféricos, sendo a bupivacaína um agente de longa duração e a lidocaína um agente de ação intermediária, em comparação com os outros pares listados?\\nA) Mepivacaína e lidocaína.\\nB) Lidocaína e bupivacaína.\\nC) Cloroprocaína e lidocaína.\\nD) Cloroprocaína e mepivacaína.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756496,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 284,
+      "total_tokens": 404,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-9fc73cf6-035e-4551-a8b9-b84ab35d7d83",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário clínico de anestesia regional, qual par de agentes anestésicos locais é classicamente utilizado em bloqueios nervosos periféricos, sendo a bupivacaína um agente de longa duração e a lidocaína um agente de ação intermediária, em comparação com os outros pares listados?\\nA) Mepivacaína e lidocaína.\\nB) Lidocaína e bupivacaína.\\nC) Cloroprocaína e lidocaína.\\nD) Cloroprocaína e mepivacaína.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 284,
+    "total_tokens": 404,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

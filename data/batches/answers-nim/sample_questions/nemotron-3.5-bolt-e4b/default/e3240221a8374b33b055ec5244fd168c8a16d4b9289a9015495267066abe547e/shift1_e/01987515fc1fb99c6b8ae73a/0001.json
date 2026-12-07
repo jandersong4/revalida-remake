@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:25:47.985100+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "29a67e5c3be9ac967034ac6602679260921180802261b2d92df68dc5a0036bca",
+  "elapsed_seconds": 3.513,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta Hiperplasia Prostática Benigna (HPB) suspeita (aumento prostático sem sintomas urinários) e um PSA limítrofe/levemente elevado (4,2 U/L, com referência < 3 U/L). A biópsia foi inconclusiva por amostra insuficiente. Em casos de PSA ligeiramente elevado e ausência de sintomas obstrutivos, a conduta padrão não é a investigação imediata invasiva (tomografia ou nova biópsia), mas sim a vigilância. A repetição do PSA em um intervalo de 6 meses permite avaliar a tendência da alteração, sendo mais seguro e menos invasivo do que repetir a biópsia imediatamente. A opção D (12 meses) é muito longa para um PSA de 4,2 U/L, e a opção C (6 meses) é o intervalo mais recomendado para monitoramento inicial em casos de PSA limítrofe sem evidência clara de malignidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta Hiperplasia Prostática Benigna (HPB) suspeita (aumento prostático sem sintomas urinários) e um PSA limítrofe/levemente elevado (4,2 U/L, com referência < 3 U/L). A biópsia foi inconclusiva por amostra insuficiente. Em casos de PSA ligeiramente elevado e ausência de sintomas obstrutivos, a conduta padrão não é a investigação imediata invasiva (tomografia ou nova biópsia), mas sim a vigilância. A repetição do PSA em um intervalo de 6 meses permite avaliar a tendência da alteração, sendo mais seguro e menos invasivo do que repetir a biópsia imediatamente. A opção D (12 meses) é muito longa para um PSA de 4,2 U/L, e a opção C (6 meses) é o intervalo mais recomendado para monitoramento inicial em casos de PSA limítrofe sem evidência clara de malignidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bfe7f7c4-00a0-4705-8a58-92ac57fbee3a",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 332,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

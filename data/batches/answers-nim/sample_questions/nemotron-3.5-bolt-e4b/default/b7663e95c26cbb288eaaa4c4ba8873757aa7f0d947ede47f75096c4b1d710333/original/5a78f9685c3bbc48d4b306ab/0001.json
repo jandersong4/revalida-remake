@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:43.848357+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_55",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2d658b03b57ba9af55ffd59f4719d370010292eb46e9a5d329ccbea52cc512f0",
+  "elapsed_seconds": 5.481,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta um quadro clínico clássico de doença pulmonar em paciente imunocomprometido (HIV positivo): perda de peso, tosse, sudorese noturna, infiltrados e cavidades em lobo superior direito na radiografia de tórax, e positividade na prova tuberculínica e BAAR no escarro. A presença de BAAR confirma a baciloscopia positiva. Embora a região apresente endemias de outras micoses (Paracoccidioidomicose, Criptococose, Toxoplasmose), o quadro laboratorial e radiológico é altamente sugestivo de Tuberculose Pulmonar (TB). Os exames complementares adequados para confirmar e guiar o tratamento da TB são o Teste Rápido Molecular para Tuberculose (TRM-TB, como GeneXpert), que detecta o DNA do *M. tuberculosis* e resistência a rifampicina, a cultura de escarro (padrão ouro) e o teste de sensibilidade para definir o esquema terapêutico. As outras opções estão incorretas porque: A) Criptococose é mais comum em SNC e o quadro é mais sugestivo de TB. B) Paracoccidioidomicose não é confirmada apenas por exame a fresco de escarro. C) Toxoplasmose não se manifesta primariamente com este quadro pulmonar cavitário, e a confirmação é sorológica, não primariamente por imagem/imunofluorescência neste contexto agudo de TB suspeita. Portanto, a alternativa D descreve o diagnóstico mais provável e os exames confirmatórios padrão para TB.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta um quadro clínico clássico de doença pulmonar em paciente imunocomprometido (HIV positivo): perda de peso, tosse, sudorese noturna, infiltrados e cavidades em lobo superior direito na radiografia de tórax, e positividade na prova tuberculínica e BAAR no escarro. A presença de BAAR confirma a baciloscopia positiva. Embora a região apresente endemias de outras micoses (Paracoccidioidomicose, Criptococose, Toxoplasmose), o quadro laboratorial e radiológico é altamente sugestivo de Tuberculose Pulmonar (TB). Os exames complementares adequados para confirmar e guiar o tratamento da TB são o Teste Rápido Molecular para Tuberculose (TRM-TB, como GeneXpert), que detecta o DNA do *M. tuberculosis* e resistência a rifampicina, a cultura de escarro (padrão ouro) e o teste de sensibilidade para definir o esquema terapêutico. As outras opções estão incorretas porque: A) Criptococose é mais comum em SNC e o quadro é mais sugestivo de TB. B) Paracoccidioidomicose não é confirmada apenas por exame a fresco de escarro. C) Toxoplasmose não se manifesta primariamente com este quadro pulmonar cavitário, e a confirmação é sorológica, não primariamente por imagem/imunofluorescência neste contexto agudo de TB suspeita. Portanto, a alternativa D descreve o diagnóstico mais provável e os exames confirmatórios padrão para TB.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1d9a08bd-63a1-4b95-98e5-91a2188948ff",
+  "usage": {
+    "completion_tokens": 353,
+    "prompt_tokens": 477,
+    "total_tokens": 830,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

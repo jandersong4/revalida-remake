@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:45.593610+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "84557c392aafd875ef7dc33710d71a762183b7f170688095c9209017b7b1cc80",
+  "elapsed_seconds": 2.174,
+  "text": "{\"answer\": \"B\", \"justification\": \"O recém-nascido apresenta frequência cardíaca (FC) de 80 bpm após 30 segundos de reanimação inicial (calor, aspiração, secagem, posicionamento). De acordo com as diretrizes atuais de reanimação neonatal (ex: NRP/AHA), uma FC abaixo de 100 bpm após os primeiros 30 segundos de ventilação/suporte básico indica a necessidade de intervenções mais avançadas. A primeira intervenção após a ventilação eficaz (que deve ser iniciada se a FC permanecer baixa) é a estimulação e, se a FC não melhorar, a massagem cardíaca externa, antes de se considerar a intubação ou aspiração traqueal, que são procedimentos mais invasivos e indicados em falha das medidas iniciais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O recém-nascido apresenta frequência cardíaca (FC) de 80 bpm após 30 segundos de reanimação inicial (calor, aspiração, secagem, posicionamento). De acordo com as diretrizes atuais de reanimação neonatal (ex: NRP/AHA), uma FC abaixo de 100 bpm após os primeiros 30 segundos de ventilação/suporte básico indica a necessidade de intervenções mais avançadas. A primeira intervenção após a ventilação eficaz (que deve ser iniciada se a FC permanecer baixa) é a estimulação e, se a FC não melhorar, a massagem cardíaca externa, antes de se considerar a intubação ou aspiração traqueal, que são procedimentos mais invasivos e indicados em falha das medidas iniciais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-17bb7d15-3d31-403c-b343-dfddb74031e3",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 371,
+    "total_tokens": 553,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

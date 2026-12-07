@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:17:31.319246+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_13",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ffe79dbe78bb30361c4fd4f3795e95630adf4acf4dddd546c50bc2c8c82677c2",
+  "elapsed_seconds": 1.822,
+  "text": "{\"answer\":\"B\",\"justification\":\"De acordo com o Calendário Nacional de Vacinação, a primeira dose da vacina tríplice viral (ou tetra viral) deve ser administrada aos 12 meses. Quando há contato com caso suspeito de sarampo em criança menor de 12 meses, pode-se administrar uma dose precoce aos 6 ou 8 meses, mas essa dose não substitui a dose de rotina aos 12 meses. Portanto, a criança deve receber uma nova dose da vacina tríplice viral aos 12 meses (para completar o esquema de rotina) e, posteriormente, uma dose da vacina tetra viral aos 15 meses (ou aos 18 meses, dependendo do esquema regional, mas a alternativa B é a mais adequada entre as opções, pois contempla a dose de rotina aos 12 meses e a dose de reforço/rotina subsequente). A alternativa B é a única que mantém a dose aos 12 meses e prevê a dose tetra viral em idade posterior, seguindo o princípio de que a dose precoce não anula a necessidade da dose de rotina.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "De acordo com o Calendário Nacional de Vacinação, a primeira dose da vacina tríplice viral (ou tetra viral) deve ser administrada aos 12 meses. Quando há contato com caso suspeito de sarampo em criança menor de 12 meses, pode-se administrar uma dose precoce aos 6 ou 8 meses, mas essa dose não substitui a dose de rotina aos 12 meses. Portanto, a criança deve receber uma nova dose da vacina tríplice viral aos 12 meses (para completar o esquema de rotina) e, posteriormente, uma dose da vacina tetra viral aos 15 meses (ou aos 18 meses, dependendo do esquema regional, mas a alternativa B é a mais adequada entre as opções, pois contempla a dose de rotina aos 12 meses e a dose de reforço/rotina subsequente). A alternativa B é a única que mantém a dose aos 12 meses e prevê a dose tetra viral em idade posterior, seguindo o princípio de que a dose precoce não anula a necessidade da dose de rotina.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4ccb88b7-940c-4a6a-b42f-149608e46a9b",
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 365,
+    "total_tokens": 613,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

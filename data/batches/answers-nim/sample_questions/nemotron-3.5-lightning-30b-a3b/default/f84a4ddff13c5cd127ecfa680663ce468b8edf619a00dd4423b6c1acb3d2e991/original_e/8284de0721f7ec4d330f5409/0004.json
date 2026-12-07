@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:38:15.023019+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_90",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8f85ca74e89a6e72aa617a1e685b546dd335f041697c61523994e197f3c36e42",
+  "elapsed_seconds": 1.282,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais laboratoriais de anemia ferropênica: hemoglobina de 12,1 g/dL (limiar inferior para adolescentes segundo OMS) e hematócrito de 35% (abaixo do normal). O VCM ≤ 75 fL e o CHCM ≤ 26,5 g/dL indicam microcitemia e hipocromia, típicos da anemia por deficiência de ferro. A dieta descrita, rica em carboidratos e pobres em fontes de ferro heme, aliada ao consumo excessivo de leite (1000 mL/dia, que inibe a absorção de ferro não-heme), configura o cenário clássico. Portanto, a alternativa correta é a que identifica anemia carencial por deficiência de ferro e indica correção dietética e suplementação com sulfato ferroso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais laboratoriais de anemia ferropênica: hemoglobina de 12,1 g/dL (limiar inferior para adolescentes segundo OMS) e hematócrito de 35% (abaixo do normal). O VCM ≤ 75 fL e o CHCM ≤ 26,5 g/dL indicam microcitemia e hipocromia, típicos da anemia por deficiência de ferro. A dieta descrita, rica em carboidratos e pobres em fontes de ferro heme, aliada ao consumo excessivo de leite (1000 mL/dia, que inibe a absorção de ferro não-heme), configura o cenário clássico. Portanto, a alternativa correta é a que identifica anemia carencial por deficiência de ferro e indica correção dietética e suplementação com sulfato ferroso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-07edeefd-e8b7-4dfd-be49-7f27908bf3f8",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 531,
+    "total_tokens": 733,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

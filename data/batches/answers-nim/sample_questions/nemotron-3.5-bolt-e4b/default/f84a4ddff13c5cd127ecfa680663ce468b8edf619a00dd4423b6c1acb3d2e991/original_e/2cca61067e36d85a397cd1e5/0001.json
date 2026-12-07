@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:51.482543+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ef83af5d75c088dd4b45b1d85aef667b84e964959c59ad9890ee592ce23ba9c2",
+  "elapsed_seconds": 4.549,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor em flanco/FIE, febre, leucocitose, histórico de divertículos) é altamente sugestivo de diverticulite aguda. O paciente possui comorbidades (gastrectomia prévia por adenocarcinoma), o que gera preocupação com recidiva oncológica, mas o quadro agudo é dominado pela inflamação diverticular. A Tomografia Computadorizada (TC) de abdome com contraste venoso é o exame de escolha padrão-ouro para o diagnóstico, estadiamento e avaliação de complicações da diverticulite aguda (abscesso, perfuração, flegmão), sendo mais sensível e específico que a colonoscopia ou radiografias simples. Embora a TC possa levantar suspeita de neoplasia, o foco inicial no quadro agudo é confirmar a diverticulite e suas complicações. PET-TC (B) é mais indicada para estadiamento oncológico, não para diagnóstico agudo de diverticulite. Colonoscopia (A) é contraindicada em fase aguda de diverticulite não resolvida devido ao risco de perfuração. Radiografias (D) são pouco sensíveis para este diagnóstico. Portanto, a TC é o exame complementar mais adequado neste momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor em flanco/FIE, febre, leucocitose, histórico de divertículos) é altamente sugestivo de diverticulite aguda. O paciente possui comorbidades (gastrectomia prévia por adenocarcinoma), o que gera preocupação com recidiva oncológica, mas o quadro agudo é dominado pela inflamação diverticular. A Tomografia Computadorizada (TC) de abdome com contraste venoso é o exame de escolha padrão-ouro para o diagnóstico, estadiamento e avaliação de complicações da diverticulite aguda (abscesso, perfuração, flegmão), sendo mais sensível e específico que a colonoscopia ou radiografias simples. Embora a TC possa levantar suspeita de neoplasia, o foco inicial no quadro agudo é confirmar a diverticulite e suas complicações. PET-TC (B) é mais indicada para estadiamento oncológico, não para diagnóstico agudo de diverticulite. Colonoscopia (A) é contraindicada em fase aguda de diverticulite não resolvida devido ao risco de perfuração. Radiografias (D) são pouco sensíveis para este diagnóstico. Portanto, a TC é o exame complementar mais adequado neste momento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d1535bb3-75bc-4ce6-b87c-3b02ad755e49",
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 659,
+    "total_tokens": 929,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 544
+    }
+  }
+}

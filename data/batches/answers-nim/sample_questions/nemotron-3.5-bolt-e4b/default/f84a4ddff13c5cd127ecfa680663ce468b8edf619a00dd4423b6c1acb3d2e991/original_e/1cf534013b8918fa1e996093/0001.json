@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:30.615712+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_85",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "64abca33f3be3056a1a6f6c012311e4a3d0a1324023b978b7170ce64947bba42",
+  "elapsed_seconds": 3.428,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente está em estágio terminal com melanoma metastático e plano restrito de cuidados paliativos, o que implica foco no conforto e qualidade de vida, e não na cura. A dispneia, neste contexto, é um sintoma refratário comum. A opção D reflete o princípio fundamental dos cuidados paliativos: o manejo sintomático agressivo, incluindo a sedação paliativa, quando os sintomas físicos (como dispneia) são intoleráveis, graves e refratários ao tratamento paliativo não sedativo. As opções A e C são inadequadas, pois buscam exames ou intervenções curativas/diagnósticas invasivas desnecessárias em fase terminal. A opção B é incompleta, pois a orientação deve ser acompanhada do manejo ativo dos sintomas. Portanto, a instituição da sedação paliativa, se necessária, é uma conduta esperada e correta no manejo sintomático refratário em cuidados paliativos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente está em estágio terminal com melanoma metastático e plano restrito de cuidados paliativos, o que implica foco no conforto e qualidade de vida, e não na cura. A dispneia, neste contexto, é um sintoma refratário comum. A opção D reflete o princípio fundamental dos cuidados paliativos: o manejo sintomático agressivo, incluindo a sedação paliativa, quando os sintomas físicos (como dispneia) são intoleráveis, graves e refratários ao tratamento paliativo não sedativo. As opções A e C são inadequadas, pois buscam exames ou intervenções curativas/diagnósticas invasivas desnecessárias em fase terminal. A opção B é incompleta, pois a orientação deve ser acompanhada do manejo ativo dos sintomas. Portanto, a instituição da sedação paliativa, se necessária, é uma conduta esperada e correta no manejo sintomático refratário em cuidados paliativos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-37d215fc-73bc-407a-93f8-3c5f8a2c5c54",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 355,
+    "total_tokens": 566,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

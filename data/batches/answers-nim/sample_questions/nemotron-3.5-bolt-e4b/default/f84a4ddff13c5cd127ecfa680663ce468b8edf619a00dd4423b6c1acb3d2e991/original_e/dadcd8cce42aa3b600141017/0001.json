@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:31.111449+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b70070bce23bd1a8393e4bde1d66831092d5718ef7d1d4fe870423930c81f4d1",
+  "elapsed_seconds": 5.774,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, cefaleia, dor retro-orbital, mialgia, prostração, anorexia, exantema maculopapular e positividade para NS1) é altamente sugestivo de Dengue. A presença de 15 petéquias na Prova do Laço, embora não seja um critério isolado para classificação de gravidade, deve ser avaliada junto com os sinais de alarme e a necessidade de monitoramento laboratorial. De acordo com as diretrizes atuais (como as do Ministério da Saúde do Brasil), a classificação de risco (Grupo A ou B) depende da presença de sinais de alarme (ex: dor abdominal intensa, vômitos persistentes, sangramentos, letargia, etc.) ou choque. Pacientes com dengue sem sinais de alarme, mas com suspeita clínica e laboratorial (NS1 positivo), são classificados como Grupo B (ou não grave, dependendo da nomenclatura local, mas requerem monitoramento). O Grupo B exige solicitação de hemograma (para monitorar plaquetas e hematócrito) e observação clínica, mas não necessariamente internação imediata por 48 horas, a menos que haja sinais de alarme ou instabilidade hemodinâmica. A alternativa C reflete a conduta correta: solicitar hemograma e manter em observação até a obtenção dos resultados laboratoriais, sem a necessidade de internação imediata como sugerido na D.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, cefaleia, dor retro-orbital, mialgia, prostração, anorexia, exantema maculopapular e positividade para NS1) é altamente sugestivo de Dengue. A presença de 15 petéquias na Prova do Laço, embora não seja um critério isolado para classificação de gravidade, deve ser avaliada junto com os sinais de alarme e a necessidade de monitoramento laboratorial. De acordo com as diretrizes atuais (como as do Ministério da Saúde do Brasil), a classificação de risco (Grupo A ou B) depende da presença de sinais de alarme (ex: dor abdominal intensa, vômitos persistentes, sangramentos, letargia, etc.) ou choque. Pacientes com dengue sem sinais de alarme, mas com suspeita clínica e laboratorial (NS1 positivo), são classificados como Grupo B (ou não grave, dependendo da nomenclatura local, mas requerem monitoramento). O Grupo B exige solicitação de hemograma (para monitorar plaquetas e hematócrito) e observação clínica, mas não necessariamente internação imediata por 48 horas, a menos que haja sinais de alarme ou instabilidade hemodinâmica. A alternativa C reflete a conduta correta: solicitar hemograma e manter em observação até a obtenção dos resultados laboratoriais, sem a necessidade de internação imediata como sugerido na D.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-74c42d01-d6ed-4430-8d48-4d9f13ecc00b",
+  "usage": {
+    "completion_tokens": 314,
+    "prompt_tokens": 381,
+    "total_tokens": 695,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

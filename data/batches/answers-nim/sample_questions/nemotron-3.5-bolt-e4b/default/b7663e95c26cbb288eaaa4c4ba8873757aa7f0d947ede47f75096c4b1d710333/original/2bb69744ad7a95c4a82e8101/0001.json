@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:54.080830+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_16",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "df6e63de1ce584888ecacf47c58a56fd5224fd7f8ec18498d70181a9ab978e96",
+  "elapsed_seconds": 3.923,
+  "text": "{\"answer\": \"D\", \"justification\": \"A apresentação clínica da paciente (icterícia, desconforto no quadrante superior direito, fadiga, e um quadro inicial de febre, artralgia, coriza e tosse seca) é altamente sugestiva de uma hepatite aguda. A melhora dos sintomas sistêmicos (febre, coriza, tosse) com o surgimento da icterícia, e a predominância de sintomas hepáticos (ictericia, hepatomegalia) no momento da consulta, aponta mais fortemente para hepatite aguda viral (ou outra causa hepática aguda) do que para leptospirose (que geralmente tem febre alta, mialgia intensa e pode ter icterícia, mas o quadro inicial respiratório/viral é menos típico), mononucleose (que causa linfadenopatia e faringite mais proeminentes) ou colecistite aguda (que tipicamente apresenta dor mais intensa, contínua, e sinais inflamatórios mais marcantes, sem o componente prodrômico viral inicial descrito). A hepatite viral é a causa mais comum de icterícia aguda em jovens sem fatores de risco óbvios para as outras etiologias.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A apresentação clínica da paciente (icterícia, desconforto no quadrante superior direito, fadiga, e um quadro inicial de febre, artralgia, coriza e tosse seca) é altamente sugestiva de uma hepatite aguda. A melhora dos sintomas sistêmicos (febre, coriza, tosse) com o surgimento da icterícia, e a predominância de sintomas hepáticos (ictericia, hepatomegalia) no momento da consulta, aponta mais fortemente para hepatite aguda viral (ou outra causa hepática aguda) do que para leptospirose (que geralmente tem febre alta, mialgia intensa e pode ter icterícia, mas o quadro inicial respiratório/viral é menos típico), mononucleose (que causa linfadenopatia e faringite mais proeminentes) ou colecistite aguda (que tipicamente apresenta dor mais intensa, contínua, e sinais inflamatórios mais marcantes, sem o componente prodrômico viral inicial descrito). A hepatite viral é a causa mais comum de icterícia aguda em jovens sem fatores de risco óbvios para as outras etiologias.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e17e4000-8bef-4458-bd54-1520f59b25dc",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 390,
+    "total_tokens": 645,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

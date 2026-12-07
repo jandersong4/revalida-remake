@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:42.990520+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "292f4bfee6b4ca6cbc2a501a51358e2f79fa0426a1b93232570c376e70992db1",
+  "elapsed_seconds": 3.372,
+  "text": "{\"answer\": \"C\", \"justification\": \"O Teste Rápido Molecular (TRM) para tuberculose no escarro é um método molecular rápido e sensível, capaz de detectar o DNA do *Mycobacterium tuberculosis* e, crucialmente, identificar a resistência à rifampicina (um marcador de resistência multidroga). Um resultado positivo com resistência à rifampicina indica TB resistente, exigindo manejo especializado. Embora o TRM seja altamente informativo, a confirmação diagnóstica completa e a definição do esquema terapêutico definitivo (incluindo a sensibilidade a outros fármacos) requerem a coleta de amostras adicionais, como cultura e teste de sensibilidade (DST), conforme protocolos vigentes (ex: Ministério da Saúde). Portanto, a conduta de encaminhamento ao ambulatório de referência é adequada, mas não é suficiente apenas com o TRM; deve-se solicitar cultura e DST. As opções A e D estão incorretas porque o TRM é um método diagnóstico válido e rápido, não sendo necessário aguardar a baciloscopia (que é menos sensível e mais lenta). A opção B está incorreta porque, embora o encaminhamento deva ser mantido, iniciar o esquema terapêutico imediatamente sem a confirmação laboratorial completa (cultura/DST) pode ser prematuro, especialmente em casos de resistência, exigindo acompanhamento especializado para ajuste terapêutico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O Teste Rápido Molecular (TRM) para tuberculose no escarro é um método molecular rápido e sensível, capaz de detectar o DNA do *Mycobacterium tuberculosis* e, crucialmente, identificar a resistência à rifampicina (um marcador de resistência multidroga). Um resultado positivo com resistência à rifampicina indica TB resistente, exigindo manejo especializado. Embora o TRM seja altamente informativo, a confirmação diagnóstica completa e a definição do esquema terapêutico definitivo (incluindo a sensibilidade a outros fármacos) requerem a coleta de amostras adicionais, como cultura e teste de sensibilidade (DST), conforme protocolos vigentes (ex: Ministério da Saúde). Portanto, a conduta de encaminhamento ao ambulatório de referência é adequada, mas não é suficiente apenas com o TRM; deve-se solicitar cultura e DST. As opções A e D estão incorretas porque o TRM é um método diagnóstico válido e rápido, não sendo necessário aguardar a baciloscopia (que é menos sensível e mais lenta). A opção B está incorreta porque, embora o encaminhamento deva ser mantido, iniciar o esquema terapêutico imediatamente sem a confirmação laboratorial completa (cultura/DST) pode ser prematuro, especialmente em casos de resistência, exigindo acompanhamento especializado para ajuste terapêutico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4e69087f-68d1-4599-9447-4fb76a8896d7",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 465,
+    "total_tokens": 755,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

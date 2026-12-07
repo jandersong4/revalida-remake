@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:00.632456+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "eb29c07206834a2c13b1a6495eb86379fcdecef404a05c4fb023b88d8aab62e0",
+  "elapsed_seconds": 3.337,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em casos de lesão laríngea extensa com falha na ventilação orotraqueal, a necessidade de uma via aérea definitiva de longa permanência é imediata. As diretrizes brasileiras de ventilação mecânica (AMIB) e consensos internacionais recomendam a realização de traqueostomia precoce (geralmente até 7 dias de entubação orotraqueal) para prevenir complicações associadas à intubação prolongada (como pneumonia associada à ventilação mecânica, lesão traqueal, e dificuldade de secreções), especialmente quando a via orotraqueal é inadequada ou insustentável devido a lesões cervicais/laríngeas. As opções A e D são tardias, e a cricotireoidostomia (C) é uma via aérea de emergência temporária, não a solução definitiva de longa permanência necessária neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em casos de lesão laríngea extensa com falha na ventilação orotraqueal, a necessidade de uma via aérea definitiva de longa permanência é imediata. As diretrizes brasileiras de ventilação mecânica (AMIB) e consensos internacionais recomendam a realização de traqueostomia precoce (geralmente até 7 dias de entubação orotraqueal) para prevenir complicações associadas à intubação prolongada (como pneumonia associada à ventilação mecânica, lesão traqueal, e dificuldade de secreções), especialmente quando a via orotraqueal é inadequada ou insustentável devido a lesões cervicais/laríngeas. As opções A e D são tardias, e a cricotireoidostomia (C) é uma via aérea de emergência temporária, não a solução definitiva de longa permanência necessária neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-61156249-e3e9-4617-aa01-bf42f66db782",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 338,
+    "total_tokens": 542,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

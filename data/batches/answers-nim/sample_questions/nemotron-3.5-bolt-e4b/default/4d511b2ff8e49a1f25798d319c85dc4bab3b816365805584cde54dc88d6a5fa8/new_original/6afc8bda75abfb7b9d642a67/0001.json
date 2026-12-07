@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:15:54.572408+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2023_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "737aa7820122ba6abafa507f94ac97b7a4821afa3a3f2e272e2fd10a7ef050c7",
+  "elapsed_seconds": 3.801,
+  "text": "{\"answer\": \"B\", \"justification\": \"As diretrizes da AMIB (e consensos internacionais) não estabelecem um tempo fixo (como 7 ou 14 dias) para a decisão de traqueostomia ou extubação. A decisão de mudar o modo de ventilação (ex: para traqueostomia ou extubação) deve ser baseada na avaliação clínica do paciente (estado neurológico, função pulmonar, necessidade de suporte ventilatório, risco de pneumonia associada à ventilação mecânica - PAVM) e não apenas no tempo de entubação. O paciente em questão apresenta SARA grave, Glasgow < 8 (indicando lesão neurológica/encefalopatia), e está em ventilação mecânica há 7 dias. A traqueostomia é indicada quando há falha na extubação ou necessidade de ventilação prolongada, mas não é um protocolo automático aos 7 ou 14 dias. A opção C (cricotireoidostomia de demora até 7 dias) não é uma recomendação padrão para este cenário. A opção A e D (traqueostomia após 14 dias ou extubação após 14 dias) são baseadas em tempo, o que é incorreto. Portanto, nenhuma das alternativas A, C ou D reflete corretamente as diretrizes baseadas na condição clínica do paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "As diretrizes da AMIB (e consensos internacionais) não estabelecem um tempo fixo (como 7 ou 14 dias) para a decisão de traqueostomia ou extubação. A decisão de mudar o modo de ventilação (ex: para traqueostomia ou extubação) deve ser baseada na avaliação clínica do paciente (estado neurológico, função pulmonar, necessidade de suporte ventilatório, risco de pneumonia associada à ventilação mecânica - PAVM) e não apenas no tempo de entubação. O paciente em questão apresenta SARA grave, Glasgow < 8 (indicando lesão neurológica/encefalopatia), e está em ventilação mecânica há 7 dias. A traqueostomia é indicada quando há falha na extubação ou necessidade de ventilação prolongada, mas não é um protocolo automático aos 7 ou 14 dias. A opção C (cricotireoidostomia de demora até 7 dias) não é uma recomendação padrão para este cenário. A opção A e D (traqueostomia após 14 dias ou extubação após 14 dias) são baseadas em tempo, o que é incorreto. Portanto, nenhuma das alternativas A, C ou D reflete corretamente as diretrizes baseadas na condição clínica do paciente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ee948491-de0c-45c0-99d3-0313ec5a5e5c",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 526,
+    "total_tokens": 822,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:54.292547+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_69",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "84c374fe6b977535099fe48043f7f76d5ae3c944783802f65af9d20150cef98d",
+  "elapsed_seconds": 2.514,
+  "text": "{\"answer\": \"A\", \"justification\": \"A vacinação contra influenza deve ser realizada anualmente, sendo a dose única imediata a recomendada durante a gestação. A vacina dTpa (difteria, tétano e coqueluche acelular) deve ser administrada em gestações, preferencialmente entre 27 e 36 semanas de gestação, para conferir proteção ao recém-nascido. Como a última dose foi há 2 anos (durante a primeira gestação), e a paciente está em 28 semanas, é indicada a administração de uma nova dose de dTpa. Portanto, ambas as vacinas devem ser administradas: influenza em dose única imediata e dTpa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A vacinação contra influenza deve ser realizada anualmente, sendo a dose única imediata a recomendada durante a gestação. A vacina dTpa (difteria, tétano e coqueluche acelular) deve ser administrada em gestações, preferencialmente entre 27 e 36 semanas de gestação, para conferir proteção ao recém-nascido. Como a última dose foi há 2 anos (durante a primeira gestação), e a paciente está em 28 semanas, é indicada a administração de uma nova dose de dTpa. Portanto, ambas as vacinas devem ser administradas: influenza em dose única imediata e dTpa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4733776d-7553-485f-b963-ac57226641a5",
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 343,
+    "total_tokens": 495,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

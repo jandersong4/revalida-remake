@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:45.807292+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cf4ac464fa2739f6416cfc67f9d564c3472d8bb0213b55ea3491bc0c233bd2a8",
+  "elapsed_seconds": 4.606,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sintomas sugestivos de tuberculose (tosse, febre, dispneia por 2 meses, piora em repouso) e possui um fator de risco epidemiológico significativo (contato domiciliar com pai que teve TB e abandonou tratamento). A conduta inicial deve ser a investigação completa da TB, que inclui coleta de 3 amostras de escarro para baciloscopia, TMR-TB e cultura, além de avaliação clínica e radiológica (Raio-X). A investigação de HIV é mandatória em casos de TB. A orientação de máscara cirúrgica é adequada para o ambiente ambulatorial, enquanto a máscara N-95 é reservada para procedimentos específicos ou isolamento. É crucial investigar os contatos, mesmo que não tenham comparecido antes. O encaminhamento para serviço de referência (especializado em TB) é necessário devido à suspeita clínica e ao histórico de abandono de tratamento familiar, garantindo o manejo adequado e o controle epidemiológico, o que a alternativa B contempla de forma mais completa e correta do que as demais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sintomas sugestivos de tuberculose (tosse, febre, dispneia por 2 meses, piora em repouso) e possui um fator de risco epidemiológico significativo (contato domiciliar com pai que teve TB e abandonou tratamento). A conduta inicial deve ser a investigação completa da TB, que inclui coleta de 3 amostras de escarro para baciloscopia, TMR-TB e cultura, além de avaliação clínica e radiológica (Raio-X). A investigação de HIV é mandatória em casos de TB. A orientação de máscara cirúrgica é adequada para o ambiente ambulatorial, enquanto a máscara N-95 é reservada para procedimentos específicos ou isolamento. É crucial investigar os contatos, mesmo que não tenham comparecido antes. O encaminhamento para serviço de referência (especializado em TB) é necessário devido à suspeita clínica e ao histórico de abandono de tratamento familiar, garantindo o manejo adequado e o controle epidemiológico, o que a alternativa B contempla de forma mais completa e correta do que as demais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6d04ff56-885c-4d2c-8b6f-ea79fd0134dc",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 669,
+    "total_tokens": 907,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

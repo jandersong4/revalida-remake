@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:31.903381+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e8147d8553410059538e315dda6f02d5c32988c3f96e9d590da12c25805f3218",
+  "elapsed_seconds": 1.534,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta hematúria macroscópica indolor, que é o principal sintoma inicial do câncer de bexiga. A ultrassonografia já identificou uma lesão sólida na bexiga, o que justifica a investigação para estadiamento e caracterização da lesão. A tomografia computadorizada de pelve e abdome é o exame de imagem de escolha para avaliar a extensão local da tumoração e a possível metástase linfonodal ou distante, sendo a conduta adequada para definir o estágio da doença e o planejamento terapêutico. As outras opções (biópsia de próstata e repetição de PSA) são indevidas, pois o foco da lesão é na bexiga e não há indícios de patologia prostática (PSA normal e toque retal normal).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta hematúria macroscópica indolor, que é o principal sintoma inicial do câncer de bexiga. A ultrassonografia já identificou uma lesão sólida na bexiga, o que justifica a investigação para estadiamento e caracterização da lesão. A tomografia computadorizada de pelve e abdome é o exame de imagem de escolha para avaliar a extensão local da tumoração e a possível metástase linfonodal ou distante, sendo a conduta adequada para definir o estágio da doença e o planejamento terapêutico. As outras opções (biópsia de próstata e repetição de PSA) são indevidas, pois o foco da lesão é na bexiga e não há indícios de patologia prostática (PSA normal e toque retal normal).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-bb69aaee-c349-46c4-89f9-584f3a33552b",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 323,
+    "total_tokens": 517,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

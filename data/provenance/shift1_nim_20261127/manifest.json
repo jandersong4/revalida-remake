@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-27",
+  "status": "implemented_prepared_not_started",
+  "models": [
+    "gpt-4.1",
+    "nvidia/nemotron-3.5-bolt-e4b"
+  ],
+  "decisions": {
+    "nim_sequential": true,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "temperature": 0,
+    "enable_thinking": false,
+    "budgets": [
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200
+    ],
+    "after_ceiling": "remain at 3200 for remaining retries",
+    "repeat_pass": "only structurally pending items"
+  },
+  "tests": {
+    "command": ".venv-rasch/bin/python -m unittest tests.test_nim_question_generation -v",
+    "passed": 6,
+    "real_model_calls": 0
+  },
+  "campaign": "data/batches/questions-nim/sample_questions/nemotron-3.5-bolt-e4b/shift1/campaign.json",
+  "state": {
+    "accepted": 0,
+    "pending": 432,
+    "clinical_review": "pending"
+  },
+  "output_when_complete": "data/Teacher Questions/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx",
+  "files": {
+    "Build New Questions.ipynb": "097377987e7c6f5484a003e30039d6b81482c14f6999ae905cc10061bc24facc",
+    "src/nim_question_generation.py": "9791505b4646d3b81f390119b8b6fb14cfd671930d1ae9f30b75f535847d0a6e",
+    "scripts/build_new_questions_provider_notebook.py": "3cf2946501cdd62fe61d3d98acc4afb7349ddba22b0bb869d32f36806475c589",
+    "tests/test_nim_question_generation.py": "8e42eec81cc174d9eee6e58148f7c319939a5b69c303b1e1fbcc6fd9388c5fd9",
+    "Specs/Build New Questions NIM.md": "88fbd433a7e5aece76e335c06aef4b86843e277f4ad41eae23fb519b5326b3eb",
+    "Specs/Spec 2.md": "61a7b27c7ed857c443bfdb5dc09dc66941f973d63475454a02a578b0edc1ed65",
+    "README.md": "0db9757e981a1f630cfa19b6c493dba58cb1d32b017ed03f740545812cf139e1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:50.031212+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "479d9cab394d444a9b589395fc057f4a8756711b842da92a9d601d03ebf986ca",
+  "elapsed_seconds": 2.721,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro clínico compatível com constipação leve (3 dias sem eliminação de fezes, mas com flatos e abdome levemente distendido), sem sinais de alarme (dor intensa, vômitos, febre, irritação peritoneal) e exames complementares (RX) que não sugerem obstrução intestinal completa. O toque retal mostra fezes amolecidas na ampola, indicando que o trânsito não está totalmente obstruído. A conduta inicial mais apropriada é a observação, associada a medidas conservadoras (dieta rica em fibras, hidratação, laxantes osmóticos ou estimulantes leves), para monitorar a evolução e permitir a resolução espontânea da constipação leve, evitando intervenções desnecessárias como sonda nasogástrica, clister ou cirurgia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro clínico compatível com constipação leve (3 dias sem eliminação de fezes, mas com flatos e abdome levemente distendido), sem sinais de alarme (dor intensa, vômitos, febre, irritação peritoneal) e exames complementares (RX) que não sugerem obstrução intestinal completa. O toque retal mostra fezes amolecidas na ampola, indicando que o trânsito não está totalmente obstruído. A conduta inicial mais apropriada é a observação, associada a medidas conservadoras (dieta rica em fibras, hidratação, laxantes osmóticos ou estimulantes leves), para monitorar a evolução e permitir a resolução espontânea da constipação leve, evitando intervenções desnecessárias como sonda nasogástrica, clister ou cirurgia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f10e7368-527c-4de7-a358-f0a9d51ff6a5",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 348,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

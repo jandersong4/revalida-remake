@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:17:25.694417+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2022_62",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b64abced86aecea456ebd7300277cf528fd3633297869bb65f8f133c74899ef0",
+  "elapsed_seconds": 3.107,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro sugestivo de colestase obstrutiva progressiva (icterícia moderada, prurido, dor em quadrante superior direito irradiando para dorso) associada a sinais de doença crônica grave (perda ponderal, queda do estado geral, diabetes de início recente) e fatores de risco (tabagismo de longa data, 68 anos). A combinação desses sinais é altamente sugestiva de neoplasia hepática (câncer de fígado), especialmente em um contexto de doença crônica subjacente ou como primário. O exame de imagem inicial de escolha para avaliar o parênquima hepático, identificar lesões e avaliar a extensão da doença é a Tomografia Computadorizada (TC) de abdome com contraste venoso, que permite boa caracterização parenquimatosa e avaliação de metástases/obstruções. A opção B (RNM) é excelente, mas a TC é frequentemente o primeiro exame de triagem/diagnóstico em casos de suspeita oncológica abdominal. A opção D (Coledocolitiase) é menos provável dado o quadro sistêmico grave e perda ponderal, e a CPRE é um procedimento terapêutico/diagnóstico invasivo, não o exame inicial de imagem.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro sugestivo de colestase obstrutiva progressiva (icterícia moderada, prurido, dor em quadrante superior direito irradiando para dorso) associada a sinais de doença crônica grave (perda ponderal, queda do estado geral, diabetes de início recente) e fatores de risco (tabagismo de longa data, 68 anos). A combinação desses sinais é altamente sugestiva de neoplasia hepática (câncer de fígado), especialmente em um contexto de doença crônica subjacente ou como primário. O exame de imagem inicial de escolha para avaliar o parênquima hepático, identificar lesões e avaliar a extensão da doença é a Tomografia Computadorizada (TC) de abdome com contraste venoso, que permite boa caracterização parenquimatosa e avaliação de metástases/obstruções. A opção B (RNM) é excelente, mas a TC é frequentemente o primeiro exame de triagem/diagnóstico em casos de suspeita oncológica abdominal. A opção D (Coledocolitiase) é menos provável dado o quadro sistêmico grave e perda ponderal, e a CPRE é um procedimento terapêutico/diagnóstico invasivo, não o exame inicial de imagem.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7d761bed-eab2-4b2e-a3bc-97e362b9ce03",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 407,
+    "total_tokens": 683,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

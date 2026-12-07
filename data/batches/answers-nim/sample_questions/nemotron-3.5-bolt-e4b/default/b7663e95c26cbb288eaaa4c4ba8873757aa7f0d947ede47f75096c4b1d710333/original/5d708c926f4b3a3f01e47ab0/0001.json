@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:11.284904+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "82bb359cf9c00a93c5390cb37866b648c961bfc144a4b89fa19698ff5d9f6e70",
+  "elapsed_seconds": 3.049,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está em boa evolução clínica (sem febre, leucograma estável/normal para o contexto, boa evolução pós-trauma) e o foco infeccioso é um swab anal positivo para bacilo Gram-negativo resistente a carbapenêmico (provavelmente *C. difficile* ou outro patógeno resistente associado a infecção intestinal). Em pacientes clinicamente estáveis, a conduta inicial não é iniciar antibióticos de forma empírica (B), nem encaminhar imediatamente para centro especializado de trauma (A), pois o quadro agudo de trauma já está em fase de recuperação. A prioridade imediata é a prevenção de transmissão hospitalar, instituindo precaução de contato (C). Precaução de gotículas (D) é inadequada para infecções fecais/anal. A observação clínica associada à precaução de contato é a conduta mais segura e apropriada neste momento de estabilidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está em boa evolução clínica (sem febre, leucograma estável/normal para o contexto, boa evolução pós-trauma) e o foco infeccioso é um swab anal positivo para bacilo Gram-negativo resistente a carbapenêmico (provavelmente *C. difficile* ou outro patógeno resistente associado a infecção intestinal). Em pacientes clinicamente estáveis, a conduta inicial não é iniciar antibióticos de forma empírica (B), nem encaminhar imediatamente para centro especializado de trauma (A), pois o quadro agudo de trauma já está em fase de recuperação. A prioridade imediata é a prevenção de transmissão hospitalar, instituindo precaução de contato (C). Precaução de gotículas (D) é inadequada para infecções fecais/anal. A observação clínica associada à precaução de contato é a conduta mais segura e apropriada neste momento de estabilidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3fdb0405-6295-4279-8827-899bad0bb335",
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 330,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

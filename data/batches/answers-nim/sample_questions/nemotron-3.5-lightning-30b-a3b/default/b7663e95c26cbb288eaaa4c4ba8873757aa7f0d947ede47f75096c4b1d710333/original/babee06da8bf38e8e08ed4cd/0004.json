@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:27:17.392790+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_70",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a0354e0e4c7ca69c8f5dcc72dc360f98e91efb881dacde962cc829d62408a688",
+  "elapsed_seconds": 1.9,
+  "text": "{\"answer\":\"B\",\"justification\":\"A criança tem 18 meses e está em atraso vacinal para as vacinas dos 15 meses. No calendário do Ministério da Saúde, aos 15 meses são recomendadas a dose de reforço da pneumocócica conjugada (PCV10 ou PCV13, dependendo do esquema inicial) e a meningocócica C conjugada (Meningo C). Como a mãe relata medo de sair de casa durante a pandemia, a prioridade é atualizar o esquema vacinal. A alternativa B aborda o reforço da pneumocócica conjugada, que é uma das vacinas devidas neste intervalo etário. As outras alternativas contêm erros: A sugere tríplice viral e tetraviral (vacinas de rotina aos 12 meses, mas a questão foca no atraso dos 15 meses); C foca apenas na meningocócica C, omitindo a pneumocócica; D sugere segunda dose de tríplice viral e varicela, que fazem parte do esquema aos 15 meses, mas a questão pede as vacinas 'que a criança deveria ter recebido aos 15 meses', e o reforço da pneumocócica é crítico neste contexto de atraso no esquema básico infantil.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A criança tem 18 meses e está em atraso vacinal para as vacinas dos 15 meses. No calendário do Ministério da Saúde, aos 15 meses são recomendadas a dose de reforço da pneumocócica conjugada (PCV10 ou PCV13, dependendo do esquema inicial) e a meningocócica C conjugada (Meningo C). Como a mãe relata medo de sair de casa durante a pandemia, a prioridade é atualizar o esquema vacinal. A alternativa B aborda o reforço da pneumocócica conjugada, que é uma das vacinas devidas neste intervalo etário. As outras alternativas contêm erros: A sugere tríplice viral e tetraviral (vacinas de rotina aos 12 meses, mas a questão foca no atraso dos 15 meses); C foca apenas na meningocócica C, omitindo a pneumocócica; D sugere segunda dose de tríplice viral e varicela, que fazem parte do esquema aos 15 meses, mas a questão pede as vacinas 'que a criança deveria ter recebido aos 15 meses', e o reforço da pneumocócica é crítico neste contexto de atraso no esquema básico infantil.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-995b0dc3-6b79-48ac-9547-9e0954ba1341",
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 325,
+    "total_tokens": 608,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

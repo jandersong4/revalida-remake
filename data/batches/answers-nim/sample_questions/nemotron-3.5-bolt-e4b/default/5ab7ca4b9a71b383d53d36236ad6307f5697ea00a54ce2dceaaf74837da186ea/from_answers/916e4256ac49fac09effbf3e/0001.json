@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:00.042638+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "353e97e7bf8eed5d05e24d9b23cc72c3f02ec475a1903309e09be0f3239de904",
+  "elapsed_seconds": 2.314,
+  "text": "{\"answer\": \"C\", \"justification\": \"A classificação das feridas cirúrgicas (limpa, limpa-contaminada, contaminada e suja/infectada) baseia-se no risco de infecção associado ao procedimento e ao material introduzido. A abertura acidental do intestino grosso com extravasamento de conteúdo fecal na cavidade abdominal introduz material fecal (rico em bactérias) no campo cirúrgico. Isso caracteriza uma ferida contaminada, pois há introdução de microrganismos do trato gastrointestinal, mas não há sinais clínicos evidentes de infecção estabelecida (como pus, eritema intenso ou febre) no momento da classificação inicial, diferentemente de uma ferida infectada (que já está infeccionada).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A classificação das feridas cirúrgicas (limpa, limpa-contaminada, contaminada e suja/infectada) baseia-se no risco de infecção associado ao procedimento e ao material introduzido. A abertura acidental do intestino grosso com extravasamento de conteúdo fecal na cavidade abdominal introduz material fecal (rico em bactérias) no campo cirúrgico. Isso caracteriza uma ferida contaminada, pois há introdução de microrganismos do trato gastrointestinal, mas não há sinais clínicos evidentes de infecção estabelecida (como pus, eritema intenso ou febre) no momento da classificação inicial, diferentemente de uma ferida infectada (que já está infeccionada).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-73b4a0b2-9eca-48c2-aa21-b96afd42b07d",
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 229,
+    "total_tokens": 392,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

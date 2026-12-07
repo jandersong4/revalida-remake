@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:36:10.938193+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "900db7f2e04cd88f851340030142e141292f64a64f16463eb7036c747a2bc828",
+  "elapsed_seconds": 2.342,
+  "text": "{\"answer\": \"A\", \"justification\": \"A gasometria arterial apresenta pH 7,10 (acidemia), PaCO2 60 mmHg (elevada, indicando acidose respiratória) e HCO3- 15 mEq/L (diminuído, indicando acidose metabólica). Como o pH está ácido e ambos os componentes (PaCO2 e HCO3-) estão desviados para o lado ácido, trata-se de uma acidose mista (respiratória e metabólica). A compensação esperada seria uma alteração no outro componente, mas a presença de desvios significativos em ambos os parâmetros aponta para uma acidose mista, e não para uma compensação completa ou parcial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A gasometria arterial apresenta pH 7,10 (acidemia), PaCO2 60 mmHg (elevada, indicando acidose respiratória) e HCO3- 15 mEq/L (diminuído, indicando acidose metabólica). Como o pH está ácido e ambos os componentes (PaCO2 e HCO3-) estão desviados para o lado ácido, trata-se de uma acidose mista (respiratória e metabólica). A compensação esperada seria uma alteração no outro componente, mas a presença de desvios significativos em ambos os parâmetros aponta para uma acidose mista, e não para uma compensação completa ou parcial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ff10056c-fa15-43be-b3c1-1d2689402347",
+  "usage": {
+    "completion_tokens": 157,
+    "prompt_tokens": 323,
+    "total_tokens": 480,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

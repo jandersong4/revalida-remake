@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:23.797034+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f0fdefad8a8f0c4b7bb17cd49307b58ff083de8754d7a2280be323d7ea33601f",
+  "elapsed_seconds": 4.062,
+  "text": "{\"answer\": \"D\", \"justification\": \"O recém-nascido é filho de mãe com sífilis primária tratada inadequadamente (penicilina benzatina dose única é insuficiente para tratamento completo e profilaxia adequada em casos de risco). O VDRL materno (1:8) e, principalmente, o VDRL do recém-nascido (1:32) são títulos elevados, indicando infecção ou exposição significativa. Em casos de sífilis congênita suspeita (histórico de infecção materna e títulos sorológicos elevados no RN), a conduta padrão é a notificação imediata e o início do tratamento com penicilina cristalina intravenosa por 10 a 14 dias, conforme protocolos estabelecidos (ex: Ministério da Saúde). As opções A e B são insuficientes, pois não tratam a infecção suspeita. A opção C inclui exames complementares (líquor, radiografia, hemograma), que são importantes para avaliação de gravidade, mas o tratamento imediato com penicilina é prioritário, e a opção D foca na conduta essencial (notificação + tratamento imediato), que é o passo mais urgente e definitivo neste cenário de alta suspeita clínica e laboratorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O recém-nascido é filho de mãe com sífilis primária tratada inadequadamente (penicilina benzatina dose única é insuficiente para tratamento completo e profilaxia adequada em casos de risco). O VDRL materno (1:8) e, principalmente, o VDRL do recém-nascido (1:32) são títulos elevados, indicando infecção ou exposição significativa. Em casos de sífilis congênita suspeita (histórico de infecção materna e títulos sorológicos elevados no RN), a conduta padrão é a notificação imediata e o início do tratamento com penicilina cristalina intravenosa por 10 a 14 dias, conforme protocolos estabelecidos (ex: Ministério da Saúde). As opções A e B são insuficientes, pois não tratam a infecção suspeita. A opção C inclui exames complementares (líquor, radiografia, hemograma), que são importantes para avaliação de gravidade, mas o tratamento imediato com penicilina é prioritário, e a opção D foca na conduta essencial (notificação + tratamento imediato), que é o passo mais urgente e definitivo neste cenário de alta suspeita clínica e laboratorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fca946fc-a5a0-42f1-b29a-e5bcba62fb30",
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 397,
+    "total_tokens": 665,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

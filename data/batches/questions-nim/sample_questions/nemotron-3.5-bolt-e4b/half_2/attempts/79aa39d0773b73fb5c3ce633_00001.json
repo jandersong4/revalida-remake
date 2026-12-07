@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_66",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c0d08c8d8b09dd21a02b59614e940149fc58c03a6c1002ffcfde99ef0a1246ef",
+  "timestamp": "2026-11-27T13:58:33.509277+00:00",
+  "raw_response": {
+    "id": "chatcmpl-92cb0cbc-e81f-4eaf-a206-afcb04449f66",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente adulto, com diagnóstico recente de hipertensão arterial sistêmica (HAS) estágio 2 (PA ≥ 140/90 mmHg em 3 consultas) e evidência de albuminúria (50 mg/g de creatinina, com referência < 30 mg/g de creatinina), que também apresenta diabetes mellitus tipo 2, de acordo com a Diretriz Brasileira de Hipertensão e com base nesse quadro clínico e laboratorial, a conduta terapêutica inicial mais adequada para o tratamento da hipertensão consiste na prescrição de\\nA) betabloqueador.\\nB) diurético.\\nC) inibidor da enzima de conversão.\\nD) bloqueador de canal de cálcio.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787913,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 162,
+      "prompt_tokens": 394,
+      "total_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-92cb0cbc-e81f-4eaf-a206-afcb04449f66",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente adulto, com diagnóstico recente de hipertensão arterial sistêmica (HAS) estágio 2 (PA ≥ 140/90 mmHg em 3 consultas) e evidência de albuminúria (50 mg/g de creatinina, com referência < 30 mg/g de creatinina), que também apresenta diabetes mellitus tipo 2, de acordo com a Diretriz Brasileira de Hipertensão e com base nesse quadro clínico e laboratorial, a conduta terapêutica inicial mais adequada para o tratamento da hipertensão consiste na prescrição de\\nA) betabloqueador.\\nB) diurético.\\nC) inibidor da enzima de conversão.\\nD) bloqueador de canal de cálcio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 394,
+    "total_tokens": 556,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

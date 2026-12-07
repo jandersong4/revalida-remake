@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:53:18.703902+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_24",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fabaa42d622db65f442c5ecb2377d4f5c0d99587bf3e3120bac0028fe0d65601",
+  "elapsed_seconds": 1.429,
+  "text": "{\"answer\":\"D\",\"justification\":\"A paciente apresenta colelitíase assintomática (cálculos na vesícula biliar sem inflamação ou obstrução). O episódio de dor há 20 dias com resolução espontânea sugere um episódio de cólica biliar transitória. Diante de colelitíase sintomática ou assintomática em paciente adulta, a conduta padrão é o tratamento cirúrgico eletivo (colecistectomia), especialmente considerando a idade (58 anos) e o risco de complicações futuras (colecistite, pancreatite). O controle glicêmico adequado é importante para segurança perioperatória, mas não substitui a indicação cirúrgica definitiva. A orientação correta é indicar tratamento operatório eletivo, após compensação metabólica adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta colelitíase assintomática (cálculos na vesícula biliar sem inflamação ou obstrução). O episódio de dor há 20 dias com resolução espontânea sugere um episódio de cólica biliar transitória. Diante de colelitíase sintomática ou assintomática em paciente adulta, a conduta padrão é o tratamento cirúrgico eletivo (colecistectomia), especialmente considerando a idade (58 anos) e o risco de complicações futuras (colecistite, pancreatite). O controle glicêmico adequado é importante para segurança perioperatória, mas não substitui a indicação cirúrgica definitiva. A orientação correta é indicar tratamento operatório eletivo, após compensação metabólica adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-ff84f281-5755-4e42-9de9-d3515ecfcfba",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 418,
+    "total_tokens": 600,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

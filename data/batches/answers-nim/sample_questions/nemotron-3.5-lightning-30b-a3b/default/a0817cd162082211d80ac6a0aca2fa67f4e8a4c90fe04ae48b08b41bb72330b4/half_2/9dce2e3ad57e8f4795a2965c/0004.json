@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:14:11.323750+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_84",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f268855cc42d24cbb89b5a1ddfcc7941f6779056b3c28e0b310ef030385875db",
+  "elapsed_seconds": 2.248,
+  "text": "{\"answer\":\"A\",\"justification\":\"A alternativa A é a correta porque o ultrassom com características BI-RADS 2 (lesão anecoica circunscrita, com reforço acústico posterior, sem septações, sem fluxo ao Doppler) é clássico para cisto simples. No entanto, a questão descreve um nódulo palpável de 3 cm, enquanto o ultrassom encontrou lesão de 2 cm. A discrepância de tamanho e a presença de nódulo palpável sugerem a possibilidade de fibroadenoma, que é a massa benigna mais comum em mulheres jovens. A conduta recomendada pelo Ministério da Saúde para lesões BI-RADS 2 associadas a nódulo palpável ou para excluir outras patologias em mulheres jovens é a realização de ressonância magnética mamária para melhor caracterização, especialmente em mamas densas ou quando há dúvida diagnóstica. As outras alternativas estão incorretas: B descreve cisto mas a conduta de apenas tranquilizar e analgésicos não é a conduta padrão para nódulo palpável; C ignora o achado patológico; D refere-se a adensamento mamário, que não se encaixa no achado de lesão circunscrita isolada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A alternativa A é a correta porque o ultrassom com características BI-RADS 2 (lesão anecoica circunscrita, com reforço acústico posterior, sem septações, sem fluxo ao Doppler) é clássico para cisto simples. No entanto, a questão descreve um nódulo palpável de 3 cm, enquanto o ultrassom encontrou lesão de 2 cm. A discrepância de tamanho e a presença de nódulo palpável sugerem a possibilidade de fibroadenoma, que é a massa benigna mais comum em mulheres jovens. A conduta recomendada pelo Ministério da Saúde para lesões BI-RADS 2 associadas a nódulo palpável ou para excluir outras patologias em mulheres jovens é a realização de ressonância magnética mamária para melhor caracterização, especialmente em mamas densas ou quando há dúvida diagnóstica. As outras alternativas estão incorretas: B descreve cisto mas a conduta de apenas tranquilizar e analgésicos não é a conduta padrão para nódulo palpável; C ignora o achado patológico; D refere-se a adensamento mamário, que não se encaixa no achado de lesão circunscrita isolada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6ea49962-87ff-4c56-9420-0026bdfb5157",
+  "usage": {
+    "completion_tokens": 278,
+    "prompt_tokens": 568,
+    "total_tokens": 846,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

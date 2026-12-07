@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:00:47.178067+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "56eb8422634a20ddc00f844c7a044a8d781c573ad36765a3e2549b62464ffec2",
+  "elapsed_seconds": 3.28,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais completa e correta. Ela contempla a investigação diagnóstica adequada para suspeita de Tuberculose (TB) pulmonar (3 amostras de escarro para baciloscopia, TMR-TB e cultura, além de raio-X), a sorologia para HIV (importante devido ao histórico familiar e risco de imunossupressão), as medidas de controle de infecção (máscara cirúrgica para o paciente e investigação de contatos), e o encaminhamento para serviço de referência, que é o fluxo padrão para casos suspeitos de TB no Brasil, garantindo o acesso ao tratamento adequado. As outras alternativas apresentam falhas: A e D sugerem máscaras de tecido ou N-95 inadequadas para o paciente sintomático na comunidade (a máscara cirúrgica é a recomendada para controle de fonte); D também solicita apenas 2 amostras de escarro, abaixo do padrão recomendado de 3; e C é desnecessário, pois B está correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais completa e correta. Ela contempla a investigação diagnóstica adequada para suspeita de Tuberculose (TB) pulmonar (3 amostras de escarro para baciloscopia, TMR-TB e cultura, além de raio-X), a sorologia para HIV (importante devido ao histórico familiar e risco de imunossupressão), as medidas de controle de infecção (máscara cirúrgica para o paciente e investigação de contatos), e o encaminhamento para serviço de referência, que é o fluxo padrão para casos suspeitos de TB no Brasil, garantindo o acesso ao tratamento adequado. As outras alternativas apresentam falhas: A e D sugerem máscaras de tecido ou N-95 inadequadas para o paciente sintomático na comunidade (a máscara cirúrgica é a recomendada para controle de fonte); D também solicita apenas 2 amostras de escarro, abaixo do padrão recomendado de 3; e C é desnecessário, pois B está correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-196035da-7000-47d9-a334-72c34fec2e1d",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 639,
+    "total_tokens": 881,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

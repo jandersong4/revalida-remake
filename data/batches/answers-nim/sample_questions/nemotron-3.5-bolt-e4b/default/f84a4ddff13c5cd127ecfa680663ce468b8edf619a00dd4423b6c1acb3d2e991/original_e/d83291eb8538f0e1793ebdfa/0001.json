@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:53.092259+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d84fb8d5e50612757e7f6f069f40d2c785153ca1b837537a7d06d04ac8ac5a35",
+  "elapsed_seconds": 4.006,
+  "text": "{\"answer\": \"A\", \"justification\": \"A presença de IgG e IgM reagentes para toxoplasmose, associada a um teste de avidez de IgG 'forte', indica que a infecção (ou a imunidade) foi adquirida antes da gestação. O teste de avidez forte é característico de anticorpos de longa permanência, típicos de infecção prévia. Em gestantes, a infecção primária (adquirida durante a gestação) é mais preocupante, e ela é tipicamente associada a um teste de avidez fraco ou ausente. Portanto, a conduta correta é considerar imunidade prévia, sem necessidade de tratamento específico, mas monitorar a gestação normalmente. As opções B e D sugerem infecção recente/durante a gestação, o que é refutado pelo teste de avidez forte. A opção C é incorreta porque a avidez forte já sugere imunidade estabelecida, não apenas remota a ser confirmada por repetição periódica sem indicação de risco imediato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A presença de IgG e IgM reagentes para toxoplasmose, associada a um teste de avidez de IgG 'forte', indica que a infecção (ou a imunidade) foi adquirida antes da gestação. O teste de avidez forte é característico de anticorpos de longa permanência, típicos de infecção prévia. Em gestantes, a infecção primária (adquirida durante a gestação) é mais preocupante, e ela é tipicamente associada a um teste de avidez fraco ou ausente. Portanto, a conduta correta é considerar imunidade prévia, sem necessidade de tratamento específico, mas monitorar a gestação normalmente. As opções B e D sugerem infecção recente/durante a gestação, o que é refutado pelo teste de avidez forte. A opção C é incorreta porque a avidez forte já sugere imunidade estabelecida, não apenas remota a ser confirmada por repetição periódica sem indicação de risco imediato.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cd764d49-306a-42d6-b7fe-e0d93edf24f3",
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 361,
+    "total_tokens": 584,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

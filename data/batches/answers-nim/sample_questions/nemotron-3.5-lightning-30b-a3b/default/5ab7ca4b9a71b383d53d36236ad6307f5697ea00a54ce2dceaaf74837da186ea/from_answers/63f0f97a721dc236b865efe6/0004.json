@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:02:35.898316+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_98",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f13e22fa09e809bdc8388be4f61014913688192f5c5df470c02c7d255a236ba6",
+  "elapsed_seconds": 2.196,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta sinais de desidratação grave e choque hipovolêmico (hipotensão, taquicardia, mucosas secas e tempo de enchimento capilar aumentado) decorrente de gastroenterite aguda com perdas fecais e urinárias. A conduta inicial padrão ouro em choque hipovolêmico é a expansão volêmica endovenosa com soro salino a 0,9%, que re reposiciona o volume circulante e melhora a perfusão tecidual. O bicarbonato seria indicado apenas se houvesse acidose metabólica grave (não presente neste caso). A diálise e a furosemida são contraindicadas, pois o paciente está hipovolêmico e necessita de volume, não de remoção de líquidos ou diurese.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de desidratação grave e choque hipovolêmico (hipotensão, taquicardia, mucosas secas e tempo de enchimento capilar aumentado) decorrente de gastroenterite aguda com perdas fecais e urinárias. A conduta inicial padrão ouro em choque hipovolêmico é a expansão volêmica endovenosa com soro salino a 0,9%, que re reposiciona o volume circulante e melhora a perfusão tecidual. O bicarbonato seria indicado apenas se houvesse acidose metabólica grave (não presente neste caso). A diálise e a furosemida são contraindicadas, pois o paciente está hipovolêmico e necessita de volume, não de remoção de líquidos ou diurese.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-649a7079-1cbf-451c-9450-cfa9bd2bc48b",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 338,
+    "total_tokens": 530,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

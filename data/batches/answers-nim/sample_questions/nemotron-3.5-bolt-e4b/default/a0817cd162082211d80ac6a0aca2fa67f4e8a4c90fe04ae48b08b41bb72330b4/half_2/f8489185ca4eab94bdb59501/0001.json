@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:41:19.538828+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e5dec5b241c213e17b65dece79c241b5a037e336d68adef4249436b46460bd6c",
+  "elapsed_seconds": 4.269,
+  "text": "{\"answer\": \"B\", \"justification\": \"O escore de 22 no questionário AUDIT (Alcohol Use Disorders Identification Test) é considerado positivo, indicando risco elevado ou transtorno por uso de álcool, dependendo da interpretação clínica e dos critérios diagnósticos (DSM-5/CID-11). O paciente relata dificuldade em reduzir o consumo apesar das tentativas, histórico de uso prolongado (>10 anos) e consequências sociais (advertências no trabalho), o que sugere um padrão problemático, mesmo sem sintomas agudos de abstinência. A abordagem correta inclui a psicoeducação sobre riscos (ex: dirigir embriagado) e a oferta de tratamento farmacológico, como naltrexona ou acamprosato, que são opções terapêuticas validadas para redução de consumo e manutenção da abstinência. A alternativa B reflete corretamente o rastreamento positivo e a oferta de tratamentos farmacológicos adequados. A alternativa A está incorreta pois o escore é positivo. A alternativa C está incorreta porque benzodiazepínicos não são tratamento de primeira linha para dependência alcoólica (podem causar dependência física) e o dissulfiram é uma opção, mas a combinação oferecida na B é mais abrangente e correta. A alternativa D está incorreta pois o escore é positivo, não negativo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O escore de 22 no questionário AUDIT (Alcohol Use Disorders Identification Test) é considerado positivo, indicando risco elevado ou transtorno por uso de álcool, dependendo da interpretação clínica e dos critérios diagnósticos (DSM-5/CID-11). O paciente relata dificuldade em reduzir o consumo apesar das tentativas, histórico de uso prolongado (>10 anos) e consequências sociais (advertências no trabalho), o que sugere um padrão problemático, mesmo sem sintomas agudos de abstinência. A abordagem correta inclui a psicoeducação sobre riscos (ex: dirigir embriagado) e a oferta de tratamento farmacológico, como naltrexona ou acamprosato, que são opções terapêuticas validadas para redução de consumo e manutenção da abstinência. A alternativa B reflete corretamente o rastreamento positivo e a oferta de tratamentos farmacológicos adequados. A alternativa A está incorreta pois o escore é positivo. A alternativa C está incorreta porque benzodiazepínicos não são tratamento de primeira linha para dependência alcoólica (podem causar dependência física) e o dissulfiram é uma opção, mas a combinação oferecida na B é mais abrangente e correta. A alternativa D está incorreta pois o escore é positivo, não negativo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8e90cf5e-0f08-4a77-ac61-4f3c1ee37087",
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 455,
+    "total_tokens": 740,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

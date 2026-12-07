@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_7",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "12c25e0d228ae045c83a6a0d531808332b21cede117a75238944df2bfb5debd8",
+  "timestamp": "2026-11-27T13:51:24.709252+00:00",
+  "raw_response": {
+    "id": "chatcmpl-2c275b6a-a20f-4a3e-bfde-9b7dcc44c1d8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 36 anos de idade, masculino, procura a Unidade de Saúde da Família com queixa de dor lombar baixa, há 10 dias, irradiada para face posterior da coxa, de moderada intensidade, mas que tem interferido no seu trabalho. Refere que a dor teve início após ter carregado peso durante a mudança de casa. Considerando as diretrizes da Atenção Primária à Saúde (APS) e a integração dos serviços do NASF, qual conduta é mais adequada para o manejo inicial deste quadro álgico mecânico em um contexto de Saúde da Família?\\nA) o paciente deve ser referenciado ao ortopedista para a avaliação cirúrgica de uma provável hérnia de disco.\\nB) o paciente deve ser referenciado ao acupunturista do NASF para ser avaliado, acompanhado e tratado.\\nC) o médico de família pode, em conjunto com o acupunturista do NASF, elaborar um plano terapêutico para o paciente.\\nD) o médico de família deve prescrever relaxantes musculares, pois o agulhamento seco deve ser realizado pelo acupunturista do NASF.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787486,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 246,
+      "prompt_tokens": 430,
+      "total_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-2c275b6a-a20f-4a3e-bfde-9b7dcc44c1d8",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 36 anos de idade, masculino, procura a Unidade de Saúde da Família com queixa de dor lombar baixa, há 10 dias, irradiada para face posterior da coxa, de moderada intensidade, mas que tem interferido no seu trabalho. Refere que a dor teve início após ter carregado peso durante a mudança de casa. Considerando as diretrizes da Atenção Primária à Saúde (APS) e a integração dos serviços do NASF, qual conduta é mais adequada para o manejo inicial deste quadro álgico mecânico em um contexto de Saúde da Família?\\nA) o paciente deve ser referenciado ao ortopedista para a avaliação cirúrgica de uma provável hérnia de disco.\\nB) o paciente deve ser referenciado ao acupunturista do NASF para ser avaliado, acompanhado e tratado.\\nC) o médico de família pode, em conjunto com o acupunturista do NASF, elaborar um plano terapêutico para o paciente.\\nD) o médico de família deve prescrever relaxantes musculares, pois o agulhamento seco deve ser realizado pelo acupunturista do NASF.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 430,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

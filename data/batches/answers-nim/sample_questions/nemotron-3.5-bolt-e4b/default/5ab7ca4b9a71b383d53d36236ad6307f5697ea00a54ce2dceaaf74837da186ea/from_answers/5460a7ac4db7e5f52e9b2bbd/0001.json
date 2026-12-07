@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:04.063527+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6c3d428cdfa8f62dab8e4bdd48030f83bc0f18618d9b2163893cb9b869d98271",
+  "elapsed_seconds": 3.645,
+  "text": "{\"answer\": \"D\", \"justification\": \"O recém-nascido a termo, logo após o parto, que está apneico e com frequência cardíaca de 90 bpm, apesar de posicionamento adequado e aspiração, necessita de suporte ventilatório. A frequência cardíaca de 90 bpm indica depressão respiratória/hipóxia, e a apneia exige intervenção ventilatória. A primeira linha de suporte ventilatório em recém-nascidos com dificuldade respiratória ou apneia, após manobras iniciais (como posicionamento e aspiração), é a Ventilação com Pressão Positiva por Máscara (VPP/CPAP), que visa manter a oxigenação e prevenir a hipoxemia, antes de se considerar a intubação (B), que é um procedimento mais invasivo e reservado para falha da VPP ou instabilidade grave. Oferecer apenas oxigênio inalatório (A) pode ser insuficiente para reverter a apneia. Estímulos táteis (C) são úteis para estimular a respiração, mas não substituem a ventilação mecânica em apneia estabelecida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O recém-nascido a termo, logo após o parto, que está apneico e com frequência cardíaca de 90 bpm, apesar de posicionamento adequado e aspiração, necessita de suporte ventilatório. A frequência cardíaca de 90 bpm indica depressão respiratória/hipóxia, e a apneia exige intervenção ventilatória. A primeira linha de suporte ventilatório em recém-nascidos com dificuldade respiratória ou apneia, após manobras iniciais (como posicionamento e aspiração), é a Ventilação com Pressão Positiva por Máscara (VPP/CPAP), que visa manter a oxigenação e prevenir a hipoxemia, antes de se considerar a intubação (B), que é um procedimento mais invasivo e reservado para falha da VPP ou instabilidade grave. Oferecer apenas oxigênio inalatório (A) pode ser insuficiente para reverter a apneia. Estímulos táteis (C) são úteis para estimular a respiração, mas não substituem a ventilação mecânica em apneia estabelecida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fdd12477-e5ba-4e50-af50-49b8565f2d92",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 262,
+    "total_tokens": 509,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

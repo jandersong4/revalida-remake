@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:48:35.624619+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "868e81823061f13ca4dfa3f45dd554d56eef0f41e7b95a2c0ed20ddfc3a7f692",
+  "elapsed_seconds": 2.566,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro clínico de infecção respiratória aguda com sinais de bronquite ou pneumonia bacteriana de base direita. A tosse produtiva com secreção nasal espessa, febre e achados físicos (murmúrio vesicular diminuído, crepitações grosseiras) sugerem infecção bacteriana secundária. A COVID-19 foi descartada. A amoxicilina é o antibiótico de primeira escolha para infecções respiratórias comunitárias em crianças, cobrindo os patógenos típicos (pneumococo, Haemophilus influenzae). As alternativas B e C (macrolídeos) são geralmente reservadas para casos atípicos ou alergias à penicilina. A ceftriaxona (D) é um cefalosporina de uso mais amplo, não sendo a primeira escolha para pneumonia comunitária leve a moderada em criança hidratada e sem gravidade extrema. Portanto, a amoxicilina é a terapêutica mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro clínico de infecção respiratória aguda com sinais de bronquite ou pneumonia bacteriana de base direita. A tosse produtiva com secreção nasal espessa, febre e achados físicos (murmúrio vesicular diminuído, crepitações grosseiras) sugerem infecção bacteriana secundária. A COVID-19 foi descartada. A amoxicilina é o antibiótico de primeira escolha para infecções respiratórias comunitárias em crianças, cobrindo os patógenos típicos (pneumococo, Haemophilus influenzae). As alternativas B e C (macrolídeos) são geralmente reservadas para casos atípicos ou alergias à penicilina. A ceftriaxona (D) é um cefalosporina de uso mais amplo, não sendo a primeira escolha para pneumonia comunitária leve a moderada em criança hidratada e sem gravidade extrema. Portanto, a amoxicilina é a terapêutica mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e36f3392-1b9a-46e5-ba4b-b1b68e09bf79",
+  "usage": {
+    "completion_tokens": 239,
+    "prompt_tokens": 393,
+    "total_tokens": 632,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:21:07.597726+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_85",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "88c58147b597d0fafb5d268e6145fee9211a3ba91f4c82c4fe08a20188a422cd",
+  "elapsed_seconds": 7.877,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente tem 32 anos, índice de massa corporal de 30 kg/m² (obesidade) e está em busca de orientação pré-concepcional. Estes são fatores de risco para resistência à insulina e diabetes gestacional, mas o mais crítico neste cenário é o risco de defeitos de fechamento do tubo neural. A suplementação de folato (vitamina B9) é recomendada para todas as mulheres em idade reprodutiva que planejam gestação, especialmente aquelas com fatores de risco como obesidade, para prevenir anencefalia e espinha bífida. Embora o teste de tolerância à glicose (opção C) seja importante, a dosagem sérica de folato (ou suplementação empírica) é a intervenção mais indicada e de rotina neste planejamento, dada a história de uso de pílula combinada (que pode interferir no metabolismo da vitamina) e o IMC elevado. As outras opções não são a prioridade inicial: o citopatológico (A) pode ser realizado, mas não é o foco principal da consulta pré-concepcional urgente; e as dosagens hormonais (D) não são indicadas rotineiramente para avaliação da ovulação neste contexto sem infertilidade estabelecida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente tem 32 anos, índice de massa corporal de 30 kg/m² (obesidade) e está em busca de orientação pré-concepcional. Estes são fatores de risco para resistência à insulina e diabetes gestacional, mas o mais crítico neste cenário é o risco de defeitos de fechamento do tubo neural. A suplementação de folato (vitamina B9) é recomendada para todas as mulheres em idade reprodutiva que planejam gestação, especialmente aquelas com fatores de risco como obesidade, para prevenir anencefalia e espinha bífida. Embora o teste de tolerância à glicose (opção C) seja importante, a dosagem sérica de folato (ou suplementação empírica) é a intervenção mais indicada e de rotina neste planejamento, dada a história de uso de pílula combinada (que pode interferir no metabolismo da vitamina) e o IMC elevado. As outras opções não são a prioridade inicial: o citopatológico (A) pode ser realizado, mas não é o foco principal da consulta pré-concepcional urgente; e as dosagens hormonais (D) não são indicadas rotineiramente para avaliação da ovulação neste contexto sem infertilidade estabelecida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-68abc8c0-1f38-4043-92a6-b608f1020fad",
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 418,
+    "total_tokens": 711,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

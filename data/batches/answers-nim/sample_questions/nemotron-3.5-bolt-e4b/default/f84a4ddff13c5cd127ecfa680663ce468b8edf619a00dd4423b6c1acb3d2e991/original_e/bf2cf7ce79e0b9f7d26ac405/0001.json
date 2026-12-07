@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:06:44.597942+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "215c9a6a56c2810402f426ba48b53cd5b12cc9d1477307122bb30715b555ee98",
+  "elapsed_seconds": 4.282,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular (FC 120 bpm, ritmo irregular) em contexto de instabilidade hemodinâmica (PA 80x62 mmHg) e sinais de congestão (estertoração bolhosa bibasal, dispneia). A presença de instabilidade hemodinâmica (hipotensão) em FA com resposta ventricular rápida é uma indicação absoluta para cardioversão imediata, preferencialmente elétrica, para restaurar o ritmo sinusal e estabilizar o paciente. A sedação e analgesia são necessárias para o procedimento de cardioversão elétrica. As outras opções não são a conduta imediata: A) Cineangiocoronariografia é para avaliar doença coronariana, mas a prioridade é a arritmia instável. B) Estudo eletrofisiológico é diagnóstico, não terapêutico imediato. C) Implante de marca-passo provisório seria indicado se houvesse bradicardia sintomática, o que não é o caso. E) A cardioversão elétrica é o tratamento de escolha para FA instável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular (FC 120 bpm, ritmo irregular) em contexto de instabilidade hemodinâmica (PA 80x62 mmHg) e sinais de congestão (estertoração bolhosa bibasal, dispneia). A presença de instabilidade hemodinâmica (hipotensão) em FA com resposta ventricular rápida é uma indicação absoluta para cardioversão imediata, preferencialmente elétrica, para restaurar o ritmo sinusal e estabilizar o paciente. A sedação e analgesia são necessárias para o procedimento de cardioversão elétrica. As outras opções não são a conduta imediata: A) Cineangiocoronariografia é para avaliar doença coronariana, mas a prioridade é a arritmia instável. B) Estudo eletrofisiológico é diagnóstico, não terapêutico imediato. C) Implante de marca-passo provisório seria indicado se houvesse bradicardia sintomática, o que não é o caso. E) A cardioversão elétrica é o tratamento de escolha para FA instável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-01938cf9-6dc0-4b20-b191-a9379e7c0cae",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 522,
+    "total_tokens": 769,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 416
+    }
+  }
+}

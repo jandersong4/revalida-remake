@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_66",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 3,
+  "attempt": 14,
+  "attempt_in_pass": 3,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "2455dee7b10ad10ad3af30824d06e00b09a73bab4ca98aeebce4667ea8305552",
+  "timestamp": "2026-11-27T11:14:08.898755+00:00",
+  "raw_response": {
+    "id": "chatcmpl-bb4b952f-7f1a-4517-af20-26d810a024bd",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com candidíase cutânea confirmada por teste laboratorial específico, qual é o tratamento de escolha mais adequado e definitivo, considerando a gravidade e a apresentação clínica típica?\\nA) teste for positivo, tratar com fluconazol 200 mg, dose única.\\nB) tratar com clotrimazol tópico por 3 semanas, visto que, pelas características das lesões de pele, muito sugestivas de lesão fúngica, não há necessidade de investigação adicional.\\nC) investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele;\\nD) teste for positivo, tratar com betametazona e cetoconazol tópicos por 14 dias.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795778049,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 163,
+      "prompt_tokens": 351,
+      "total_tokens": 514,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 320
+      }
+    }
+  },
+  "response_id": "chatcmpl-bb4b952f-7f1a-4517-af20-26d810a024bd",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com candidíase cutânea confirmada por teste laboratorial específico, qual é o tratamento de escolha mais adequado e definitivo, considerando a gravidade e a apresentação clínica típica?\\nA) teste for positivo, tratar com fluconazol 200 mg, dose única.\\nB) tratar com clotrimazol tópico por 3 semanas, visto que, pelas características das lesões de pele, muito sugestivas de lesão fúngica, não há necessidade de investigação adicional.\\nC) investigar possível infecção fúngica por meio da avaliação de KOH a 10% ou cultura fúngica por raspagem da pele;\\nD) teste for positivo, tratar com betametazona e cetoconazol tópicos por 14 dias.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 351,
+    "total_tokens": 514,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:10:35.607256+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7e353cc4c5068b7c03984888c68d1f81030fb00367c0a0faf753fbdf92eac2f1",
+  "elapsed_seconds": 2.77,
+  "text": "{\"answer\": \"B\", \"justification\": \"A conduta primária deve ser respeitar a diretiva antecipada de vontade (DAV) do paciente, que expressa a recusa a procedimentos invasivos, como a ventilação mecânica invasiva, mesmo diante da piora respiratória. A prioridade ética e legal é a autonomia do paciente. A equipe deve dialogar com a família, reforçar a decisão do paciente e buscar manejos paliativos otimizados para a dispneia (ex: oxigenioterapia otimizada, suporte sintomático, manejo do derrame pleural se clinicamente indicado e aceito pelo paciente/representante legal, mas não a intubação invasiva). As opções A e D violam a DAV. A opção C (toracocentese) é um procedimento invasivo, mas sua realização deve ser discutida à luz da DAV e do prognóstico paliativo, não sendo a única conduta adequada, e a recusa à invasividade geral deve ser respeitada. Portanto, nenhuma das opções A, C ou D é a conduta *adequada* diante do registro da DAV.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A conduta primária deve ser respeitar a diretiva antecipada de vontade (DAV) do paciente, que expressa a recusa a procedimentos invasivos, como a ventilação mecânica invasiva, mesmo diante da piora respiratória. A prioridade ética e legal é a autonomia do paciente. A equipe deve dialogar com a família, reforçar a decisão do paciente e buscar manejos paliativos otimizados para a dispneia (ex: oxigenioterapia otimizada, suporte sintomático, manejo do derrame pleural se clinicamente indicado e aceito pelo paciente/representante legal, mas não a intubação invasiva). As opções A e D violam a DAV. A opção C (toracocentese) é um procedimento invasivo, mas sua realização deve ser discutida à luz da DAV e do prognóstico paliativo, não sendo a única conduta adequada, e a recusa à invasividade geral deve ser respeitada. Portanto, nenhuma das opções A, C ou D é a conduta *adequada* diante do registro da DAV.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e63b6de9-c281-445e-9aa7-69af8e13c22f",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 364,
+    "total_tokens": 602,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

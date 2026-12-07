@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:42.177767+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ed969234cd4fa10d2634812c048d0f983f247f9c9ef3faa26c82a3a7e11fef10",
+  "elapsed_seconds": 6.315,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta uma emergência hipertensiva, caracterizada por pressão arterial extremamente elevada (240/130 mmHg) associada a lesão aguda de órgão-alvo (estado confusional/encefalopatia hipertensiva), sem sinais de isquemia miocárdica ou AVC estabelecido. O objetivo inicial é reduzir a pressão arterial de forma controlada, mas rápida, para prevenir danos neurológicos e orgânicos. A conduta inicial deve incluir monitorização rigorosa, acesso venoso, oxigenoterapia (se houver hipoxemia, embora não descrita, é padrão em emergências graves) e o uso de agentes intravenosos de ação rápida para controle pressórico, como o nitroprussiato de sódio (ou nitratos/labetalol IV, dependendo do protocolo local), evitando a hipotensão súbita. As opções A, C e D são inadequadas: A é excessiva (intubação não indicada sem insuficiência respiratória); C é inadequada pois a estabilização inicial deve ser IV e não apenas ambulatorial/enfermaria; D é perigosa, pois o quadro é de emergência, não de urgência estável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta uma emergência hipertensiva, caracterizada por pressão arterial extremamente elevada (240/130 mmHg) associada a lesão aguda de órgão-alvo (estado confusional/encefalopatia hipertensiva), sem sinais de isquemia miocárdica ou AVC estabelecido. O objetivo inicial é reduzir a pressão arterial de forma controlada, mas rápida, para prevenir danos neurológicos e orgânicos. A conduta inicial deve incluir monitorização rigorosa, acesso venoso, oxigenoterapia (se houver hipoxemia, embora não descrita, é padrão em emergências graves) e o uso de agentes intravenosos de ação rápida para controle pressórico, como o nitroprussiato de sódio (ou nitratos/labetalol IV, dependendo do protocolo local), evitando a hipotensão súbita. As opções A, C e D são inadequadas: A é excessiva (intubação não indicada sem insuficiência respiratória); C é inadequada pois a estabilização inicial deve ser IV e não apenas ambulatorial/enfermaria; D é perigosa, pois o quadro é de emergência, não de urgência estável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-aeaeff46-785a-4974-bd23-614ef26dc9e7",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 467,
+    "total_tokens": 732,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

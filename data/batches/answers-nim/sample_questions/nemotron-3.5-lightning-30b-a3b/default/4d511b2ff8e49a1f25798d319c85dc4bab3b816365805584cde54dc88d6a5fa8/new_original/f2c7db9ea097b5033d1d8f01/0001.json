@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:59:14.561562+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "646a7980686d23d4a3a86f57314ad1ab5a2e23942e023c0c1b42a9376fc99968",
+  "elapsed_seconds": 2.219,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta uma carga viral alta (98.000 cópias/mL), o que indica falha terapêutica ou resistência aos antirretrovirais em uso. Nesse cenário, é fundamental avaliar a resistência viral antes de iniciar ou ajustar o tratamento antirretroviral, especialmente considerando que o paciente já tem diagnóstico de HIV há 3 anos. A resistência aos antirretrovirais pode comprometer a eficácia do tratamento e a imunorrestituição, fatores cruciais para o controle tanto do HIV quanto das infecções oportunistas como a tuberculose. A alternativa C está incorreta porque a carga viral acima de 100.000 cópias/mL, e não abaixo, é um marcador de possível resistência ou falha de tratamento. A alternativa D é insuficiente pois a contagem de linfócitos CD4 avalia o estado imunológico, mas não diagnostica resistência viral. A alternativa B é descartada pois a alternativa A é a conduta correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta uma carga viral alta (98.000 cópias/mL), o que indica falha terapêutica ou resistência aos antirretrovirais em uso. Nesse cenário, é fundamental avaliar a resistência viral antes de iniciar ou ajustar o tratamento antirretroviral, especialmente considerando que o paciente já tem diagnóstico de HIV há 3 anos. A resistência aos antirretrovirais pode comprometer a eficácia do tratamento e a imunorrestituição, fatores cruciais para o controle tanto do HIV quanto das infecções oportunistas como a tuberculose. A alternativa C está incorreta porque a carga viral acima de 100.000 cópias/mL, e não abaixo, é um marcador de possível resistência ou falha de tratamento. A alternativa D é insuficiente pois a contagem de linfócitos CD4 avalia o estado imunológico, mas não diagnostica resistência viral. A alternativa B é descartada pois a alternativa A é a conduta correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9dd9d3bf-c289-4219-83b7-a54e05d56cff",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 365,
+    "total_tokens": 598,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

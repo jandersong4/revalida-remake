@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:36:13.084070+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_49",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "981e67b41da25c976919ed04b4149fb52b5886f5fc5125eba318eb4e41949b8f",
+  "elapsed_seconds": 1.66,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente é soropositiva para HIV, mas encontra-se em bom estado imunológico (CD4+ > 500 células/mm³) e com carga viral indetectável há 6 meses de terapia antirretroviral. Nesse cenário, a gravidez é considerada de baixo risco para a mãe. No entanto, o casal não deseja ter filhos. Portanto, o método contraceptivo deve ser eficaz e seguro. A laqueadura tubária (A) e a vasectomia (D) são métodos definitivos, mas a paciente tem apenas 19 anos e o relacionamento tem apenas 1 mês, tornando a esterilidade prematura e inadequada. O DIU de cobre (C) é um método eficaz, mas não oferece proteção contra Infecções Sexualmente Transmissíveis (IST), e o parceiro também é soropositivo, mantendo risco de reinfecção ou outras IST. O anticoncepcional hormonal associado ao preservativo (B) é a alternativa mais adequada, pois previne uma gravidez não planejada (considerando o desejo do casal) e oferece proteção contra IST, incluindo HIV, essencial dada a soropositividade da paciente e do parceiro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é soropositiva para HIV, mas encontra-se em bom estado imunológico (CD4+ > 500 células/mm³) e com carga viral indetectável há 6 meses de terapia antirretroviral. Nesse cenário, a gravidez é considerada de baixo risco para a mãe. No entanto, o casal não deseja ter filhos. Portanto, o método contraceptivo deve ser eficaz e seguro. A laqueadura tubária (A) e a vasectomia (D) são métodos definitivos, mas a paciente tem apenas 19 anos e o relacionamento tem apenas 1 mês, tornando a esterilidade prematura e inadequada. O DIU de cobre (C) é um método eficaz, mas não oferece proteção contra Infecções Sexualmente Transmissíveis (IST), e o parceiro também é soropositivo, mantendo risco de reinfecção ou outras IST. O anticoncepcional hormonal associado ao preservativo (B) é a alternativa mais adequada, pois previne uma gravidez não planejada (considerando o desejo do casal) e oferece proteção contra IST, incluindo HIV, essencial dada a soropositividade da paciente e do parceiro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4e17ff05-eae3-4b78-853f-1ed6d1a7673f",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 450,
+    "total_tokens": 722,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

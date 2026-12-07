@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:59:29.044974+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "abc59900e8bd0d33a8160f0665d7e399e0d37faa99450df28a72202c2a514af2",
+  "elapsed_seconds": 2.497,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta icterícia e história de 'olhos amarelados' (icterícia), além de desconforto epigástrico e hipocôndrio direito. O exame físico revela vesícula biliar palpável (sinal de Courvoisier), o que, associado à icterícia, é altamente sugestivo de obstrução do ducto biliar distal, geralmente por neoplasia. A colangite é a infecção secundária a essa obstrução, explicando a icterícia e o desconforto abdominal. A pancreatite aguda geralmente apresenta dor epigástrica irradiando para as costas e elevação de amilase/lipase, não sendo o quadro descrito. O abscesso hepático geralmente apresenta febre e sinais de infecção sistêmica, que o paciente nega. Portanto, a hipótese diagnóstica mais provável é colangite.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta icterícia e história de 'olhos amarelados' (icterícia), além de desconforto epigástrico e hipocôndrio direito. O exame físico revela vesícula biliar palpável (sinal de Courvoisier), o que, associado à icterícia, é altamente sugestivo de obstrução do ducto biliar distal, geralmente por neoplasia. A colangite é a infecção secundária a essa obstrução, explicando a icterícia e o desconforto abdominal. A pancreatite aguda geralmente apresenta dor epigástrica irradiando para as costas e elevação de amilase/lipase, não sendo o quadro descrito. O abscesso hepático geralmente apresenta febre e sinais de infecção sistêmica, que o paciente nega. Portanto, a hipótese diagnóstica mais provável é colangite.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-97b93505-8ee5-41db-8352-fb7dfab753b1",
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 336,
+    "total_tokens": 545,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

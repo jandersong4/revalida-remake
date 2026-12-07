@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:47.447161+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4424cdbbac08b7194e4d91d0e451165f47e66c2f3e551069fd84b8a2ce60ec96",
+  "elapsed_seconds": 5.916,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta quadro compatível com sífilis primária (úlcera indolor que cicatrizou espontaneamente) e teste rápido positivo. O tratamento de escolha para sífilis primária, secundária e latente recente é a penicilina benzatina em dose única de 2,4 milhões de unidades. O acompanhamento deve ser feito com VDRL (ou RPR) para controle de cura, monitorando a queda dos títulos. A alternativa C descreve corretamente o tratamento padrão e o seguimento. A alternativa D está incorreta pois o esquema de tratamento para sífilis primária/secundária é dose única, não semanal por 3 semanas. As alternativas A e B são inadequadas como conduta imediata, pois o teste rápido já forneceu a informação diagnóstica suficiente para iniciar o tratamento, e a confirmação laboratorial (VDRL/FTA-ABS) é mais útil para monitorar a resposta ao tratamento, e não para iniciar a terapia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro compatível com sífilis primária (úlcera indolor que cicatrizou espontaneamente) e teste rápido positivo. O tratamento de escolha para sífilis primária, secundária e latente recente é a penicilina benzatina em dose única de 2,4 milhões de unidades. O acompanhamento deve ser feito com VDRL (ou RPR) para controle de cura, monitorando a queda dos títulos. A alternativa C descreve corretamente o tratamento padrão e o seguimento. A alternativa D está incorreta pois o esquema de tratamento para sífilis primária/secundária é dose única, não semanal por 3 semanas. As alternativas A e B são inadequadas como conduta imediata, pois o teste rápido já forneceu a informação diagnóstica suficiente para iniciar o tratamento, e a confirmação laboratorial (VDRL/FTA-ABS) é mais útil para monitorar a resposta ao tratamento, e não para iniciar a terapia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1e17c895-4037-4bf7-ac6f-ef8118afb0d2",
+  "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 358,
+    "total_tokens": 576,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

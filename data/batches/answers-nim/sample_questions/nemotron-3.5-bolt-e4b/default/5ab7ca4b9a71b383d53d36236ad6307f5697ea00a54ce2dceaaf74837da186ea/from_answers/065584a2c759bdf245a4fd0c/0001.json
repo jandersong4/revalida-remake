@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:29:14.089682+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_99",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "223a16789c59081cd9d2818d703d5c475997dace55131627fb381f8390ad70f5",
+  "elapsed_seconds": 3.421,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente está em risco baixo/moderado de parto prematuro (colo curto de 22mm em 22 semanas, sem sinais de trabalho de parto ou história prévia). A conduta padrão para prevenção primária de parto prematuro em gestações de risco baixo/moderado, especialmente com colo curto, é o uso de progesterona (geralmente vaginal ou intramuscular), iniciado precocemente (antes de 34 semanas, se houver indicação de colo curto ou risco). A cerclagem (A) é reservada para casos mais graves ou refratários. O uso de nifedipina (B) é para tocolise, não prevenção primária. A betametasona (C) é um corticosteroide para maturação pulmonar, indicado tipicamente entre 24 e 34 semanas, mas não é a principal medida preventiva primária neste cenário de colo curto sem sinais de parto iminente; a progesterona é a terapia de escolha para manter a competência cervical.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente está em risco baixo/moderado de parto prematuro (colo curto de 22mm em 22 semanas, sem sinais de trabalho de parto ou história prévia). A conduta padrão para prevenção primária de parto prematuro em gestações de risco baixo/moderado, especialmente com colo curto, é o uso de progesterona (geralmente vaginal ou intramuscular), iniciado precocemente (antes de 34 semanas, se houver indicação de colo curto ou risco). A cerclagem (A) é reservada para casos mais graves ou refratários. O uso de nifedipina (B) é para tocolise, não prevenção primária. A betametasona (C) é um corticosteroide para maturação pulmonar, indicado tipicamente entre 24 e 34 semanas, mas não é a principal medida preventiva primária neste cenário de colo curto sem sinais de parto iminente; a progesterona é a terapia de escolha para manter a competência cervical.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1b23177a-430e-478f-8375-192dd8ae7b76",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 313,
+    "total_tokens": 541,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

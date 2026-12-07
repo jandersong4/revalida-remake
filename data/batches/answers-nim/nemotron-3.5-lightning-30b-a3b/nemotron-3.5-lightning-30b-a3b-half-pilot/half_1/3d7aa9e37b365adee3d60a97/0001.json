@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:03:44.084440+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_26",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "90a349e94d867f5d7291990e77d9ad3595134eac67e207bd7a018116b332e31e",
+  "elapsed_seconds": 2.076,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta quadro de exacerbação grave de DPOC com insuficiência respiratória hipercapnica (pH 7,28, PaCO2 62 mmHg) e hipoxemia severa (PaO2 48 mmHg e satO2 86%). A presença de confusão mental indica comprometimento encefálico por hipercapnia. A hipotensão (PA 90/60 mmHg) sugere possível sobrecarga cardíaca ou sepse. O tratamento inicial requer oxigenoterapia controlada, broncodilatadores e antibióticos sistêmicos (devido à mudança de cor da expectoração indicando infecção bacteriana), além de monitoramento em ambiente hospitalar para correção da acidose respiratória e suporte ventilatório se necessário. Portanto, a conduta é sistêmica e internação hospitalar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro de exacerbação grave de DPOC com insuficiência respiratória hipercapnica (pH 7,28, PaCO2 62 mmHg) e hipoxemia severa (PaO2 48 mmHg e satO2 86%). A presença de confusão mental indica comprometimento encefálico por hipercapnia. A hipotensão (PA 90/60 mmHg) sugere possível sobrecarga cardíaca ou sepse. O tratamento inicial requer oxigenoterapia controlada, broncodilatadores e antibióticos sistêmicos (devido à mudança de cor da expectoração indicando infecção bacteriana), além de monitoramento em ambiente hospitalar para correção da acidose respiratória e suporte ventilatório se necessário. Portanto, a conduta é sistêmica e internação hospitalar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6a7d1119-e132-42d4-ba1d-6062c6652a94",
+  "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 439,
+    "total_tokens": 640,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

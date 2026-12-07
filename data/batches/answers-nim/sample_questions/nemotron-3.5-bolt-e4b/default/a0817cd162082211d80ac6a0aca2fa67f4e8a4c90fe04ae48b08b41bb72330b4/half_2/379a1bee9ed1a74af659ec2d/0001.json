@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:34.058169+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_55",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f862780c32a090e34434fb9522cae7d02e54cc0a5d8c35d47a6c44efb11372a5",
+  "elapsed_seconds": 4.181,
+  "text": "{\"answer\": \"C\", \"justification\": \"O IVCF-20 é um instrumento de triagem focado em aspectos clínicos e funcionais relevantes para a fragilidade e dependência em idosos na Atenção Primária. A opção C está correta porque o número de quedas no último ano é um item chave avaliado por este índice, refletindo risco funcional. A opção A está incorreta, pois o IVCF-20 foca em aspectos clínicos/funcionais, não socioeconômicos como a renda. A opção B está incorreta, pois o IVCF-20 é uma ferramenta de triagem; um resultado positivo (sugestivo de fragilidade) deve *indicar* a necessidade de uma avaliação mais aprofundada, como a AGA, mas não obriga a AGA independentemente do resultado do IVCF-20. A opção D está incorreta, pois o IVCF-20 é uma ferramenta de triagem e, se positivo, deve ser complementado por avaliações mais detalhadas (como a AGA) para confirmação diagnóstica e planejamento terapêutico, não prescindindo delas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O IVCF-20 é um instrumento de triagem focado em aspectos clínicos e funcionais relevantes para a fragilidade e dependência em idosos na Atenção Primária. A opção C está correta porque o número de quedas no último ano é um item chave avaliado por este índice, refletindo risco funcional. A opção A está incorreta, pois o IVCF-20 foca em aspectos clínicos/funcionais, não socioeconômicos como a renda. A opção B está incorreta, pois o IVCF-20 é uma ferramenta de triagem; um resultado positivo (sugestivo de fragilidade) deve *indicar* a necessidade de uma avaliação mais aprofundada, como a AGA, mas não obriga a AGA independentemente do resultado do IVCF-20. A opção D está incorreta, pois o IVCF-20 é uma ferramenta de triagem e, se positivo, deve ser complementado por avaliações mais detalhadas (como a AGA) para confirmação diagnóstica e planejamento terapêutico, não prescindindo delas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-099e8e49-5c57-487d-88d6-e2e0f3f067fd",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 386,
+    "total_tokens": 627,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

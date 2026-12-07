@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:26.472911+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_40",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2667a1713f149a279a088edc6328e729983b9858ffda19a3d1ab38c3cadbcc00",
+  "elapsed_seconds": 7.504,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta dispneia progressiva, tosse seca, fadiga, estertores crepitantes bibasais e baqueteamento digital. O histórico ocupacional (trabalhador da construção civil há 25 anos) é um fator de risco clássico para pneumoconioses. A radiografia com opacidades reticulares difusas, predominando nos campos inferiores, é sugestiva de fibrose pulmonar. Entre as pneumoconioses, a asbestose está fortemente associada à construção civil e classicamente cursa com esses achados (dispneia, crepitações, baqueteamento digital e padrão reticular/fibrose inferior). A paracoccidioidomicose é uma micose endêmica, a intoxicação por chumbo causa principalmente neuropatia e anemia, e a DPOC é tipicamente associada ao tabagismo (que ele nega) e apresenta mais obstrução do que fibrose reticular difusa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta dispneia progressiva, tosse seca, fadiga, estertores crepitantes bibasais e baqueteamento digital. O histórico ocupacional (trabalhador da construção civil há 25 anos) é um fator de risco clássico para pneumoconioses. A radiografia com opacidades reticulares difusas, predominando nos campos inferiores, é sugestiva de fibrose pulmonar. Entre as pneumoconioses, a asbestose está fortemente associada à construção civil e classicamente cursa com esses achados (dispneia, crepitações, baqueteamento digital e padrão reticular/fibrose inferior). A paracoccidioidomicose é uma micose endêmica, a intoxicação por chumbo causa principalmente neuropatia e anemia, e a DPOC é tipicamente associada ao tabagismo (que ele nega) e apresenta mais obstrução do que fibrose reticular difusa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-04a109be-7fc8-4207-b538-70eab67a262f",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 327,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

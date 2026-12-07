@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:36.198669+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a5f4f7b607cf0c97c0dc3625ff7cc89139cbb04d3e2cd836a962ba9cbd1cca4a",
+  "elapsed_seconds": 2.71,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta pressão arterial (120/80 mmHg) e pulso (80 bpm) dentro dos limites considerados normais e estáveis para o período puerperal, sem sangramento vaginal anormal. Portanto, não há instabilidade hemodinâmica (eliminando A e D). Embora tenha antecedentes de distúrbios de coagulação e use anticoagulantes, o quadro atual é estável. A monitorização frequente de sinais vitais e sangramento é o manejo padrão no puerpério, ajustado ao risco aumentado de sangramento, mas não exige internação imediata em UTI (eliminando B). A alternativa C reflete corretamente a estabilidade hemodinâmica com a necessidade de vigilância reforçada devido aos fatores de risco (coagulopatia e anticoagulação).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta pressão arterial (120/80 mmHg) e pulso (80 bpm) dentro dos limites considerados normais e estáveis para o período puerperal, sem sangramento vaginal anormal. Portanto, não há instabilidade hemodinâmica (eliminando A e D). Embora tenha antecedentes de distúrbios de coagulação e use anticoagulantes, o quadro atual é estável. A monitorização frequente de sinais vitais e sangramento é o manejo padrão no puerpério, ajustado ao risco aumentado de sangramento, mas não exige internação imediata em UTI (eliminando B). A alternativa C reflete corretamente a estabilidade hemodinâmica com a necessidade de vigilância reforçada devido aos fatores de risco (coagulopatia e anticoagulação).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ce7d7b98-6c08-47fd-8be1-c00f1d6cd798",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 391,
+    "total_tokens": 566,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

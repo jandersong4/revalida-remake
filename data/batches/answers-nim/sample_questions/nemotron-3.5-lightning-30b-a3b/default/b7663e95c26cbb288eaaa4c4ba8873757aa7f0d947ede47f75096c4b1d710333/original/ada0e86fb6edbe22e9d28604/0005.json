@@ -1,0 +1,34 @@
+{
+  "attempt": 5,
+  "timestamp": "2026-11-24T15:09:31.586288+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5c284d92ae7d556ea1bfcfa84dfdbf43f7aded1b84979390636ecf4149fc8666",
+  "elapsed_seconds": 1.115,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta sinais e sintomas de toxicidade pelo sulfato de magnésio, caracterizada por ausência de reflexo patelar, sonolência e diurese reduzida (70 mL nas últimas 4 horas). O tratamento imediato para a toxicidade do magnésio é a administração de gluconato de cálcio via intravenosa, que antagoniza os efeitos do mineral. As outras opções são inadequadas: aumentar a dose de magnésio (A) agravaria a toxicidade; aumentar cristaloides e furosemida (C) não trata a causa neurológica/muscular; e hidralazina (D) é um vasodilatador usado para controle da pressão arterial, mas não aborda a toxicidade do magnésio.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais e sintomas de toxicidade pelo sulfato de magnésio, caracterizada por ausência de reflexo patelar, sonolência e diurese reduzida (70 mL nas últimas 4 horas). O tratamento imediato para a toxicidade do magnésio é a administração de gluconato de cálcio via intravenosa, que antagoniza os efeitos do mineral. As outras opções são inadequadas: aumentar a dose de magnésio (A) agravaria a toxicidade; aumentar cristaloides e furosemida (C) não trata a causa neurológica/muscular; e hidralazina (D) é um vasodilatador usado para controle da pressão arterial, mas não aborda a toxicidade do magnésio.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3fe2dc1e-8d00-4593-afd3-e8132021cdc6",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 463,
+    "total_tokens": 639,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "f340606e251149f38490fc87d505313d"
+}

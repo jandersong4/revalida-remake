@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:01:29.424579+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_50",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0a413e8a2bdee724f09a5e35549efaf336d4f00d0493f407c365b49bff3d7ef7",
+  "elapsed_seconds": 3.829,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro clínico sugestivo de esquistossomose (dor abdominal intermitente, febre baixa, hiporexia, diarreia, hepatoesplenomegalia, distensão abdominal e estrófulos nos membros inferiores com eosinofilia). O método Kato-Katz é o padrão para diagnóstico laboratorial da esquistossomose, detectando ovos de Schistosoma nas fezes. Caso o resultado seja positivo, a conduta padrão é o tratamento com praziquantel e a notificação no sistema de informação do programa específico da doença (SISPREV), conforme as diretrizes de saúde pública para doenças negligenciadas. As outras alternativas são incorretas: a metronidazol não é o tratamento específico para esquistossomose (A); o ELISA de anticorpos IgG não é o método de confirmação de atividade da doença após diagnóstico parasitológico positivo (B); e o método Hoffman seria solicitado apenas se o Kato-Katz fosse negativo, mas a questão pede a conduta baseada no resultado positivo do Kato-Katz (D).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clínico sugestivo de esquistossomose (dor abdominal intermitente, febre baixa, hiporexia, diarreia, hepatoesplenomegalia, distensão abdominal e estrófulos nos membros inferiores com eosinofilia). O método Kato-Katz é o padrão para diagnóstico laboratorial da esquistossomose, detectando ovos de Schistosoma nas fezes. Caso o resultado seja positivo, a conduta padrão é o tratamento com praziquantel e a notificação no sistema de informação do programa específico da doença (SISPREV), conforme as diretrizes de saúde pública para doenças negligenciadas. As outras alternativas são incorretas: a metronidazol não é o tratamento específico para esquistossomose (A); o ELISA de anticorpos IgG não é o método de confirmação de atividade da doença após diagnóstico parasitológico positivo (B); e o método Hoffman seria solicitado apenas se o Kato-Katz fosse negativo, mas a questão pede a conduta baseada no resultado positivo do Kato-Katz (D).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-630697c2-2c40-4afe-a200-01b79b5bb0ec",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 447,
+    "total_tokens": 693,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

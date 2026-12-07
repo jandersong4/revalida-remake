@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_1",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 5,
+  "attempt_in_pass": 5,
+  "max_tokens": 1200,
+  "prompt_sha256": "fda686168ada4cde2af7445e94ed3e56d55aef89e7cd0ed148b6a62dfe539208",
+  "timestamp": "2026-11-27T05:24:28.144060+00:00",
+  "raw_response": {
+    "id": "chatcmpl-a8bea60e-206a-4d7b-8df7-e6fe6541fbea",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente em tratamento para pré-eclâmpsia apresenta hipocalcemia sintomática (tetania e parestesias) apesar da estabilização pressórica. Qual a conduta terapêutica mais adequada para corrigir a hipocalcemia aguda e prevenir arritmias cardíacas graves neste contexto?\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795757068,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 147,
+      "prompt_tokens": 311,
+      "total_tokens": 458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-a8bea60e-206a-4d7b-8df7-e6fe6541fbea",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente em tratamento para pré-eclâmpsia apresenta hipocalcemia sintomática (tetania e parestesias) apesar da estabilização pressórica. Qual a conduta terapêutica mais adequada para corrigir a hipocalcemia aguda e prevenir arritmias cardíacas graves neste contexto?\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 147,
+    "prompt_tokens": 311,
+    "total_tokens": 458,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

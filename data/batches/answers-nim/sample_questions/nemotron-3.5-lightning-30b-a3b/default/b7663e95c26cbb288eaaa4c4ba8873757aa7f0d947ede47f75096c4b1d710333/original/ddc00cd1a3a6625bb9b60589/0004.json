@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:25:44.292629+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9a7d8c47dcc5ac287e50bdbf6f40ef7ed884626e2edd87274d7d002f9727027b",
+  "elapsed_seconds": 2.064,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta glicemia de jejum de 132 mg/dL, que está acima do limite normal (geralmente < 95 mg/dL) para o diagnóstico de diabetes gestacional segundo os critérios da OMS/ADA. No entanto, o diagnóstico de diabetes gestacional não pode ser baseado apenas na glicemia de jejum; é necessário o Teste de Tolerância à Glicose Oral (TTGO) de 75g. Como a paciente está na 13ª semana de gestação, o exame deve ser solicitado imediatamente para diagnóstico precoce, diferenciar diabetes pré-gestacional de gestacional e iniciar o manejo adequado, encaminhando-a ao ambulatório especializado se necessário. A conduta de solicitar o exame imediatamente é a mais adequada para o estágio atual da gestação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta glicemia de jejum de 132 mg/dL, que está acima do limite normal (geralmente < 95 mg/dL) para o diagnóstico de diabetes gestacional segundo os critérios da OMS/ADA. No entanto, o diagnóstico de diabetes gestacional não pode ser baseado apenas na glicemia de jejum; é necessário o Teste de Tolerância à Glicose Oral (TTGO) de 75g. Como a paciente está na 13ª semana de gestação, o exame deve ser solicitado imediatamente para diagnóstico precoce, diferenciar diabetes pré-gestacional de gestacional e iniciar o manejo adequado, encaminhando-a ao ambulatório especializado se necessário. A conduta de solicitar o exame imediatamente é a mais adequada para o estágio atual da gestação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-10a027e1-eb56-45d7-a3c4-61b98a71d6ce",
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 464,
+    "total_tokens": 657,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

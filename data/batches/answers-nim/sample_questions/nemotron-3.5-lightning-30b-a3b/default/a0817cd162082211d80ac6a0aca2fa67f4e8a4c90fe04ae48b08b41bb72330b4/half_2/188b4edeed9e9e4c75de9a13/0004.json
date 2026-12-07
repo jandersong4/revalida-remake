@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:20:33.495466+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_66",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4fefe0eda6aefe8d67d56a1f0f17ea922e70bd502e557655c18541e70ae12e52",
+  "elapsed_seconds": 2.282,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é correta porque, na mulher na pós-menopausa com rotina de mamografia anual normal, a ressonância magnética mamária não é o exame de primeira escolha para caracterizar um nódulo palpar detectado clinicamente. A mamografia e a ultrassonografia são os exames padrão para investigação diagnóstica inicial. A ressonância magnética tem alta sensibilidade, mas baixa especificidade, podendo levar a biópsias desnecessárias, e seu uso rotineiro na idade da paciente (com histórico de mamografias normais) não aumenta a especificidade diagnóstica em comparação aos métodos convencionais. As alternativas A, B e D contêm incorreções: A descreve fatores de risco protetores (menarca tardia, menopausa tardia e gestações múltiplas), B afirma incorretamente que a TRH não é fator de risco (ela aumenta o risco de câncer de mama), e D sobreestima a probabilidade de mutação BRCA1 baseando-se apenas na expressão de receptores hormonais, o que não é criterioso para teste genético.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é correta porque, na mulher na pós-menopausa com rotina de mamografia anual normal, a ressonância magnética mamária não é o exame de primeira escolha para caracterizar um nódulo palpar detectado clinicamente. A mamografia e a ultrassonografia são os exames padrão para investigação diagnóstica inicial. A ressonância magnética tem alta sensibilidade, mas baixa especificidade, podendo levar a biópsias desnecessárias, e seu uso rotineiro na idade da paciente (com histórico de mamografias normais) não aumenta a especificidade diagnóstica em comparação aos métodos convencionais. As alternativas A, B e D contêm incorreções: A descreve fatores de risco protetores (menarca tardia, menopausa tardia e gestações múltiplas), B afirma incorretamente que a TRH não é fator de risco (ela aumenta o risco de câncer de mama), e D sobreestima a probabilidade de mutação BRCA1 baseando-se apenas na expressão de receptores hormonais, o que não é criterioso para teste genético.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-137a087b-48e7-49d9-ae89-4f9a5d0628f6",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 485,
+    "total_tokens": 743,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

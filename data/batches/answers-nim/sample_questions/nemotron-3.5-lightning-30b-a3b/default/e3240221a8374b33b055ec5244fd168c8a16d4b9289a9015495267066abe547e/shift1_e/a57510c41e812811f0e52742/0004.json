@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:31.193774+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_94",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b2d55a16355d4e9b4e5d70e90f966f88d1325fb52c2c4d9d3527274b9a813542",
+  "elapsed_seconds": 2.108,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta NIC III (Neoplasia Intraepitelial Cervical grau III), que é uma lesão de alto risco. O tratamento padrão para NIC III em mulheres que desejam preservar a fertilidade e têm lesão focada no orifício externo do colo, sem extensão para o canal endocervical e com margens não visíveis à colposcopia, é a conização a frio. Este procedimento permite a diagnóstico definitivo (avaliação das margens) e o tratamento terapêutico ao mesmo tempo. A exérese com alça de alta frequência (LLETZ) também é uma opção, mas a conização a frio é frequentemente preferida quando há necessidade de avaliar a extensão da lesão e garantir margens de segurança, especialmente em casos onde a colposcopia não visualizou as margens. A repetição da citologia (opção C) é inadequada para NIC III. A amputação do colo (opção D) é um procedimento mais agressivo e geralmente reservado para casos específicos ou quando há invasão. Portanto, a conização a frio com margem de segurança (opção B) é a conduta mais adequada neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta NIC III (Neoplasia Intraepitelial Cervical grau III), que é uma lesão de alto risco. O tratamento padrão para NIC III em mulheres que desejam preservar a fertilidade e têm lesão focada no orifício externo do colo, sem extensão para o canal endocervical e com margens não visíveis à colposcopia, é a conização a frio. Este procedimento permite a diagnóstico definitivo (avaliação das margens) e o tratamento terapêutico ao mesmo tempo. A exérese com alça de alta frequência (LLETZ) também é uma opção, mas a conização a frio é frequentemente preferida quando há necessidade de avaliar a extensão da lesão e garantir margens de segurança, especialmente em casos onde a colposcopia não visualizou as margens. A repetição da citologia (opção C) é inadequada para NIC III. A amputação do colo (opção D) é um procedimento mais agressivo e geralmente reservado para casos específicos ou quando há invasão. Portanto, a conização a frio com margem de segurança (opção B) é a conduta mais adequada neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a209acdf-6070-4eb2-a84b-b4203ca752a8",
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 363,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

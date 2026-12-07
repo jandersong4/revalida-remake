@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:33:24.571669+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_76",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a21f23a03747deaca3b0c36459df7e8b4387a1d93f096efe6194d96c042ea7cc",
+  "elapsed_seconds": 3.322,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (eritema, calor, dor, secreção purulenta em ferida cirúrgica 7 dias pós-operatório) sugere uma infecção de sítio cirúrgico (ISC), possivelmente um abscesso superficial. A presença de uma 'coleção superficial sob a pele, sem sinais sistêmicos', indica a necessidade de caracterizar a coleção (tamanho, profundidade, conteúdo) antes de qualquer intervenção terapêutica definitiva (drenagem ou punção). A ultrassonografia de partes moles é o método de imagem inicial mais rápido, não invasivo e eficaz para confirmar a presença, localização e características da coleção, guiando a conduta subsequente (drenagem ou manejo conservador), sendo mais adequada que a drenagem imediata (A) ou punção cega (C) sem confirmação, e a antibioticoterapia isolada (D) não resolve a coleção purulenta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (eritema, calor, dor, secreção purulenta em ferida cirúrgica 7 dias pós-operatório) sugere uma infecção de sítio cirúrgico (ISC), possivelmente um abscesso superficial. A presença de uma 'coleção superficial sob a pele, sem sinais sistêmicos', indica a necessidade de caracterizar a coleção (tamanho, profundidade, conteúdo) antes de qualquer intervenção terapêutica definitiva (drenagem ou punção). A ultrassonografia de partes moles é o método de imagem inicial mais rápido, não invasivo e eficaz para confirmar a presença, localização e características da coleção, guiando a conduta subsequente (drenagem ou manejo conservador), sendo mais adequada que a drenagem imediata (A) ou punção cega (C) sem confirmação, e a antibioticoterapia isolada (D) não resolve a coleção purulenta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-40833fab-bcd0-4f4f-8b00-20d7374c0fc1",
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 263,
+    "total_tokens": 470,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

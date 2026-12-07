@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:25.069483+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "07351c592bd5f4a0649c3be5eb026f4760b30baced39cdf5da3d46983615e33a",
+  "elapsed_seconds": 3.765,
+  "text": "{\"answer\": \"B\", \"justification\": \"O teste do laço (ou teste de Tourniquet) é utilizado para avaliar a fragilidade capilar, frequentemente em casos de suspeita de dengue. O procedimento correto envolve a aferição da pressão sistólica do paciente, insuflar o manguito até esse valor por um período de 3 minutos, e então contar o número de petéquias que surgem em uma área delimitada no antebraço. O critério positivo geralmente é a presença de mais de 20 petéquias (embora alguns protocolos possam variar ligeiramente, a opção B reflete o procedimento mais aceito em contextos clínicos de prova). As opções A, C e D apresentam incorreções no tempo de insuflação (3 minutos é o padrão), no valor de pressão utilizado (sistólica, não média ou máxima) ou no número de petéquias (20 é mais comum que 10 para um resultado positivo).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O teste do laço (ou teste de Tourniquet) é utilizado para avaliar a fragilidade capilar, frequentemente em casos de suspeita de dengue. O procedimento correto envolve a aferição da pressão sistólica do paciente, insuflar o manguito até esse valor por um período de 3 minutos, e então contar o número de petéquias que surgem em uma área delimitada no antebraço. O critério positivo geralmente é a presença de mais de 20 petéquias (embora alguns protocolos possam variar ligeiramente, a opção B reflete o procedimento mais aceito em contextos clínicos de prova). As opções A, C e D apresentam incorreções no tempo de insuflação (3 minutos é o padrão), no valor de pressão utilizado (sistólica, não média ou máxima) ou no número de petéquias (20 é mais comum que 10 para um resultado positivo).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d2ccf48b-6c6a-4d1e-843c-754f76ff6030",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 489,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:02.839045+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "24d2e7e56ec4c318d524c7a7ea384357cd8a9ad92e78db60b25a0bee358844b3",
+  "elapsed_seconds": 5.172,
+  "text": "{\"answer\": \"C\", \"justification\": \"O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os critérios de rastreio/diagnóstico são preenchidos. No caso, o teste oral de tolerância à glicose (TOTG) em gestação (geralmente realizado entre 24 e 28 semanas) apresentou: Jejum = 85 mg/dL (normal); 1h = 192 mg/dL; 2h = 180 mg/dL. De acordo com os critérios diagnósticos (ex: OMS/ADA, dependendo do protocolo local, mas geralmente valores acima de 140-160 mg/dL em 1h ou 180 mg/dL em 2h são patológicos), a paciente preenche os critérios para DMG. O primeiro trimestre (90 mg/dL) estava normal. O DMG requer acompanhamento rigoroso. A conduta correta não é iniciar insulinoterapia imediatamente (B), pois o tratamento inicial é dietoterapia e exercícios, e não é necessário iniciar imediatamente (B). Não se trata de Diabetes Mellitus pré-gestacional (D) pois o jejum inicial estava normal. O DMG exige acompanhamento especializado, sendo o encaminhamento para pré-natal de alto risco a conduta mais adequada para monitoramento intensivo, embora o acompanhamento longitudinal na USF seja mantido em conjunto com a referência especializada. A alternativa C abrange o diagnóstico correto (DMG) e a conduta mais segura e completa (acompanhamento longitudinal na USF + encaminhamento para alto risco).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os critérios de rastreio/diagnóstico são preenchidos. No caso, o teste oral de tolerância à glicose (TOTG) em gestação (geralmente realizado entre 24 e 28 semanas) apresentou: Jejum = 85 mg/dL (normal); 1h = 192 mg/dL; 2h = 180 mg/dL. De acordo com os critérios diagnósticos (ex: OMS/ADA, dependendo do protocolo local, mas geralmente valores acima de 140-160 mg/dL em 1h ou 180 mg/dL em 2h são patológicos), a paciente preenche os critérios para DMG. O primeiro trimestre (90 mg/dL) estava normal. O DMG requer acompanhamento rigoroso. A conduta correta não é iniciar insulinoterapia imediatamente (B), pois o tratamento inicial é dietoterapia e exercícios, e não é necessário iniciar imediatamente (B). Não se trata de Diabetes Mellitus pré-gestacional (D) pois o jejum inicial estava normal. O DMG exige acompanhamento especializado, sendo o encaminhamento para pré-natal de alto risco a conduta mais adequada para monitoramento intensivo, embora o acompanhamento longitudinal na USF seja mantido em conjunto com a referência especializada. A alternativa C abrange o diagnóstico correto (DMG) e a conduta mais segura e completa (acompanhamento longitudinal na USF + encaminhamento para alto risco).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ff45ec69-67fe-434a-a178-009183643ab4",
+  "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 495,
+    "total_tokens": 833,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

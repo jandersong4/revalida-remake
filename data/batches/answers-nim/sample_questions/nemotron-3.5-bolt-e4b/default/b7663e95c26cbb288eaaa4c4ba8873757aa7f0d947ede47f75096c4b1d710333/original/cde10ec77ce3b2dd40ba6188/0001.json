@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:43.652697+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "59e0965c8370e1f793580613488298c8763bc053c8110c245dc8c47025c0c853",
+  "elapsed_seconds": 3.352,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico de um paciente de 60 anos, com icterícia progressiva (4+/4+), perda de peso (emagrecido) e desconforto epigástrico/hipocôndrio direito, sem sinais agudos de infecção (ausência de febre, Murphy negativo), é altamente sugestivo de doença maligna biliar ou pancreática. A neoplasia de cabeça de pâncreas é uma causa comum de obstrução biliar progressiva, levando à icterícia obstrutiva, e frequentemente se manifesta com perda de peso e dor discreta, sem os sinais clássicos de colangite (febre, calafrios) ou pancreatite aguda (dor intensa, náuseas/vômitos proeminentes). Colangite (B) geralmente apresenta febre e dor mais intensas. Pancreatite aguda (A) é caracterizada por dor abdominal intensa e inflamação aguda. Abscesso hepático (C) geralmente está associado a infecção prévia ou cirurgia e pode cursar com febre e sinais inflamatórios mais evidentes. Portanto, a neoplasia de cabeça de pâncreas é a hipótese mais provável neste cenário crônico e progressivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico de um paciente de 60 anos, com icterícia progressiva (4+/4+), perda de peso (emagrecido) e desconforto epigástrico/hipocôndrio direito, sem sinais agudos de infecção (ausência de febre, Murphy negativo), é altamente sugestivo de doença maligna biliar ou pancreática. A neoplasia de cabeça de pâncreas é uma causa comum de obstrução biliar progressiva, levando à icterícia obstrutiva, e frequentemente se manifesta com perda de peso e dor discreta, sem os sinais clássicos de colangite (febre, calafrios) ou pancreatite aguda (dor intensa, náuseas/vômitos proeminentes). Colangite (B) geralmente apresenta febre e dor mais intensas. Pancreatite aguda (A) é caracterizada por dor abdominal intensa e inflamação aguda. Abscesso hepático (C) geralmente está associado a infecção prévia ou cirurgia e pode cursar com febre e sinais inflamatórios mais evidentes. Portanto, a neoplasia de cabeça de pâncreas é a hipótese mais provável neste cenário crônico e progressivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dc83c8aa-7406-4332-9636-51235e2a1063",
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 319,
+    "total_tokens": 590,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

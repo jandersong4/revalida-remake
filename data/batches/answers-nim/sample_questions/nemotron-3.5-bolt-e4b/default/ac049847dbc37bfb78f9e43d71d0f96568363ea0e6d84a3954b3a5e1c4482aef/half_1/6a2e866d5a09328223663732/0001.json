@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:41.760423+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ad6d25311ddad18e0127027b1ca12e13eeb60ceabe44ec01a9a52b0794480aab",
+  "elapsed_seconds": 3.2,
+  "text": "{\"answer\": \"A\", \"justification\": \"O caso descreve uma pneumonia comunitária em uma criança de 3 anos, sem comorbidades graves e sem sinais de gravidade respiratória (tiragem ou gemência). As diretrizes do Ministério da Saúde (e consensos pediátricos) para pneumonia comunitária em crianças dessa faixa etária, na ausência de fatores de risco ou gravidade, recomendam o tratamento empírico com amoxicilina (ou penicilina em contexto de escolha restrita) por via oral ou intravenosa, dependendo da absorção e da gravidade. As opções B, C e D (Gentamicina, Ceftazidima, Vancomicina) são antibióticos de amplo espectro ou reservados para casos mais graves, hospitalização prolongada, falha terapêutica ou suspeita de patógenos resistentes (ex: MRSA), o que não é o caso inicial aqui. A Penicilina (ou Amoxicilina) é o tratamento de primeira linha para a maioria das pneumonias comunitárias não complicadas em crianças.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O caso descreve uma pneumonia comunitária em uma criança de 3 anos, sem comorbidades graves e sem sinais de gravidade respiratória (tiragem ou gemência). As diretrizes do Ministério da Saúde (e consensos pediátricos) para pneumonia comunitária em crianças dessa faixa etária, na ausência de fatores de risco ou gravidade, recomendam o tratamento empírico com amoxicilina (ou penicilina em contexto de escolha restrita) por via oral ou intravenosa, dependendo da absorção e da gravidade. As opções B, C e D (Gentamicina, Ceftazidima, Vancomicina) são antibióticos de amplo espectro ou reservados para casos mais graves, hospitalização prolongada, falha terapêutica ou suspeita de patógenos resistentes (ex: MRSA), o que não é o caso inicial aqui. A Penicilina (ou Amoxicilina) é o tratamento de primeira linha para a maioria das pneumonias comunitárias não complicadas em crianças.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f1662827-5ac3-4094-acae-1b2bcc2e9dd0",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 433,
+    "total_tokens": 660,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:25.736890+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_45",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ef5355afdd6a231c6df9c76893c9416594d0eb57939127bca1206f4d940c4786",
+  "elapsed_seconds": 4.71,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sinais e sintomas de pré-eclâmpsia grave (PA $\\\\ge$ 160/100 mmHg, cefaleia intensa e escotomas/pontos pretos) em idade gestacional $\\\\ge$ 34 semanas (37 semanas). O tratamento inicial da hipertensão (hidralazina) está correto. No entanto, a presença de sinais de gravidade (cefaleia intensa e escotomas) em pré-eclâmpsia grave, especialmente com PA $\\\\ge$ 160/100 mmHg, exige a profilaxia de convulsões com sulfato de magnésio, independentemente do controle pressórico imediato. O sulfato de magnésio é o agente de escolha para prevenir e tratar convulsões (eclâmpsia) na pré-eclâmpsia grave. As outras opções são incompletas ou incorretas: B está incorreta porque o sulfato de magnésio não é primariamente um agente anti-hipertensivo; C é incompleta, pois o sulfato de magnésio é o tratamento específico para prevenir convulsões, não apenas analgésicos/benzodiazepínicos; D é inadequada, pois a profilaxia de convulsões é urgente na pré-eclâmpsia grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sinais e sintomas de pré-eclâmpsia grave (PA $\\ge$ 160/100 mmHg, cefaleia intensa e escotomas/pontos pretos) em idade gestacional $\\ge$ 34 semanas (37 semanas). O tratamento inicial da hipertensão (hidralazina) está correto. No entanto, a presença de sinais de gravidade (cefaleia intensa e escotomas) em pré-eclâmpsia grave, especialmente com PA $\\ge$ 160/100 mmHg, exige a profilaxia de convulsões com sulfato de magnésio, independentemente do controle pressórico imediato. O sulfato de magnésio é o agente de escolha para prevenir e tratar convulsões (eclâmpsia) na pré-eclâmpsia grave. As outras opções são incompletas ou incorretas: B está incorreta porque o sulfato de magnésio não é primariamente um agente anti-hipertensivo; C é incompleta, pois o sulfato de magnésio é o tratamento específico para prevenir convulsões, não apenas analgésicos/benzodiazepínicos; D é inadequada, pois a profilaxia de convulsões é urgente na pré-eclâmpsia grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-99df98b6-e74b-4aa8-9b35-1d972f5a0302",
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 455,
+    "total_tokens": 741,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

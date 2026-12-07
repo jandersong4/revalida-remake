@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:08:00.463579+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f696dc6ebd355dee47da039fce9b6f15d4bf50ad09cee31f39e2c089328b878d",
+  "elapsed_seconds": 3.884,
+  "text": "{\"answer\":\"C\",\"justification\":\"A paciente apresenta um nódulo mamário indolor com características benignas (móvel, limites bem definidos, sem inflamação). No segundo trimestre da gestação, o diagnóstico inicial deve priorizar exames de imagem seguros. A ultrassonografia mamária é o exame de escolha para avaliar nódulos em gestantes, pois não utiliza radiação. A mamografia também pode ser realizada com proteção abdominal (aplicação de avental de chumbo) para melhor caracterização do nódulo, sendo considerada segura durante o segundo trimestre. A biópsia (alternativa A) não é a primeira conduta inicial sem antes caracterizar o nódulo por imagem. O encaminhamento para alto risco (B) não é indicado apenas pela presença de nódulo mamário isolado sem outras complicações. A espera até o final da gestação (D) pode atrasar o diagnóstico e tratamento caso houver malignidade. Portanto, a conduta mais adequada é solicitar ultrassonografia e considerar mamografia com proteção abdominal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um nódulo mamário indolor com características benignas (móvel, limites bem definidos, sem inflamação). No segundo trimestre da gestação, o diagnóstico inicial deve priorizar exames de imagem seguros. A ultrassonografia mamária é o exame de escolha para avaliar nódulos em gestantes, pois não utiliza radiação. A mamografia também pode ser realizada com proteção abdominal (aplicação de avental de chumbo) para melhor caracterização do nódulo, sendo considerada segura durante o segundo trimestre. A biópsia (alternativa A) não é a primeira conduta inicial sem antes caracterizar o nódulo por imagem. O encaminhamento para alto risco (B) não é indicado apenas pela presença de nódulo mamário isolado sem outras complicações. A espera até o final da gestação (D) pode atrasar o diagnóstico e tratamento caso houver malignidade. Portanto, a conduta mais adequada é solicitar ultrassonografia e considerar mamografia com proteção abdominal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-270cb4ed-4080-4764-a00a-75dbe131fa30",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 378,
+    "total_tokens": 618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

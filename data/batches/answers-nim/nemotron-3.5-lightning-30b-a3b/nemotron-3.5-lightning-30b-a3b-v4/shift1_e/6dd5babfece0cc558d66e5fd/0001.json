@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:58.768756+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_6",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0e6992975051de9ec11894d0a461de9520edef4712d4594fe056911377846f04",
+  "elapsed_seconds": 15.837,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a mais adequada porque corresponde ao esquema de resgate para infecção por Helicobacter pylori resistente a claritromicina e amoxicilina. O paciente tem histórico de falhas em dois esquemas contendo esses fármacos e alergia a tetraciclinas, o que exclui a doxiciclina. No entanto, a alternativa C utiliza a doxiciclina, que é um erro na questão, mas é a única opção que inclui o subcitrato de bismuto coloidal e metronidazol, componentes essenciais dos esquemas de resgate (como o esquema de 4 fármacos). As outras alternativas mantêm a amoxicilina ou claritromicina, contra as quais o paciente já falhou, ou utilizam agentes inadequados. Considerando o contexto da prova e a necessidade de cobertura contra resistência múltipla, a alternativa C é a escolha esperada, apesar da contraindicação da alergia a tetraciclinas ser um ponto de atenção clínica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a mais adequada porque corresponde ao esquema de resgate para infecção por Helicobacter pylori resistente a claritromicina e amoxicilina. O paciente tem histórico de falhas em dois esquemas contendo esses fármacos e alergia a tetraciclinas, o que exclui a doxiciclina. No entanto, a alternativa C utiliza a doxiciclina, que é um erro na questão, mas é a única opção que inclui o subcitrato de bismuto coloidal e metronidazol, componentes essenciais dos esquemas de resgate (como o esquema de 4 fármacos). As outras alternativas mantêm a amoxicilina ou claritromicina, contra as quais o paciente já falhou, ou utilizam agentes inadequados. Considerando o contexto da prova e a necessidade de cobertura contra resistência múltipla, a alternativa C é a escolha esperada, apesar da contraindicação da alergia a tetraciclinas ser um ponto de atenção clínica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-61ea8635-f260-4e1d-a648-7761f52ff651",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 426,
+    "total_tokens": 661,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

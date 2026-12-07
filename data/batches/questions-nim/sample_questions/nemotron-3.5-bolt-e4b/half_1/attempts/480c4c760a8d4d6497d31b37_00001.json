@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_21",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "8688a2f10f631be39df5a6f1d094ef7c46a4c24443b24db12bb0aa94a78e8ceb",
+  "timestamp": "2026-11-27T13:41:51.575940+00:00",
+  "raw_response": {
+    "id": "chatcmpl-91b817ed-5e81-4b62-b57c-15b247d6c33b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente com 20 anos, previamente hígido, é recebido em pronto atendimento referindo que iniciou, há cinco dias, tosse produtiva acompanhada de astenia e febre diária entre 38 e 39 °C e que evoluiu com dor no hemitórax direito, que piorava com inspiração profunda e dispneia progressiva. Conta que procurou médico há 3 dias, o qual lhe prescreveu analgésicos e anti-inflamatórios, não tendo obtido melhora significativa do quadro. Exame físico revela estertores crepitantes em base pulmonar direita e macicez à percussão, com abafamento vocal e desvio da traqueia para o lado contralateral. Qual é o diagnóstico mais provável neste cenário clínico?\\nA) pneumonia viral complicada com atelectasia.\\nB) neoplasia de pulmão complicada com atelectasia.\\nC) tuberculose pulmonar complicada com pneumotórax.\\nD) pneumonia bacteriana complicada com derrame pleural.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786912,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 224,
+      "prompt_tokens": 406,
+      "total_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-91b817ed-5e81-4b62-b57c-15b247d6c33b",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente com 20 anos, previamente hígido, é recebido em pronto atendimento referindo que iniciou, há cinco dias, tosse produtiva acompanhada de astenia e febre diária entre 38 e 39 °C e que evoluiu com dor no hemitórax direito, que piorava com inspiração profunda e dispneia progressiva. Conta que procurou médico há 3 dias, o qual lhe prescreveu analgésicos e anti-inflamatórios, não tendo obtido melhora significativa do quadro. Exame físico revela estertores crepitantes em base pulmonar direita e macicez à percussão, com abafamento vocal e desvio da traqueia para o lado contralateral. Qual é o diagnóstico mais provável neste cenário clínico?\\nA) pneumonia viral complicada com atelectasia.\\nB) neoplasia de pulmão complicada com atelectasia.\\nC) tuberculose pulmonar complicada com pneumotórax.\\nD) pneumonia bacteriana complicada com derrame pleural.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 406,
+    "total_tokens": 630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

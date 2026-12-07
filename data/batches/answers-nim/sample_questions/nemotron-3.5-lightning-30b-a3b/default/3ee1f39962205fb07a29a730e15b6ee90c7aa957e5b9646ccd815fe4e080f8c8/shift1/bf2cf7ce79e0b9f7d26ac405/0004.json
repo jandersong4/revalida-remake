@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:40:59.474194+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "48dac95a4837e431cecda4cc8d020c72555f767068cc70ec1e54467f7fbf2f63",
+  "elapsed_seconds": 2.387,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro clínico de infarto agudo do miocárdio com supradesnivelamento do segmento ST (STEMI) na região anterossuperior, evidenciado pelo eletrocardiograma com elevação do ST em V1 a V4 e ondas Q patológicas. A presença de hipotensão (PA 90×60 mmHg) e dor torácica persistente indica lesão miocárdica extensa, provavelmente envolvendo o território da artéria descendente anterior esquerda. O procedimento de escolha é a cineangiocoronariografia com angioplastia coronária (reperfusão primária), que permite diagnóstico definitivo e intervenção terapêutica imediata (colocação de stent) para restabelecer o fluxo sanguíneo no vaso obstruído, sendo o padrão-ouro no manejo do STEMI. As outras alternativas são inadequadas: o cateterismo com estudo eletrofisiológico (B) não é emergencial para este cenário; o marca-passo provisório (C) pode ser considerado temporariamente se houver bloqueio cardíaco hemodinamicamente significativo, mas não é o procedimento primário; e a cardioversão (D) é indicada para arritmias estáveis ou instáveis, não para o manejo do STEMI agudo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro clínico de infarto agudo do miocárdio com supradesnivelamento do segmento ST (STEMI) na região anterossuperior, evidenciado pelo eletrocardiograma com elevação do ST em V1 a V4 e ondas Q patológicas. A presença de hipotensão (PA 90×60 mmHg) e dor torácica persistente indica lesão miocárdica extensa, provavelmente envolvendo o território da artéria descendente anterior esquerda. O procedimento de escolha é a cineangiocoronariografia com angioplastia coronária (reperfusão primária), que permite diagnóstico definitivo e intervenção terapêutica imediata (colocação de stent) para restabelecer o fluxo sanguíneo no vaso obstruído, sendo o padrão-ouro no manejo do STEMI. As outras alternativas são inadequadas: o cateterismo com estudo eletrofisiológico (B) não é emergencial para este cenário; o marca-passo provisório (C) pode ser considerado temporariamente se houver bloqueio cardíaco hemodinamicamente significativo, mas não é o procedimento primário; e a cardioversão (D) é indicada para arritmias estáveis ou instáveis, não para o manejo do STEMI agudo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1c321555-4462-42fd-a466-c36d0ebb3a4b",
+  "usage": {
+    "completion_tokens": 294,
+    "prompt_tokens": 382,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

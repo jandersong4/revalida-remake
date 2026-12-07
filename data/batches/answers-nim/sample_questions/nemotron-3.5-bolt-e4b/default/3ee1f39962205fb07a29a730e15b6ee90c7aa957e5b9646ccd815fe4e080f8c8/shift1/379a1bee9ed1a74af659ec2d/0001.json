@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:16:01.957523+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_55",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0e65d7d9d99e0ef74a3f2d301050af48add663912da498095eafd563740c2579",
+  "elapsed_seconds": 2.957,
+  "text": "{\"answer\": \"C\", \"justification\": \"O IVCF-20 é uma ferramenta de triagem focada em aspectos clínicos e funcionais, e não socioeconômicos (opção A está incorreta). A AGA é uma avaliação mais completa e não é substituída apenas pelo IVCF-20; o resultado do IVCF-20 deve guiar a necessidade de uma avaliação mais aprofundada, como a AGA (opção B está incorreta). O IVCF-20 é uma ferramenta de triagem e não é conclusiva; ele deve ser complementado por outras avaliações, dependendo do risco identificado (opção D está incorreta). O número de quedas no ano anterior é um dos domínios avaliados pelo IVCF-20, refletindo o risco funcional e de segurança do idoso (opção C está correta).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O IVCF-20 é uma ferramenta de triagem focada em aspectos clínicos e funcionais, e não socioeconômicos (opção A está incorreta). A AGA é uma avaliação mais completa e não é substituída apenas pelo IVCF-20; o resultado do IVCF-20 deve guiar a necessidade de uma avaliação mais aprofundada, como a AGA (opção B está incorreta). O IVCF-20 é uma ferramenta de triagem e não é conclusiva; ele deve ser complementado por outras avaliações, dependendo do risco identificado (opção D está incorreta). O número de quedas no ano anterior é um dos domínios avaliados pelo IVCF-20, refletindo o risco funcional e de segurança do idoso (opção C está correta).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6cfda6a8-e9b2-463e-b2a5-7653a1ffda3f",
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 362,
+    "total_tokens": 547,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

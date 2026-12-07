@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:46.755975+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2d69c24527c88bdac977e794f23edd57496c29c23e9bc87a3d906bd42076e038",
+  "elapsed_seconds": 2.755,
+  "text": "{\"answer\": \"D\", \"justification\": \"A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). A fórmula é: Sensibilidade = Verdadeiros Positivos / (Verdadeiros Positivos + Falsos Negativos). Os dados fornecidos são: Dentre 100 pessoas acometidas por hanseníase (Total de Doentes), 98 são verdadeiros positivos (VP). Portanto, Sensibilidade = 98 / 100 = 0,98 ou 98%. A especificidade, por outro lado, seria calculada com os não acometidos: Especificidade = Verdadeiros Negativos / (Verdadeiros Negativos + Falsos Positivos) = 90 / 100 = 90%.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). A fórmula é: Sensibilidade = Verdadeiros Positivos / (Verdadeiros Positivos + Falsos Negativos). Os dados fornecidos são: Dentre 100 pessoas acometidas por hanseníase (Total de Doentes), 98 são verdadeiros positivos (VP). Portanto, Sensibilidade = 98 / 100 = 0,98 ou 98%. A especificidade, por outro lado, seria calculada com os não acometidos: Especificidade = Verdadeiros Negativos / (Verdadeiros Negativos + Falsos Positivos) = 90 / 100 = 90%.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d3c52547-9b87-4970-aa64-0152480fa3fd",
+  "usage": {
+    "completion_tokens": 182,
+    "prompt_tokens": 330,
+    "total_tokens": 512,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

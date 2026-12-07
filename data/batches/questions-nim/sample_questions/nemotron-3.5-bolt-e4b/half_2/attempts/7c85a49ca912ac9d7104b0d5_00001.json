@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_7",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "de0188d018f7e696468151c12ff0874bbcd3d763172eb14ec28103efd12892d3",
+  "timestamp": "2026-11-27T14:00:18.855670+00:00",
+  "raw_response": {
+    "id": "chatcmpl-b4ab05ec-9181-48bc-a5d3-044afa0f3b51",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 62 anos, tabagista de longa data, com histórico de hipertensão arterial sistêmica, apresenta o quadro radiológico descrito abaixo. Em tomografia de abdome e pelve, identifica-se lesão sólida, nodular, hipervascular no terço médio do rim esquerdo, posterior e parcialmente exofítica, medindo 3,8 cm no maior diâmetro, sem linfonodomegalias. Em complementação de estadiamento, por meio de tomografia de tórax, não foram identificadas evidências de doença à distância. Diante desse quadro, a hipótese diagnóstica mais provável é\\nA) sarcoma renal.\\nB) linfoma renal.\\nC) tumor metastático.\\nD) carcinoma de células renais.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788018,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 166,
+      "prompt_tokens": 366,
+      "total_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-b4ab05ec-9181-48bc-a5d3-044afa0f3b51",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 62 anos, tabagista de longa data, com histórico de hipertensão arterial sistêmica, apresenta o quadro radiológico descrito abaixo. Em tomografia de abdome e pelve, identifica-se lesão sólida, nodular, hipervascular no terço médio do rim esquerdo, posterior e parcialmente exofítica, medindo 3,8 cm no maior diâmetro, sem linfonodomegalias. Em complementação de estadiamento, por meio de tomografia de tórax, não foram identificadas evidências de doença à distância. Diante desse quadro, a hipótese diagnóstica mais provável é\\nA) sarcoma renal.\\nB) linfoma renal.\\nC) tumor metastático.\\nD) carcinoma de células renais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 366,
+    "total_tokens": 532,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

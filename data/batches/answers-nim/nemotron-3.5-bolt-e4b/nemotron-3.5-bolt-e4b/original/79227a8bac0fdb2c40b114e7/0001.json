@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:42:06.544546+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "63400346642fbde7599afaafd074061c760f4b6bd0dcc9a029fc66d9542dfecb",
+  "elapsed_seconds": 2.748,
+  "text": "{\"answer\": \"D\", \"justification\": \"A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). É calculada pela razão: Verdadeiros Positivos (VP) / (Verdadeiros Positivos (VP) + Falsos Negativos (FN)). Os dados fornecidos são: Dentre 100 pessoas acometidas por hanseníase (Total de Doentes), 98 são verdadeiros positivos (VP = 98). Portanto, a sensibilidade é 98 / 100 = 0,98 ou 98%. A especificidade, por outro lado, seria calculada com os não acometidos: Verdadeiros Negativos (VN) / (Verdadeiros Negativos (VN) + Falsos Positivos (FP)). Os dados fornecem que dentre 100 não acometidos, 90 são verdadeiros negativos (VN = 90). A sensibilidade não depende dos dados dos não acometidos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A sensibilidade de um teste diagnóstico é a capacidade do teste de identificar corretamente os indivíduos que realmente possuem a doença (verdadeiros positivos). É calculada pela razão: Verdadeiros Positivos (VP) / (Verdadeiros Positivos (VP) + Falsos Negativos (FN)). Os dados fornecidos são: Dentre 100 pessoas acometidas por hanseníase (Total de Doentes), 98 são verdadeiros positivos (VP = 98). Portanto, a sensibilidade é 98 / 100 = 0,98 ou 98%. A especificidade, por outro lado, seria calculada com os não acometidos: Verdadeiros Negativos (VN) / (Verdadeiros Negativos (VN) + Falsos Positivos (FP)). Os dados fornecem que dentre 100 não acometidos, 90 são verdadeiros negativos (VN = 90). A sensibilidade não depende dos dados dos não acometidos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-dcb57883-e0ae-40ae-94f5-557fab5fed04",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 314,
+    "total_tokens": 540,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

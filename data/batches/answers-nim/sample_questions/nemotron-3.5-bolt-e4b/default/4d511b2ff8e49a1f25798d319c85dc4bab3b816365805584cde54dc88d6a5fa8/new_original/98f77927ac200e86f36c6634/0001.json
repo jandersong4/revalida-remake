@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:29.065867+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b7c3a6a731d8b02275343e5f04209e909e194211dbd078a27f6f2102767b574c",
+  "elapsed_seconds": 3.982,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta anemia (Hb 7,6 g/dL) com características macrocíticas (VCM 113 fL), além de plaquetopenia (86.000/mcL) e leucopenia (2.800/mcL), configurando citopenias múltiplas. O quadro clínico (fraqueza, adinamia, desequilíbrio) e o exame neurológico (perda de propriocepção e sensibilidade vibratória nos MMII, reflexo cutâneo-plantar em extensão) sugerem neuropatia periférica, possivelmente associada a deficiências vitamínicas ou doenças autoimunes/metabólicas. A hematoscopia mostra plurissegmentação de neutrófilos, indicando uma alteração na maturação ou na linhagem mieloide, mas não define a causa da anemia. A tireoidite de Hashimoto foi descartada como causa dos sintomas atuais. A anemia macrocítica pode ser por deficiência de B12 ou folato, mas a presença de citopenias múltiplas (pancitopenia) e a neuropatia periférica são altamente sugestivas de deficiência de Vitamina B12 (cobalamina), que não é uma das opções (A, B ou D). A anemia hemolítica autoimune (B) geralmente cursa com anemia normocítica/normocrômica e evidências de hemólise (esfregaço, LDH, bilirrubinas), o que não é o foco aqui. Como a causa mais provável (deficiência de B12) não está listada, a alternativa C é a correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia (Hb 7,6 g/dL) com características macrocíticas (VCM 113 fL), além de plaquetopenia (86.000/mcL) e leucopenia (2.800/mcL), configurando citopenias múltiplas. O quadro clínico (fraqueza, adinamia, desequilíbrio) e o exame neurológico (perda de propriocepção e sensibilidade vibratória nos MMII, reflexo cutâneo-plantar em extensão) sugerem neuropatia periférica, possivelmente associada a deficiências vitamínicas ou doenças autoimunes/metabólicas. A hematoscopia mostra plurissegmentação de neutrófilos, indicando uma alteração na maturação ou na linhagem mieloide, mas não define a causa da anemia. A tireoidite de Hashimoto foi descartada como causa dos sintomas atuais. A anemia macrocítica pode ser por deficiência de B12 ou folato, mas a presença de citopenias múltiplas (pancitopenia) e a neuropatia periférica são altamente sugestivas de deficiência de Vitamina B12 (cobalamina), que não é uma das opções (A, B ou D). A anemia hemolítica autoimune (B) geralmente cursa com anemia normocítica/normocrômica e evidências de hemólise (esfregaço, LDH, bilirrubinas), o que não é o foco aqui. Como a causa mais provável (deficiência de B12) não está listada, a alternativa C é a correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7770f9cd-9e4a-4e71-b277-1536e52e01a3",
+  "usage": {
+    "completion_tokens": 360,
+    "prompt_tokens": 712,
+    "total_tokens": 1072,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

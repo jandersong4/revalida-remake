@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:02.532036+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_23",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2b3b2d1f61f631f98d61fb6ce0c1274f47bac34c87c9ed6eaa7077d9794fb3dd",
+  "elapsed_seconds": 4.999,
+  "text": "{\"answer\": \"B\", \"justification\": \"O caso descreve um lactente de 18 meses com massa abdominal endurecida no andar superior, apatia, inapetência e hematúria. O Tumor de Wilms (nefroblastoma) é o tumor renal mais comum na infância, tipicamente apresentado em crianças pequenas (geralmente entre 2 e 5 anos, mas pode ocorrer aos 18 meses), manifestando-se como uma massa abdominal, frequentemente assintomática inicialmente, mas que pode causar sintomas como apatia e, em alguns casos, hematúria. A ultrassonografia de abdome é o exame de imagem de primeira linha e mais indicado para caracterizar massas renais/abdominais em pediatria, sendo mais segura e específica inicialmente do que TC ou ressonância. As outras opções são menos prováveis: Linfoma (A) geralmente apresenta linfonodos aumentados, e Neuroblastoma (D) costuma ter características clínicas e de imagem distintas (ex: envolvimento adrenocortical, metástases). Glomerulonefrite (C) é uma doença renal, não primariamente uma massa abdominal, e o complemento sérico não é o exame inicial para caracterizar a massa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O caso descreve um lactente de 18 meses com massa abdominal endurecida no andar superior, apatia, inapetência e hematúria. O Tumor de Wilms (nefroblastoma) é o tumor renal mais comum na infância, tipicamente apresentado em crianças pequenas (geralmente entre 2 e 5 anos, mas pode ocorrer aos 18 meses), manifestando-se como uma massa abdominal, frequentemente assintomática inicialmente, mas que pode causar sintomas como apatia e, em alguns casos, hematúria. A ultrassonografia de abdome é o exame de imagem de primeira linha e mais indicado para caracterizar massas renais/abdominais em pediatria, sendo mais segura e específica inicialmente do que TC ou ressonância. As outras opções são menos prováveis: Linfoma (A) geralmente apresenta linfonodos aumentados, e Neuroblastoma (D) costuma ter características clínicas e de imagem distintas (ex: envolvimento adrenocortical, metástases). Glomerulonefrite (C) é uma doença renal, não primariamente uma massa abdominal, e o complemento sérico não é o exame inicial para caracterizar a massa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7eda0b88-c2d1-4c8b-9e9c-025674c9c9ee",
+  "usage": {
+    "completion_tokens": 262,
+    "prompt_tokens": 512,
+    "total_tokens": 774,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

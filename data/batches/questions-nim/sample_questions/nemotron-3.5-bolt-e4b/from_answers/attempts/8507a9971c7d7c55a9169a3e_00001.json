@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_32",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "dce813ec887552d85a34045c0722d7f59659776544ae857d2f36b52310c800c1",
+  "timestamp": "2026-11-27T05:02:47.597119+00:00",
+  "raw_response": {
+    "id": "chatcmpl-6940944b-dc63-49da-8c4a-867c385b2344",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um cenário de emergência pré-hospitalar, uma paciente politraumatizada chega ao serviço de emergência com instabilidade hemodinâmica grave. O socorrista, ao avaliar a situação, falha em realizar as manobras iniciais de controle de hemorragia e suporte ventilatório adequado antes de iniciar o transporte para o centro de trauma, resultando em piora do quadro clínico durante o trânsito. Qual das seguintes classificações de conduta médica se aplica ao profissional responsável por essa falha inicial?\\nA) imprudente ao operar a paciente em clínica privada.\\nB) imperito ao realizar o procedimento de abdominoplastia.\\nC) negligente quanto à estabilização pré-transporte da paciente.\\nD) diligente ao solicitar aos familiares a rápida transferência da paciente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755767,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 171,
+      "prompt_tokens": 290,
+      "total_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-6940944b-dc63-49da-8c4a-867c385b2344",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um cenário de emergência pré-hospitalar, uma paciente politraumatizada chega ao serviço de emergência com instabilidade hemodinâmica grave. O socorrista, ao avaliar a situação, falha em realizar as manobras iniciais de controle de hemorragia e suporte ventilatório adequado antes de iniciar o transporte para o centro de trauma, resultando em piora do quadro clínico durante o trânsito. Qual das seguintes classificações de conduta médica se aplica ao profissional responsável por essa falha inicial?\\nA) imprudente ao operar a paciente em clínica privada.\\nB) imperito ao realizar o procedimento de abdominoplastia.\\nC) negligente quanto à estabilização pré-transporte da paciente.\\nD) diligente ao solicitar aos familiares a rápida transferência da paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 290,
+    "total_tokens": 461,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

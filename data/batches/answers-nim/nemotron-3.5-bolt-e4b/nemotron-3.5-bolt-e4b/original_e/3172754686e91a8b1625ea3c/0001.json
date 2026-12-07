@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:43:22.394667+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_78",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a876d811a7bc3ab52eec4fe5c005b69552ff3e95771597e2bc6917d5bc2da8b1",
+  "elapsed_seconds": 4.217,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico apresentado (menino de 7 anos, febre intermitente, dor abdominal intensa, púrpura palpável em membros inferiores/nádegas, edema articular (joelhos/cotovelos), proteinúria leve e hematúria microscópica) é altamente sugestivo de Lúpus Eritematoso Sistêmico (LES) em crianças. O LES pode se manifestar com artralgia/artrite, manifestações cutâneas (púrpura), envolvimento gastrointestinal (dor abdominal) e manifestações renais (proteinúria/hematúria). A doença de Kawasaki (A) geralmente não cursa com púrpura palpável e envolvimento renal significativo. A artrite reumatoide juvenil (B) não explica a púrpura palpável nem os achados renais. A vasculite por IgA (D) tipicamente causa púrpura palpável e envolvimento renal (glomerulonefrite), mas o quadro sistêmico com artralgia e proteinúria leve é mais abrangente para LES. Portanto, o LES (C) é a hipótese mais completa para justificar a tríade de artralgia, púrpura palpável e achados urinários neste contexto pediátrico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico apresentado (menino de 7 anos, febre intermitente, dor abdominal intensa, púrpura palpável em membros inferiores/nádegas, edema articular (joelhos/cotovelos), proteinúria leve e hematúria microscópica) é altamente sugestivo de Lúpus Eritematoso Sistêmico (LES) em crianças. O LES pode se manifestar com artralgia/artrite, manifestações cutâneas (púrpura), envolvimento gastrointestinal (dor abdominal) e manifestações renais (proteinúria/hematúria). A doença de Kawasaki (A) geralmente não cursa com púrpura palpável e envolvimento renal significativo. A artrite reumatoide juvenil (B) não explica a púrpura palpável nem os achados renais. A vasculite por IgA (D) tipicamente causa púrpura palpável e envolvimento renal (glomerulonefrite), mas o quadro sistêmico com artralgia e proteinúria leve é mais abrangente para LES. Portanto, o LES (C) é a hipótese mais completa para justificar a tríade de artralgia, púrpura palpável e achados urinários neste contexto pediátrico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-749eba8f-2c2d-4ede-b31e-6535d124a009",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 397,
+    "total_tokens": 669,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

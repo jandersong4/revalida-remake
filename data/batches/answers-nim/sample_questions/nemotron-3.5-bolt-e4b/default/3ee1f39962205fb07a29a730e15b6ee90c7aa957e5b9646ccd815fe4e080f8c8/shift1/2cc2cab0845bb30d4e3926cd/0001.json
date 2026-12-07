@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:24.955243+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "306eea625e6d95a91c02833945fccfe10a7079e0de139c8002dde03c1a922df9",
+  "elapsed_seconds": 4.264,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta queimaduras superficiais (primeiro grau ou segundo grau superficial) com eritema e bolhas pequenas, sem sinais de lesão profunda ou instabilidade hemodinâmica. A classificação de gravidade é determinada pela profundidade e pela extensão (superfície corporal queimada - SCQ). Como as lesões são superficiais e localizadas em áreas não críticas (antebraço e perna), a queimadura é classificada como leve a moderada, e não grave. A reposição volêmica em queimaduras de pequeno/moderado porte, sem choque, é primariamente feita por via oral, seguindo protocolos pediátricos (geralmente 0,5 a 1 mL/kg/h), e não por infusão intravenosa maciça como sugerido nas alternativas A, B e C. A alternativa D descreve corretamente a abordagem inicial para queimaduras leves/moderadas em pediatria: hidratação oral com taxa ajustada ao peso (0,5 mL/kg/h) e monitorização da diurese, evitando a ressuscitação volêmica agressiva desnecessária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta queimaduras superficiais (primeiro grau ou segundo grau superficial) com eritema e bolhas pequenas, sem sinais de lesão profunda ou instabilidade hemodinâmica. A classificação de gravidade é determinada pela profundidade e pela extensão (superfície corporal queimada - SCQ). Como as lesões são superficiais e localizadas em áreas não críticas (antebraço e perna), a queimadura é classificada como leve a moderada, e não grave. A reposição volêmica em queimaduras de pequeno/moderado porte, sem choque, é primariamente feita por via oral, seguindo protocolos pediátricos (geralmente 0,5 a 1 mL/kg/h), e não por infusão intravenosa maciça como sugerido nas alternativas A, B e C. A alternativa D descreve corretamente a abordagem inicial para queimaduras leves/moderadas em pediatria: hidratação oral com taxa ajustada ao peso (0,5 mL/kg/h) e monitorização da diurese, evitando a ressuscitação volêmica agressiva desnecessária.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-30b3f69d-a8da-4491-b46a-4d2c08e00072",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 511,
+    "total_tokens": 754,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

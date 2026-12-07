@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2024_38",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "a88312ff86449d92b6b804d7f9c3999cffed298e9d32909eda5b8bac31ae6c8a",
+  "timestamp": "2026-11-27T14:01:41.213686+00:00",
+  "raw_response": {
+    "id": "chatcmpl-1fdbfb70-7a0d-4193-b140-a40909e0a44d",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 35 anos, previamente hígido, comparece ao serviço de saúde com queixa de corrimento uretral e dor perineal, sendo realizado rastreio para Infecções Sexualmente Transmissíveis (ISTs). Ao exame físico, verifica-se sinais vitais normais. Na inspeção da região perineal, nota-se uma fissura anal apresentando pequeno sangramento. Nesse caso, o tratamento adequado para infecções sexualmente transmissíveis não virais a ser prescrito ao paciente é\\nA) benzilpenicilina benzatina, ceftriaxona, azitromicina e metronidazol.\\nB) amoxicilina com clavulanato, cefaclor, azitromicina e ciprofloxacino.\\nC) benzilpenicilina benzatina, cefaclor, clindamicina e metronidazol.\\nD) amoxicilina com clavulanato, ceftriaxona, clindamicina e ciprofloxacino.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788101,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 217,
+      "prompt_tokens": 398,
+      "total_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-1fdbfb70-7a0d-4193-b140-a40909e0a44d",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 35 anos, previamente hígido, comparece ao serviço de saúde com queixa de corrimento uretral e dor perineal, sendo realizado rastreio para Infecções Sexualmente Transmissíveis (ISTs). Ao exame físico, verifica-se sinais vitais normais. Na inspeção da região perineal, nota-se uma fissura anal apresentando pequeno sangramento. Nesse caso, o tratamento adequado para infecções sexualmente transmissíveis não virais a ser prescrito ao paciente é\\nA) benzilpenicilina benzatina, ceftriaxona, azitromicina e metronidazol.\\nB) amoxicilina com clavulanato, cefaclor, azitromicina e ciprofloxacino.\\nC) benzilpenicilina benzatina, cefaclor, clindamicina e metronidazol.\\nD) amoxicilina com clavulanato, ceftriaxona, clindamicina e ciprofloxacino.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 398,
+    "total_tokens": 615,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

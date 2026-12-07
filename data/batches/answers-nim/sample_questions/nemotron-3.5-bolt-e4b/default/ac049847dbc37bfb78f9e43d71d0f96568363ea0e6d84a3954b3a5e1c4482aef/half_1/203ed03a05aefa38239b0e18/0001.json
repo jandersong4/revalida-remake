@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:39.124366+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fe9a6087e2fb132e0fc55c3c5b93839ffcc85999b66fd6232fded32501a9c23e",
+  "elapsed_seconds": 4.576,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (icterícia acentuada, Zona 4 de Kramer em recém-nascido a termo) associado aos achados laboratoriais (anemia, reticulocitose e corpúsculos de Heinz no esfregaço sanguíneo) é altamente sugestivo de uma doença hemolítica neonatal, como a Síndrome de Crigler-Najjar (embora esta síndrome seja mais classicamente associada à hiperbilirrubinemia não conjugada grave, a presença de corpúsculos de Heinz aponta fortemente para hemólise). A Síndrome de Crigler-Najjar, ou outras hemoglobinopatias/doenças hemolíticas, requerem investigação imediata pelo Teste do Pezinho. Dada a gravidade da hemólise (icterícia intensa e anemia), a conduta inicial mais urgente, além da investigação, é a exsanguineotransfusão para remover bilirrubina e hemácias danificadas. As outras opções estão incorretas: A) Alfatalassemia é uma hemoglobinopatia, mas a descrição clínica/laboratorial aponta mais para uma crise hemolítica aguda que necessita de intervenção mais imediata que apenas fototerapia. B) Hipotireoidismo não causa esse quadro hemolítico. D) Estenose de piloro causa icterícia por colestase/obstrução, não por hemólise, e não explica os corpúsculos de Heinz.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (icterícia acentuada, Zona 4 de Kramer em recém-nascido a termo) associado aos achados laboratoriais (anemia, reticulocitose e corpúsculos de Heinz no esfregaço sanguíneo) é altamente sugestivo de uma doença hemolítica neonatal, como a Síndrome de Crigler-Najjar (embora esta síndrome seja mais classicamente associada à hiperbilirrubinemia não conjugada grave, a presença de corpúsculos de Heinz aponta fortemente para hemólise). A Síndrome de Crigler-Najjar, ou outras hemoglobinopatias/doenças hemolíticas, requerem investigação imediata pelo Teste do Pezinho. Dada a gravidade da hemólise (icterícia intensa e anemia), a conduta inicial mais urgente, além da investigação, é a exsanguineotransfusão para remover bilirrubina e hemácias danificadas. As outras opções estão incorretas: A) Alfatalassemia é uma hemoglobinopatia, mas a descrição clínica/laboratorial aponta mais para uma crise hemolítica aguda que necessita de intervenção mais imediata que apenas fototerapia. B) Hipotireoidismo não causa esse quadro hemolítico. D) Estenose de piloro causa icterícia por colestase/obstrução, não por hemólise, e não explica os corpúsculos de Heinz.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-61aac6f7-43af-4de7-b3f9-9e17566f1bcf",
+  "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 402,
+    "total_tokens": 720,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

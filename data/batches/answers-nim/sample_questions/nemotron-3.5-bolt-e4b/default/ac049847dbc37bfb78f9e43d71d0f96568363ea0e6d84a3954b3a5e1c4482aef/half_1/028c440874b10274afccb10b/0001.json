@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:51.103460+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_54",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "334c426ddf9b19b044554962b76f6085e623a52b47c1ac2fcb13c2c6b194648c",
+  "elapsed_seconds": 2.968,
+  "text": "{\"answer\": \"A\", \"justification\": \"A descrição clínica (lactente de 18 meses, convulsão tônico-clônica generalizada associada a febre de 38°C, primeira crise, sem sinais de infecção do SNC ou outras anormalidades neurológicas) é altamente sugestiva de convulsão febril simples. Convulsões febris simples são eventos benignos, autolimitados, sem risco de sequelas neurológicas e não necessitam de tratamento anticonvulsivante profilático (eliminando B). A investigação por EEG ou TC (opções C e D) é desnecessária, pois o critério para convulsão febril complexa (que exige investigação) não foi preenchido (não é o primeiro episódio, e o quadro é simples). A conduta correta é a orientação materna sobre manejo de febre e acompanhamento de rotina na UBS, confirmando a benignidade do quadro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A descrição clínica (lactente de 18 meses, convulsão tônico-clônica generalizada associada a febre de 38°C, primeira crise, sem sinais de infecção do SNC ou outras anormalidades neurológicas) é altamente sugestiva de convulsão febril simples. Convulsões febris simples são eventos benignos, autolimitados, sem risco de sequelas neurológicas e não necessitam de tratamento anticonvulsivante profilático (eliminando B). A investigação por EEG ou TC (opções C e D) é desnecessária, pois o critério para convulsão febril complexa (que exige investigação) não foi preenchido (não é o primeiro episódio, e o quadro é simples). A conduta correta é a orientação materna sobre manejo de febre e acompanhamento de rotina na UBS, confirmando a benignidade do quadro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5ead1ede-f9fe-4d73-a967-02761ae44bcc",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 521,
+    "total_tokens": 723,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

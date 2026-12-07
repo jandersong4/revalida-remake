@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:17:40.125602+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_19",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "20038f56632811ca9515f26bc8eda620558edd5e0d87793a1fb785e9d8ee7f8e",
+  "elapsed_seconds": 2.294,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro clássico de gestação ectópica rota. Os principais elementos diagnósticos são: mulher em idade fértil (28 anos), atraso menstrual de 7 semanas, dor abdominal inicial localizada no baixo ventre que evolui para dor difusa, sinais de instabilidade hemodinâmica (pressão arterial 100x55 mmHg e pulso 110 bpm), palidez e sudorese fria (sugestão de choque), e achados de peritonismo (abdome distendido, doloroso, descompressão brusca em fossa ilíaca direita e dor à toque vaginal no fundo de saco). A combinação de gravidez suspeita com sinais de instabilidade e peritonismo indica ruptura da gestação ectópica, exigindo intervenção cirúrgica imediata. As outras opções são menos prováveis: Apendicite (A) não explica o atraso menstrual e o quadro de choque; Doença inflamatória pélvica (C) geralmente apresenta febre e secreção vaginal; Aborto (D) não explica os sinais de instabilidade hemodinâmica aguda e peritonismo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro clássico de gestação ectópica rota. Os principais elementos diagnósticos são: mulher em idade fértil (28 anos), atraso menstrual de 7 semanas, dor abdominal inicial localizada no baixo ventre que evolui para dor difusa, sinais de instabilidade hemodinâmica (pressão arterial 100x55 mmHg e pulso 110 bpm), palidez e sudorese fria (sugestão de choque), e achados de peritonismo (abdome distendido, doloroso, descompressão brusca em fossa ilíaca direita e dor à toque vaginal no fundo de saco). A combinação de gravidez suspeita com sinais de instabilidade e peritonismo indica ruptura da gestação ectópica, exigindo intervenção cirúrgica imediata. As outras opções são menos prováveis: Apendicite (A) não explica o atraso menstrual e o quadro de choque; Doença inflamatória pélvica (C) geralmente apresenta febre e secreção vaginal; Aborto (D) não explica os sinais de instabilidade hemodinâmica aguda e peritonismo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3c2128ac-4ebd-4514-9c4e-fcccb7ccce4e",
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 529,
+    "total_tokens": 802,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

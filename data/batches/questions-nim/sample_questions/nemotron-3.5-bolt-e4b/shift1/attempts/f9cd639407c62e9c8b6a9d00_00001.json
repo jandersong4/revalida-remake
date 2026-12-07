@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_37",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "64e7270809ee1c7c92b90a618baa60713b0ac30c0b8e450042e7e56ca6ffd375",
+  "timestamp": "2026-11-27T04:10:53.078878+00:00",
+  "raw_response": {
+    "id": "chatcmpl-277300db-19df-4bc2-ad6f-c66db57b1a12",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 30 anos, com diagnóstico confirmado de morte encefálica, é doadora registrada. Contudo, seu cônjuge manifesta objeção à doação, alegando discordância pessoal. Considerando a legislação brasileira sobre doação de órgãos, qual a orientação correta a ser seguida?\\nA) A condição renal da paciente, embora seja saudável, contraindica a doação de órgãos.\\nB) A doação de órgãos da paciente requer o consentimento e a autorização de seu esposo.\\nC) O poder público poderá intervir a favor do cumprimento do desejo de doação da paciente.\\nD) Os resultados dos exames laboratoriais citados impossibilitam a doação de órgãos da paciente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795752653,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 154,
+      "prompt_tokens": 495,
+      "total_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-277300db-19df-4bc2-ad6f-c66db57b1a12",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 30 anos, com diagnóstico confirmado de morte encefálica, é doadora registrada. Contudo, seu cônjuge manifesta objeção à doação, alegando discordância pessoal. Considerando a legislação brasileira sobre doação de órgãos, qual a orientação correta a ser seguida?\\nA) A condição renal da paciente, embora seja saudável, contraindica a doação de órgãos.\\nB) A doação de órgãos da paciente requer o consentimento e a autorização de seu esposo.\\nC) O poder público poderá intervir a favor do cumprimento do desejo de doação da paciente.\\nD) Os resultados dos exames laboratoriais citados impossibilitam a doação de órgãos da paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 495,
+    "total_tokens": 649,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

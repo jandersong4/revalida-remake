@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:37.265804+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_98",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f87559c396f83cf1d0d8ab67fd6410e7aabe8ba5bcad520f43c19b8745b50c02",
+  "elapsed_seconds": 1.512,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro clássico de cetoacidose diabética (CAD) com glicemia muito alta (520 mg/dL), pH arterial severamente baixo (6,95) e bicarbonato muito reduzido (6 mEq/L). A taquipneia (38/min) é um mecanismo compensatório para eliminar CO2 e corrigir a acidose. O paciente está consciente e hemodinamicamente estável (PA 110/70 mmHg) sem sinais de desidratação grave. A conduta inicial padrão na CAD é a expansão volêmica com soro salino 0,9% para repor o déficit extracelular, melhorar a perfusão renal e facilitar a insulina. O bicarbonato endovenoso (B) não é rotineiro e só é considerado em pH < 6,9 ou em situações específicas, mas a expansão volâmica é a primeira medida. A furosemida (D) está contraindicada inicialmente por risco de piorar a desidratação. A substituição renal (C) não é a primeira conduta em paciente estável. Portanto, a expansão volâmica com NaCl 0,9% é a conduta mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro clássico de cetoacidose diabética (CAD) com glicemia muito alta (520 mg/dL), pH arterial severamente baixo (6,95) e bicarbonato muito reduzido (6 mEq/L). A taquipneia (38/min) é um mecanismo compensatório para eliminar CO2 e corrigir a acidose. O paciente está consciente e hemodinamicamente estável (PA 110/70 mmHg) sem sinais de desidratação grave. A conduta inicial padrão na CAD é a expansão volêmica com soro salino 0,9% para repor o déficit extracelular, melhorar a perfusão renal e facilitar a insulina. O bicarbonato endovenoso (B) não é rotineiro e só é considerado em pH < 6,9 ou em situações específicas, mas a expansão volâmica é a primeira medida. A furosemida (D) está contraindicada inicialmente por risco de piorar a desidratação. A substituição renal (C) não é a primeira conduta em paciente estável. Portanto, a expansão volâmica com NaCl 0,9% é a conduta mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-aa9616fd-23d5-45ce-9800-f2a40dbda904",
+  "usage": {
+    "completion_tokens": 286,
+    "prompt_tokens": 457,
+    "total_tokens": 743,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

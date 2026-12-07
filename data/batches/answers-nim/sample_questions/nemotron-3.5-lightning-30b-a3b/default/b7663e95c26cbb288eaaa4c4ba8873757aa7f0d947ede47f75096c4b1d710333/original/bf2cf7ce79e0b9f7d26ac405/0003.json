@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:05:07.171735+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "cd3bda789f57b280b4bd58c95afca13c7e29b1955c03583011e86505b78828f3",
+  "elapsed_seconds": 2.086,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular, evidenciada pelo ECG que mostra ritmo irregular com ondas F e frequência cardíaca de 120 bpm. A dispneia súbita, a hipotensão (PA 80×62 mmHg) e o desconforto respiratório indicam instabilidade hemodinâmica decorrente da taquiarritmia. A cardioversão elétrica é o procedimento de escolha para o controle da ritmo em fibrilação atrial sintomática e hemodinamicamente instável, especialmente quando há necessidade de sedação e analgesia, conforme descrito na questão. As outras opções são inadequadas: a cineangiocoronariografia (A) foca em obstrução coronária aguda (o ECG não mostra elevação de ST); o cateterismo com estudo eletrofisiológico (B) é invasivo e não é o tratamento agudo; e o marca-passo provisório (C) não controla a fibrilação atrial, apenas controla a frequência ventricular se houver bloqueio atrioventricular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular, evidenciada pelo ECG que mostra ritmo irregular com ondas F e frequência cardíaca de 120 bpm. A dispneia súbita, a hipotensão (PA 80×62 mmHg) e o desconforto respiratório indicam instabilidade hemodinâmica decorrente da taquiarritmia. A cardioversão elétrica é o procedimento de escolha para o controle da ritmo em fibrilação atrial sintomática e hemodinamicamente instável, especialmente quando há necessidade de sedação e analgesia, conforme descrito na questão. As outras opções são inadequadas: a cineangiocoronariografia (A) foca em obstrução coronária aguda (o ECG não mostra elevação de ST); o cateterismo com estudo eletrofisiológico (B) é invasivo e não é o tratamento agudo; e o marca-passo provisório (C) não controla a fibrilação atrial, apenas controla a frequência ventricular se houver bloqueio atrioventricular.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-913ed7ea-8c20-4fa5-ad2c-861034df2384",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 530,
+    "total_tokens": 777,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:41.696960+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2d69c24527c88bdac977e794f23edd57496c29c23e9bc87a3d906bd42076e038",
+  "elapsed_seconds": 2.81,
+  "text": "{\"answer\":\"D\",\"justification\":\"A sensibilidade de um teste diagnóstico é definida como a proporção de indivíduos doentes que testam positivos. A fórmula é: Sensibilidade = (Verdadeiros Positivos / (Verdadeiros Positivos + Falsos Negativos)) × 100. A questão fornece que, dentre 100 pessoas acometidas por hanseníase, 98 são verdadeiros positivos. Isso implica que há 2 falsos negativos (100 - 98). Portanto, a sensibilidade é 98 / (98 + 2) = 98 / 100 = 98%. As outras alternativas não correspondem ao cálculo correto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A sensibilidade de um teste diagnóstico é definida como a proporção de indivíduos doentes que testam positivos. A fórmula é: Sensibilidade = (Verdadeiros Positivos / (Verdadeiros Positivos + Falsos Negativos)) × 100. A questão fornece que, dentre 100 pessoas acometidas por hanseníase, 98 são verdadeiros positivos. Isso implica que há 2 falsos negativos (100 - 98). Portanto, a sensibilidade é 98 / (98 + 2) = 98 / 100 = 98%. As outras alternativas não correspondem ao cálculo correto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4e659010-e16e-49f5-a358-5127b6f6a66a",
+  "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 354,
+    "total_tokens": 518,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

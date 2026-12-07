@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_4",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "095c3671a4f82bce86eae20a6a4679bc54fbd6d279d0ffb106c90c2c5f924fcc",
+  "timestamp": "2026-11-27T04:24:56.176522+00:00",
+  "raw_response": {
+    "id": "chatcmpl-1847aa73-be9e-49ee-8e01-229e390dea86",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) para o rastreamento organizado do câncer de mama por mamografia de rotina, qual é a faixa etária e a periodicidade recomendadas para este procedimento?\\nA) 45 aos 69 anos de idade; anualmente.\\nB) 50 aos 79 anos de idade; anualmente.\\nC) 40 aos 69 anos de idade; a cada 2 anos.\\nD) 50 aos 69 anos de idade; a cada 2 anos.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753496,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 128,
+      "prompt_tokens": 420,
+      "total_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-1847aa73-be9e-49ee-8e01-229e390dea86",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) para o rastreamento organizado do câncer de mama por mamografia de rotina, qual é a faixa etária e a periodicidade recomendadas para este procedimento?\\nA) 45 aos 69 anos de idade; anualmente.\\nB) 50 aos 79 anos de idade; anualmente.\\nC) 40 aos 69 anos de idade; a cada 2 anos.\\nD) 50 aos 69 anos de idade; a cada 2 anos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 420,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

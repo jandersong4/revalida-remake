@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:45.972280+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_15",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "aa082bf45e554885f08c8ab71b74774e82859860369635ed464115d65f81485f",
+  "elapsed_seconds": 4.311,
+  "text": "{\"answer\": \"C\", \"justification\": \"O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os valores de glicemia pós-carga excedem os limites diagnósticos. De acordo com as diretrizes atuais (como as do Ministério da Saúde e Sociedade Brasileira de Diabetes), valores de 192 mg/dL (1h) e 180 mg/dL (2h) após a sobrecarga glicêmica são patológicos e configuram DMG. O DMG, mesmo em gestações de baixo risco inicial, exige acompanhamento especializado, pois aumenta o risco de complicações maternas e fetais (macrossomia, polidrâmnio, parto prematuro). Portanto, a conduta correta é confirmar o DMG e encaminhar a paciente para um pré-natal de alto risco, mantendo o acompanhamento longitudinal na USF em conjunto com a equipe especializada, e não apenas manter o risco habitual (A) ou iniciar insulinoterapia de forma isolada sem avaliação especializada (B). A opção D é incorreta porque o DMG não é classificado como Diabetes Mellitus pré-existente, e a USF deve manter o vínculo, encaminhando para o nível de complexidade adequado (alto risco).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O diagnóstico de Diabetes Mellitus Gestacional (DMG) é estabelecido quando os valores de glicemia pós-carga excedem os limites diagnósticos. De acordo com as diretrizes atuais (como as do Ministério da Saúde e Sociedade Brasileira de Diabetes), valores de 192 mg/dL (1h) e 180 mg/dL (2h) após a sobrecarga glicêmica são patológicos e configuram DMG. O DMG, mesmo em gestações de baixo risco inicial, exige acompanhamento especializado, pois aumenta o risco de complicações maternas e fetais (macrossomia, polidrâmnio, parto prematuro). Portanto, a conduta correta é confirmar o DMG e encaminhar a paciente para um pré-natal de alto risco, mantendo o acompanhamento longitudinal na USF em conjunto com a equipe especializada, e não apenas manter o risco habitual (A) ou iniciar insulinoterapia de forma isolada sem avaliação especializada (B). A opção D é incorreta porque o DMG não é classificado como Diabetes Mellitus pré-existente, e a USF deve manter o vínculo, encaminhando para o nível de complexidade adequado (alto risco).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a66204bc-a267-4b5d-9652-023d1b9b5b27",
+  "usage": {
+    "completion_tokens": 258,
+    "prompt_tokens": 431,
+    "total_tokens": 689,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

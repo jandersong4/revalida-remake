@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:34.748164+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "62a85700c9507dc6f9cb14f02b785d3444d73a4edf2635e88165c9997c989500",
+  "elapsed_seconds": 3.631,
+  "text": "{\"answer\": \"C\", \"justification\": \"A Organização Mundial da Saúde (OMS) e as diretrizes clínicas atuais recomendam o teste molecular rápido, como o Xpert MTB/RIF (amplificação automatizada de ácido nucleico no escarro), como teste diagnóstico de primeira linha para tuberculose pulmonar em pacientes imunossuprimidos (como aqueles vivendo com HIV/AIDS). Esta tecnologia não só detecta o *Mycobacterium tuberculosis*, mas também identifica simultaneamente a resistência à rifampicina, permitindo um manejo terapêutico mais rápido e direcionado, o que é crucial em casos de doença ativa em pacientes com HIV. A pesquisa de bacilo álcool-ácido resistente (A) é lenta e não detecta resistência de forma rápida; o IGRA (B) é útil para diagnóstico de infecção latente, mas não para doença pulmonar ativa; e a cultura (D) é um método padrão-ouro, mas é demorado (semanas), não sendo o teste de primeira linha recomendado pela OMS para agilidade diagnóstica e resistência.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A Organização Mundial da Saúde (OMS) e as diretrizes clínicas atuais recomendam o teste molecular rápido, como o Xpert MTB/RIF (amplificação automatizada de ácido nucleico no escarro), como teste diagnóstico de primeira linha para tuberculose pulmonar em pacientes imunossuprimidos (como aqueles vivendo com HIV/AIDS). Esta tecnologia não só detecta o *Mycobacterium tuberculosis*, mas também identifica simultaneamente a resistência à rifampicina, permitindo um manejo terapêutico mais rápido e direcionado, o que é crucial em casos de doença ativa em pacientes com HIV. A pesquisa de bacilo álcool-ácido resistente (A) é lenta e não detecta resistência de forma rápida; o IGRA (B) é útil para diagnóstico de infecção latente, mas não para doença pulmonar ativa; e a cultura (D) é um método padrão-ouro, mas é demorado (semanas), não sendo o teste de primeira linha recomendado pela OMS para agilidade diagnóstica e resistência.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5e6f52be-ccf8-4192-a00d-ffa380a5018b",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 437,
+    "total_tokens": 663,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

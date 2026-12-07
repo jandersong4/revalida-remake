@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:35.545548+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_85",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4e6b9b67d9391a12493c11a5fdd2eacedbe9c5c6ed6c54eaf51d86cefbb4c94a",
+  "elapsed_seconds": 3.944,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente de 90 anos, previamente hígida, com dispneia súbita, taquipneia, hipoxemia e crepitações bibasais, três dias após alta hospitalar por dor abdominal, apresenta um quadro clínico altamente sugestivo de Pneumonia Adquirida na Comunidade (PAC) ou, menos provável, edema agudo de pulmão/exacerbação de doença cardíaca, mas a infecção é a prioridade inicial. A hipoxemia e a dispneia intensa exigem avaliação e manejo imediato em ambiente hospitalar (emergência). A oxigenioterapia inicial deve ser tentada, mas se não houver melhora, a internação hospitalar é mandatória para investigação diagnóstica completa (exames laboratoriais, radiografia de tórax) e manejo terapêutico adequado (antibioticoterapia, suporte ventilatório, etc.). As opções A (tomografia imediata) e B (demora) são inadequadas dada a instabilidade respiratória. A opção D (sedação paliativa) é prematura, pois a paciente está em fase aguda de doença tratável, e não em fase refratária e terminal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente de 90 anos, previamente hígida, com dispneia súbita, taquipneia, hipoxemia e crepitações bibasais, três dias após alta hospitalar por dor abdominal, apresenta um quadro clínico altamente sugestivo de Pneumonia Adquirida na Comunidade (PAC) ou, menos provável, edema agudo de pulmão/exacerbação de doença cardíaca, mas a infecção é a prioridade inicial. A hipoxemia e a dispneia intensa exigem avaliação e manejo imediato em ambiente hospitalar (emergência). A oxigenioterapia inicial deve ser tentada, mas se não houver melhora, a internação hospitalar é mandatória para investigação diagnóstica completa (exames laboratoriais, radiografia de tórax) e manejo terapêutico adequado (antibioticoterapia, suporte ventilatório, etc.). As opções A (tomografia imediata) e B (demora) são inadequadas dada a instabilidade respiratória. A opção D (sedação paliativa) é prematura, pois a paciente está em fase aguda de doença tratável, e não em fase refratária e terminal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8caa9986-fbcb-4446-8929-4583721fcd39",
+  "usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 322,
+    "total_tokens": 583,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

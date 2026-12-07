@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:14.979446+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_2",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6965856a1bd4fe2bd334dfb13f4935c27cbde9129e84de20e768c64f380a97a2",
+  "elapsed_seconds": 5.583,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (icterícia progressiva, acolia, colúria, prurido em paciente idoso tabagista) sugere obstrução biliar distal. A presença de massa palpável no hipocôndrio direito (ponto cístico) e, crucialmente, a dilatação das vias biliares intra e extra-hepáticas associada a uma lesão expansiva na cabeça do pâncreas, juntamente com o sinal de Courvoisier-Terrier (icterícia indolor associada a massa palpável), é altamente sugestiva de neoplasia maligna na cabeça do pâncreas (adenocarcinoma de cabeça de pâncreas). A coledocolitíase (A) geralmente causa dor e não se associa tipicamente ao sinal de Courvoisier-Terrier em um quadro progressivo sem cálculos visíveis. O adenocarcinoma de vesícula biliar (B) geralmente causa dor e a massa estaria na vesícula, não primariamente na cabeça do pâncreas. O colangiocarcinoma da confluência (D) tipicamente causa dilatação biliar, mas a localização da lesão expansiva na cabeça do pâncreas aponta mais fortemente para o câncer pancreático.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (icterícia progressiva, acolia, colúria, prurido em paciente idoso tabagista) sugere obstrução biliar distal. A presença de massa palpável no hipocôndrio direito (ponto cístico) e, crucialmente, a dilatação das vias biliares intra e extra-hepáticas associada a uma lesão expansiva na cabeça do pâncreas, juntamente com o sinal de Courvoisier-Terrier (icterícia indolor associada a massa palpável), é altamente sugestiva de neoplasia maligna na cabeça do pâncreas (adenocarcinoma de cabeça de pâncreas). A coledocolitíase (A) geralmente causa dor e não se associa tipicamente ao sinal de Courvoisier-Terrier em um quadro progressivo sem cálculos visíveis. O adenocarcinoma de vesícula biliar (B) geralmente causa dor e a massa estaria na vesícula, não primariamente na cabeça do pâncreas. O colangiocarcinoma da confluência (D) tipicamente causa dilatação biliar, mas a localização da lesão expansiva na cabeça do pâncreas aponta mais fortemente para o câncer pancreático.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7741b77a-1a37-403f-802a-f44bc52f8729",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 345,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

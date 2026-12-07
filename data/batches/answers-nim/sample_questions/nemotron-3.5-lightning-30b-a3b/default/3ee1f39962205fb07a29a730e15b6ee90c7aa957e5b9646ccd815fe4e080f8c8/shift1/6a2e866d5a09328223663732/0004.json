@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:44:13.902652+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "df3eb749016f115ae6cf59ee8a2ad400b842f0bbdc975ea3b71cd9ca1e7af61f",
+  "elapsed_seconds": 2.28,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta quadro clássico de meningite bacteriana em recém-nascido (menor de 28 dias): febre alta, irritabilidade, recusa alimentar, letargia, fontanela abaulada, rigidez de nuca e petéquias. O líquido cefalorraquidiano (LCR) mostra pleocitose, aumento de proteínas e diminuição de glicose, o padrão clássico de meningite bacteriana. Na população neonatal, o agente mais comum é o *Escherichia coli*, seguido por *Listeria monocytogenes* e estreptococos. A ceftazidima é um cefalosporina de terceira geração com amplo espectro contra as principais causas de meningite neonatal, incluindo *E. coli* e *Pseudomonas aeruginosa*, e é amplamente recomendada como parte do esquema de tratamento empírico inicial em recém-nascidos com meningite suspeita, geralmente associada a aminoglicosídeos como a gentamicina. Embora a gentamicina (opção B) seja frequentemente adicionada, a ceftazidima é o agente central para cobertura empírica devido à sua eficácia contra os patógenos mais frequentes neste cenário. A penicilina (opção A) sozinha tem cobertura limitada contra *E. coli*, e a vancomicina (opção D) é reservada para casos de resistência a meticilino ou como cobertura adicional em situações específicas, não sendo a primeira escolha isolada neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clássico de meningite bacteriana em recém-nascido (menor de 28 dias): febre alta, irritabilidade, recusa alimentar, letargia, fontanela abaulada, rigidez de nuca e petéquias. O líquido cefalorraquidiano (LCR) mostra pleocitose, aumento de proteínas e diminuição de glicose, o padrão clássico de meningite bacteriana. Na população neonatal, o agente mais comum é o *Escherichia coli*, seguido por *Listeria monocytogenes* e estreptococos. A ceftazidima é um cefalosporina de terceira geração com amplo espectro contra as principais causas de meningite neonatal, incluindo *E. coli* e *Pseudomonas aeruginosa*, e é amplamente recomendada como parte do esquema de tratamento empírico inicial em recém-nascidos com meningite suspeita, geralmente associada a aminoglicosídeos como a gentamicina. Embora a gentamicina (opção B) seja frequentemente adicionada, a ceftazidima é o agente central para cobertura empírica devido à sua eficácia contra os patógenos mais frequentes neste cenário. A penicilina (opção A) sozinha tem cobertura limitada contra *E. coli*, e a vancomicina (opção D) é reservada para casos de resistência a meticilino ou como cobertura adicional em situações específicas, não sendo a primeira escolha isolada neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-98dc5deb-163b-4a6b-b608-a384acfca33c",
+  "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 355,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

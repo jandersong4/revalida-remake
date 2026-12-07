@@ -1,0 +1,69 @@
+{
+  "run_id": "20261124T002348Z_8101696c",
+  "retry_of": null,
+  "created_at": "2026-11-24T00:23:48.616457+00:00",
+  "input_path": "/home/janderson/Documentos/revalida-remake/data/prontos/sample_questions/From Answers Prompts.xlsx",
+  "input_sha256": "b77ad1abf4c5fcb57b2b7dc6224c528e7e51bc7d0f0410356b791dfbeaeba62c",
+  "sheet_name": "Questions",
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "original question",
+    "Original Answer",
+    "prompt",
+    "New Question",
+    "correct_answer"
+  ],
+  "row_count": 432,
+  "selected_ids": [
+    "revalida_2022_21"
+  ],
+  "spec": "Spec 6.md",
+  "model": "gpt-4.1",
+  "temperature": 0,
+  "max_completion_tokens": null,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "new_question",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "openai_sdk_version": "2.6.0",
+  "jsonl_sha256": "7e89f9d19c573a928b15856aa7855b400a022dc534da3526a232656e7926cbd4",
+  "jsonl_bytes": 1703,
+  "request_count": 1,
+  "status": "completed",
+  "input_file_id": "file-1q4ejfT8Q1BwTQECKytfXu",
+  "batch_id": "batch_6b04d9164fe881909aaee98c60b1d3a9",
+  "dataset": "sample_questions",
+  "generation_version": "from_answers",
+  "sample_sha256": "f82c9acf22935e439a741d51a501a513ed33865279b92b9e46a034a547585c74",
+  "output_file_id": "file-B2y2RDLFcrx2xoGsm6hT8d",
+  "error_file_id": null,
+  "request_counts": {
+    "completed": 1,
+    "failed": 0,
+    "total": 1
+  },
+  "downloaded_at": "2026-11-24T00:24:13.452503+00:00",
+  "output.jsonl_sha256": "fdac06c3b612c05be96bf7493ebf607c1c190c8242b32c9b17a83bf7be28717c",
+  "snapshot_sha256": "b77ad1abf4c5fcb57b2b7dc6224c528e7e51bc7d0f0410356b791dfbeaeba62c",
+  "output_path": "/home/janderson/Documentos/revalida-remake/data/prontos/sample_questions/From Answers Prompts.xlsx",
+  "output_sha256": "fa9bcbf40911ce1ea26f2073325a9a3c6ebbc722013fc759953938a28494f856",
+  "merged_at": "2026-11-24T00:24:13.755154+00:00",
+  "accepted_count": 1,
+  "failed_count": 0
+}

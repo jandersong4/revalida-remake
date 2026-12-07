@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_38",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "6bca9e43d74c5d673d80c9509466079ade3102d6e5746afff52fc6531d45f1d7",
+  "timestamp": "2026-11-27T14:14:44.143995+00:00",
+  "raw_response": {
+    "id": "chatcmpl-0053e8d8-0f2f-4f88-852b-e2290c4a0da3",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com status epiléptico refratário ao tratamento inicial com benzodiazepínicos e fenitoína, e considerando a necessidade de uma segunda linha de tratamento anticonvulsivante de longa ação, qual das seguintes opções terapêuticas deve ser considerada, e qual o seu principal risco associado no contexto de monitoramento intensivo?\\n\\nEstá com acesso venoso periférico, com fonte de oxigênio (cateter 2 litros/minuto), saturação transcutânea de 95%, pulsos distais amplos, tempo de enchimento capilar de 3 segundos, auscultas pulmonar e cardíaca normais, sem lesões de pele. Inicialmente, foi administrado diazepínico (3 doses) por via endovenosa, sem melhora dos abalos, mantendo-se hipertonia, desvio ocular e salivação. Optou-se por iniciar hidantalização com fenitoína, administrada em velocidade de 50 mg/minuto.\\n\\nSeguindo o protocolo de tratamento de mal epiléptico, caso não haja reversão da crise, quais são, respectivamente, a opção terapêutica a ser adotada e o principal risco do seu uso?\\nA) Tiopental; arritmia cardíaca.\\nB) Midazolan; hipertensão intracraniana.\\nC) Propofol; instabilidade hemodinâmica.\\nD) Fenobarbital sódico; depressão respiratória.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788884,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 316,
+      "prompt_tokens": 472,
+      "total_tokens": 788,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-0053e8d8-0f2f-4f88-852b-e2290c4a0da3",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com status epiléptico refratário ao tratamento inicial com benzodiazepínicos e fenitoína, e considerando a necessidade de uma segunda linha de tratamento anticonvulsivante de longa ação, qual das seguintes opções terapêuticas deve ser considerada, e qual o seu principal risco associado no contexto de monitoramento intensivo?\\n\\nEstá com acesso venoso periférico, com fonte de oxigênio (cateter 2 litros/minuto), saturação transcutânea de 95%, pulsos distais amplos, tempo de enchimento capilar de 3 segundos, auscultas pulmonar e cardíaca normais, sem lesões de pele. Inicialmente, foi administrado diazepínico (3 doses) por via endovenosa, sem melhora dos abalos, mantendo-se hipertonia, desvio ocular e salivação. Optou-se por iniciar hidantalização com fenitoína, administrada em velocidade de 50 mg/minuto.\\n\\nSeguindo o protocolo de tratamento de mal epiléptico, caso não haja reversão da crise, quais são, respectivamente, a opção terapêutica a ser adotada e o principal risco do seu uso?\\nA) Tiopental; arritmia cardíaca.\\nB) Midazolan; hipertensão intracraniana.\\nC) Propofol; instabilidade hemodinâmica.\\nD) Fenobarbital sódico; depressão respiratória.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 316,
+    "prompt_tokens": 472,
+    "total_tokens": 788,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

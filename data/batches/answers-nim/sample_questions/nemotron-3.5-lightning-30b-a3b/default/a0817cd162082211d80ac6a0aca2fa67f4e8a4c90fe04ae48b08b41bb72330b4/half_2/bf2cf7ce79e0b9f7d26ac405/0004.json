@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:14:42.307274+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b2d90e84d029ffbb67cf43545dd8b34a1fb9601bba49f8fd8c5ea54e820ef660",
+  "elapsed_seconds": 2.828,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular, caracterizada por ritmo irregular, pulso irregular e ausculta sem sopros. O ECG confirma padrão irregular com ondas F e ondas Q patológicas antigas na parede anterior. A fibrilação atrial é uma arritmia supraventricular que, neste caso, está causando sintomas (palpitações, dispneia, tontura). A cardioversão elétrica é o procedimento de escolha para o controle da ritmo em fibrilação atrial sintomática, especialmente quando o paciente é hemodinamicamente estável (PA 110/70 mmHg) e o episódio tem início recente (2 horas). O procedimento requer sedação e analgesia, conforme mencionado na questão, e tem como objetivo restaurar o ritmo sinusal. As outras opções são inadequadas: angiografia e cateterismo são indicados para avaliação de coronárias em contexto de síndrome coronariana aguda, não sendo a primeira linha para controle de ritmo na fibrilação atrial; e marcapasso temporário não é indicado para fibrilação atrial, que é uma arritmia supraventricular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta fibrilação atrial paroxística com elevada resposta ventricular, caracterizada por ritmo irregular, pulso irregular e ausculta sem sopros. O ECG confirma padrão irregular com ondas F e ondas Q patológicas antigas na parede anterior. A fibrilação atrial é uma arritmia supraventricular que, neste caso, está causando sintomas (palpitações, dispneia, tontura). A cardioversão elétrica é o procedimento de escolha para o controle da ritmo em fibrilação atrial sintomática, especialmente quando o paciente é hemodinamicamente estável (PA 110/70 mmHg) e o episódio tem início recente (2 horas). O procedimento requer sedação e analgesia, conforme mencionado na questão, e tem como objetivo restaurar o ritmo sinusal. As outras opções são inadequadas: angiografia e cateterismo são indicados para avaliação de coronárias em contexto de síndrome coronariana aguda, não sendo a primeira linha para controle de ritmo na fibrilação atrial; e marcapasso temporário não é indicado para fibrilação atrial, que é uma arritmia supraventricular.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-fc181231-003d-4a6a-8d82-39c5ba6fcd11",
+  "usage": {
+    "completion_tokens": 256,
+    "prompt_tokens": 452,
+    "total_tokens": 708,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

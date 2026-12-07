@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_31",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "44261b65afc0c365a7548bdf2f043aceafbddaae6bb5ec7e1e9d4e5ac6271ebe",
+  "timestamp": "2026-11-27T05:14:54.567652+00:00",
+  "raw_response": {
+    "id": "chatcmpl-c2493dce-ccf0-41a8-9f1a-0ae92334472c",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente é admitido em um serviço de emergência com suspeita de infecção por patógeno transmitido por contato, sem sinais clínicos graves imediatos que exijam intervenção especializada urgente. Qual é a conduta inicial mais apropriada na gestão desse paciente, visando a segurança do paciente e da equipe, antes da confirmação laboratorial completa?\\nA) encaminhar o paciente a um centro especializado de trauma.\\nB) iniciar tratamento do paciente com antibiótico conforme o antibiograma.\\nC) observar o quadro clínico do paciente e instituir precaução de contato.\\nD) instituir precaução de gotículas e banho com clorhexidine para o paciente.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756494,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 146,
+      "prompt_tokens": 299,
+      "total_tokens": 445,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-c2493dce-ccf0-41a8-9f1a-0ae92334472c",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente é admitido em um serviço de emergência com suspeita de infecção por patógeno transmitido por contato, sem sinais clínicos graves imediatos que exijam intervenção especializada urgente. Qual é a conduta inicial mais apropriada na gestão desse paciente, visando a segurança do paciente e da equipe, antes da confirmação laboratorial completa?\\nA) encaminhar o paciente a um centro especializado de trauma.\\nB) iniciar tratamento do paciente com antibiótico conforme o antibiograma.\\nC) observar o quadro clínico do paciente e instituir precaução de contato.\\nD) instituir precaução de gotículas e banho com clorhexidine para o paciente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 299,
+    "total_tokens": 445,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

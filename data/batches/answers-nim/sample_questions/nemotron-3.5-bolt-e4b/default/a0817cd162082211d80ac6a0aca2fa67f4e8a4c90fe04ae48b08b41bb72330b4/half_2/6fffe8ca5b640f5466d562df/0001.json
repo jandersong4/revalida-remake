@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:58.479114+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_84",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "278bfad1e782405f5b140edb79109945681c294f6f8087b2d1130814594b1548",
+  "elapsed_seconds": 3.006,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sinais de infecção pélvica aguda grave (dor pélvica intensa, febre alta, calafrios, sinais de toxemia, taquicardia e conteúdo purulento cervical/anexial bilateral). Este quadro é altamente sugestivo de doença inflamatória pélvica (DIP) complicada ou abscesso tubo-ovariano, caracterizando uma emergência médica. A conduta imediata deve ser a estabilização e o tratamento hospitalar com antibioticoterapia intravenosa (injetável), sem esperar a identificação etiológica (A) ou tentar tratamento ambulatorial (C), que é inadequado para casos graves. O tratamento cirúrgico (D) não é a primeira linha, sendo reservado para falha terapêutica ou complicações específicas (ex: necrose, perfuração).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sinais de infecção pélvica aguda grave (dor pélvica intensa, febre alta, calafrios, sinais de toxemia, taquicardia e conteúdo purulento cervical/anexial bilateral). Este quadro é altamente sugestivo de doença inflamatória pélvica (DIP) complicada ou abscesso tubo-ovariano, caracterizando uma emergência médica. A conduta imediata deve ser a estabilização e o tratamento hospitalar com antibioticoterapia intravenosa (injetável), sem esperar a identificação etiológica (A) ou tentar tratamento ambulatorial (C), que é inadequado para casos graves. O tratamento cirúrgico (D) não é a primeira linha, sendo reservado para falha terapêutica ou complicações específicas (ex: necrose, perfuração).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-86bffd37-3d39-40a9-a5ef-160ba734ca7f",
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 374,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

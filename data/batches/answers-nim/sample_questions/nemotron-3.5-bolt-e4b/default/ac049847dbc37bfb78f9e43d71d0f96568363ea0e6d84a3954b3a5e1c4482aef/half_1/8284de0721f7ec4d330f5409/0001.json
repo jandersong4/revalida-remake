@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:34.027377+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_90",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "786bd60dda4ef0f731b48c01fe2698323afa71c23c1621af13b27ea118431a76",
+  "elapsed_seconds": 5.34,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sintomas de desânimo e cansaço, associados a um recordatório alimentar pobre em nutrientes essenciais. Os exames laboratoriais mostram hemoglobina (13,2 g/dL) e hematócrito (39%) dentro dos valores de referência (VN), o que tecnicamente exclui anemia franca. No entanto, a ferritina (10 ng/mL) está abaixo do limite inferior (15 ng/mL) e a saturação de transferrina (14%) está abaixo do limite inferior (>20%), indicando deficiência de ferro (ferropriva), mesmo sem anemia estabelecida (estágio pré-latente de deficiência de ferro). A anemia megaloblástica (A) é caracterizada por VCM elevado, o que não ocorre (VCM=85 fL). A alternativa B está incorreta porque há alterações laboratoriais significativas (ferritina e saturação de transferrina). A alternativa D está incorreta porque, embora não haja anemia franca, a deficiência de ferro é clinicamente relevante e requer intervenção terapêutica, não apenas orientação dietética. Portanto, a alternativa C é a mais completa, reconhecendo a deficiência de ferro e indicando o tratamento adequado (correção dietética + suplementação com sulfato ferroso), que é o padrão ouro para deficiência ferropriva confirmada por ferritina baixa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sintomas de desânimo e cansaço, associados a um recordatório alimentar pobre em nutrientes essenciais. Os exames laboratoriais mostram hemoglobina (13,2 g/dL) e hematócrito (39%) dentro dos valores de referência (VN), o que tecnicamente exclui anemia franca. No entanto, a ferritina (10 ng/mL) está abaixo do limite inferior (15 ng/mL) e a saturação de transferrina (14%) está abaixo do limite inferior (>20%), indicando deficiência de ferro (ferropriva), mesmo sem anemia estabelecida (estágio pré-latente de deficiência de ferro). A anemia megaloblástica (A) é caracterizada por VCM elevado, o que não ocorre (VCM=85 fL). A alternativa B está incorreta porque há alterações laboratoriais significativas (ferritina e saturação de transferrina). A alternativa D está incorreta porque, embora não haja anemia franca, a deficiência de ferro é clinicamente relevante e requer intervenção terapêutica, não apenas orientação dietética. Portanto, a alternativa C é a mais completa, reconhecendo a deficiência de ferro e indicando o tratamento adequado (correção dietética + suplementação com sulfato ferroso), que é o padrão ouro para deficiência ferropriva confirmada por ferritina baixa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2aa9d5a2-6586-40dd-a660-b286f193cc76",
+  "usage": {
+    "completion_tokens": 306,
+    "prompt_tokens": 469,
+    "total_tokens": 775,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

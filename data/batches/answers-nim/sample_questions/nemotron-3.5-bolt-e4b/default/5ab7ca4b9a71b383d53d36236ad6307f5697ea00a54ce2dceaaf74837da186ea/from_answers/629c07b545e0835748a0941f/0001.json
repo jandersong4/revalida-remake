@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:32:11.190784+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b00c4e5d7121a18bf87ef1323999c6b47fdd94e1e08396d886ea65aa89e4578a",
+  "elapsed_seconds": 3.334,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (cianose central intensa, saturação baixa apesar de O2 suplementar, sopro cardíaco, ausência de pulsos femorais, coração em 'ovo deitado' e hipervascularização pulmonar) é altamente sugestivo de Transposição das Grandes Artérias (TGA) ou outra cardiopatia cianótica grave com shunt direito-para-esquerdo (como TGA). Em recém-nascidos com má perfusão sistêmica (ausência de pulsos femorais) e hipoxemia refratária, a prioridade é garantir a perfusão sistêmica e a oxigenação. A administração de prostaglandina (geralmente PGE1) é crucial para manter a permeabilidade do ducto arterioso, permitindo um shunt da artéria pulmonar para a aorta descendente, o que melhora a perfusão sistêmica e a oxigenação, sendo a conduta inicial mais urgente antes da correção cirúrgica ou procedimentos invasivos como atriosseptostomia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (cianose central intensa, saturação baixa apesar de O2 suplementar, sopro cardíaco, ausência de pulsos femorais, coração em 'ovo deitado' e hipervascularização pulmonar) é altamente sugestivo de Transposição das Grandes Artérias (TGA) ou outra cardiopatia cianótica grave com shunt direito-para-esquerdo (como TGA). Em recém-nascidos com má perfusão sistêmica (ausência de pulsos femorais) e hipoxemia refratária, a prioridade é garantir a perfusão sistêmica e a oxigenação. A administração de prostaglandina (geralmente PGE1) é crucial para manter a permeabilidade do ducto arterioso, permitindo um shunt da artéria pulmonar para a aorta descendente, o que melhora a perfusão sistêmica e a oxigenação, sendo a conduta inicial mais urgente antes da correção cirúrgica ou procedimentos invasivos como atriosseptostomia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8de4f959-c55c-4192-a725-aee4394c89d5",
+  "usage": {
+    "completion_tokens": 226,
+    "prompt_tokens": 311,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

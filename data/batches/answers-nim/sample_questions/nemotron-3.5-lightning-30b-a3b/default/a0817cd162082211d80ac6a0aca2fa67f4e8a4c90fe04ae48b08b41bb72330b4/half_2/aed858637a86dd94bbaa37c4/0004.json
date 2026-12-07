@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:14:44.196185+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ad58f38268778986cc8296e771f58d80222b515f319fe24b17b6a9524783f2e0",
+  "elapsed_seconds": 1.382,
+  "text": "{\"answer\":\"B\",\"justification\":\"O quadro clínico descrito (fadiga, palidez, glossite, parestesias, anemia macrocítica, neutropenia com hipersegmentação e plaquetopenia) é clássico para anemia megaloblástica decorrente de deficiência de vitamina B12 ou folato. A associação de parestesias (sintomas neurológicos) com anemia macrocítica e glossite aponta fortemente para a deficiência de vitamina B12, que pode causar danos neurológicos irreversíveis se não tratada prontamente. O mielograma normal descarta anemia aplástica ou mielodisplasia. O tratamento específico envolve a suplementação de vitamina B12 (e folato para corrigir a hematopoiese), sendo a alternativa B a correta. As outras opções não correspondem ao padrão hematológico e clínico apresentado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico descrito (fadiga, palidez, glossite, parestesias, anemia macrocítica, neutropenia com hipersegmentação e plaquetopenia) é clássico para anemia megaloblástica decorrente de deficiência de vitamina B12 ou folato. A associação de parestesias (sintomas neurológicos) com anemia macrocítica e glossite aponta fortemente para a deficiência de vitamina B12, que pode causar danos neurológicos irreversíveis se não tratada prontamente. O mielograma normal descarta anemia aplástica ou mielodisplasia. O tratamento específico envolve a suplementação de vitamina B12 (e folato para corrigir a hematopoiese), sendo a alternativa B a correta. As outras opções não correspondem ao padrão hematológico e clínico apresentado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-423c414d-991e-45e3-a8ec-9bbab2306bc9",
+  "usage": {
+    "completion_tokens": 199,
+    "prompt_tokens": 350,
+    "total_tokens": 549,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

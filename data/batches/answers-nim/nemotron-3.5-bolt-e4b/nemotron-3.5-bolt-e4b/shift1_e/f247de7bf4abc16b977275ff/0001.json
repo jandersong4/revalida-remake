@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:22.564804+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "55b6ccb9d5e56d92aeb11049a6c937460fb59c5aa67ca69d27ef07325f44dc48",
+  "elapsed_seconds": 4.291,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (dor lombar crônica em motorista obeso e sedentário, piora ao final do dia, melhora com repouso, achados radiológicos de osteoartrose leve em L4-L5, ausência de sinais inflamatórios agudos ou radiculopatias graves) é altamente sugestivo de lombalgia mecânica/degenerativa, associada a fatores de risco modificáveis (obesidade, sedentarismo). O tratamento inicial deve ser conservador, focado na modificação de hábitos (ergonomia, perda de peso) e manejo sintomático com AINEs sob demanda, evitando o uso crônico desnecessário. As opções A e B buscam diagnósticos inflamatórios (HLA-B37, marcadores inflamatórios, RM de sacroilíacas) que não são indicados neste cenário inicial. A opção D é inadequada, pois o uso de opioides não é primeira linha para dor lombar mecânica crônica, e a orientação deve ser mais abrangente que apenas a prescrição de analgésicos. Portanto, a orientação ergonômica e o uso criterioso de AINEs são as condutas mais apropriadas inicialmente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (dor lombar crônica em motorista obeso e sedentário, piora ao final do dia, melhora com repouso, achados radiológicos de osteoartrose leve em L4-L5, ausência de sinais inflamatórios agudos ou radiculopatias graves) é altamente sugestivo de lombalgia mecânica/degenerativa, associada a fatores de risco modificáveis (obesidade, sedentarismo). O tratamento inicial deve ser conservador, focado na modificação de hábitos (ergonomia, perda de peso) e manejo sintomático com AINEs sob demanda, evitando o uso crônico desnecessário. As opções A e B buscam diagnósticos inflamatórios (HLA-B37, marcadores inflamatórios, RM de sacroilíacas) que não são indicados neste cenário inicial. A opção D é inadequada, pois o uso de opioides não é primeira linha para dor lombar mecânica crônica, e a orientação deve ser mais abrangente que apenas a prescrição de analgésicos. Portanto, a orientação ergonômica e o uso criterioso de AINEs são as condutas mais apropriadas inicialmente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ce868ae9-8746-494e-98b2-4cb180e9b967",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 419,
+    "total_tokens": 683,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

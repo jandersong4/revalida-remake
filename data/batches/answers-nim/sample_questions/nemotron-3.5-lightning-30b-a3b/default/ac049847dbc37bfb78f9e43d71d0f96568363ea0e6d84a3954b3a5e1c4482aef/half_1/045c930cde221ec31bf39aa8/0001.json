@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:50:33.552784+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_64",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "77fb919e9da1b4fc1844f3901c0b842f40a5b20511124ca243981313a0e6692d",
+  "elapsed_seconds": 1.813,
+  "text": "{\"answer\":\"B\",\"justification\":\"A conduta mais adequada baseia-se nas diretrizes atuais para prevenção da transmissão vertical do HIV. A cesariana programada é recomendada quando a carga viral materna não está suprimida (neste caso, 2.000 cópias/mL). A administração profilática de zidovudina endovenosa deve ser iniciada pelo menos 3 horas antes do procedimento cirúrgico para garantir níveis terapêuticos no sangue fetal, reduzindo o risco de infecção durante o corte e a manipulação do tecido. A opção B corretamente indica a cesariana na 38ª semana (evitando o trabalho de parto espontâneo e a exposção prolongada) e o horário adequado da medicação. As outras opções são incorretas: A sugere indução vaginal, que não é a conduta recomendada com carga viral detectável; C e D sugerem gestões além da semana 40, aumentando riscos e não seguindo o protocolo de profilaxia temporizada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A conduta mais adequada baseia-se nas diretrizes atuais para prevenção da transmissão vertical do HIV. A cesariana programada é recomendada quando a carga viral materna não está suprimida (neste caso, 2.000 cópias/mL). A administração profilática de zidovudina endovenosa deve ser iniciada pelo menos 3 horas antes do procedimento cirúrgico para garantir níveis terapêuticos no sangue fetal, reduzindo o risco de infecção durante o corte e a manipulação do tecido. A opção B corretamente indica a cesariana na 38ª semana (evitando o trabalho de parto espontâneo e a exposção prolongada) e o horário adequado da medicação. As outras opções são incorretas: A sugere indução vaginal, que não é a conduta recomendada com carga viral detectável; C e D sugerem gestões além da semana 40, aumentando riscos e não seguindo o protocolo de profilaxia temporizada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-290e0c82-c4f9-4697-8d9d-2110c1aa7d1a",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 469,
+    "total_tokens": 707,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

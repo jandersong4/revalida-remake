@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:52.904834+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a2b334614792545e2bf5f1a9adb6b8eec909b324e54756e75eba564af322c1db",
+  "elapsed_seconds": 4.37,
+  "text": "{\"answer\": \"A\", \"justification\": \"A mãe é HbAA (homozigota normal) e o pai é HbAS (heterozigoto, portador do traço falciforme). Para determinar as chances do filho, analisamos os gametas possíveis: A mãe só pode doar o alelo A. O pai pode doar o alelo A ou o alelo S (50% cada). Os genótipos possíveis para o filho são: AA (50% de chance) ou AS (50% de chance). O traço falciforme é representado pelo genótipo AS. Portanto, a chance de o filho apresentar o traço falciforme (AS) é de 50% de 50% = 25% (ou 1/4). A opção A está correta. A opção B (anemia falciforme, genótipo SS) tem chance de 0% neste cruzamento. A opção C está incorreta, pois a anemia falciforme é uma herança autossômica, não ligada ao sexo. A opção D está incorreta, pois o pai, sendo heterozigoto (AS), tem 50% de chance de transmitir o alelo S, mas a pergunta pede a chance do *filho* apresentar o traço falciforme, que é 25% no contexto do cruzamento completo (50% de chance do pai $\\times$ 50% de chance da mãe de doar A = 25% de chance de AS).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A mãe é HbAA (homozigota normal) e o pai é HbAS (heterozigoto, portador do traço falciforme). Para determinar as chances do filho, analisamos os gametas possíveis: A mãe só pode doar o alelo A. O pai pode doar o alelo A ou o alelo S (50% cada). Os genótipos possíveis para o filho são: AA (50% de chance) ou AS (50% de chance). O traço falciforme é representado pelo genótipo AS. Portanto, a chance de o filho apresentar o traço falciforme (AS) é de 50% de 50% = 25% (ou 1/4). A opção A está correta. A opção B (anemia falciforme, genótipo SS) tem chance de 0% neste cruzamento. A opção C está incorreta, pois a anemia falciforme é uma herança autossômica, não ligada ao sexo. A opção D está incorreta, pois o pai, sendo heterozigoto (AS), tem 50% de chance de transmitir o alelo S, mas a pergunta pede a chance do *filho* apresentar o traço falciforme, que é 25% no contexto do cruzamento completo (50% de chance do pai $\times$ 50% de chance da mãe de doar A = 25% de chance de AS).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ed6d2516-6237-47f2-b580-ab4d85d81c20",
+  "usage": {
+    "completion_tokens": 327,
+    "prompt_tokens": 315,
+    "total_tokens": 642,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

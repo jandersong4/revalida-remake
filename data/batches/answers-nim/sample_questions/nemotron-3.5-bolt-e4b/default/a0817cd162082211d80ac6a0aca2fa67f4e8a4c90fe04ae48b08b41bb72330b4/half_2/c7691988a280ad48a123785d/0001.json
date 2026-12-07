@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:18.720620+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0d35484a3c8702a62aad738b7071a32065d01de7ceeefd5ee73c5dd7e65740b9",
+  "elapsed_seconds": 2.607,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta pH de 7,22 (acidemia). O pCO2 é 48 mmHg (elevado, indicando acidose respiratória). O bicarbonato é 12,5 mEq/L (diminuído, indicando acidose metabólica). A presença de ambos os distúrbios (acidose respiratória e acidose metabólica) resulta em uma acidose mista. A compensação esperada seria: para acidose metabólica, hiperventilação (pCO2 baixo); para acidose respiratória, retenção de CO2 (pCO2 alto). Neste caso, ambos os componentes estão alterados na direção da acidose, caracterizando uma acidose mista (respiratória + metabólica).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta pH de 7,22 (acidemia). O pCO2 é 48 mmHg (elevado, indicando acidose respiratória). O bicarbonato é 12,5 mEq/L (diminuído, indicando acidose metabólica). A presença de ambos os distúrbios (acidose respiratória e acidose metabólica) resulta em uma acidose mista. A compensação esperada seria: para acidose metabólica, hiperventilação (pCO2 baixo); para acidose respiratória, retenção de CO2 (pCO2 alto). Neste caso, ambos os componentes estão alterados na direção da acidose, caracterizando uma acidose mista (respiratória + metabólica).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-65526085-21df-4327-b083-3842ecd09d2c",
+  "usage": {
+    "completion_tokens": 170,
+    "prompt_tokens": 408,
+    "total_tokens": 578,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:24.700845+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7fc960d0ded782fbfb429e01be11ba2baaf8edc7f4544f00975ff1e1db249a90",
+  "elapsed_seconds": 3.127,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro de cefaleia que evoluiu de enxaqueca hemicraniana episódica (controlada com propranolol) para um padrão mais grave: diário, com despertares noturnos, aumento de intensidade e mudança para caráter holocraniano. Essa progressão sugere uma possível cefaleia crônica ou, mais importante, uma cefaleia secundária que requer exclusão de causas graves (como lesões estruturais, tumores, ou outras patologias intracranianas). A solicitação de ressonância magnética (RM) de encéfalo é fundamental para descartar essas causas secundárias antes de ajustar o tratamento, especialmente quando há piora progressiva e mudança no padrão da dor. A punção lombar (A) é menos prioritária sem achados de meningite ou hidrocefalia, e reiniciar o propranolol (B) ou iniciar tricíclicos (D) sem investigar a causa da piora pode mascarar um diagnóstico mais sério. Portanto, a investigação neuroimagem (C) é a conduta inicial mais segura e adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro de cefaleia que evoluiu de enxaqueca hemicraniana episódica (controlada com propranolol) para um padrão mais grave: diário, com despertares noturnos, aumento de intensidade e mudança para caráter holocraniano. Essa progressão sugere uma possível cefaleia crônica ou, mais importante, uma cefaleia secundária que requer exclusão de causas graves (como lesões estruturais, tumores, ou outras patologias intracranianas). A solicitação de ressonância magnética (RM) de encéfalo é fundamental para descartar essas causas secundárias antes de ajustar o tratamento, especialmente quando há piora progressiva e mudança no padrão da dor. A punção lombar (A) é menos prioritária sem achados de meningite ou hidrocefalia, e reiniciar o propranolol (B) ou iniciar tricíclicos (D) sem investigar a causa da piora pode mascarar um diagnóstico mais sério. Portanto, a investigação neuroimagem (C) é a conduta inicial mais segura e adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9fc79944-ffd2-4fe1-9d38-3d1bfefb06b9",
+  "usage": {
+    "completion_tokens": 241,
+    "prompt_tokens": 380,
+    "total_tokens": 621,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

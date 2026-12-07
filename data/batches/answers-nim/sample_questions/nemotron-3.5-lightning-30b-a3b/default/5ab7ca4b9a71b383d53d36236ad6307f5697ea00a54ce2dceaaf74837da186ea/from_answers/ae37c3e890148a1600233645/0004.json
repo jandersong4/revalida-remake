@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:56:07.404696+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_43",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "4dd950b245a1679fc3bf89083ee837500dc3a3265f7a0366eaf54b37cf8a5b9d",
+  "elapsed_seconds": 1.675,
+  "text": "{\"answer\":\"D\",\"justification\":\"O pai apresenta hemoglobina AS (traço falciforme), o que significa que ele é heterozigoto para o gene da hemoglobina S. Na herança mendeliana, um indivíduo heterozigoto tem 50% de chance de transmitir o alelo recessivo (S) e 50% de chance de transmitir o alelo dominante normal (A) para a prole. Portanto, o pai teve 50% de chance de ter transmitido a hemoglobina S para o recém-nascido. As outras alternativas estão incorretas: A e B apresentam chances genéticas erradas para o cenário (o recém-nascido tem 50% de chance de ser AS e 25% de chance de ser SS); C está errada porque a anemia falciforme é herança autossômica, e não ligada ao sexo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O pai apresenta hemoglobina AS (traço falciforme), o que significa que ele é heterozigoto para o gene da hemoglobina S. Na herança mendeliana, um indivíduo heterozigoto tem 50% de chance de transmitir o alelo recessivo (S) e 50% de chance de transmitir o alelo dominante normal (A) para a prole. Portanto, o pai teve 50% de chance de ter transmitido a hemoglobina S para o recém-nascido. As outras alternativas estão incorretas: A e B apresentam chances genéticas erradas para o cenário (o recém-nascido tem 50% de chance de ser AS e 25% de chance de ser SS); C está errada porque a anemia falciforme é herança autossômica, e não ligada ao sexo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b644ed5e-f9a6-413a-a560-63a5cb61b0c0",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 324,
+    "total_tokens": 527,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

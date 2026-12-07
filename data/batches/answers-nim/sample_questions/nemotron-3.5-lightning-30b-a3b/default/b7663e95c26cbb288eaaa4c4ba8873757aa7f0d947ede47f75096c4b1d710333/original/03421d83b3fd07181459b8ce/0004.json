@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:29:55.616528+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8de87e099beeb7d6e0fd4bfdabef70942c213637feb0c7af03df0425b03ea24c",
+  "elapsed_seconds": 1.366,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente tem HIV com carga viral indetectável e boa aderência ao tratamento, o que indica imunocomprometimento controlado, mas ainda assim risco de progressão da infecção por Mycobacterium tuberculosis. O exame de escarro com bacilo álcool ácido positivo (mesmo com cultura não pronta) sugere tuberculose ativa. O tratamento da tuberculose deve ser iniciado imediatamente para evitar complicações e transmissão, sem suspender a terapia antirretroviral (TARV), pois a interrupção do tratamento do HIV pode levar à perda de controle da doença e aumento da carga viral. Portanto, a conduta correta é manter o tratamento do HIV e iniciar o tratamento de tuberculose antes do resultado definitivo da cultura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente tem HIV com carga viral indetectável e boa aderência ao tratamento, o que indica imunocomprometimento controlado, mas ainda assim risco de progressão da infecção por Mycobacterium tuberculosis. O exame de escarro com bacilo álcool ácido positivo (mesmo com cultura não pronta) sugere tuberculose ativa. O tratamento da tuberculose deve ser iniciado imediatamente para evitar complicações e transmissão, sem suspender a terapia antirretroviral (TARV), pois a interrupção do tratamento do HIV pode levar à perda de controle da doença e aumento da carga viral. Portanto, a conduta correta é manter o tratamento do HIV e iniciar o tratamento de tuberculose antes do resultado definitivo da cultura.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0128d441-6d9f-4310-acfe-07ca89f5bff3",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 382,
+    "total_tokens": 550,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

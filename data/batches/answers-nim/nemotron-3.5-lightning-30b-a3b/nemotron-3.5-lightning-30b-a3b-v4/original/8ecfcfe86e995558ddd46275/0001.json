@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:01:07.009175+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_36",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "663b679208f1297f72fdd94cb3d2f38a33cacd25da95a5dd38e61919bf26ac0e",
+  "elapsed_seconds": 5.273,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve uma paciente com início súbito de sintomas gripais (febre alta, tosse, dor de garganta, cefaleia, mialgia e artralgia) há 36 horas, com progressão para sinais de comprometimento respiratório (falta de ar e estertores crepitantes na base pulmonar direita). A presença de estertores crepitantes indica infiltração pulmonar, diferentemente de um simples resfriado ou infecção viral sem sinais de gravidade. A ocorrência de casos semelhantes em outros pacientes da mesma comunidade sugere um surto de etiologia infecciosa. A conduta mais adequada para pneumonia bacteriana comunitária, especialmente em contexto de surto e com achados físicos de base pulmonar, é o uso de antibiótico de amplo espectro como a ceftriaxona, frequentemente associada a amoxicilina para cobertura de pneumococo e outros patógenos comuns. O oseltamivir (A) seria indicado para influenza, mas a presença de estertores e a necessidade de cobertura bacteriana tornam a opção C mais adequada. A tuberculose (B) tem evolução mais crônica e o resfriado comum (D) não justifica os estertores e a febre alta de início súbito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve uma paciente com início súbito de sintomas gripais (febre alta, tosse, dor de garganta, cefaleia, mialgia e artralgia) há 36 horas, com progressão para sinais de comprometimento respiratório (falta de ar e estertores crepitantes na base pulmonar direita). A presença de estertores crepitantes indica infiltração pulmonar, diferentemente de um simples resfriado ou infecção viral sem sinais de gravidade. A ocorrência de casos semelhantes em outros pacientes da mesma comunidade sugere um surto de etiologia infecciosa. A conduta mais adequada para pneumonia bacteriana comunitária, especialmente em contexto de surto e com achados físicos de base pulmonar, é o uso de antibiótico de amplo espectro como a ceftriaxona, frequentemente associada a amoxicilina para cobertura de pneumococo e outros patógenos comuns. O oseltamivir (A) seria indicado para influenza, mas a presença de estertores e a necessidade de cobertura bacteriana tornam a opção C mais adequada. A tuberculose (B) tem evolução mais crônica e o resfriado comum (D) não justifica os estertores e a febre alta de início súbito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1f553138-96ba-4a59-a865-f9c51d019d31",
+  "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 433,
+    "total_tokens": 734,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

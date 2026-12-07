@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2023_1",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "a50fccd6e97a06f09e01dde31497205bd97b8e996df54e5502fd0929248265a8",
+  "timestamp": "2026-11-27T04:19:44.947791+00:00",
+  "raw_response": {
+    "id": "chatcmpl-102ea984-de87-479e-bdf0-daf350907948",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Um paciente de 54 anos, com histórico de cardiopatia isquêmica dilatada, hipertensão e diabetes, apresenta-se em emergência com palpitações e dispneia. O exame físico revela hipotensão (80x62 mmHg), taquicardia irregular (120 bpm) e estertores bibasais. O ECG mostra fibrilação atrial paroxística com alta resposta ventricular e ondas Q patológicas na parede anterior. Considerando a necessidade de avaliação coronariana imediata para manejo da isquemia aguda, qual procedimento é o mais indicado para investigação e possível revascularização?\\nA) cineangiocoronariografia com angioplastia coronária.\\nB) cateterismo cardíaco com estudo eletrofisiológico.\\nC) implante de marca-passo provisório transvenoso.\\nD) aplicação de cardioversão elétrica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795753185,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 189,
+      "prompt_tokens": 582,
+      "total_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-102ea984-de87-479e-bdf0-daf350907948",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Um paciente de 54 anos, com histórico de cardiopatia isquêmica dilatada, hipertensão e diabetes, apresenta-se em emergência com palpitações e dispneia. O exame físico revela hipotensão (80x62 mmHg), taquicardia irregular (120 bpm) e estertores bibasais. O ECG mostra fibrilação atrial paroxística com alta resposta ventricular e ondas Q patológicas na parede anterior. Considerando a necessidade de avaliação coronariana imediata para manejo da isquemia aguda, qual procedimento é o mais indicado para investigação e possível revascularização?\\nA) cineangiocoronariografia com angioplastia coronária.\\nB) cateterismo cardíaco com estudo eletrofisiológico.\\nC) implante de marca-passo provisório transvenoso.\\nD) aplicação de cardioversão elétrica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 582,
+    "total_tokens": 771,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

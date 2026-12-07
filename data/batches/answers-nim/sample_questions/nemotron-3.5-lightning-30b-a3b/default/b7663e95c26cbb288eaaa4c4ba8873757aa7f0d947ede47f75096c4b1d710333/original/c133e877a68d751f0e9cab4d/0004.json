@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:29:34.210506+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "379753f0923f5d48999b486e506619ea8374a64f12268a479f70998f0f262673",
+  "elapsed_seconds": 1.68,
+  "text": "{\"answer\":\"A\",\"justification\":\"De acordo com o protocolo de reanimação neonatal (NRP - Neonatal Resuscitation Program), após as manobras iniciais de secagem, posicionamento, aspiração de vias aéreas e estimulação, se o recém-nascido continuar com respiração irregular e frequência cardíaca abaixo de 100 bpm após 30 segundos, a conduta seguinte é a ventilação com pressão positiva (PPV) usando máscara facial. A frequência cardíaca de 80 bpm indica hipóxia e a necessidade de oxigenação e ventilação adequadas para melhorar a perfusão. A massagem cardíaca (B) só é indicada se a frequência cardíaca permanecer abaixo de 60 bpm após 30 segundos de ventilação eficaz. A intubação (C) e a aspiração traqueal (D) não são as primeiras condutas quando a ventilação com máscara ainda não foi tentada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "De acordo com o protocolo de reanimação neonatal (NRP - Neonatal Resuscitation Program), após as manobras iniciais de secagem, posicionamento, aspiração de vias aéreas e estimulação, se o recém-nascido continuar com respiração irregular e frequência cardíaca abaixo de 100 bpm após 30 segundos, a conduta seguinte é a ventilação com pressão positiva (PPV) usando máscara facial. A frequência cardíaca de 80 bpm indica hipóxia e a necessidade de oxigenação e ventilação adequadas para melhorar a perfusão. A massagem cardíaca (B) só é indicada se a frequência cardíaca permanecer abaixo de 60 bpm após 30 segundos de ventilação eficaz. A intubação (C) e a aspiração traqueal (D) não são as primeiras condutas quando a ventilação com máscara ainda não foi tentada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-109e98a8-3796-44ba-8400-2cc9c4fe1e63",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 393,
+    "total_tokens": 620,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

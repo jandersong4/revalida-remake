@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:04:11.734286+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f143b9e4512002670f27a71e07742fc712d82b884430bcf36eff1f41099a3c24",
+  "elapsed_seconds": 4.383,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta sintomas característicos de asma brônquica: tosse noturna, chiado no peito, sintomas desencadeados por atividade física e obstrução reversível das vias aéreas na espirometria. De acordo com as diretrizes atuais de manejo da asma (GINA), o tratamento de primeira linha para pacientes com sintomas frequentes (mais de 2 dias por semana) ou exacerbações é o uso de corticoide inalatório (CORT) como controle base, associado a um beta-agonista de curta duração (SABA) para alívio dos sintomas. No entanto, a alternativa A descreve o uso de antileucotrieno via oral diariamente associado a corticoide inalatório durante as exacerbações. Embora o padrão ideal seja o CORT inalatório diário, a alternativa A é a única que inclui o uso diário de um agente de controle (antileucotrieno) e a associação com corticoide inalatório para exacerbações, alinhando-se ao conceito de terapia de controle base mais alívio, diferentemente das outras opções que utilizam LABA sem CORT base (arriscado) ou CORT oral (evitado por toxicidade).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sintomas característicos de asma brônquica: tosse noturna, chiado no peito, sintomas desencadeados por atividade física e obstrução reversível das vias aéreas na espirometria. De acordo com as diretrizes atuais de manejo da asma (GINA), o tratamento de primeira linha para pacientes com sintomas frequentes (mais de 2 dias por semana) ou exacerbações é o uso de corticoide inalatório (CORT) como controle base, associado a um beta-agonista de curta duração (SABA) para alívio dos sintomas. No entanto, a alternativa A descreve o uso de antileucotrieno via oral diariamente associado a corticoide inalatório durante as exacerbações. Embora o padrão ideal seja o CORT inalatório diário, a alternativa A é a única que inclui o uso diário de um agente de controle (antileucotrieno) e a associação com corticoide inalatório para exacerbações, alinhando-se ao conceito de terapia de controle base mais alívio, diferentemente das outras opções que utilizam LABA sem CORT base (arriscado) ou CORT oral (evitado por toxicidade).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-23e57ee9-07ec-4457-bb62-673506e2de04",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 489,
+    "total_tokens": 779,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:53.230942+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e7c270bb53ebc921d6dc1b7a41c89f9ea376c943dd07dbba96bb724cf646145a",
+  "elapsed_seconds": 3.269,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta sinais de exacerbação grave de DPOC (tosse produtiva purulenta, febre, piora da dispneia) com hipoxemia significativa (SatO2 de 87% em ar ambiente) e taquipneia (32 irpm). Este quadro exige manejo imediato em ambiente hospitalar (internação). A prioridade terapêutica é a correção da hipoxemia (oxigenoterapia) e o tratamento da infecção respiratória aguda (antibioticoterapia intravenosa, dada a gravidade e a necessidade de cobertura rápida). A cultura de escarro é essencial para guiar a terapia antimicrobiana, mas não deve atrasar o início do tratamento empírico inicial. As outras opções são inadequadas: B foca apenas em corticoide e drenagem, ignorando a infecção bacteriana evidente; C é inadequada por ser ambulatorial e não tratar a hipoxemia grave; D atrasa o tratamento vital, pois o quadro é instável e requer intervenção imediata, não apenas investigação diagnóstica inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta sinais de exacerbação grave de DPOC (tosse produtiva purulenta, febre, piora da dispneia) com hipoxemia significativa (SatO2 de 87% em ar ambiente) e taquipneia (32 irpm). Este quadro exige manejo imediato em ambiente hospitalar (internação). A prioridade terapêutica é a correção da hipoxemia (oxigenoterapia) e o tratamento da infecção respiratória aguda (antibioticoterapia intravenosa, dada a gravidade e a necessidade de cobertura rápida). A cultura de escarro é essencial para guiar a terapia antimicrobiana, mas não deve atrasar o início do tratamento empírico inicial. As outras opções são inadequadas: B foca apenas em corticoide e drenagem, ignorando a infecção bacteriana evidente; C é inadequada por ser ambulatorial e não tratar a hipoxemia grave; D atrasa o tratamento vital, pois o quadro é instável e requer intervenção imediata, não apenas investigação diagnóstica inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2e449590-84fe-44aa-8f0b-55716ad6f6e3",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 408,
+    "total_tokens": 648,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

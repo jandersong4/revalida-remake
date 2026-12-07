@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:59.620286+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a15e571d8b681726a3276d29076dea829725836baa53f6a96808147b75bdf1f8",
+  "elapsed_seconds": 6.045,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta quadro clínico sugestivo de dengue (febre, cefaleia, dor retro-orbital, mialgia, exantema maculopapular) e resultado positivo para antígeno NS1. A presença de 15 petéquias na Prova do Laço indica sangramento, mas a classificação de risco (Grupo A ou B) depende da presença de sinais de alarme ou choque. O Grupo A (dengue sem sinais de alarme) permite acompanhamento ambulatorial com hidratação oral. O Grupo B (dengue com sinais de alarme ou sinais de gravidade) requer monitorização mais rigorosa. Embora o paciente tenha petéquias, a descrição não menciona sinais de alarme (dor abdominal intensa, vômitos persistentes, letargia, sangramentos em mucosas, hepatomegalia, etc.). No entanto, a presença de petéquias e a necessidade de monitoramento inicial em um pronto atendimento, especialmente em crianças, justifica a solicitação de hemograma para avaliar plaquetopenia e hematócrito, e a manutenção em observação (não necessariamente internação imediata, mas monitoramento clínico) até a estabilização laboratorial. A opção C (Grupo B: solicitar hemograma e manter em observação até obtenção do resultado do exame) é a mais prudente no contexto de pronto atendimento, pois a presença de petéquias, mesmo que leves, exige avaliação laboratorial e monitoramento mais atento do que o Grupo A, mas ainda não justifica a internação imediata de 48h (Opção D), que é reservada para casos mais graves ou com sinais de alarme estabelecidos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clínico sugestivo de dengue (febre, cefaleia, dor retro-orbital, mialgia, exantema maculopapular) e resultado positivo para antígeno NS1. A presença de 15 petéquias na Prova do Laço indica sangramento, mas a classificação de risco (Grupo A ou B) depende da presença de sinais de alarme ou choque. O Grupo A (dengue sem sinais de alarme) permite acompanhamento ambulatorial com hidratação oral. O Grupo B (dengue com sinais de alarme ou sinais de gravidade) requer monitorização mais rigorosa. Embora o paciente tenha petéquias, a descrição não menciona sinais de alarme (dor abdominal intensa, vômitos persistentes, letargia, sangramentos em mucosas, hepatomegalia, etc.). No entanto, a presença de petéquias e a necessidade de monitoramento inicial em um pronto atendimento, especialmente em crianças, justifica a solicitação de hemograma para avaliar plaquetopenia e hematócrito, e a manutenção em observação (não necessariamente internação imediata, mas monitoramento clínico) até a estabilização laboratorial. A opção C (Grupo B: solicitar hemograma e manter em observação até obtenção do resultado do exame) é a mais prudente no contexto de pronto atendimento, pois a presença de petéquias, mesmo que leves, exige avaliação laboratorial e monitoramento mais atento do que o Grupo A, mas ainda não justifica a internação imediata de 48h (Opção D), que é reservada para casos mais graves ou com sinais de alarme estabelecidos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-788971a2-f119-4f19-b4e4-bfa9b42a8813",
+  "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 365,
+    "total_tokens": 723,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

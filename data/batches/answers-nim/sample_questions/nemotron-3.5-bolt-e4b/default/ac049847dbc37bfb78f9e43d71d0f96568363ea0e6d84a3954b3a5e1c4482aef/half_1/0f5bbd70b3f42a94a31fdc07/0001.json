@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:03.042068+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "319361a36e92cae2e22589cf65125d8f409462ea4ae591ce7e9991cd1f48fc13",
+  "elapsed_seconds": 4.516,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente teve um pólipo adenomatoso com displasia de baixo grau e margens comprometidas. De acordo com as diretrizes atuais (como as da Sociedade Brasileira de Coloproctologia e diretrizes internacionais), pólipos adenomatosos com displasia de baixo grau, especialmente quando a margem é comprometida, geralmente são classificados como de risco baixo a intermediário, mas o seguimento inicial mais conservador e de baixo risco é a colonoscopia em intervalos mais longos, tipicamente anuais ou bienais, dependendo da estratificação de risco completa. No contexto de uma questão de múltipla escolha onde a opção A (risco baixo; colonoscopia anual) é apresentada, ela reflete o manejo mais comum para lesões de baixo risco/intermediário após polipectomia, visando a vigilância endoscópica. A opção B (risco moderado; colonoscopia anual) é mais apropriada para lesões de risco moderado/alto (ex: displasia de alto grau ou pólipos maiores). A opção C e D (uso de SOF) são menos preferíveis como seguimento primário após polipectomia, pois a colonoscopia é o padrão-ouro para avaliar a recorrência e a presença de novas lesões. Dado o baixo grau de displasia, o risco é classificado como baixo, e a colonoscopia anual é um seguimento seguro e recomendado para monitorar a recorrência.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente teve um pólipo adenomatoso com displasia de baixo grau e margens comprometidas. De acordo com as diretrizes atuais (como as da Sociedade Brasileira de Coloproctologia e diretrizes internacionais), pólipos adenomatosos com displasia de baixo grau, especialmente quando a margem é comprometida, geralmente são classificados como de risco baixo a intermediário, mas o seguimento inicial mais conservador e de baixo risco é a colonoscopia em intervalos mais longos, tipicamente anuais ou bienais, dependendo da estratificação de risco completa. No contexto de uma questão de múltipla escolha onde a opção A (risco baixo; colonoscopia anual) é apresentada, ela reflete o manejo mais comum para lesões de baixo risco/intermediário após polipectomia, visando a vigilância endoscópica. A opção B (risco moderado; colonoscopia anual) é mais apropriada para lesões de risco moderado/alto (ex: displasia de alto grau ou pólipos maiores). A opção C e D (uso de SOF) são menos preferíveis como seguimento primário após polipectomia, pois a colonoscopia é o padrão-ouro para avaliar a recorrência e a presença de novas lesões. Dado o baixo grau de displasia, o risco é classificado como baixo, e a colonoscopia anual é um seguimento seguro e recomendado para monitorar a recorrência.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-89831aa5-877a-4678-8722-ce26a682c386",
+  "usage": {
+    "completion_tokens": 314,
+    "prompt_tokens": 354,
+    "total_tokens": 668,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

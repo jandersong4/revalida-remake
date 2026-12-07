@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:38.221291+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_81",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b9475e8aa8e5d0dff0b2141c37d748d8e8807f579cde5ca7358933649dcea5c4",
+  "elapsed_seconds": 2.818,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é Rh negativo (O negativo) e o parceiro é Rh positivo (A positivo). Em gestações com risco de sensibilização Rh (mãe Rh negativo e pai Rh positivo), a profilaxia com imunoglobulina anti-D (RhoGAM) deve ser administrada rotineiramente, preferencialmente no 28º semana de gestação, ou em qualquer momento após a ocorrência de eventos que possam levar à sensibilização (como sangramento, trauma, ou parto). Como ela não tem cartão pré-natal e não tem exames, o primeiro passo é iniciar o acompanhamento pré-natal e, simultaneamente, realizar a dosagem de anticorpos irregulares para avaliar se houve sensibilização prévia. A imunização deve ser feita antes da confirmação de anticorpos irregulares, seguindo o protocolo de profilaxia, e o acompanhamento laboratorial deve ser feito após a profilaxia para monitorar a resposta imunológica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é Rh negativo (O negativo) e o parceiro é Rh positivo (A positivo). Em gestações com risco de sensibilização Rh (mãe Rh negativo e pai Rh positivo), a profilaxia com imunoglobulina anti-D (RhoGAM) deve ser administrada rotineiramente, preferencialmente no 28º semana de gestação, ou em qualquer momento após a ocorrência de eventos que possam levar à sensibilização (como sangramento, trauma, ou parto). Como ela não tem cartão pré-natal e não tem exames, o primeiro passo é iniciar o acompanhamento pré-natal e, simultaneamente, realizar a dosagem de anticorpos irregulares para avaliar se houve sensibilização prévia. A imunização deve ser feita antes da confirmação de anticorpos irregulares, seguindo o protocolo de profilaxia, e o acompanhamento laboratorial deve ser feito após a profilaxia para monitorar a resposta imunológica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f7ba7ad3-9731-4764-a147-6fa001b247b0",
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 400,
+    "total_tokens": 607,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

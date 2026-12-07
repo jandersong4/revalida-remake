@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:06.375192+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_42",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "23beafdd832a64461c3e11f90a714742960e84951d83503f15e7abfdd8dd174e",
+  "elapsed_seconds": 3.941,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta quadro clínico sugestivo de diverticulite aguda (dor em flanco/fossa ilíaca esquerda, febre, calafrios, leucocitose com desvio à esquerda) em um contexto de histórico de diverticulose. Embora o paciente esteja preocupado com recidiva de câncer de próstata, os sintomas agudos e os achados laboratoriais apontam primariamente para um processo inflamatório agudo. A Tomografia Computadorizada (TC) de abdome com contraste é o exame de escolha padrão-ouro para o diagnóstico, estadiamento e avaliação de complicações da diverticulite aguda (como abscesso, perfuração ou flegmão), sendo mais sensível e específica que a colonoscopia neste cenário agudo. A colonoscopia (A) é contraindicada em fase aguda de diverticulite por risco de perfuração. O PET-TC (B) é excessivamente invasivo e não é o exame inicial para diverticulite. As radiografias simples (D) são pouco sensíveis para confirmar diverticulite aguda e não avaliam complicações ou a extensão da inflamação como a TC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta quadro clínico sugestivo de diverticulite aguda (dor em flanco/fossa ilíaca esquerda, febre, calafrios, leucocitose com desvio à esquerda) em um contexto de histórico de diverticulose. Embora o paciente esteja preocupado com recidiva de câncer de próstata, os sintomas agudos e os achados laboratoriais apontam primariamente para um processo inflamatório agudo. A Tomografia Computadorizada (TC) de abdome com contraste é o exame de escolha padrão-ouro para o diagnóstico, estadiamento e avaliação de complicações da diverticulite aguda (como abscesso, perfuração ou flegmão), sendo mais sensível e específica que a colonoscopia neste cenário agudo. A colonoscopia (A) é contraindicada em fase aguda de diverticulite por risco de perfuração. O PET-TC (B) é excessivamente invasivo e não é o exame inicial para diverticulite. As radiografias simples (D) são pouco sensíveis para confirmar diverticulite aguda e não avaliam complicações ou a extensão da inflamação como a TC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2d1b7671-ca68-43f8-bbd9-2d9945cfb46c",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 554,
+    "total_tokens": 808,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

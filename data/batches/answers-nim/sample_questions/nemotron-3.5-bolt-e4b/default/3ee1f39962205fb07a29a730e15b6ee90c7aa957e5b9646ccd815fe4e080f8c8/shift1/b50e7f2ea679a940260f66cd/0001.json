@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:15:47.209999+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_40",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "59dd1b6a8f5843da412e3a57bf16413ec79db72819f07bd9029d664e5c064b1c",
+  "elapsed_seconds": 2.75,
+  "text": "{\"answer\": \"B\", \"justification\": \"A combinação de AgHBs reagente, Anti-HBc total reagente e Anti-HBs não reagente é classicamente indicativa de infecção crônica pelo vírus da hepatite B (HBV), pois o corpo já foi exposto ao vírus (Anti-HBc positivo) e está produzindo antígenos virais (AgHBs positivo), sem ter desenvolvido proteção imunológica (Anti-HBs negativo). Em gestantes, a infecção crônica exige monitoramento rigoroso. A conduta correta é solicitar exames mais específicos (como HBeAg, HBV DNA quantitativo) para avaliar a replicação viral e o risco de transmissão vertical, e encaminhar para pré-natal de alto risco, conforme diretrizes clínicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A combinação de AgHBs reagente, Anti-HBc total reagente e Anti-HBs não reagente é classicamente indicativa de infecção crônica pelo vírus da hepatite B (HBV), pois o corpo já foi exposto ao vírus (Anti-HBc positivo) e está produzindo antígenos virais (AgHBs positivo), sem ter desenvolvido proteção imunológica (Anti-HBs negativo). Em gestantes, a infecção crônica exige monitoramento rigoroso. A conduta correta é solicitar exames mais específicos (como HBeAg, HBV DNA quantitativo) para avaliar a replicação viral e o risco de transmissão vertical, e encaminhar para pré-natal de alto risco, conforme diretrizes clínicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2c1ebfcc-7e9e-40aa-9cf0-1685a976f53c",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 484,
+    "total_tokens": 652,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

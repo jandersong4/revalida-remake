@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:43:16.882278+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9fc75bfb3722c3d8bc0a2712a82f8c1ea7b9e8154800081ba5a5102c6454df70",
+  "elapsed_seconds": 2.3,
+  "text": "{\"answer\":\"D\",\"justification\":\"A alternativa D é a correta porque segue as diretrizes atuais do suporte avançado de vida (SAL) em pediatria, que recomendam a avaliação da responsividade, chamada por ajuda e, em seguida, a verificação simultânea do pulso carotídeo e da respiração. Caso o pulso carotídeo seja ausente ou menor que 60 bpm com sinais de perfusão comprometida, deve-se iniciar imediatamente as compressões torácicas com a proporção de 30 compressões para 2 ventilações. As outras alternativas contêm incorreções: A e B sugerem a proporção antiga de 15:2 (atualizada para 30:2); B e C indicam o pulso radial, que não é o local recomendado para avaliação de pulso em parada cardiorrespiratória pediátrica, sendo o carotídeo o padrão-ouro para avaliação rápida em adolescentes e adultos, e em crianças quando sozinho; C também incorretamente coloca a chamada por ajuda após a avaliação da responsividade, quando o protocolo padrão é chamar por ajuda imediatamente após constatar a falta de responsividade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A alternativa D é a correta porque segue as diretrizes atuais do suporte avançado de vida (SAL) em pediatria, que recomendam a avaliação da responsividade, chamada por ajuda e, em seguida, a verificação simultânea do pulso carotídeo e da respiração. Caso o pulso carotídeo seja ausente ou menor que 60 bpm com sinais de perfusão comprometida, deve-se iniciar imediatamente as compressões torácicas com a proporção de 30 compressões para 2 ventilações. As outras alternativas contêm incorreções: A e B sugerem a proporção antiga de 15:2 (atualizada para 30:2); B e C indicam o pulso radial, que não é o local recomendado para avaliação de pulso em parada cardiorrespiratória pediátrica, sendo o carotídeo o padrão-ouro para avaliação rápida em adolescentes e adultos, e em crianças quando sozinho; C também incorretamente coloca a chamada por ajuda após a avaliação da responsividade, quando o protocolo padrão é chamar por ajuda imediatamente após constatar a falta de responsividade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-6346c195-d361-4710-84e1-30fd2a5a0b61",
+  "usage": {
+    "completion_tokens": 270,
+    "prompt_tokens": 467,
+    "total_tokens": 737,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

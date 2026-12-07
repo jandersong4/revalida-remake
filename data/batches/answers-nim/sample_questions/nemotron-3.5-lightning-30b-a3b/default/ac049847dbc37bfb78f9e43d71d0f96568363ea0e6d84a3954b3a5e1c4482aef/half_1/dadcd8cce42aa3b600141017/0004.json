@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:11:23.876000+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_72",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9556ba43c4a0a8a3bd3e1b110aee36efd72ff41fa7e192b748736da4bd013296",
+  "elapsed_seconds": 1.375,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais de alarme para dengue grave, especificamente dor abdominal persistente e vômitos recorrentes, além de petéquias e sinais de comprometimento hemodinâmico (pressão arterial baixa e taquicardia). Embora não haja choque ainda, a presença de dor abdominal e vômitos múltiplos nos últimos 6 horas classifica o paciente no Grupo B, exigindo solicitação de hemograma e observação hospitalar para monitoramento de sinais de progressão para choque e complicações, conforme protocolo do Revalida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de alarme para dengue grave, especificamente dor abdominal persistente e vômitos recorrentes, além de petéquias e sinais de comprometimento hemodinâmico (pressão arterial baixa e taquicardia). Embora não haja choque ainda, a presença de dor abdominal e vômitos múltiplos nos últimos 6 horas classifica o paciente no Grupo B, exigindo solicitação de hemograma e observação hospitalar para monitoramento de sinais de progressão para choque e complicações, conforme protocolo do Revalida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3f52272d-d0a1-46f8-86d9-09e19b0cfdfd",
+  "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 440,
+    "total_tokens": 570,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

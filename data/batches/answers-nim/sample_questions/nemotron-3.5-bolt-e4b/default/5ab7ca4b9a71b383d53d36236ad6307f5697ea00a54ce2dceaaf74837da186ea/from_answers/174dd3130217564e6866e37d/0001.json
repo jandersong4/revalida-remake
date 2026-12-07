@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:39.094458+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bd13ce01136a6e614a99d8e41811de0682c5ec353a6e29113c242e304b6fb251",
+  "elapsed_seconds": 3.028,
+  "text": "{\"answer\": \"B\", \"justification\": \"A diminuição súbita dos murmúrios vesiculares em ambos os pulmões e a ausência de elevação torácica bilateral após intubação de emergência são sinais clássicos de falha na ventilação/intubação (ex: tubo mal posicionado, cuff sem vedação, obstrução). Em um paciente instável em reanimação, a prioridade absoluta é garantir a via aérea e a oxigenação. A checagem imediata da posição do tubo (ausculta bilateral, capnografia, radiografia posterior, se possível, mas a checagem clínica é imediata) é mais urgente do que solicitar exames de imagem (A) ou intervir em pneumotórax/derrame (C e D), que seriam diagnósticos secundários se a ventilação não estiver garantida.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A diminuição súbita dos murmúrios vesiculares em ambos os pulmões e a ausência de elevação torácica bilateral após intubação de emergência são sinais clássicos de falha na ventilação/intubação (ex: tubo mal posicionado, cuff sem vedação, obstrução). Em um paciente instável em reanimação, a prioridade absoluta é garantir a via aérea e a oxigenação. A checagem imediata da posição do tubo (ausculta bilateral, capnografia, radiografia posterior, se possível, mas a checagem clínica é imediata) é mais urgente do que solicitar exames de imagem (A) ou intervir em pneumotórax/derrame (C e D), que seriam diagnósticos secundários se a ventilação não estiver garantida.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-772e3bee-dfe8-4be1-8687-876eb68428e5",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 285,
+    "total_tokens": 472,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

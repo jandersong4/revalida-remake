@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:31.903762+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efdde231506cde18646a4146f9e082154d66ec90c78b2eeb088fba504968a258",
+  "elapsed_seconds": 3.002,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente deseja contracepção no momento, mas mantém o desejo reprodutivo futuro. Métodos hormonais (pílulas, anel, adesivo) são altamente eficazes para prevenir a gravidez e são reversíveis, adequados para quem planeja engravidar no futuro. Além disso, a orientação deve incluir a proteção contra ISTs, o que exige o uso concomitante de preservativo. As opções A (laqueadura), C (DIU de cobre - embora reversível, não protege contra ISTs) e D (vasectomia) são métodos definitivos e não se adequam ao desejo reprodutivo futuro da paciente. O DIU hormonal também seria uma opção reversível, mas a combinação hormonal + preservativo é a mais completa para atender a todos os requisitos (eficácia contraceptiva + proteção IST + reversibilidade).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente deseja contracepção no momento, mas mantém o desejo reprodutivo futuro. Métodos hormonais (pílulas, anel, adesivo) são altamente eficazes para prevenir a gravidez e são reversíveis, adequados para quem planeja engravidar no futuro. Além disso, a orientação deve incluir a proteção contra ISTs, o que exige o uso concomitante de preservativo. As opções A (laqueadura), C (DIU de cobre - embora reversível, não protege contra ISTs) e D (vasectomia) são métodos definitivos e não se adequam ao desejo reprodutivo futuro da paciente. O DIU hormonal também seria uma opção reversível, mas a combinação hormonal + preservativo é a mais completa para atender a todos os requisitos (eficácia contraceptiva + proteção IST + reversibilidade).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8ce85afd-9860-42b4-9b0c-40a469ca8e9a",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 308,
+    "total_tokens": 495,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

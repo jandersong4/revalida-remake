@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-11-12T15:17:32.024361+00:00",
+  "authorized_change": "User requested the two columns in canonical data/2025.csv and data/2025.xlsx on 2026-11-12",
+  "transformation": "CoNLL-U #text defines boundaries; existing enunciado supplies literal spans; join with empty string reproduces the stem",
+  "sha256_before": {
+    "data/2025.csv": "46cb0805d348f3e5ee6f4eca511ee492c03dcdaaeb65bb7208a43c0b87f7a507",
+    "data/2025.xlsx": "ece2e7c4017526f61955029393690b604228a87adffb4757d6426278819cf191",
+    "data/Frases_prova_2025.conllu": "1c4aa9dfbc89040ee22ba6ae70a6777633f551df8ee9fd12a1ac5dce8fa6d993"
+  },
+  "sha256_after": {
+    "data/2025.csv": "a265cb19473f4c6475f3977b464a2122835cadc851c6b7ad810c502d650e1f67",
+    "data/2025.xlsx": "be1e91a3d9eaec92cd0f1507155c046e95f70bd8776173879618879e23664abb"
+  },
+  "counts": {
+    "questions": 100,
+    "parser_sentences_total": 809,
+    "enunciado_segments_total": 468,
+    "last_parser_sentence_contains_option": 52,
+    "questions_with_image_marker": 2,
+    "questions_with_table": 10
+  },
+  "columns_added": [
+    "enunciado__sentences",
+    "enunciado__sentences_count"
+  ],
+  "notes": [
+    "The 12 preexisting columns and 100 row order are unchanged in each file.",
+    "XLSX images cells already follow the Excel 32767-character limit; CSV preserves its existing full image field."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:30:59.278195+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6c847f83b25f4a2b0a431405454c28e633033a12b0ae418eb53c02b527b9b08b",
+  "elapsed_seconds": 4.467,
+  "text": "{\"answer\": \"C\", \"justification\": \"A glicemia de jejum de 130 mg/dL em gestantes, mesmo sem sintomas e sem histórico prévio, é sugestiva de diabetes gestacional (DG) ou diabetes pré-existente não diagnosticado. As diretrizes atuais (como as do Ministério da Saúde e da ADA) recomendam o rastreio do DG tipicamente entre 24 e 28 semanas. No entanto, quando há valores de glicemia de jejum $\\\\ge 126 \\\\text{ mg/dL}$ (ou $\\\\ge 130 \\\\text{ mg/dL}$ em alguns protocolos mais rigorosos para confirmação inicial), o diagnóstico de diabetes deve ser estabelecido antes das 24 semanas, pois o manejo é diferente. A conduta mais adequada é confirmar o diagnóstico com uma Teste de Tolerância à Glicose Oral (TTGO) de 75g imediatamente, e não esperar até 26 semanas (opção D). A opção A e B são incorretas porque o diagnóstico de DG só é feito após o rastreio padrão (geralmente entre 24-28 semanas) ou após confirmação laboratorial, e não apenas com base em um valor isolado de jejum. A confirmação imediata com TTGO é necessária para definir o manejo adequado (dieta/exercício vs. insulina) e se há necessidade de encaminhamento imediato ao alto risco.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A glicemia de jejum de 130 mg/dL em gestantes, mesmo sem sintomas e sem histórico prévio, é sugestiva de diabetes gestacional (DG) ou diabetes pré-existente não diagnosticado. As diretrizes atuais (como as do Ministério da Saúde e da ADA) recomendam o rastreio do DG tipicamente entre 24 e 28 semanas. No entanto, quando há valores de glicemia de jejum $\\ge 126 \\text{ mg/dL}$ (ou $\\ge 130 \\text{ mg/dL}$ em alguns protocolos mais rigorosos para confirmação inicial), o diagnóstico de diabetes deve ser estabelecido antes das 24 semanas, pois o manejo é diferente. A conduta mais adequada é confirmar o diagnóstico com uma Teste de Tolerância à Glicose Oral (TTGO) de 75g imediatamente, e não esperar até 26 semanas (opção D). A opção A e B são incorretas porque o diagnóstico de DG só é feito após o rastreio padrão (geralmente entre 24-28 semanas) ou após confirmação laboratorial, e não apenas com base em um valor isolado de jejum. A confirmação imediata com TTGO é necessária para definir o manejo adequado (dieta/exercício vs. insulina) e se há necessidade de encaminhamento imediato ao alto risco.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a5e56711-1114-4489-8472-283bcb9468fc",
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 367,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

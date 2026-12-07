@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:56.840375+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "83fdbb62f0e82266ac73b5525828bb9c0d1787abb83a61ab5e38211357d87943",
+  "elapsed_seconds": 2.39,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro de dor abdominal aguda em baixo ventre, náuseas/vômitos, sinais de instabilidade hemodinâmica (PA 100x55 mmHg, FC 110 bpm) e dor à descompressão brusca em fossa ilíaca direita. O histórico menstrual (DUM há 7 semanas) indica gestação. A combinação de gestação (7 semanas), dor abdominal aguda, sinais de irritação peritoneal (descompressão brusca positiva) e instabilidade hemodinâmica é altamente sugestiva de gestação ectópica rota. A gestação ectópica rota é uma emergência obstétrica/ginecológica que requer intervenção cirúrgica imediata para controle hemorrágico e resolução da patologia, sendo a conduta correta a cirurgia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de dor abdominal aguda em baixo ventre, náuseas/vômitos, sinais de instabilidade hemodinâmica (PA 100x55 mmHg, FC 110 bpm) e dor à descompressão brusca em fossa ilíaca direita. O histórico menstrual (DUM há 7 semanas) indica gestação. A combinação de gestação (7 semanas), dor abdominal aguda, sinais de irritação peritoneal (descompressão brusca positiva) e instabilidade hemodinâmica é altamente sugestiva de gestação ectópica rota. A gestação ectópica rota é uma emergência obstétrica/ginecológica que requer intervenção cirúrgica imediata para controle hemorrágico e resolução da patologia, sendo a conduta correta a cirurgia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c51ed351-e556-43b8-a5f4-f6d11ee671d2",
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 575,
+    "total_tokens": 756,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:27.808962+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "67ffc9cf23878b3b7ab1c274cedfd4fff033ed95b0ab3b2ebf9a31537ab67f97",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente tem HIV com carga viral indetectável e boa aderência ao tratamento, o que indica imunossupressão controlada. A ausência de bacilo álcool ácido no escarro (exame inicial) e o fato de a cultura ainda não estar pronta não justificam a suspensão do tratamento antirretroviral. O tratamento da tuberculose deve ser iniciado precocemente (geralmente com base no exame clínico e de imagem, mesmo antes da cultura) para evitar progressão da doença, especialmente em pacientes imunocomprometidos. Suspender o ART seria prejudicial e vai contra os princípios de manejo de HIV. Portanto, a conduta correta é manter o tratamento do HIV e iniciar o tratamento da tuberculose de forma empírica, aguardando a cultura para ajustes terapêuticos futuros.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente tem HIV com carga viral indetectável e boa aderência ao tratamento, o que indica imunossupressão controlada. A ausência de bacilo álcool ácido no escarro (exame inicial) e o fato de a cultura ainda não estar pronta não justificam a suspensão do tratamento antirretroviral. O tratamento da tuberculose deve ser iniciado precocemente (geralmente com base no exame clínico e de imagem, mesmo antes da cultura) para evitar progressão da doença, especialmente em pacientes imunocomprometidos. Suspender o ART seria prejudicial e vai contra os princípios de manejo de HIV. Portanto, a conduta correta é manter o tratamento do HIV e iniciar o tratamento da tuberculose de forma empírica, aguardando a cultura para ajustes terapêuticos futuros.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f46bb744-0d3b-4ffc-8f41-a7abeaea61c8",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 399,
+    "total_tokens": 591,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

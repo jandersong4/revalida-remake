@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:47:13.137532+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0b71697918f387a8a3ff3166fd5099c8188fb8675d57c35d256e53630aa44cba",
+  "elapsed_seconds": 1.898,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de choque hipovolêmico grave com suspeita de hemorragia retroperitoneal, provavelmente decorrente de fratura pélvica (indicado pela instabilidade pélvica e equimose inguinal). A conduta inicial padrão ouro no trauma grave com suspeita de lesão pélvica é a estabilização da pelve com cinta ou lençol, que ajuda a tamponar o sangramento e reduzir o deslocamento ósseo. Além disso, dada a instabilidade hemodinâmica persistente após cristaloides, a indicação precoce de infusão de hemocomponentes (bolus de sangue) é essencial para reposição de volume e correção da coagulopatia traumática, seguindo o protocolo de danos controlados. A radiografia (A) é importante, mas a estabilização e o controle da hemorragia são prioritários. A cirurgia (C) pode ser necessária posteriormente, mas a estabilização inicial e a reposição de sangue são as condutas imediatas. A opção D subestima a gravidade e a necessidade de hemocomponentes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de choque hipovolêmico grave com suspeita de hemorragia retroperitoneal, provavelmente decorrente de fratura pélvica (indicado pela instabilidade pélvica e equimose inguinal). A conduta inicial padrão ouro no trauma grave com suspeita de lesão pélvica é a estabilização da pelve com cinta ou lençol, que ajuda a tamponar o sangramento e reduzir o deslocamento ósseo. Além disso, dada a instabilidade hemodinâmica persistente após cristaloides, a indicação precoce de infusão de hemocomponentes (bolus de sangue) é essencial para reposição de volume e correção da coagulopatia traumática, seguindo o protocolo de danos controlados. A radiografia (A) é importante, mas a estabilização e o controle da hemorragia são prioritários. A cirurgia (C) pode ser necessária posteriormente, mas a estabilização inicial e a reposição de sangue são as condutas imediatas. A opção D subestima a gravidade e a necessidade de hemocomponentes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-850f678e-3a1b-4a00-9056-7da8447b5550",
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 441,
+    "total_tokens": 709,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

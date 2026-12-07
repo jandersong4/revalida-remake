@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:15:16.275121+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "940e7ab31a8a74ad76ff2372ebae4e3df961178fbf122dd9f2a4246d8d56e830",
+  "elapsed_seconds": 3.524,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta disfagia progressiva e perda de peso associadas a uma estenose benigna do terço distal do esôfago, confirmada por endoscopia sem sinais de malignidade. A conduta inicial para estenoses benignas é a dilatação endoscópica, que visa restaurar a luz esofágica e aliviar a disfagia. Além disso, o histórico de pirose e regurgitação crônicas sugere doença do refluxo gastroesofágico (DRGE), que pode ser a causa ou um fator contribuinte para a estenose. O tratamento medicamentoso com inibidor de bomba de prótons (IBP) é fundamental para controlar o refluxo, promover a cicatrização da estenose e prevenir recidivas. As opções A (esofagectomia) e C (fundoplicatura imediata) são procedimentos cirúrgicos invasivos e desnecessários em estenose benigna não maligna. A opção B (toxina botulínica) é mais indicada para esofagoespasmo, e não primariamente para estenose mecânica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta disfagia progressiva e perda de peso associadas a uma estenose benigna do terço distal do esôfago, confirmada por endoscopia sem sinais de malignidade. A conduta inicial para estenoses benignas é a dilatação endoscópica, que visa restaurar a luz esofágica e aliviar a disfagia. Além disso, o histórico de pirose e regurgitação crônicas sugere doença do refluxo gastroesofágico (DRGE), que pode ser a causa ou um fator contribuinte para a estenose. O tratamento medicamentoso com inibidor de bomba de prótons (IBP) é fundamental para controlar o refluxo, promover a cicatrização da estenose e prevenir recidivas. As opções A (esofagectomia) e C (fundoplicatura imediata) são procedimentos cirúrgicos invasivos e desnecessários em estenose benigna não maligna. A opção B (toxina botulínica) é mais indicada para esofagoespasmo, e não primariamente para estenose mecânica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a0d229e8-e2c7-49f8-a647-984c756a8b21",
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 354,
+    "total_tokens": 604,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

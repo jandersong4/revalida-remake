@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-27",
+  "status": "implemented_prepared_not_started",
+  "versions": [
+    "half_1",
+    "half_2"
+  ],
+  "provider": "nvidia_nim",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "temperature": 0,
+  "enable_thinking": false,
+  "max_workers": 1,
+  "attempts_per_pass": 11,
+  "budget": [
+    1200,
+    1600,
+    2000,
+    2400,
+    2800,
+    3200
+  ],
+  "prompt_source": "half prompt XLSX literal prompt column",
+  "correct_answer": "Original Answer",
+  "tests": "12 simulated tests passed across half, from_answers and shift1",
+  "model_calls": 0,
+  "clinical_review": "pending",
+  "campaigns": {
+    "half_1": "data/batches/questions-nim/sample_questions/nemotron-3.5-bolt-e4b/half_1/campaign.json",
+    "half_2": "data/batches/questions-nim/sample_questions/nemotron-3.5-bolt-e4b/half_2/campaign.json"
+  },
+  "before_manifest": "before.json",
+  "files": {
+    "Build Half Questions.ipynb": "4f28a98ec193c6a7e729d79c6eca22aba68ae6e9088343bff4c3c750b5067731",
+    "src/nim_question_generation.py": "36e242e05973fabbd8f05e3af208aa9e17a858f233e5cac13c660668b90459ab",
+    "scripts/build_half_questions_provider_notebook.py": "73a90222e0ee016105c244df537fb8dc49efd40b0fbaefda5bca26525b5dc1c8",
+    "tests/test_nim_half_generation.py": "e436d31ad49996f4997bb02c1699325f230c3760ab7893cd6a26707de41f4a67",
+    "Specs/Spec 10.md": "97fa3b29a23f3a5b2c53a8574a84e9c1c34d04e41b8f6a90e995833295bbc13e"
+  }
+}

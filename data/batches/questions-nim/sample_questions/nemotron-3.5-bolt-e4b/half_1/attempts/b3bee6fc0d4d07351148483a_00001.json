@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_37",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "2a3078ce320d39b6b64f7f30a750eeba19ca7305d1c4bacb0993599e8973c675",
+  "timestamp": "2026-11-27T13:47:55.515401+00:00",
+  "raw_response": {
+    "id": "chatcmpl-54172754-6f3d-491a-9a47-840fc8a85420",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher com 42 anos de idade, levada ao Pronto-Socorro (PS) de hospital de nível secundário para atendimento, relata ter sofrido choque elétrico ao encostar inadvertidamente em fio caído da rede elétrica. Ao exame físico, apresenta orifício de entrada da corrente elétrica na mão direita e de saída em joelho esquerdo, contratura da mão e do cotovelo direito, assim como sinais de trombose de vasos sanguíneos superficiais do membro superior direito. **Considerando a gravidade do quadro, a presença de lesões em múltiplos locais (entrada e saída), sinais de comprometimento vascular e a necessidade de manejo especializado para evitar complicações sistêmicas e locais, qual conduta é a mais adequada neste momento inicial no PS?**\\nA) fasciotomia, reposição hídrica por via oral, radiografia de membro superior direito e observação no PS.\\nB) sondagem vesical, pesquisa de mioglobina na urina, analgesia, monitorização eletrocardiográfica e internação hospitalar.\\nC) avaliação do cirurgião plástico, considerando que a superfície corpórea queimada corresponde a 9%, além de reposição hídrica por via oral.\\nD) reposição com fluidos endovenosos, monitorização eletrocardiográfica e transferência para centro especializado em queimados, após estabilização.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787276,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 290,
+      "prompt_tokens": 465,
+      "total_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-54172754-6f3d-491a-9a47-840fc8a85420",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher com 42 anos de idade, levada ao Pronto-Socorro (PS) de hospital de nível secundário para atendimento, relata ter sofrido choque elétrico ao encostar inadvertidamente em fio caído da rede elétrica. Ao exame físico, apresenta orifício de entrada da corrente elétrica na mão direita e de saída em joelho esquerdo, contratura da mão e do cotovelo direito, assim como sinais de trombose de vasos sanguíneos superficiais do membro superior direito. **Considerando a gravidade do quadro, a presença de lesões em múltiplos locais (entrada e saída), sinais de comprometimento vascular e a necessidade de manejo especializado para evitar complicações sistêmicas e locais, qual conduta é a mais adequada neste momento inicial no PS?**\\nA) fasciotomia, reposição hídrica por via oral, radiografia de membro superior direito e observação no PS.\\nB) sondagem vesical, pesquisa de mioglobina na urina, analgesia, monitorização eletrocardiográfica e internação hospitalar.\\nC) avaliação do cirurgião plástico, considerando que a superfície corpórea queimada corresponde a 9%, além de reposição hídrica por via oral.\\nD) reposição com fluidos endovenosos, monitorização eletrocardiográfica e transferência para centro especializado em queimados, após estabilização.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 465,
+    "total_tokens": 755,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

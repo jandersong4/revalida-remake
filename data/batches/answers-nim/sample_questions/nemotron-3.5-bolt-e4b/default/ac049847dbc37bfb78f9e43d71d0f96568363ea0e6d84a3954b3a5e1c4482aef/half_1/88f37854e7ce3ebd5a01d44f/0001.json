@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:57.123928+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_47",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a2aa58b1082d5b1be4d32f3e1126493e07c798b23dcf18c7e44454397b6caa9e",
+  "elapsed_seconds": 3.331,
+  "text": "{\"answer\": \"D\", \"justification\": \"O diagnóstico suspeito é ceratite actínica, uma lesão causada pela exposição à radiação do arco de solda. O tratamento inicial e fundamental para qualquer lesão ocular traumática ou irritativa, especialmente quando há sintomas como dor, sensação de areia e lacrimejamento, é a lavagem ocular abundante com soro fisiológico 0,9% em temperatura ambiente. Isso visa remover qualquer resíduo de poeira, partículas ou agentes irritantes que possam estar presentes, minimizando a inflamação e prevenindo infecções secundárias. As outras opções são inadequadas: A (curativo oclusivo) pode piorar a irritação; B (retirada de corpo estranho com pinça) é contraindicada sem visualização clara e pode causar trauma; C (corticosteroides) é estritamente contraindicado no início de ceratites não infecciosas ou traumáticas sem avaliação microbiológica prévia, pois pode exacerbar infecções; e a oftalmoscopia (B) é um exame, não um tratamento inicial imediato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico suspeito é ceratite actínica, uma lesão causada pela exposição à radiação do arco de solda. O tratamento inicial e fundamental para qualquer lesão ocular traumática ou irritativa, especialmente quando há sintomas como dor, sensação de areia e lacrimejamento, é a lavagem ocular abundante com soro fisiológico 0,9% em temperatura ambiente. Isso visa remover qualquer resíduo de poeira, partículas ou agentes irritantes que possam estar presentes, minimizando a inflamação e prevenindo infecções secundárias. As outras opções são inadequadas: A (curativo oclusivo) pode piorar a irritação; B (retirada de corpo estranho com pinça) é contraindicada sem visualização clara e pode causar trauma; C (corticosteroides) é estritamente contraindicado no início de ceratites não infecciosas ou traumáticas sem avaliação microbiológica prévia, pois pode exacerbar infecções; e a oftalmoscopia (B) é um exame, não um tratamento inicial imediato.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-336681bc-3268-4a9f-9f38-9822dbf2705a",
+  "usage": {
+    "completion_tokens": 243,
+    "prompt_tokens": 344,
+    "total_tokens": 587,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

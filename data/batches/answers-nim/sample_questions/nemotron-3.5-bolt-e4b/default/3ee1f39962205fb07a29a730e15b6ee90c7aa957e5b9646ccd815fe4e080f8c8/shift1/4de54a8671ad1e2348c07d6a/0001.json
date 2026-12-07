@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:21.913361+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a1d271e8a5b31603127e265542b6417ed8db07e713d82dda03a2b002feb8029a",
+  "elapsed_seconds": 3.61,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (febre alta, mialgia intensa, cefaleia, dor abdominal, icterícia, urina escura) em um paciente residente em área urbana com histórico recente de enchentes é altamente sugestivo de leptospirose. Laboratorialmente, a elevação acentuada das transaminases (TGO/ALT > 300 UI/L), icterícia com predomínio de bilirrubina direta, leucopenia e linfocitose, e insuficiência renal (creatinina 2,1 mg/dL) são achados clássicos da forma icterica da leptospirose. As outras opções são menos prováveis: A e C (hepatites virais) não têm relação direta com o histórico de enchentes, e a leptospirose é uma causa infecciosa ambiental ligada a inundações, não primariamente associada ao uso de drogas injetáveis (C) ou a um padrão autoimune específico (B).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (febre alta, mialgia intensa, cefaleia, dor abdominal, icterícia, urina escura) em um paciente residente em área urbana com histórico recente de enchentes é altamente sugestivo de leptospirose. Laboratorialmente, a elevação acentuada das transaminases (TGO/ALT > 300 UI/L), icterícia com predomínio de bilirrubina direta, leucopenia e linfocitose, e insuficiência renal (creatinina 2,1 mg/dL) são achados clássicos da forma icterica da leptospirose. As outras opções são menos prováveis: A e C (hepatites virais) não têm relação direta com o histórico de enchentes, e a leptospirose é uma causa infecciosa ambiental ligada a inundações, não primariamente associada ao uso de drogas injetáveis (C) ou a um padrão autoimune específico (B).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f4fbcf57-fff3-45ec-bd67-38f618b1bd71",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 555,
+    "total_tokens": 776,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

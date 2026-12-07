@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:44.435158+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3278254b1651faa158961cc5b1c242c07ae66877d18b71dff495556baf16f9d6",
+  "elapsed_seconds": 3.961,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta cianose progressiva e saturação de 50% em ar ambiente, indicando hipoxemia grave. A Transposição das Grandes Artérias (TGA) com Comunicação Interatrial (CIA) ampla causa má perfusão pulmonar e sistêmica. A conduta imediata em um recém-nascido instável com hipoxemia grave é otimizar a oxigenação, administrando oxigênio a alta concentração (FiO2 entre 80% e 100%), enquanto se prepara para intervenções mais definitivas (como prostaglandinas para manter o ducto arterioso aberto ou cirurgia). A atriosseptostomia por balão (A) é um procedimento mais avançado, não a primeira medida imediata de suporte ventilatório. A administração de prostaglandina (B) é importante, mas a correção imediata da hipoxemia é prioritária. O encaminhamento cirúrgico (C) é o objetivo final, mas não a conduta imediata de estabilização. Portanto, a hiperoxigenação imediata (D) é a prioridade terapêutica inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta cianose progressiva e saturação de 50% em ar ambiente, indicando hipoxemia grave. A Transposição das Grandes Artérias (TGA) com Comunicação Interatrial (CIA) ampla causa má perfusão pulmonar e sistêmica. A conduta imediata em um recém-nascido instável com hipoxemia grave é otimizar a oxigenação, administrando oxigênio a alta concentração (FiO2 entre 80% e 100%), enquanto se prepara para intervenções mais definitivas (como prostaglandinas para manter o ducto arterioso aberto ou cirurgia). A atriosseptostomia por balão (A) é um procedimento mais avançado, não a primeira medida imediata de suporte ventilatório. A administração de prostaglandina (B) é importante, mas a correção imediata da hipoxemia é prioritária. O encaminhamento cirúrgico (C) é o objetivo final, mas não a conduta imediata de estabilização. Portanto, a hiperoxigenação imediata (D) é a prioridade terapêutica inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-de665125-5c99-480d-8268-5786ad1ac5a5",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 386,
+    "total_tokens": 637,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:50:43.505082+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_81",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "bf180cc8467973f98fdd402f92894ca09774ca5e840cacd8371e887bea90b870",
+  "elapsed_seconds": 1.706,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro de pneumonia lobar direita, com melhora parcial após 48h de tratamento com amoxicilina + clavulanato. Não há sinais de gravidade (PA estável, FC normal, FR levemente aumentada sem esforço respiratório, saturação de oxigênio adequada). O tratamento antibiótico adequado e a evolução clínica favorável indicam que a pneumonia é de causa bacteriana sensível. A repetição do estudo radiológico em 1 semana é o padrão para avaliar a resolução do infiltrado e confirmar a eficácia do tratamento, sendo a conduta mais adequada neste cenário estável. A drenagem de tórax (A) não é indicada sem sinais de derrame complicado ou instabilidade. A troca para levofloxacina (C) não é necessária, pois o paciente já melhora com o tratamento atual. A coleta de BAAR (D) seria relevante se houvesse suspeita de tuberculose, mas o quadro agudo, a resposta ao antibiótico e o derrame pequeno são mais sugestivos de pneumonia comum.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro de pneumonia lobar direita, com melhora parcial após 48h de tratamento com amoxicilina + clavulanato. Não há sinais de gravidade (PA estável, FC normal, FR levemente aumentada sem esforço respiratório, saturação de oxigênio adequada). O tratamento antibiótico adequado e a evolução clínica favorável indicam que a pneumonia é de causa bacteriana sensível. A repetição do estudo radiológico em 1 semana é o padrão para avaliar a resolução do infiltrado e confirmar a eficácia do tratamento, sendo a conduta mais adequada neste cenário estável. A drenagem de tórax (A) não é indicada sem sinais de derrame complicado ou instabilidade. A troca para levofloxacina (C) não é necessária, pois o paciente já melhora com o tratamento atual. A coleta de BAAR (D) seria relevante se houvesse suspeita de tuberculose, mas o quadro agudo, a resposta ao antibiótico e o derrame pequeno são mais sugestivos de pneumonia comum.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8a5329d1-733d-4445-898b-201b7732f08d",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 591,
+    "total_tokens": 846,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

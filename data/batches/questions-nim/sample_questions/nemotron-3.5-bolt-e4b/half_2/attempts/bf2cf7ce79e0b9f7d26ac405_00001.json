@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_1",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "bb63c92319c3a99691f2a16d86a21365aba3d51d1f58c9382f3bd1bffdada847",
+  "timestamp": "2026-11-27T14:05:54.737738+00:00",
+  "raw_response": {
+    "id": "chatcmpl-7e9524d7-c943-4848-bf69-4c966f5e2562",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente com fibrilação atrial paroxística com elevada resposta ventricular, além de apresentar ondas Q patológicas na parede anterior, necessita de controle imediato da arritmia para prevenir eventos tromboembólicos e isquêmicos agudos. A médica, após avaliação clínica e eletrocardiográfica, decide pela intervenção terapêutica mais imediata e eficaz para restaurar o ritmo sinusal, optando por realizar um procedimento que exige prévia aplicação de sedação e analgesia ao paciente. É realizado um eletrocardiograma (ECG) que evidencia padrão irregular, com existência de ondas f, sendo caracterizada fibrilação atrial paroxística com elevada resposta ventricular; fora a presença de ondas Q patológicas na parede anterior, não há distúrbios de ST-T no ECG. A médica que o atende opta por realizar um procedimento que exige prévia aplicação de sedação e analgesia ao paciente, passando a explicar-lhe o que será realizado em seguida. Diante da situação apresentada, o procedimento que será realizado no paciente é\\nA) cineangiocoronariografia com angioplastia coronária.\\nB) cateterismo cardíaco com estudo eletrofisiológico.\\nC) implante de marca-passo provisório transvenoso.\\nD) aplicação de cardioversão elétrica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788354,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 282,
+      "prompt_tokens": 410,
+      "total_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-7e9524d7-c943-4848-bf69-4c966f5e2562",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente com fibrilação atrial paroxística com elevada resposta ventricular, além de apresentar ondas Q patológicas na parede anterior, necessita de controle imediato da arritmia para prevenir eventos tromboembólicos e isquêmicos agudos. A médica, após avaliação clínica e eletrocardiográfica, decide pela intervenção terapêutica mais imediata e eficaz para restaurar o ritmo sinusal, optando por realizar um procedimento que exige prévia aplicação de sedação e analgesia ao paciente. É realizado um eletrocardiograma (ECG) que evidencia padrão irregular, com existência de ondas f, sendo caracterizada fibrilação atrial paroxística com elevada resposta ventricular; fora a presença de ondas Q patológicas na parede anterior, não há distúrbios de ST-T no ECG. A médica que o atende opta por realizar um procedimento que exige prévia aplicação de sedação e analgesia ao paciente, passando a explicar-lhe o que será realizado em seguida. Diante da situação apresentada, o procedimento que será realizado no paciente é\\nA) cineangiocoronariografia com angioplastia coronária.\\nB) cateterismo cardíaco com estudo eletrofisiológico.\\nC) implante de marca-passo provisório transvenoso.\\nD) aplicação de cardioversão elétrica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 410,
+    "total_tokens": 692,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

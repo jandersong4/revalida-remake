@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_62",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "5febda20e044ee0ae278d38c93cfae78414c5c0f3732e2b319084dd4635898c8",
+  "timestamp": "2026-11-27T14:38:37.903035+00:00",
+  "raw_response": {
+    "id": "chatcmpl-d7eeb5b4-ca07-4481-84b0-dbbefd30e3a0",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente em questão possui histórico de contato sexual desprotegido e a evolução clínica, com adenopatia inguinal supurativa e fístulas, é altamente sugestiva de uma infecção venérea específica. Ao exame físico, o paciente se apresenta em regular estado geral, febril, com presença de adenopatia inguinal supurativa unilateral, à direita, dando saída a secreção purulenta por diversos tratos fistulosos locais; os linfonodos são grandes, localizados acima e abaixo do ligamento inguinal de Poupard, sendo recobertos por pele inflamada, fina e fixa aos planos profundos. Anuscopia revela a saída de secreção piossanguinolenta local, com mucosa hiperemiada, sem úlceras locais, sendo o toque retal muito doloroso. É procedida punção de um linfonodo inguinal flutuante, sendo o material aspirado encaminhado para coloração pelo Gram e pesquisa em campo escuro, que posteriormente não mostraram a presença de bacilos Gram-negativos agrupados em correntes (tipo \\\"cardume de peixe\\\"), nem Treponema pallidum. Medicado com sintomáticos, o paciente retorna duas semanas após para saber os resultados, quando se queixa de ter surgido dificuldade para evacuar, exigindo muito esforço. Ao toque retal, é palpado um estreitamento concêntrico a cerca de 5 cm da margem anal. A melhor hipótese diagnóstica para o caso e uma forma através da qual, se disponível, poderia ser feito o diagnóstico definitivo de tal condição são\\nA) carcinoma escamoso de ânus; pesquisa de HPV à biópsia por retossigmoidoscopia.\\nB) linfogranuloma venéro; pesquisa por teste de amplificação de ácidos nucleicos no material da lesão inguinal.\\nC) doença de Crohn; colonoscopia com biópsia das lesões e pesquisa de anticorpo anti-Saccharomyces cerevisiae.\\nD) sarcoma de Kaposi anorretal; sorologia no sangue com pesquisa anticorpos anti-HHV8.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790317,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 447,
+      "prompt_tokens": 633,
+      "total_tokens": 1080,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-d7eeb5b4-ca07-4481-84b0-dbbefd30e3a0",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente em questão possui histórico de contato sexual desprotegido e a evolução clínica, com adenopatia inguinal supurativa e fístulas, é altamente sugestiva de uma infecção venérea específica. Ao exame físico, o paciente se apresenta em regular estado geral, febril, com presença de adenopatia inguinal supurativa unilateral, à direita, dando saída a secreção purulenta por diversos tratos fistulosos locais; os linfonodos são grandes, localizados acima e abaixo do ligamento inguinal de Poupard, sendo recobertos por pele inflamada, fina e fixa aos planos profundos. Anuscopia revela a saída de secreção piossanguinolenta local, com mucosa hiperemiada, sem úlceras locais, sendo o toque retal muito doloroso. É procedida punção de um linfonodo inguinal flutuante, sendo o material aspirado encaminhado para coloração pelo Gram e pesquisa em campo escuro, que posteriormente não mostraram a presença de bacilos Gram-negativos agrupados em correntes (tipo \\\"cardume de peixe\\\"), nem Treponema pallidum. Medicado com sintomáticos, o paciente retorna duas semanas após para saber os resultados, quando se queixa de ter surgido dificuldade para evacuar, exigindo muito esforço. Ao toque retal, é palpado um estreitamento concêntrico a cerca de 5 cm da margem anal. A melhor hipótese diagnóstica para o caso e uma forma através da qual, se disponível, poderia ser feito o diagnóstico definitivo de tal condição são\\nA) carcinoma escamoso de ânus; pesquisa de HPV à biópsia por retossigmoidoscopia.\\nB) linfogranuloma venéro; pesquisa por teste de amplificação de ácidos nucleicos no material da lesão inguinal.\\nC) doença de Crohn; colonoscopia com biópsia das lesões e pesquisa de anticorpo anti-Saccharomyces cerevisiae.\\nD) sarcoma de Kaposi anorretal; sorologia no sangue com pesquisa anticorpos anti-HHV8.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 447,
+    "prompt_tokens": 633,
+    "total_tokens": 1080,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

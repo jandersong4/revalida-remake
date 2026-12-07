@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:51.767307+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_100",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8e5ea452965cf55cd2558a1d12d5e37755c694d235e21d5b725b0a7723267eeb",
+  "elapsed_seconds": 3.51,
+  "text": "{\"answer\": \"D\", \"justification\": \"De acordo com as diretrizes atuais do rastreamento do câncer de colo uterino (como as do Ministério da Saúde e consensos ginecológicos), a presença de ASCUS (Células Escamosas Atípicas de Significado Indeterminado) em mulheres na faixa etária de rastreamento (a paciente tem 32 anos) não exige colposcopia imediata. O manejo padrão para ASCUS é a repetição do exame citopatológico em um intervalo mais curto, geralmente 6 meses. Se a alteração persistir no segundo exame, então deve-se progredir para exames mais detalhados, como a colposcopia. As opções A e B estão incorretas porque a repetição imediata (A) não é o protocolo, e o intervalo de 12 meses (B) é muito longo para ASCUS. A opção C pula a etapa de acompanhamento laboratorial. Portanto, a conduta mais adequada é repetir em 6 meses e, se persistir, realizar colposcopia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com as diretrizes atuais do rastreamento do câncer de colo uterino (como as do Ministério da Saúde e consensos ginecológicos), a presença de ASCUS (Células Escamosas Atípicas de Significado Indeterminado) em mulheres na faixa etária de rastreamento (a paciente tem 32 anos) não exige colposcopia imediata. O manejo padrão para ASCUS é a repetição do exame citopatológico em um intervalo mais curto, geralmente 6 meses. Se a alteração persistir no segundo exame, então deve-se progredir para exames mais detalhados, como a colposcopia. As opções A e B estão incorretas porque a repetição imediata (A) não é o protocolo, e o intervalo de 12 meses (B) é muito longo para ASCUS. A opção C pula a etapa de acompanhamento laboratorial. Portanto, a conduta mais adequada é repetir em 6 meses e, se persistir, realizar colposcopia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4ffc9041-6074-49ea-81a5-729bab30cd6e",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 486,
+    "total_tokens": 716,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

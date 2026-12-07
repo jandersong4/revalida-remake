@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:03:17.756740+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_39",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "03d88937337eb8300d3632595236579e86a1e93d34eda0b28c74f6adde216b7d",
+  "elapsed_seconds": 2.923,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta fatores de risco (tabagismo, uso de contraceptivo oral, obesidade/IMC elevado - 25.8 kg/m²) e sinais clínicos sugestivos de Trombose Venosa Profunda (TVP) em membro inferior direito (dor na panturrilha, piora com flexão dorsal, inchaço, palidez, dificuldade de deambulação). Embora a suspeita clínica seja alta, o diagnóstico definitivo de TVP requer a confirmação por imagem. O Eco-Doppler colorido venoso de membro inferior é o exame padrão-ouro para confirmar a presença de trombo venoso. As opções B, C e D são condutas terapêuticas ou de manejo que devem ser iniciadas APÓS a confirmação diagnóstica, ou em casos de sinais de gravidade (ex: síndrome compartimental, embolia pulmonar iminente), o que não está totalmente estabelecido aqui. Portanto, a primeira conduta essencial é a investigação diagnóstica com Eco-Doppler.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta fatores de risco (tabagismo, uso de contraceptivo oral, obesidade/IMC elevado - 25.8 kg/m²) e sinais clínicos sugestivos de Trombose Venosa Profunda (TVP) em membro inferior direito (dor na panturrilha, piora com flexão dorsal, inchaço, palidez, dificuldade de deambulação). Embora a suspeita clínica seja alta, o diagnóstico definitivo de TVP requer a confirmação por imagem. O Eco-Doppler colorido venoso de membro inferior é o exame padrão-ouro para confirmar a presença de trombo venoso. As opções B, C e D são condutas terapêuticas ou de manejo que devem ser iniciadas APÓS a confirmação diagnóstica, ou em casos de sinais de gravidade (ex: síndrome compartimental, embolia pulmonar iminente), o que não está totalmente estabelecido aqui. Portanto, a primeira conduta essencial é a investigação diagnóstica com Eco-Doppler.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1417e39b-95d2-4fee-acce-1d1061a036c7",
+  "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 406,
+    "total_tokens": 631,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

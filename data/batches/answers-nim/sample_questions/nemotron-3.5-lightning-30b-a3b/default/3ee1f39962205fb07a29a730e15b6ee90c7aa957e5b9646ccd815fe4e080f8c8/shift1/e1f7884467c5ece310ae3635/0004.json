@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:39:09.390271+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_32",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "675f819e6317c986109913e70b490b25e822bf4e8f05a9686b320ba0082aebcd",
+  "elapsed_seconds": 1.372,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta febre e instabilidade hemodinâmica no terceiro dia de internação em UTI após cirurgia abdominal. O cenário é clássico para sepse ou infecção associada à assistência à saúde. A hipótese etiológica mais provável é uma infecção sanguínea (bacteremia) secundária a uma infecção de sítio cirúrgico ou outra fonte intra-abdominal. A hemocultura é o exame complementar inicial mais indicado para identificar o agente etiológico e guiar o tratamento antibiótico adequado, sendo essencial no manejo de pacientes com sinais de sepse. As outras opções (urocultura, radiografia de tórax e ultrassonografia) são importantes, mas a hemocultura é a mais indicada para investigação inicial neste contexto de instabilidade geral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta febre e instabilidade hemodinâmica no terceiro dia de internação em UTI após cirurgia abdominal. O cenário é clássico para sepse ou infecção associada à assistência à saúde. A hipótese etiológica mais provável é uma infecção sanguínea (bacteremia) secundária a uma infecção de sítio cirúrgico ou outra fonte intra-abdominal. A hemocultura é o exame complementar inicial mais indicado para identificar o agente etiológico e guiar o tratamento antibiótico adequado, sendo essencial no manejo de pacientes com sinais de sepse. As outras opções (urocultura, radiografia de tórax e ultrassonografia) são importantes, mas a hemocultura é a mais indicada para investigação inicial neste contexto de instabilidade geral.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d1d2b9c7-8c2f-46bf-a49a-4e9d5cf35647",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 283,
+    "total_tokens": 474,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:26.614895+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "83d62ea4c38c967d186466e2e6ed28fd3888f30c09e4bd6ae7b8d0ba64b62308",
+  "elapsed_seconds": 3.938,
+  "text": "{\"answer\": \"E\", \"justification\": \"A paciente apresenta sangramento irregular (spotting) em uso de contraceptivo oral combinado (COC) com etinilestradiol e gestodeno. O sangramento irregular é um efeito colateral comum, especialmente no início do uso ou em esquemas específicos. A conduta inicial não deve ser simplesmente trocar para um injetável (A), iniciar outro COC (B) sem avaliar a causa do sangramento, interromper o método por 3 meses (C) sem justificativa clínica, ou aumentar as doses de estrogênio (D), o que aumentaria riscos. O manejo correto envolve investigar a causa do sangramento (ex: adesão, estresse, variação hormonal, etc.), otimizar o esquema atual (ex: manter por mais tempo, tentar outro COC com perfil diferente, ou considerar um método de baixa dose/progestagênio puro se o sangramento persistir), e não pular diretamente para uma das opções propostas sem avaliação completa. Portanto, nenhuma das alternativas A, B, C ou D representa a conduta mais adequada e completa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "A paciente apresenta sangramento irregular (spotting) em uso de contraceptivo oral combinado (COC) com etinilestradiol e gestodeno. O sangramento irregular é um efeito colateral comum, especialmente no início do uso ou em esquemas específicos. A conduta inicial não deve ser simplesmente trocar para um injetável (A), iniciar outro COC (B) sem avaliar a causa do sangramento, interromper o método por 3 meses (C) sem justificativa clínica, ou aumentar as doses de estrogênio (D), o que aumentaria riscos. O manejo correto envolve investigar a causa do sangramento (ex: adesão, estresse, variação hormonal, etc.), otimizar o esquema atual (ex: manter por mais tempo, tentar outro COC com perfil diferente, ou considerar um método de baixa dose/progestagênio puro se o sangramento persistir), e não pular diretamente para uma das opções propostas sem avaliação completa. Portanto, nenhuma das alternativas A, B, C ou D representa a conduta mais adequada e completa.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-96764f5b-bd13-4e6a-81c4-c9061650b372",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 352,
+    "total_tokens": 585,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

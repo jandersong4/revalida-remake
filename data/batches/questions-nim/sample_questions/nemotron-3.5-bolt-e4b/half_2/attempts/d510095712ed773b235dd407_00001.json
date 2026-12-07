@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_21",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "2994fffe54024cce58144638d61d33d641212e0c8fd2714062a6670ade3357e4",
+  "timestamp": "2026-11-27T14:14:01.201218+00:00",
+  "raw_response": {
+    "id": "chatcmpl-4b691de8-fc86-4b14-9b1b-2771febc36ee",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente em questão é um jovem de 18 anos, com histórico familiar de doenças hematológicas, e a anemia detectada em exames laboratoriais é acompanhada de episódios recorrentes de dor óssea e fadiga. Conta que, em algumas dessas ocasiões, realizou exames laboratoriais, informando que apenas era detectada a presença de anemia. Acrescenta que, no último atendimento, também foi realizada uma radiografia da coluna lombar, que evidenciou a presença de vértebras em “H”, tendo sido orientada a procurar o médico da UBS para prosseguimento de investigação.\\nA) hiperparatireoidismo e solicitar dosagem de paratormônio.\\nB) anemia falciforme e solicitar eletroforese de hemoglobina.\\nC) fraturas vertebrais secundárias e solicitar tomografia computadorizada.\\nD) espondilite anquilosante e solicitar ressonância magnética de sacroilíacas.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788841,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 207,
+      "prompt_tokens": 408,
+      "total_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-4b691de8-fc86-4b14-9b1b-2771febc36ee",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente em questão é um jovem de 18 anos, com histórico familiar de doenças hematológicas, e a anemia detectada em exames laboratoriais é acompanhada de episódios recorrentes de dor óssea e fadiga. Conta que, em algumas dessas ocasiões, realizou exames laboratoriais, informando que apenas era detectada a presença de anemia. Acrescenta que, no último atendimento, também foi realizada uma radiografia da coluna lombar, que evidenciou a presença de vértebras em “H”, tendo sido orientada a procurar o médico da UBS para prosseguimento de investigação.\\nA) hiperparatireoidismo e solicitar dosagem de paratormônio.\\nB) anemia falciforme e solicitar eletroforese de hemoglobina.\\nC) fraturas vertebrais secundárias e solicitar tomografia computadorizada.\\nD) espondilite anquilosante e solicitar ressonância magnética de sacroilíacas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 408,
+    "total_tokens": 615,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

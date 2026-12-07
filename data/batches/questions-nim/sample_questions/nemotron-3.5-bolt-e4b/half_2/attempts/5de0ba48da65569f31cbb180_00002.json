@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_77",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "794595e8cf34d56d5c0651e7ef31f7a19687e3bffde11844edd1eb658d3ef0a4",
+  "timestamp": "2026-11-27T14:43:23.677759+00:00",
+  "raw_response": {
+    "id": "chatcmpl-be6654b5-e614-4b8f-95ea-e4f78d94b552",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente é um pré-adolescente de 10 anos, com histórico familiar de hábitos alimentares inadequados e baixa atividade física. Alimenta-se quantitativamente bem com preferência pelo consumo de leite (4 porções diárias), carboidratos, carne e alimentos ultraprocessados; de forma bem infrequente, batata, cenoura, tomate, banana e maçã compõem a sua dieta. Está alfabetizado e é o melhor aluno de sua sala. Nesta consulta, seu peso encontra-se no Z score entre +2 e +3 da Curva de Índice de Massa Corpórea da OMS e sua altura encontra-se no Z score entre +1 e +2 da Curva de Altura para Idade da OMS. Ao exame abdominal, apresenta fezes endurecidas palpáveis em fossa ilíaca esquerda em moderada quantidade. O exame clínico não apresenta outras alterações. Considerando o caso descrito, assinale a alternativa que contém o diagnóstico mais provável e a conduta adequada.\\nA) Doença de Hirschsprung, devendo ser submetido ao toque retal para constatação de ampola retal vazia.\\nB) Hipotireoidismo, devendo ser coletados TSH, T4 livre e anticorpos antireoglobulina e antitireoperoxidase.\\nC) Alergia à proteína do leite de vaca, devendo fazer teste de exclusão da dieta durante 2 a 4 semanas.\\nD) Constipação intestinal funcional, devendo fazer desimpactação fecal com polietilenoglicol ou enema.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795790603,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 331,
+      "prompt_tokens": 535,
+      "total_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-be6654b5-e614-4b8f-95ea-e4f78d94b552",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente é um pré-adolescente de 10 anos, com histórico familiar de hábitos alimentares inadequados e baixa atividade física. Alimenta-se quantitativamente bem com preferência pelo consumo de leite (4 porções diárias), carboidratos, carne e alimentos ultraprocessados; de forma bem infrequente, batata, cenoura, tomate, banana e maçã compõem a sua dieta. Está alfabetizado e é o melhor aluno de sua sala. Nesta consulta, seu peso encontra-se no Z score entre +2 e +3 da Curva de Índice de Massa Corpórea da OMS e sua altura encontra-se no Z score entre +1 e +2 da Curva de Altura para Idade da OMS. Ao exame abdominal, apresenta fezes endurecidas palpáveis em fossa ilíaca esquerda em moderada quantidade. O exame clínico não apresenta outras alterações. Considerando o caso descrito, assinale a alternativa que contém o diagnóstico mais provável e a conduta adequada.\\nA) Doença de Hirschsprung, devendo ser submetido ao toque retal para constatação de ampola retal vazia.\\nB) Hipotireoidismo, devendo ser coletados TSH, T4 livre e anticorpos antireoglobulina e antitireoperoxidase.\\nC) Alergia à proteína do leite de vaca, devendo fazer teste de exclusão da dieta durante 2 a 4 semanas.\\nD) Constipação intestinal funcional, devendo fazer desimpactação fecal com polietilenoglicol ou enema.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 331,
+    "prompt_tokens": 535,
+    "total_tokens": 866,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

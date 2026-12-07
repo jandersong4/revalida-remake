@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:19:05.632487+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "508c46773745b515be15ccfc781f2f1997acfb70c057126daf372605f86196e4",
+  "elapsed_seconds": 3.606,
+  "text": "{\"answer\":\"B\",\"justification\":\"De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) e do Ministério da Saúde, para mulheres de 24 anos sem fatores de risco adicionais e com resultado LSIL (Lesão Intraepitelial Escamosa de Baixo Grau) no primeiro exame citopatológico, a conduta recomendada é a repetição do exame de citologia em 12 meses. A repetição precoce (em 6 meses) não é a conduta padrão para esse perfil de paciente, e a colposcopia/biópsia é indicada apenas se houver persistência da lesão após a repetição ou se houver fatores de risco como infecção pelo HPV de alto risco persistente ou imunossupressão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "De acordo com as diretrizes do Instituto Nacional do Câncer (INCA) e do Ministério da Saúde, para mulheres de 24 anos sem fatores de risco adicionais e com resultado LSIL (Lesão Intraepitelial Escamosa de Baixo Grau) no primeiro exame citopatológico, a conduta recomendada é a repetição do exame de citologia em 12 meses. A repetição precoce (em 6 meses) não é a conduta padrão para esse perfil de paciente, e a colposcopia/biópsia é indicada apenas se houver persistência da lesão após a repetição ou se houver fatores de risco como infecção pelo HPV de alto risco persistente ou imunossupressão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1e1690f0-6749-42f9-8db1-046eed6c99f6",
+  "usage": {
+    "completion_tokens": 175,
+    "prompt_tokens": 347,
+    "total_tokens": 522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:12:33.175117+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "34f581dfe0fa2e348dd33f82136c80c9c78eb21b14eff7a3ea8594ff245d0bc2",
+  "elapsed_seconds": 4.239,
+  "text": "{\"answer\": \"D\", \"justification\": \"O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente definido por um padrão obstrutivo na espirometria, caracterizado por uma relação VEF1/CVF < 0,7 (ou < 0,8 em algumas diretrizes, mas < 0,7 é o critério clássico e mais rigoroso para confirmação obstrutiva). Para confirmar a obstrução, este achado deve ser mantido mesmo após a administração de broncodilatador (REB), pois a reversibilidade parcial ou total não exclui o diagnóstico de DPOC, mas a obstrução persistente é o marco diagnóstico. As outras opções estão incorretas: A) FEF25-75 baixo é esperado na DPOC, não superior a 100% do previsto. B) Uma resposta broncodilatadora de 200 mL ou mais é considerada reversível, o que não é o critério diagnóstico principal para DPOC. C) VEF1 < 80% do previsto é um critério de limitação, mas o critério definidor da obstrução é a relação VEF1/CVF. Portanto, a persistência de VEF1/CVF < 0,7 após broncodilatador é o achado indispensável para confirmar a obstrução característica da DPOC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico de Doença Pulmonar Obstrutiva Crônica (DPOC) é primariamente definido por um padrão obstrutivo na espirometria, caracterizado por uma relação VEF1/CVF < 0,7 (ou < 0,8 em algumas diretrizes, mas < 0,7 é o critério clássico e mais rigoroso para confirmação obstrutiva). Para confirmar a obstrução, este achado deve ser mantido mesmo após a administração de broncodilatador (REB), pois a reversibilidade parcial ou total não exclui o diagnóstico de DPOC, mas a obstrução persistente é o marco diagnóstico. As outras opções estão incorretas: A) FEF25-75 baixo é esperado na DPOC, não superior a 100% do previsto. B) Uma resposta broncodilatadora de 200 mL ou mais é considerada reversível, o que não é o critério diagnóstico principal para DPOC. C) VEF1 < 80% do previsto é um critério de limitação, mas o critério definidor da obstrução é a relação VEF1/CVF. Portanto, a persistência de VEF1/CVF < 0,7 após broncodilatador é o achado indispensável para confirmar a obstrução característica da DPOC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4d5b9d38-a10d-4b43-8a1a-c23be00a69e5",
+  "usage": {
+    "completion_tokens": 296,
+    "prompt_tokens": 493,
+    "total_tokens": 789,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

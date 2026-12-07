@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:08:44.495785+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9695c945d3626b9ee2cce6f2d18397fb24ca9e9f972e73f9bef80323fd551c5f",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"C\",\"justification\":\"O quadro clínico descrito é clássico para púrpura trombocitopênica idiopática (PTI) aguda em criança. Apresenta-se com início súbito de petéquias e equimoses, antecedente de infecção viral recente (resfriado), plaquetopenia isolada (plaquetas < 20.000/mm³), sem sangramento ativo e estado geral preservado. Nesses casos, a conduta padrão é a observação clínica ambulatorial, pois a maioria das crianças com PTI aguda tem curso autolimitado e espontânea recuperação das plaquetas, não necessitando de tratamento imunossupressor ou procedimentos invasivos como esplenectomia. A terapia com corticosteróides ou imunoglobulina intravenosa é reservada para casos com sangramento ativo ou risco alto de complicações, o que não é o caso deste paciente assintomático hematologicamente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descrito é clássico para púrpura trombocitopênica idiopática (PTI) aguda em criança. Apresenta-se com início súbito de petéquias e equimoses, antecedente de infecção viral recente (resfriado), plaquetopenia isolada (plaquetas < 20.000/mm³), sem sangramento ativo e estado geral preservado. Nesses casos, a conduta padrão é a observação clínica ambulatorial, pois a maioria das crianças com PTI aguda tem curso autolimitado e espontânea recuperação das plaquetas, não necessitando de tratamento imunossupressor ou procedimentos invasivos como esplenectomia. A terapia com corticosteróides ou imunoglobulina intravenosa é reservada para casos com sangramento ativo ou risco alto de complicações, o que não é o caso deste paciente assintomático hematologicamente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-73cb17a1-9eb4-4ba2-95e6-55ab098a8fc1",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 451,
+    "total_tokens": 671,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

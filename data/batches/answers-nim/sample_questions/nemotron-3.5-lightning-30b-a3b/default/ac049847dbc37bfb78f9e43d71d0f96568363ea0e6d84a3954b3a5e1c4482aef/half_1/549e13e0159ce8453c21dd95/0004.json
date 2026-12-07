@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:40.262428+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "efd88191e9f1690ea18792638b1566316d35c84251b5f83646480f9a06c679ee",
+  "elapsed_seconds": 1.288,
+  "text": "{\"answer\":\"C\",\"justification\":\"A apresentação clínica é altamente sugestiva de maus-tratos. A história de queda da cama não é consistente com as lesões encontradas. A presença de hematomas em diferentes estágios de evolução em regiões corporais distintas indica trauma repetido ao longo do tempo. A hemorragia subdural bilateral e a hemorragia retiniana (retinopatia de shake) são lesões características do síndrome de bebê sacudido (shaken baby syndrome), resultantes de sacudidas violentas que causam aceleração e desaceleração do cérebro. A fontanela tensa e a irritabilidade são sinais de aumento da pressão intracraniana decorrente dessas lesões. A queda simples de uma cama não gera esse padrão de lesões múltiplas e específicas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A apresentação clínica é altamente sugestiva de maus-tratos. A história de queda da cama não é consistente com as lesões encontradas. A presença de hematomas em diferentes estágios de evolução em regiões corporais distintas indica trauma repetido ao longo do tempo. A hemorragia subdural bilateral e a hemorragia retiniana (retinopatia de shake) são lesões características do síndrome de bebê sacudido (shaken baby syndrome), resultantes de sacudidas violentas que causam aceleração e desaceleração do cérebro. A fontanela tensa e a irritabilidade são sinais de aumento da pressão intracraniana decorrente dessas lesões. A queda simples de uma cama não gera esse padrão de lesões múltiplas e específicas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-cce2e732-cf86-4e70-92eb-f1cc53f20acd",
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 350,
+    "total_tokens": 530,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

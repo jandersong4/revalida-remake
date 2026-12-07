@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:38.407012+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_7",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ca524a41fbb5355f12d67b78265b49756d6a795f256ae9f8a26543b2e36e8c64",
+  "elapsed_seconds": 6.775,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente está hemodinamicamente estável (normotensa, FC 88 bpm) e sem sinais de irritação peritoneal no exame inicial. A tomografia revela lesões hepáticas (hematoma subcapsular de 40% e laceração de 5 cm) associadas a líquido livre, mas não há sinais de instabilidade aguda que justifiquem intervenção cirúrgica imediata (A ou B). Lesões hepáticas estáveis, sem sinais de sangramento ativo ou instabilidade, são manejadas inicialmente de forma conservadora. A conduta padrão é internação em monitorização (UTI ou enfermaria de alta complexidade), acompanhamento laboratorial (hematócrito seriado) e reavaliação por imagem (tomografia) em intervalos definidos (geralmente 24-48 horas) para detectar sinais de deterioração hemodinâmica ou progressão do sangramento. A opção D reflete este manejo conservador e vigilante, enquanto a opção C é incompleta, pois a reavaliação por imagem é crucial para definir a necessidade de intervenção.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente está hemodinamicamente estável (normotensa, FC 88 bpm) e sem sinais de irritação peritoneal no exame inicial. A tomografia revela lesões hepáticas (hematoma subcapsular de 40% e laceração de 5 cm) associadas a líquido livre, mas não há sinais de instabilidade aguda que justifiquem intervenção cirúrgica imediata (A ou B). Lesões hepáticas estáveis, sem sinais de sangramento ativo ou instabilidade, são manejadas inicialmente de forma conservadora. A conduta padrão é internação em monitorização (UTI ou enfermaria de alta complexidade), acompanhamento laboratorial (hematócrito seriado) e reavaliação por imagem (tomografia) em intervalos definidos (geralmente 24-48 horas) para detectar sinais de deterioração hemodinâmica ou progressão do sangramento. A opção D reflete este manejo conservador e vigilante, enquanto a opção C é incompleta, pois a reavaliação por imagem é crucial para definir a necessidade de intervenção.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f7652224-0838-46de-be04-2a8558fa819e",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 439,
+    "total_tokens": 681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:42.412945+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "16a7d8c2c8e9bd386171dacd0bb8b77a99850ace7a9916ce35f8476adb471b8c",
+  "elapsed_seconds": 3.636,
+  "text": "{\"answer\": \"C\", \"justification\": \"A alternativa C está correta porque reconhece que, embora os determinantes ambientais (saneamento precário, água não tratada) sejam cruciais para a transmissão (processo saúde-doença), a falta de acesso e acompanhamento regular pela Atenção Primária (ESF) agrava o desfecho clínico (aumento de quadros graves e internações). As outras alternativas são incompletas ou incorretas: A foca apenas na virulência e sugere profilaxia medicamentosa, ignorando os determinantes sociais e ambientais; B minimiza a educação em saúde, afirmando que é uma estratégia *suficiente*, o que é falso em um contexto de saneamento básico ausente; D foca apenas em medidas de controle de água na creche, ignorando os determinantes estruturais do bairro (esgoto, lixo) e o fator de vulnerabilidade social (falta de acompanhamento da ESF).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C está correta porque reconhece que, embora os determinantes ambientais (saneamento precário, água não tratada) sejam cruciais para a transmissão (processo saúde-doença), a falta de acesso e acompanhamento regular pela Atenção Primária (ESF) agrava o desfecho clínico (aumento de quadros graves e internações). As outras alternativas são incompletas ou incorretas: A foca apenas na virulência e sugere profilaxia medicamentosa, ignorando os determinantes sociais e ambientais; B minimiza a educação em saúde, afirmando que é uma estratégia *suficiente*, o que é falso em um contexto de saneamento básico ausente; D foca apenas em medidas de controle de água na creche, ignorando os determinantes estruturais do bairro (esgoto, lixo) e o fator de vulnerabilidade social (falta de acompanhamento da ESF).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-390bee7e-33b7-4618-b4fb-ccf25b4c86f3",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 619,
+    "total_tokens": 830,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

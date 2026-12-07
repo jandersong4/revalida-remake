@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:01.454103+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_21",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "465fa601462c875145da6876a6e9f182493bf418fc0ef5ce7f95400f6649742d",
+  "elapsed_seconds": 4.544,
+  "text": "{\"answer\": \"C\", \"justification\": \"A descrição de lombalgia intensa e recorrente há 4 anos em uma jovem, associada à presença de vértebras em 'H' na radiografia lombar, é altamente sugestiva de fraturas vertebrais por compressão secundárias. Em pacientes jovens, a causa mais comum de fraturas vertebrais não traumáticas é a osteoporose secundária ou patológica, frequentemente associada a condições metabólicas ou doenças que causam fragilidade óssea. A tomografia computadorizada (TC) é o exame de escolha para avaliar a morfologia óssea e confirmar a presença e o grau de compressão vertebral, sendo mais adequada que a ressonância magnética (RM) para avaliar a estrutura óssea em casos de suspeita de fratura, embora a RM seja útil para avaliar tecidos moles e medula óssea. As outras opções são menos prováveis: Hiperparatireoidismo (A) causa osteodistrofia, mas a imagem clássica não é apenas vértebras em 'H'. Anemia falciforme (B) causa dor óssea, mas a imagem descrita não é típica, e a eletroforese é o exame correto para ela. Espondilite anquilosante (D) causa espondilose inflamatória, com envolvimento sacroilíaco, mas a imagem de vértebras em 'H' aponta mais fortemente para compressões patológicas do que para a espondilite anquilosante primária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A descrição de lombalgia intensa e recorrente há 4 anos em uma jovem, associada à presença de vértebras em 'H' na radiografia lombar, é altamente sugestiva de fraturas vertebrais por compressão secundárias. Em pacientes jovens, a causa mais comum de fraturas vertebrais não traumáticas é a osteoporose secundária ou patológica, frequentemente associada a condições metabólicas ou doenças que causam fragilidade óssea. A tomografia computadorizada (TC) é o exame de escolha para avaliar a morfologia óssea e confirmar a presença e o grau de compressão vertebral, sendo mais adequada que a ressonância magnética (RM) para avaliar a estrutura óssea em casos de suspeita de fratura, embora a RM seja útil para avaliar tecidos moles e medula óssea. As outras opções são menos prováveis: Hiperparatireoidismo (A) causa osteodistrofia, mas a imagem clássica não é apenas vértebras em 'H'. Anemia falciforme (B) causa dor óssea, mas a imagem descrita não é típica, e a eletroforese é o exame correto para ela. Espondilite anquilosante (D) causa espondilose inflamatória, com envolvimento sacroilíaco, mas a imagem de vértebras em 'H' aponta mais fortemente para compressões patológicas do que para a espondilite anquilosante primária.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1bc8263a-921d-49c6-98c0-2adea4c73834",
+  "usage": {
+    "completion_tokens": 325,
+    "prompt_tokens": 408,
+    "total_tokens": 733,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

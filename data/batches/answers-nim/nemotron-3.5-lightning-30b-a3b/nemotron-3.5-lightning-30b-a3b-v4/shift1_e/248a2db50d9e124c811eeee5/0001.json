@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:07:37.943063+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_56",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "95d118995ccb10f79361952db271254ca3b28535c953ae0e0c038dfefc03ecc9",
+  "elapsed_seconds": 3.054,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta mordedura profunda de cão desconhecido em área rural, com laceração extensa e sangramento, e não há histórico de vacinação prévia. Segundo as diretrizes do Ministério da Saúde para profilaxia da raiva humana, quando o animal não pode ser capturado para observação (caso em que fugiu e não foi localizado) e o paciente não tem imunização prévia, o protocolo indica a administração imediata da vacina antirrábica (esquema completo) associada a soro imune antirrábico (SIA) na região da ferida, caso haja risco de exposição ao vírus. A alternativa C é a única que contempla a necessidade de iniciar a vacinação imediatamente, sendo esta a conduta padrão para esse cenário de risco elevado. As outras alternativas estão incorretas: A sugere observação do animal, o que é impossível; B dispensa a profilaxia necessária; D administra apenas o soro, omitindo a vacina, que é essencial para a imunização ativa; e E não se aplica, pois a alternativa C está correta.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta mordedura profunda de cão desconhecido em área rural, com laceração extensa e sangramento, e não há histórico de vacinação prévia. Segundo as diretrizes do Ministério da Saúde para profilaxia da raiva humana, quando o animal não pode ser capturado para observação (caso em que fugiu e não foi localizado) e o paciente não tem imunização prévia, o protocolo indica a administração imediata da vacina antirrábica (esquema completo) associada a soro imune antirrábico (SIA) na região da ferida, caso haja risco de exposição ao vírus. A alternativa C é a única que contempla a necessidade de iniciar a vacinação imediatamente, sendo esta a conduta padrão para esse cenário de risco elevado. As outras alternativas estão incorretas: A sugere observação do animal, o que é impossível; B dispensa a profilaxia necessária; D administra apenas o soro, omitindo a vacina, que é essencial para a imunização ativa; e E não se aplica, pois a alternativa C está correta.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7b27c214-c24b-46f4-9296-997962f1a420",
+  "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 367,
+    "total_tokens": 626,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

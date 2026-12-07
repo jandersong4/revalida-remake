@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:01.705846+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d4bfef92b8bc2b661e118210e48b7dce077c9aa0b846559894f30af7645ba105",
+  "elapsed_seconds": 4.088,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, cefaleia, confusão mental, perda de peso) em um paciente com fatores de risco (tabagismo, alcoolismo) e achados laboratoriais sugestivos de infecção do SNC (pleocitose linfocítica no LCR, proteinorraquia, hipoglicorraquia) aponta para meningite/meningoencefalite crônica ou subaguda. A análise do LCR (200 leucócitos/mm³, 78% linfócitos, proteína elevada, glicose baixa) é mais sugestiva de infecção fúngica (como Cryptococcus) ou tuberculose do que de meningite bacteriana aguda (que seria predominantemente neutrofílica e com glicose mais preservada) ou viral (geralmente com menor celularidade e glicose normal). A meningite tuberculosa (A) também é linfocítica, mas a criptococose (C) é uma causa importante de meningoencefalite em pacientes imunocomprometidos ou com fatores de risco, apresentando perfil semelhante. Dada a apresentação subaguda e a necessidade de diferenciar etiologias crônicas/subagudas, a neurocriptococose é uma hipótese diagnóstica altamente pertinente neste contexto, sendo mais provável que a meningite bacteriana (B) seja descartada pela predominância linfocítica e a meningite viral (D) pela hipoglicorraquia e gravidade do quadro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, cefaleia, confusão mental, perda de peso) em um paciente com fatores de risco (tabagismo, alcoolismo) e achados laboratoriais sugestivos de infecção do SNC (pleocitose linfocítica no LCR, proteinorraquia, hipoglicorraquia) aponta para meningite/meningoencefalite crônica ou subaguda. A análise do LCR (200 leucócitos/mm³, 78% linfócitos, proteína elevada, glicose baixa) é mais sugestiva de infecção fúngica (como Cryptococcus) ou tuberculose do que de meningite bacteriana aguda (que seria predominantemente neutrofílica e com glicose mais preservada) ou viral (geralmente com menor celularidade e glicose normal). A meningite tuberculosa (A) também é linfocítica, mas a criptococose (C) é uma causa importante de meningoencefalite em pacientes imunocomprometidos ou com fatores de risco, apresentando perfil semelhante. Dada a apresentação subaguda e a necessidade de diferenciar etiologias crônicas/subagudas, a neurocriptococose é uma hipótese diagnóstica altamente pertinente neste contexto, sendo mais provável que a meningite bacteriana (B) seja descartada pela predominância linfocítica e a meningite viral (D) pela hipoglicorraquia e gravidade do quadro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2a263095-854d-4c7b-b818-3ab25b310fd0",
+  "usage": {
+    "completion_tokens": 318,
+    "prompt_tokens": 504,
+    "total_tokens": 822,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

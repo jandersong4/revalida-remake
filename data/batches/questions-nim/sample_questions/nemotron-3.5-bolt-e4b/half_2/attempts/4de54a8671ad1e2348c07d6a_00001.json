@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_27",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "3cc85ee11f8115fbe6feb54bbd26fff38a50fe460d9aca2a36d2784fd81a58b7",
+  "timestamp": "2026-11-27T14:31:56.174552+00:00",
+  "raw_response": {
+    "id": "chatcmpl-4bf12980-df8b-46fc-8972-1613c90cd211",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"O paciente em questão possui histórico de uso de drogas ilícitas injetáveis há aproximadamente 6 meses, sem outros fatores de risco conhecidos para hepatopatias crônicas ou autoimunes. Há 2 dias, observou que suas escleras ficaram amareladas e a sua urina assumiu aspecto sugestivo de colúria. Foi à mesma unidade onde havia sido atendido inicialmente, sendo solicitados exames complementares que são trazidos pelo paciente à consulta atual e que revelam: TGO/AST = 982 UI/L (valor de referência: 20 a 40 UI/L); ALT/TGP: 1220 UI/L (valor de referência: 20 a 40 UI/L); bilirrubinas totais = 4,2 mg/dL (valor de referência: 0,2 a 0,8 mg/dL), com predomínio da fração direta (3,6 mg/dL - valor de referência: 0,1 a 0,5 mg/dL); hemograma com leucopenia e linfocitose, sem anemia; INR e tempo de tromboplastina parcial ativada normais. Em razão desses resultados, o paciente foi encaminhado ao ambulatório para complementação da investigação diagnóstica, tratamento e acompanhamento. Ao exame físico, o paciente encontra-se em razoável estado geral, estando com as escleras e a mucosa sublingual ictéricas, além de apresentar leve hepatomegalia (13 cm de extensão ao nível da linha hemiclavicular direita) dolorosa, com sinal de Murphy negativo. Acerca do caso desse paciente, pode-se afirmar que o diagnóstico mais provável e a lógica subjacente a tal conclusão são\\nA) hepatite viral pelo vírus da hepatite C, por ser a causa mais comum de hepatite viral de apresentação aguda.\\nB) hepatite autoimune do tipo 1, em função do gênero do paciente (sexo masculino) e do nível de transaminases.\\nC) hepatite viral aguda pelo vírus da hepatite B, em razão do paciente ser usuário de drogas ilícitas injetáveis.\\nD) leptospirose íctero-hemorrágica, em razão do leucograma e níveis séricos das aminotransferases.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789916,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 490,
+      "prompt_tokens": 679,
+      "total_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-4bf12980-df8b-46fc-8972-1613c90cd211",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"O paciente em questão possui histórico de uso de drogas ilícitas injetáveis há aproximadamente 6 meses, sem outros fatores de risco conhecidos para hepatopatias crônicas ou autoimunes. Há 2 dias, observou que suas escleras ficaram amareladas e a sua urina assumiu aspecto sugestivo de colúria. Foi à mesma unidade onde havia sido atendido inicialmente, sendo solicitados exames complementares que são trazidos pelo paciente à consulta atual e que revelam: TGO/AST = 982 UI/L (valor de referência: 20 a 40 UI/L); ALT/TGP: 1220 UI/L (valor de referência: 20 a 40 UI/L); bilirrubinas totais = 4,2 mg/dL (valor de referência: 0,2 a 0,8 mg/dL), com predomínio da fração direta (3,6 mg/dL - valor de referência: 0,1 a 0,5 mg/dL); hemograma com leucopenia e linfocitose, sem anemia; INR e tempo de tromboplastina parcial ativada normais. Em razão desses resultados, o paciente foi encaminhado ao ambulatório para complementação da investigação diagnóstica, tratamento e acompanhamento. Ao exame físico, o paciente encontra-se em razoável estado geral, estando com as escleras e a mucosa sublingual ictéricas, além de apresentar leve hepatomegalia (13 cm de extensão ao nível da linha hemiclavicular direita) dolorosa, com sinal de Murphy negativo. Acerca do caso desse paciente, pode-se afirmar que o diagnóstico mais provável e a lógica subjacente a tal conclusão são\\nA) hepatite viral pelo vírus da hepatite C, por ser a causa mais comum de hepatite viral de apresentação aguda.\\nB) hepatite autoimune do tipo 1, em função do gênero do paciente (sexo masculino) e do nível de transaminases.\\nC) hepatite viral aguda pelo vírus da hepatite B, em razão do paciente ser usuário de drogas ilícitas injetáveis.\\nD) leptospirose íctero-hemorrágica, em razão do leucograma e níveis séricos das aminotransferases.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 490,
+    "prompt_tokens": 679,
+    "total_tokens": 1169,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

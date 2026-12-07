@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:18.228382+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_23",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "edc49ad7e5b940e3dac61bc838467a6b0e473a1c7dde9abd0c6dc13bc439d022",
+  "elapsed_seconds": 2.964,
+  "text": "{\"answer\": \"B\", \"justification\": \"A descrição clínica (queda com mão espalmada, punho em extensão, dor intensa, edema, deformidade em 'dorso de garfo' e desvio dorsal do punho distal) é clássica de Fratura de Colles. A Fratura de Colles é uma fratura distal do rádio com deslocamento dorsal (posterior) do fragmento distal, o que confere a aparência característica de 'dorso de garfo'. As outras opções não se encaixam tão bem: Fratura de Escafoide é uma fratura do carpo; Fratura de Barton é uma fratura intra-articular do rádio com deslocamento dorsal ou volar; e Fratura de Smith é uma fratura distal do rádio com deslocamento volar (anterior), resultando em deformidade em 'dorso de garfo' invertido ou palmar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A descrição clínica (queda com mão espalmada, punho em extensão, dor intensa, edema, deformidade em 'dorso de garfo' e desvio dorsal do punho distal) é clássica de Fratura de Colles. A Fratura de Colles é uma fratura distal do rádio com deslocamento dorsal (posterior) do fragmento distal, o que confere a aparência característica de 'dorso de garfo'. As outras opções não se encaixam tão bem: Fratura de Escafoide é uma fratura do carpo; Fratura de Barton é uma fratura intra-articular do rádio com deslocamento dorsal ou volar; e Fratura de Smith é uma fratura distal do rádio com deslocamento volar (anterior), resultando em deformidade em 'dorso de garfo' invertido ou palmar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-465447b9-367d-4a8b-91b1-30e688f668e0",
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 296,
+    "total_tokens": 487,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

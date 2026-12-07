@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_82",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 4,
+  "attempt_in_pass": 4,
+  "max_tokens": 1200,
+  "prompt_sha256": "6f209ba93ac33e5236acbdbff2dfee8c12c44e3d07a4b4ed23abae367e984fd9",
+  "timestamp": "2026-11-27T05:44:06.538566+00:00",
+  "raw_response": {
+    "id": "chatcmpl-e299e33b-518a-41be-8ddc-533dad8c26a0",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente adulto com queimaduras, qual é o esquema de ressuscitação volêmica mais adequado, considerando a classificação de área queimada e a distribuição da infusão inicial?\\nA) área de 27% de SCQ e 2700 mL administrados nas primeiras 24 horas do momento da queimadura.\\nB) Área de 27% de SCQ e 1350 mL administrados nas primeiras 8 horas do momento da queimadura e 1350 mL administrados nas 16 horas seguintes.\\nC) Área 18% de SCQ e 900 mL administrados nas primeiras 8 horas do momento da queimadura e 900 mL administrados nas 16 horas seguintes.\\nD) Área de 18% de SCQ e 1800 mL administrados nas primeiras 24 horas do momento da queimadura.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795758246,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 197,
+      "prompt_tokens": 387,
+      "total_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-e299e33b-518a-41be-8ddc-533dad8c26a0",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente adulto com queimaduras, qual é o esquema de ressuscitação volêmica mais adequado, considerando a classificação de área queimada e a distribuição da infusão inicial?\\nA) área de 27% de SCQ e 2700 mL administrados nas primeiras 24 horas do momento da queimadura.\\nB) Área de 27% de SCQ e 1350 mL administrados nas primeiras 8 horas do momento da queimadura e 1350 mL administrados nas 16 horas seguintes.\\nC) Área 18% de SCQ e 900 mL administrados nas primeiras 8 horas do momento da queimadura e 900 mL administrados nas 16 horas seguintes.\\nD) Área de 18% de SCQ e 1800 mL administrados nas primeiras 24 horas do momento da queimadura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 387,
+    "total_tokens": 584,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

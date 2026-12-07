@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:12.010215+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3ca554261cce0cedc2fa8f87e7a6e91d1db81bbd8c99e7d64aa86d034117de61",
+  "elapsed_seconds": 3.703,
+  "text": "{\"answer\": \"C\", \"justification\": \"Inicialmente, o paciente apresentava sinais de TCE leve (consciente, orientado, sem déficits neurológicos focais significativos, apesar do hematoma extradural pequeno). A evolução para rebaixamento do nível de consciência, alteração do estado mental (fala incoerente), vômitos e a presença de um hematoma extradural (que, mesmo pequeno, pode evoluir rapidamente) sugere deterioração neurológica, classicamente associada ao aumento da Pressão Intracraniana (PIC). O hematoma extradural, se não controlado, pode levar à herniação cerebral (como a herniação uncus), uma emergência neurocirúrgica. A conduta correta diante de deterioração neurológica após TCE com lesão intracraniana detectada é a avaliação neurocirúrgica imediata para manejo da PIC e descompressão, e não apenas repetir TC ou focar em choque (que não está evidente, pois PA e FC estão estáveis). As outras opções estão incorretas: A e D sugerem repetição de TC sem indicação clara de progressão aguda que justifique a espera; B foca em choque neurogênico (inapropriado, pois PA está estável) e FAST (desnecessário, pois TC de abdome foi normal e a urgência é neurológica).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Inicialmente, o paciente apresentava sinais de TCE leve (consciente, orientado, sem déficits neurológicos focais significativos, apesar do hematoma extradural pequeno). A evolução para rebaixamento do nível de consciência, alteração do estado mental (fala incoerente), vômitos e a presença de um hematoma extradural (que, mesmo pequeno, pode evoluir rapidamente) sugere deterioração neurológica, classicamente associada ao aumento da Pressão Intracraniana (PIC). O hematoma extradural, se não controlado, pode levar à herniação cerebral (como a herniação uncus), uma emergência neurocirúrgica. A conduta correta diante de deterioração neurológica após TCE com lesão intracraniana detectada é a avaliação neurocirúrgica imediata para manejo da PIC e descompressão, e não apenas repetir TC ou focar em choque (que não está evidente, pois PA e FC estão estáveis). As outras opções estão incorretas: A e D sugerem repetição de TC sem indicação clara de progressão aguda que justifique a espera; B foca em choque neurogênico (inapropriado, pois PA está estável) e FAST (desnecessário, pois TC de abdome foi normal e a urgência é neurológica).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7bfe17ca-e83c-433a-bf5f-6529d8aa4b67",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 750,
+    "total_tokens": 1040,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 640
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:49:41.236048+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_50",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8bc71584c54dcf1c8cbe97fd3816f130a75a333af3a857a1321629c28016752f",
+  "elapsed_seconds": 1.237,
+  "text": "{\"answer\":\"D\",\"justification\":\"As diretrizes atuais de rastreamento de câncer de próstata (como as da American Urological Association e do Grupo de Trabalho dos EUA) recomendam que a decisão de realizar o rastreamento com PSA deve ser individualizada. Isso envolve uma discussão compartilhada entre o médico e o paciente sobre os riscos (como sobrediagnóstico e tratamento desnecessário) e os benefícios (possível redução da mortalidade). Diante do perfil do paciente (assintomático, sem fatores de risco fortes, mas com desejo de rastreamento) e da ausência de sintomas urinários, a conduta correta é orientar o paciente sobre esses aspectos e tomar a decisão conjunta, em vez de solicitar o exame de forma rotineira ou vinculada obrigatoriamente ao toque retal.}\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "As diretrizes atuais de rastreamento de câncer de próstata (como as da American Urological Association e do Grupo de Trabalho dos EUA) recomendam que a decisão de realizar o rastreamento com PSA deve ser individualizada. Isso envolve uma discussão compartilhada entre o médico e o paciente sobre os riscos (como sobrediagnóstico e tratamento desnecessário) e os benefícios (possível redução da mortalidade). Diante do perfil do paciente (assintomático, sem fatores de risco fortes, mas com desejo de rastreamento) e da ausência de sintomas urinários, a conduta correta é orientar o paciente sobre esses aspectos e tomar a decisão conjunta, em vez de solicitar o exame de forma rotineira ou vinculada obrigatoriamente ao toque retal.}",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9cc0ef42-2b1b-44c3-8b67-cf8ee313297f",
+  "usage": {
+    "completion_tokens": 188,
+    "prompt_tokens": 380,
+    "total_tokens": 568,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

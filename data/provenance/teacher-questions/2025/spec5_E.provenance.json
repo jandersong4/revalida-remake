@@ -1,0 +1,44 @@
+{
+  "spec": "Specs/Spec 5.md",
+  "generated_at_utc": "2026-10-30T03:59:35.068210+00:00",
+  "sheet": "Questions",
+  "columns": [
+    "question ID",
+    "Revalida ID",
+    "question",
+    "correct_answer",
+    "prompt",
+    "model"
+  ],
+  "option_added": "E) Nenhuma das alternativas anteriores está correta.",
+  "question_transformation": "append newline and option E to original question text",
+  "prompt_transformation": "rebuild from exact Spec 5 template using transformed question",
+  "correct_answer_transformation": "copied unchanged; E is never a reference answer",
+  "answer_contract": "A–E for E versions; A–D for historical versions",
+  "generator": "@oai/artifact-tool JS",
+  "generator_script_sha256": "be817129a410dcbff30052aa2cdf1e1099177164a161809cf5c8f1445d4b24ef",
+  "answer_batch_code_sha256": "d6d4c66e80e13d6b47f7bf4f15f7a1aa8829f3005c94d819e2e4da3aa0e1cad0",
+  "api_calls": 0,
+  "files": [
+    {
+      "source": "data/tests/2025/original question.xlsx",
+      "source_sha256": "8e92cefe8c31e17da9f248217271e0b00bb2fbe83d82aae099fc40a09989d38f",
+      "output": "data/tests/2025/original question_E.xlsx",
+      "output_sha256": "4643fb2d6be0d2cfe4aebc4b91152a7ab58a875be155217bfcb8980b72de7895",
+      "version": "original_e",
+      "rows": 85,
+      "ids_preserved": true,
+      "gold_preserved": true
+    },
+    {
+      "source": "data/tests/2025/GPT-4.1_shift_1.xlsx",
+      "source_sha256": "2d5a17676b7f772a49c6ffc7e85a5bb8a73054c7726cc130e8b68ffa6643191a",
+      "output": "data/tests/2025/GPT-4.1_shift_1_E.xlsx",
+      "output_sha256": "de2fcb69a5f5ce8e06f7a497828952b2a5050855ccb6c6ad58a3093a47c83d23",
+      "version": "shift1_e",
+      "rows": 85,
+      "ids_preserved": true,
+      "gold_preserved": true
+    }
+  ]
+}

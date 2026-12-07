@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:00:54.387726+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7ac43535e5ec007ff4c2bba102530770b455cb1ba5c422db3a37879e66115b39",
+  "elapsed_seconds": 3.915,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais de choque hemorrágico (hipotensão 80x40 mmHg, taquicardia 110 bpm, descorado) após sangramento digestivo alto refratário à hemostasia endoscópica inicial (Classificação Ia de Forrest). Este quadro é uma emergência médica grave que exige suporte hemodinâmico imediato em terapia intensiva. O tratamento deve ser multimodal: suporte intensivo, otimização da terapia medicamentosa (IBP IV em dose alta) e, crucialmente, a avaliação para intervenção cirúrgica, pois a falha da hemostasia endoscópica em um paciente instável indica a necessidade de controle cirúrgico da fonte de sangramento. As opções A e D são insuficientes para um paciente em choque refratário. A opção C (angiografia/embolização) é uma alternativa endovascular, mas em um paciente instável com falha endoscópica, a estabilização em UTI e a preparação para cirurgia (opção B) é o manejo mais abrangente e prioritário, reservando a embolização para casos selecionados ou como ponte, mas não excluindo a necessidade cirúrgica imediata em instabilidade grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de choque hemorrágico (hipotensão 80x40 mmHg, taquicardia 110 bpm, descorado) após sangramento digestivo alto refratário à hemostasia endoscópica inicial (Classificação Ia de Forrest). Este quadro é uma emergência médica grave que exige suporte hemodinâmico imediato em terapia intensiva. O tratamento deve ser multimodal: suporte intensivo, otimização da terapia medicamentosa (IBP IV em dose alta) e, crucialmente, a avaliação para intervenção cirúrgica, pois a falha da hemostasia endoscópica em um paciente instável indica a necessidade de controle cirúrgico da fonte de sangramento. As opções A e D são insuficientes para um paciente em choque refratário. A opção C (angiografia/embolização) é uma alternativa endovascular, mas em um paciente instável com falha endoscópica, a estabilização em UTI e a preparação para cirurgia (opção B) é o manejo mais abrangente e prioritário, reservando a embolização para casos selecionados ou como ponte, mas não excluindo a necessidade cirúrgica imediata em instabilidade grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ad7136f5-070e-4eda-bfd6-aec94c1b3d3b",
+  "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 448,
+    "total_tokens": 719,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

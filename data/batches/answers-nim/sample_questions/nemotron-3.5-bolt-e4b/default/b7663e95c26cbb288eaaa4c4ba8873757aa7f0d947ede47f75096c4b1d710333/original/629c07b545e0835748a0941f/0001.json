@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:22.846564+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "23b2a516919f9cffc3dae063ddc60f76eae09749a46d4718bc4800eb95849ec0",
+  "elapsed_seconds": 3.107,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta cianose progressiva com saturação de 50% em ar ambiente, indicando hipoxemia grave. A TGA com CIA ampla causa má perfusão pulmonar e sistêmica. A conduta imediata em um recém-nascido instável com hipoxemia grave é otimizar a oxigenação, administrando alta concentração de oxigênio (FiO2 entre 80% e 100%) para tentar estabilizar a oxigenação enquanto se prepara para intervenções mais definitivas (como a correção cirúrgica ou procedimentos percutâneos). A atriosseptostomia por balão (A) e a administração de prostaglandina (B) são tratamentos específicos para certas cardiopatias, mas a prioridade imediata é a estabilização da oxigenação. O encaminhamento cirúrgico (C) é o objetivo final, mas não a conduta imediata de suporte à vida. Portanto, a oxigenoterapia de alta concentração é a medida mais urgente e imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta cianose progressiva com saturação de 50% em ar ambiente, indicando hipoxemia grave. A TGA com CIA ampla causa má perfusão pulmonar e sistêmica. A conduta imediata em um recém-nascido instável com hipoxemia grave é otimizar a oxigenação, administrando alta concentração de oxigênio (FiO2 entre 80% e 100%) para tentar estabilizar a oxigenação enquanto se prepara para intervenções mais definitivas (como a correção cirúrgica ou procedimentos percutâneos). A atriosseptostomia por balão (A) e a administração de prostaglandina (B) são tratamentos específicos para certas cardiopatias, mas a prioridade imediata é a estabilização da oxigenação. O encaminhamento cirúrgico (C) é o objetivo final, mas não a conduta imediata de suporte à vida. Portanto, a oxigenoterapia de alta concentração é a medida mais urgente e imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5f7758bc-3ea6-4c2f-a53c-a2ffeb14fe12",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 370,
+    "total_tokens": 602,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

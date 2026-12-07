@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:09:52.028338+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8296146e6480349358592190140b01d8cdf127adf2600c51c5892fcb8b4c5436",
+  "elapsed_seconds": 3.052,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta um quadro de exacerbação aguda de asma com sinais de gravidade moderada (frequência respiratória 28 irpm, saturação 93%, uso de salbutamol sem melhora). O tratamento inicial padrão para exacerbações moderadas a graves inclui broncodilatadores inalatórios repetidos e administração de corticosteroides sistêmicos para reduzir a inflamação brônquica. A alternativa B descreve o esquema recomendado: 4 jatos de salbutamol a cada 20 minutos (primeira fase do tratamento) e 40 mg de prednisona via oral, com reavaliação após 1 hora, alinhando-se às diretrizes de manejo de crise asmática. As outras alternativas são inadequadas: A e D sugerem alta precoce sem tratamento adequado da exacerbação; C utiliza hidrocortisona endovenosa em dose alta e intervalo de reavaliação excessivamente longo (24h), não sendo o protocolo inicial padrão para este cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de exacerbação aguda de asma com sinais de gravidade moderada (frequência respiratória 28 irpm, saturação 93%, uso de salbutamol sem melhora). O tratamento inicial padrão para exacerbações moderadas a graves inclui broncodilatadores inalatórios repetidos e administração de corticosteroides sistêmicos para reduzir a inflamação brônquica. A alternativa B descreve o esquema recomendado: 4 jatos de salbutamol a cada 20 minutos (primeira fase do tratamento) e 40 mg de prednisona via oral, com reavaliação após 1 hora, alinhando-se às diretrizes de manejo de crise asmática. As outras alternativas são inadequadas: A e D sugerem alta precoce sem tratamento adequado da exacerbação; C utiliza hidrocortisona endovenosa em dose alta e intervalo de reavaliação excessivamente longo (24h), não sendo o protocolo inicial padrão para este cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c5b41902-c68a-4d81-9494-71ccc0c19003",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 587,
+    "total_tokens": 833,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

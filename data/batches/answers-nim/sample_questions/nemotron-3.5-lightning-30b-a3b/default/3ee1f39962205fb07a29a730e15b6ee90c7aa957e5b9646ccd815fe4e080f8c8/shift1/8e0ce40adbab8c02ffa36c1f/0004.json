@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:41:18.738565+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2023_16",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0d6e099c1ba5bdd87c473784560e8e0c11a571734827b339dbd7455f58709e5c",
+  "elapsed_seconds": 1.567,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta o triângulo clássico para o diagnóstico de Síndrome Antifosfolipídica (SAF): trombose venosa profunda recorrente (especialmente sem fatores de risco aparentes), acidente vascular cerebral isquêmico e história de abortos espontâneos de repetição. O exame laboratorial de referência para o diagnóstico da SAF é o dos anticorpos anticardiolipina (IgG e IgM), que deve ser positivo em duas ocasiões, com intervalo mínimo de 12 semanas. Embora os anticorpos anti-beta-2 glicoproteína 1 também façam parte do painel sorológico da SAF, os anticorpos anticardiolipina são o marcador inicial e mais específico solicitado neste cenário clínico para investigação diagnóstica. As outras opções (proteínas C e S livres e fator V Leiden) investigam outras causas de trombofilias hereditárias, mas não explicam a associação com abortos e o TTPa prolongado neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta o triângulo clássico para o diagnóstico de Síndrome Antifosfolipídica (SAF): trombose venosa profunda recorrente (especialmente sem fatores de risco aparentes), acidente vascular cerebral isquêmico e história de abortos espontâneos de repetição. O exame laboratorial de referência para o diagnóstico da SAF é o dos anticorpos anticardiolipina (IgG e IgM), que deve ser positivo em duas ocasiões, com intervalo mínimo de 12 semanas. Embora os anticorpos anti-beta-2 glicoproteína 1 também façam parte do painel sorológico da SAF, os anticorpos anticardiolipina são o marcador inicial e mais específico solicitado neste cenário clínico para investigação diagnóstica. As outras opções (proteínas C e S livres e fator V Leiden) investigam outras causas de trombofilias hereditárias, mas não explicam a associação com abortos e o TTPa prolongado neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d65fa9e1-8f93-4838-9ba0-b88d1d3c9dc1",
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 357,
+    "total_tokens": 590,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

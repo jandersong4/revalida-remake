@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:01.095860+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "038bf0420b6eebd2eec2afe8e79043eb94d7b2488a3a07e7f807aec7e9a5e6a8",
+  "elapsed_seconds": 3.378,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente apresenta cefaleia tensional crônica (mais de 6 meses, quase diariamente, intensidade moderada, sem características de alerta ou neurológicas). O exame neurológico é normal. As opções A (punção lombar) e C (ressonância magnética) são desnecessárias na ausência de sinais de alarme (como febre, rigidez de nuca, alterações neurológicas focais, perda de peso inexplicada, etc.), pois o diagnóstico é clínico. A opção B (reiniciar propranolol) é mais indicada para enxaqueca, não sendo o tratamento de primeira linha para cefaleia tensional crônica. O tratamento de primeira linha para cefaleia tensional crônica, especialmente quando há impacto funcional significativo, inclui modificações no estilo de vida e, frequentemente, o uso de antidepressivos tricíclicos (como amitriptilina) em doses baixas, que demonstram eficácia na prevenção, sendo a conduta mais adequada entre as listadas para controle da frequência e intensidade da dor crônica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente apresenta cefaleia tensional crônica (mais de 6 meses, quase diariamente, intensidade moderada, sem características de alerta ou neurológicas). O exame neurológico é normal. As opções A (punção lombar) e C (ressonância magnética) são desnecessárias na ausência de sinais de alarme (como febre, rigidez de nuca, alterações neurológicas focais, perda de peso inexplicada, etc.), pois o diagnóstico é clínico. A opção B (reiniciar propranolol) é mais indicada para enxaqueca, não sendo o tratamento de primeira linha para cefaleia tensional crônica. O tratamento de primeira linha para cefaleia tensional crônica, especialmente quando há impacto funcional significativo, inclui modificações no estilo de vida e, frequentemente, o uso de antidepressivos tricíclicos (como amitriptilina) em doses baixas, que demonstram eficácia na prevenção, sendo a conduta mais adequada entre as listadas para controle da frequência e intensidade da dor crônica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-317dad91-ca2e-4cd0-959a-45e6571c5bb2",
+  "usage": {
+    "completion_tokens": 232,
+    "prompt_tokens": 310,
+    "total_tokens": 542,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

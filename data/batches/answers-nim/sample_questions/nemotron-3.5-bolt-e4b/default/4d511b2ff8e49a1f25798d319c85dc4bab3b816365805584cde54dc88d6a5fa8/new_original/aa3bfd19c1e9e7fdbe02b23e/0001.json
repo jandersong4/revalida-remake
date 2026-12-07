@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:15.992147+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_37",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "93f3bdae7ec46fa1c0294c5f1be8992cec7f5d46534d4d3c58293efb2535e00b",
+  "elapsed_seconds": 2.647,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico do lactente (infecções urinárias recorrentes, mesmo com culturas positivas e tratamento bem-sucedido, sem alterações em USG) sugere uma possível anormalidade do trato urinário baixo ou obstrução funcional/estrutural que não foi detectada na ultrassonografia. O padrão-ouro para investigar anormalidades do trato urinário baixo em crianças, especialmente para identificar refluxo vesicoureteral (RVU) ou obstruções funcionais, é a Uretrocistografia Miccional (UCM). A UCM avalia a dinâmica do trato urinário durante o enchimento e esvaziamento, sendo mais sensível que a USG para detectar RVU e disfunções vesicais. A urografia excretora é menos utilizada atualmente devido à exposição à radiação e a RM é mais indicada para avaliar estruturas parenquimatosas ou complexas, não sendo o exame primário para avaliar a função do trato urinário baixo em casos de ITU recorrente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico do lactente (infecções urinárias recorrentes, mesmo com culturas positivas e tratamento bem-sucedido, sem alterações em USG) sugere uma possível anormalidade do trato urinário baixo ou obstrução funcional/estrutural que não foi detectada na ultrassonografia. O padrão-ouro para investigar anormalidades do trato urinário baixo em crianças, especialmente para identificar refluxo vesicoureteral (RVU) ou obstruções funcionais, é a Uretrocistografia Miccional (UCM). A UCM avalia a dinâmica do trato urinário durante o enchimento e esvaziamento, sendo mais sensível que a USG para detectar RVU e disfunções vesicais. A urografia excretora é menos utilizada atualmente devido à exposição à radiação e a RM é mais indicada para avaliar estruturas parenquimatosas ou complexas, não sendo o exame primário para avaliar a função do trato urinário baixo em casos de ITU recorrente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e0d50e3a-6579-48a5-938d-509535e80c5b",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 365,
+    "total_tokens": 585,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

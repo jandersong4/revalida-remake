@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:27:59.883297+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "efbffe1d83fb7200f3ca1d3a3c70b03b9c542b263d6a46e79050ecab4f4f5502",
+  "elapsed_seconds": 6.425,
+  "text": "{\"answer\": \"C\", \"justification\": \"A queimadura em 30% da superfície corporal (SC) é classificada como grave. As lesões bolhosas dolorosas e áreas de epiderme íntegra indicam predominantemente queimaduras de segundo grau (espessura parcial), e não de terceiro grau (destruição total da pele). O manejo inicial da reposição volêmica em queimaduras graves segue a fórmula de Parkland (ou modificações), que utiliza cristaloides (geralmente Ringer Lactato). Para 30% SC, o volume total nas primeiras 24h é de 4 mL/kg/%. Assumindo um peso médio de 70kg, o volume total é $4 \\times 70 \\times 0,30 = 8400 \\text{ mL}$. Metade desse volume (4200 mL) deve ser administrada nas primeiras 8 horas. A taxa inicial seria $4200 \\text{ mL} / 8 \\text{ h} = 525 \\text{ mL/h}$. A alternativa C propõe $500 \\text{ mL/h}$ nas primeiras 8 horas, o que é uma aproximação clínica aceitável. O restante ($8400 - 4200 = 4200 \\text{ mL}$) deve ser administrado nas 16 horas seguintes, ou seja, $4200 \\text{ mL} / 16 \\text{ h} = 262,5 \\text{ mL/h}$. A alternativa C sugere $250 \\text{ mL/h}$ nas 16 horas seguintes, o que é muito próximo do cálculo. As alternativas A e B estão incorretas quanto à classificação (terceiro grau) e ao esquema de hidratação. A alternativa D está incorreta pois queimaduras de 30% SC exigem hidratação intravenosa, não oral.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A queimadura em 30% da superfície corporal (SC) é classificada como grave. As lesões bolhosas dolorosas e áreas de epiderme íntegra indicam predominantemente queimaduras de segundo grau (espessura parcial), e não de terceiro grau (destruição total da pele). O manejo inicial da reposição volêmica em queimaduras graves segue a fórmula de Parkland (ou modificações), que utiliza cristaloides (geralmente Ringer Lactato). Para 30% SC, o volume total nas primeiras 24h é de 4 mL/kg/%. Assumindo um peso médio de 70kg, o volume total é $4 \times 70 \times 0,30 = 8400 \text{ mL}$. Metade desse volume (4200 mL) deve ser administrada nas primeiras 8 horas. A taxa inicial seria $4200 \text{ mL} / 8 \text{ h} = 525 \text{ mL/h}$. A alternativa C propõe $500 \text{ mL/h}$ nas primeiras 8 horas, o que é uma aproximação clínica aceitável. O restante ($8400 - 4200 = 4200 \text{ mL}$) deve ser administrado nas 16 horas seguintes, ou seja, $4200 \text{ mL} / 16 \text{ h} = 262,5 \text{ mL/h}$. A alternativa C sugere $250 \text{ mL/h}$ nas 16 horas seguintes, o que é muito próximo do cálculo. As alternativas A e B estão incorretas quanto à classificação (terceiro grau) e ao esquema de hidratação. A alternativa D está incorreta pois queimaduras de 30% SC exigem hidratação intravenosa, não oral.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f99b7fee-ddff-4b04-8dfd-36838a5091e9",
+  "usage": {
+    "completion_tokens": 421,
+    "prompt_tokens": 476,
+    "total_tokens": 897,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

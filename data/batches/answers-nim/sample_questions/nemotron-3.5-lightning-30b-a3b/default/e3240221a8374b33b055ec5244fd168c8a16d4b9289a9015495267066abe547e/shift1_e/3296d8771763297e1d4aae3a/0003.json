@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:08:10.598689+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_26",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0d04c32fb157cc5248358595bef85fee837e782df67a88a3ff6a36ae0f654c1d",
+  "elapsed_seconds": 2.083,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta quadro clássico de infarto agudo do miocárdio com supradesnível do ST (STEMI) na derivações V2 a V6, indicando lesão no território da artéria descendente anterior. Após a trombolise, evolui com piora da hipotensão (PA 85x50 mmHg), rebaixamento do nível de consciência e manutenção das crepitações bibasais. A combinação de hipotensão severa, sinais de insuficiência cardíaca (crepitações) e alteração neurológica sugere falha na reperfusão ou desenvolvimento de disfunção ventricular esquerda grave, levando a choque cardiogênico. A administração de trombolíticos em contexto de infarto pode não ter reperfuzido o território ou pode ter provocado complicações, mas o quadro clínico predominante é o de choque cardiogênico por disfunção ventricular esquerda. As outras alternativas são menos prováveis: a rotura de septo interventricular (B) geralmente apresenta sopro novo e insurrecível, não mencionado; a medicação inadequada para ventrículo direito (C) seria mais provável se houvesse infero infero ou lesão da artéria circumflexa/right coronary com envolvimento do RV, mas o ECG aponta para infero anterior; e a hipercalemia (A) não é o principal mecanismo da piora descrita.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta quadro clássico de infarto agudo do miocárdio com supradesnível do ST (STEMI) na derivações V2 a V6, indicando lesão no território da artéria descendente anterior. Após a trombolise, evolui com piora da hipotensão (PA 85x50 mmHg), rebaixamento do nível de consciência e manutenção das crepitações bibasais. A combinação de hipotensão severa, sinais de insuficiência cardíaca (crepitações) e alteração neurológica sugere falha na reperfusão ou desenvolvimento de disfunção ventricular esquerda grave, levando a choque cardiogênico. A administração de trombolíticos em contexto de infarto pode não ter reperfuzido o território ou pode ter provocado complicações, mas o quadro clínico predominante é o de choque cardiogênico por disfunção ventricular esquerda. As outras alternativas são menos prováveis: a rotura de septo interventricular (B) geralmente apresenta sopro novo e insurrecível, não mencionado; a medicação inadequada para ventrículo direito (C) seria mais provável se houvesse infero infero ou lesão da artéria circumflexa/right coronary com envolvimento do RV, mas o ECG aponta para infero anterior; e a hipercalemia (A) não é o principal mecanismo da piora descrita.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7467679c-7374-40c9-b8d2-170faf86f4af",
+  "usage": {
+    "completion_tokens": 321,
+    "prompt_tokens": 458,
+    "total_tokens": 779,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

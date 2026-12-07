@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-11-24T01:48:57.229995+00:00",
+  "dataset": "sample_questions",
+  "version": "shift1_e",
+  "model": "gpt-4.1",
+  "spec": "Specs/Spec 5.md",
+  "source": "data/Teacher Questions/gpt-4.1/gpt-4.1_shift1.xlsx",
+  "source_sha256": "3ee1f39962205fb07a29a730e15b6ee90c7aa957e5b9646ccd815fe4e080f8c8",
+  "sample_sha256": "f82c9acf22935e439a741d51a501a513ed33865279b92b9e46a034a547585c74",
+  "output": "data/Teacher Questions/gpt-4.1/gpt-4.1_shift1_e.xlsx",
+  "output_sha256": "e3240221a8374b33b055ec5244fd168c8a16d4b9289a9015495267066abe547e",
+  "previous": {
+    "archive_path": "data/provenance/shift1_e/sample_questions/f9775b67203b24f655e65928f362dc3ef77c67c58d8be87daffcc26da02c8fde/gpt-4.1_shift1_e.xlsx",
+    "sha256": "f9775b67203b24f655e65928f362dc3ef77c67c58d8be87daffcc26da02c8fde",
+    "rows": 85
+  },
+  "template": "src/answer_batch.py:build_e_prompt",
+  "exporter": "src/export_sample.mjs",
+  "question_transform": "append exactly one line: E) Nenhuma das alternativas anteriores está correta.",
+  "correct_answer": "copied unchanged from Shift 1",
+  "rows": 432,
+  "counts_by_year": {
+    "2025": 85,
+    "2024": 88,
+    "2023": 89,
+    "2022": 86,
+    "2021": 84
+  }
+}

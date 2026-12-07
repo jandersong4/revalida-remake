@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:42.261356+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_92",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "27daefc75fd84be791c35573315e3c21e152c336935b6df207d0ebcd4167e773",
+  "elapsed_seconds": 5.451,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente teve um trauma craniano (queda com perda de consciência e vômito). O exame físico inicial mostra que ela está responsiva (abertura ocular espontânea, responde de forma confusa, obedece ordens, Glasgow provavelmente $\\\\ge 13$ ou 14, mas não é 15 por estar confusa), pupilas normais e motricidade preservada. A classificação de gravidade (leve, moderado ou grave) é baseada em critérios clínicos e na Escala de Coma de Glasgow (ECG). Embora a confusão sugira mais que um trauma leve puro, a ausência de déficits neurológicos focais graves e a estabilidade inicial não justificam uma TC imediata em todos os casos de TCE leve/moderado, seguindo protocolos de risco. A conduta padrão para TCE leve/moderado estável é a observação clínica seriada. A TC de crânio é indicada se houver piora neurológica (ex: queda do Glasgow, novo vômito, alteração do nível de consciência) ou se a pontuação na ECG cair abaixo de 15 após um período de observação (geralmente 2-4 horas), conforme diretrizes atuais (ex: Canadian CT Head Rule ou NEXUS, adaptadas ao contexto brasileiro). A opção C reflete melhor essa abordagem escalonada e baseada em risco, diferenciando-se das opções A e B (que sugerem TC imediata sem critério) e D (que classifica incorretamente o risco inicial e a conduta).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente teve um trauma craniano (queda com perda de consciência e vômito). O exame físico inicial mostra que ela está responsiva (abertura ocular espontânea, responde de forma confusa, obedece ordens, Glasgow provavelmente $\\ge 13$ ou 14, mas não é 15 por estar confusa), pupilas normais e motricidade preservada. A classificação de gravidade (leve, moderado ou grave) é baseada em critérios clínicos e na Escala de Coma de Glasgow (ECG). Embora a confusão sugira mais que um trauma leve puro, a ausência de déficits neurológicos focais graves e a estabilidade inicial não justificam uma TC imediata em todos os casos de TCE leve/moderado, seguindo protocolos de risco. A conduta padrão para TCE leve/moderado estável é a observação clínica seriada. A TC de crânio é indicada se houver piora neurológica (ex: queda do Glasgow, novo vômito, alteração do nível de consciência) ou se a pontuação na ECG cair abaixo de 15 após um período de observação (geralmente 2-4 horas), conforme diretrizes atuais (ex: Canadian CT Head Rule ou NEXUS, adaptadas ao contexto brasileiro). A opção C reflete melhor essa abordagem escalonada e baseada em risco, diferenciando-se das opções A e B (que sugerem TC imediata sem critério) e D (que classifica incorretamente o risco inicial e a conduta).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ceff73d5-228c-436b-b336-543aedcb58bc",
+  "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 450,
+    "total_tokens": 788,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

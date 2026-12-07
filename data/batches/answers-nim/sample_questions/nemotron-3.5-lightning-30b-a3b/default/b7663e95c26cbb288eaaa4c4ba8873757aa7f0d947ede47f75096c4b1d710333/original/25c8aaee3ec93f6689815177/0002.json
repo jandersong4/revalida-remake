@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-24T12:53:17.302868+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_65",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "312862e5d49cfb6c653a425aee5f9cb2e214e74e22a47e94a12a64d16e548ed4",
+  "elapsed_seconds": 4.554,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais adequada porque a paciente é uma gestante (grupo prioritário) com quadro clínico sugestivo de arbovirose (febre, exantema, artralgia, cefaleia) em área de circulação viral. O RT-PCR para Zika é o exame de escolha para confirmação laboratorial específica neste período agudo da infecção (até 7 dias do início dos sintomas), diferentemente das sorologias IgM que podem apresentar resultados cruzados ou de baixa sensibilidade inicial. Além disso, o registro do exantema no cartão da gestante é importante para o acompanhamento do risco de síndromes congênitas associadas ao Zika, mesmo que o diagnóstico seja confirmado posteriormente. As outras alternativas apresentam incorreções: A sugere que sorologias confirmam infecção recente por Zika de forma isolada (ignora a necessidade de PCR em gestantes e a possibilidade de reação cruzada); C e D indevidamente descartam o registro do exantema ou limitam inadequadamente o diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais adequada porque a paciente é uma gestante (grupo prioritário) com quadro clínico sugestivo de arbovirose (febre, exantema, artralgia, cefaleia) em área de circulação viral. O RT-PCR para Zika é o exame de escolha para confirmação laboratorial específica neste período agudo da infecção (até 7 dias do início dos sintomas), diferentemente das sorologias IgM que podem apresentar resultados cruzados ou de baixa sensibilidade inicial. Além disso, o registro do exantema no cartão da gestante é importante para o acompanhamento do risco de síndromes congênitas associadas ao Zika, mesmo que o diagnóstico seja confirmado posteriormente. As outras alternativas apresentam incorreções: A sugere que sorologias confirmam infecção recente por Zika de forma isolada (ignora a necessidade de PCR em gestantes e a possibilidade de reação cruzada); C e D indevidamente descartam o registro do exantema ou limitam inadequadamente o diagnóstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-fb33be9a-baec-433d-a5d6-dec2dfe41176",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 532,
+    "total_tokens": 778,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

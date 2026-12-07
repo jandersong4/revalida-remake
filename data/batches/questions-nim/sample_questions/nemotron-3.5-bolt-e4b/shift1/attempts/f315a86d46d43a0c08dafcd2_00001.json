@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_13",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "021b5a6cf350f18ba1dffce929f4916c0f9c9a37ae806f62ea588262a8cc8307",
+  "timestamp": "2026-11-27T04:09:55.031472+00:00",
+  "raw_response": {
+    "id": "chatcmpl-eadc0e57-7377-4dca-855c-349df875ec75",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Recém-nascida a termo, com peso de nascimento de 3.500 g, está em aleitamento materno exclusivo. Após 24 horas de vida, foi constatada uma perda de peso de 525 g. Nesse caso, a perda de peso em relação ao peso do nascimento é de\\nA) 5%, o que não é motivo de preocupação.\\nB) 15%, devendo receber complemento com fórmula.\\nC) 15%, sendo necessária observação clínica rigorosa.\\nD) 5%, mas não deveria estar acontecendo nesse momento.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795752595,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 131,
+      "prompt_tokens": 403,
+      "total_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "response_id": "chatcmpl-eadc0e57-7377-4dca-855c-349df875ec75",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Recém-nascida a termo, com peso de nascimento de 3.500 g, está em aleitamento materno exclusivo. Após 24 horas de vida, foi constatada uma perda de peso de 525 g. Nesse caso, a perda de peso em relação ao peso do nascimento é de\\nA) 5%, o que não é motivo de preocupação.\\nB) 15%, devendo receber complemento com fórmula.\\nC) 15%, sendo necessária observação clínica rigorosa.\\nD) 5%, mas não deveria estar acontecendo nesse momento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 403,
+    "total_tokens": 534,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

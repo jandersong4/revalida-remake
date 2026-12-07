@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T20:16:15.578213+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_69",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "40bb9c786be961ee0585efd2f0dbf351b196a5721fb28c8d0cf93f9e1cdc9ec7",
+  "elapsed_seconds": 3.454,
+  "text": "{\"answer\": \"D\", \"justification\": \"A paciente tem histórico de parto prematuro espontâneo (32 semanas na G1) e está em pré-natal com 14 semanas. O objetivo é a prevenção da prematuridade. A terapia de escolha para prevenção primária de parto prematuro em gestações de risco, especialmente quando não há indicações específicas para outras terapias (como uso de corticoides em gestações mais avançadas), é a suplementação de progesterona. A progesterona micronizada por via vaginal é a forma preferencial e mais eficaz para uso diário no pré-natal, sendo indicada precocemente (antes de 24-28 semanas, dependendo do protocolo e risco). A indometacina (A) é contraindicada no terceiro trimestre e não é a terapia preventiva primária. O pessário (B) é uma opção, mas geralmente indicado após 22 semanas ou em casos específicos, e a progesterona é a primeira linha. A progesterona intramuscular semanal (C) é menos conveniente e menos utilizada que a via vaginal diária para prevenção primária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A paciente tem histórico de parto prematuro espontâneo (32 semanas na G1) e está em pré-natal com 14 semanas. O objetivo é a prevenção da prematuridade. A terapia de escolha para prevenção primária de parto prematuro em gestações de risco, especialmente quando não há indicações específicas para outras terapias (como uso de corticoides em gestações mais avançadas), é a suplementação de progesterona. A progesterona micronizada por via vaginal é a forma preferencial e mais eficaz para uso diário no pré-natal, sendo indicada precocemente (antes de 24-28 semanas, dependendo do protocolo e risco). A indometacina (A) é contraindicada no terceiro trimestre e não é a terapia preventiva primária. O pessário (B) é uma opção, mas geralmente indicado após 22 semanas ou em casos específicos, e a progesterona é a primeira linha. A progesterona intramuscular semanal (C) é menos conveniente e menos utilizada que a via vaginal diária para prevenção primária.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3c1e0f6a-f65c-49e9-a680-acbc5d13f47a",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 343,
+    "total_tokens": 580,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

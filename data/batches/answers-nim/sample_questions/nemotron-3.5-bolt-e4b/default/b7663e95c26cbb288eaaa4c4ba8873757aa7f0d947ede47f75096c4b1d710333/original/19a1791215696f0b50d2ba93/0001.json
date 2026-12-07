@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:58:47.514060+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "17db93adfc2685e3ffa3adf647f1b32b196f00b987e9e7193121f6bd83870a69",
+  "elapsed_seconds": 2.305,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente já possui diagnóstico de Doença de Parkinson (DP), evidenciado por rigidez muscular, sinal da roda dentada e tremores. Os sintomas adicionais (sonolência diurna excessiva, anosmia, fadiga e apatia) são manifestações não motoras e neuropsiquiátricas bem conhecidas e comuns na progressão da DP, e não necessariamente indicam uma nova patologia (A ou B) ou um efeito colateral medicamentoso (D). Embora medicamentos possam causar sonolência, a tríade de anosmia, apatia e sonolência em um paciente com DP é classicamente associada à progressão da própria doença. Portanto, a provável evolução está relacionada às manifestações neuropsiquiátricas da DP.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente já possui diagnóstico de Doença de Parkinson (DP), evidenciado por rigidez muscular, sinal da roda dentada e tremores. Os sintomas adicionais (sonolência diurna excessiva, anosmia, fadiga e apatia) são manifestações não motoras e neuropsiquiátricas bem conhecidas e comuns na progressão da DP, e não necessariamente indicam uma nova patologia (A ou B) ou um efeito colateral medicamentoso (D). Embora medicamentos possam causar sonolência, a tríade de anosmia, apatia e sonolência em um paciente com DP é classicamente associada à progressão da própria doença. Portanto, a provável evolução está relacionada às manifestações neuropsiquiátricas da DP.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f94be6b9-0090-494b-b204-dbafa48be93f",
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 402,
+    "total_tokens": 571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

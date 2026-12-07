@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:07.570933+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_25",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3a3ebfe881f9e4b960a2f4c500e99e0e9fea904982949820d8c39026d3619a44",
+  "elapsed_seconds": 3.911,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de óbito domiciliar, quando o paciente é acompanhado por médico (neste caso, médico de família) e não há suspeita de violência, suicídio ou causas não naturais que exijam perícia, o médico assistente é o responsável por atestar o óbito. A sequência das causas de morte deve seguir a cronologia e a relação causal direta. O quadro clínico sugere uma infecção respiratória (pneumonia/broncopneumonia) sobreposta à DPOC exacerbada. A causa básica é a pneumonia (ou broncopneumonia), pois foi o evento agudo que levou à piora respiratória e óbito. A DPOC é a doença de base que predisponhou e agravou o quadro. HAS e sequela de AVC (hemiplegia) são comorbidades que contribuíram para a vulnerabilidade, mas não são a causa imediata da morte. A alternativa C reflete corretamente o atestado pelo médico de família e a hierarquização causal: Causa Básica (Pneumonia) $\\\\rightarrow$ Causa Antecedente (DPOC) $\\\\rightarrow$ Causas Contribuintes (HAS, Hemiplegia, AVC).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de óbito domiciliar, quando o paciente é acompanhado por médico (neste caso, médico de família) e não há suspeita de violência, suicídio ou causas não naturais que exijam perícia, o médico assistente é o responsável por atestar o óbito. A sequência das causas de morte deve seguir a cronologia e a relação causal direta. O quadro clínico sugere uma infecção respiratória (pneumonia/broncopneumonia) sobreposta à DPOC exacerbada. A causa básica é a pneumonia (ou broncopneumonia), pois foi o evento agudo que levou à piora respiratória e óbito. A DPOC é a doença de base que predisponhou e agravou o quadro. HAS e sequela de AVC (hemiplegia) são comorbidades que contribuíram para a vulnerabilidade, mas não são a causa imediata da morte. A alternativa C reflete corretamente o atestado pelo médico de família e a hierarquização causal: Causa Básica (Pneumonia) $\\rightarrow$ Causa Antecedente (DPOC) $\\rightarrow$ Causas Contribuintes (HAS, Hemiplegia, AVC).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1c7d1ef6-248f-4293-9442-3ade816325bb",
+  "usage": {
+    "completion_tokens": 263,
+    "prompt_tokens": 618,
+    "total_tokens": 881,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

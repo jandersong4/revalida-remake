@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:36.550690+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "149218c354f24d86efc102643562d359112d186b86b4a5fca3436c5f9b2c985b",
+  "elapsed_seconds": 3.947,
+  "text": "{\"answer\": \"B\", \"justification\": \"O escore de 22 no AUDIT (Alcohol Use Disorders Identification Test) é considerado positivo para risco de Transtorno por Uso de Álcool (TUA), pois ultrapassa os limiares de risco estabelecidos (geralmente >8 ou >10, dependendo da versão e contexto, mas 22 é claramente indicativo de uso problemático). O paciente relata culpa e tentativa de redução sem sucesso, o que reforça o risco. A abordagem correta inclui: 1) Rastreamento positivo; 2) Orientação imediata sobre os riscos de dirigir embriagado (dado o contexto do exame admissional); 3) Oferecer opções de tratamento farmacológico adequadas para TUA, como naltrexona ou acamprosato. A alternativa B reflete corretamente o rastreamento positivo e a oferta de tratamentos farmacológicos apropriados (naltrexona ou acamprosato). A alternativa C está incorreta porque benzodiazepínicos não são tratamento de primeira linha para TUA e o dissulfiram é uma opção, mas a inclusão de benzodiazepínicos torna a alternativa inadequada. As alternativas A e D estão incorretas porque classificam o rastreamento como negativo, o que não corresponde ao escore de 22.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O escore de 22 no AUDIT (Alcohol Use Disorders Identification Test) é considerado positivo para risco de Transtorno por Uso de Álcool (TUA), pois ultrapassa os limiares de risco estabelecidos (geralmente >8 ou >10, dependendo da versão e contexto, mas 22 é claramente indicativo de uso problemático). O paciente relata culpa e tentativa de redução sem sucesso, o que reforça o risco. A abordagem correta inclui: 1) Rastreamento positivo; 2) Orientação imediata sobre os riscos de dirigir embriagado (dado o contexto do exame admissional); 3) Oferecer opções de tratamento farmacológico adequadas para TUA, como naltrexona ou acamprosato. A alternativa B reflete corretamente o rastreamento positivo e a oferta de tratamentos farmacológicos apropriados (naltrexona ou acamprosato). A alternativa C está incorreta porque benzodiazepínicos não são tratamento de primeira linha para TUA e o dissulfiram é uma opção, mas a inclusão de benzodiazepínicos torna a alternativa inadequada. As alternativas A e D estão incorretas porque classificam o rastreamento como negativo, o que não corresponde ao escore de 22.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0e04aa5e-b349-4c50-b1fb-aa8d606a9560",
+  "usage": {
+    "completion_tokens": 281,
+    "prompt_tokens": 435,
+    "total_tokens": 716,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

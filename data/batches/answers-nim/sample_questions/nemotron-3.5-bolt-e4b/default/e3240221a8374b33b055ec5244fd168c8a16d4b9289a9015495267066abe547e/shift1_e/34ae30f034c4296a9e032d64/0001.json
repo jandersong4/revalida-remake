@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:57.289128+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_77",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7901fa3d609f677a204d91fc8f4a14b818c10259115222bd26afb6bd137768c6",
+  "elapsed_seconds": 3.317,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente está hemodinamicamente estável, com saturação de oxigênio adequada (97%) e sem sinais de insuficiência respiratória grave (sem desvio de traqueia). A dor torácica leve e a crepitação à palpação após trauma de queda moderada sugerem uma possível lesão pulmonar (como contusão ou pneumotórax pequeno/subclínico). A primeira linha de investigação em trauma torácico estável é a radiografia de tórax (PA e perfil), que é rápida, acessível e suficiente para rastrear pneumotórax, hemotórax e contusões. A TC (A) é reservada para casos mais complexos ou quando a radiografia é inconclusiva. A intubação (B) e a punção torácica (C) são procedimentos invasivos indicados para instabilidade hemodinâmica, hipoxemia refratária ou pneumotórax hipertensivo, o que não é o caso. Portanto, a radiografia é a conduta inicial mais apropriada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente está hemodinamicamente estável, com saturação de oxigênio adequada (97%) e sem sinais de insuficiência respiratória grave (sem desvio de traqueia). A dor torácica leve e a crepitação à palpação após trauma de queda moderada sugerem uma possível lesão pulmonar (como contusão ou pneumotórax pequeno/subclínico). A primeira linha de investigação em trauma torácico estável é a radiografia de tórax (PA e perfil), que é rápida, acessível e suficiente para rastrear pneumotórax, hemotórax e contusões. A TC (A) é reservada para casos mais complexos ou quando a radiografia é inconclusiva. A intubação (B) e a punção torácica (C) são procedimentos invasivos indicados para instabilidade hemodinâmica, hipoxemia refratária ou pneumotórax hipertensivo, o que não é o caso. Portanto, a radiografia é a conduta inicial mais apropriada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e982b479-4551-4db6-99cc-68a6ed33251e",
+  "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 326,
+    "total_tokens": 564,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

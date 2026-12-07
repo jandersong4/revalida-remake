@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:12.481753+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4d18e91c2d56af93007dd6a7d092b10bf2838d15fbd1c6447db4b401bbe6d269",
+  "elapsed_seconds": 2.369,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (expansão torácica assimétrica, diminuição da expansibilidade e murmúrio vesicular diminuído em um hemitórax, após intubação) é altamente sugestivo de complicação imediata da via aérea, como tubo endotraqueal mal posicionado (ex: em esôfago ou traqueia principal, causando obstrução ou pneumotórax/pneumomediastino secundário). Antes de assumir um diagnóstico pulmonar (pneumotórax, derrame), a prioridade em um paciente instável pós-intubação é confirmar a correta posição do tubo, pois a má ventilação pode ser corrigida imediatamente, evitando intervenções desnecessárias ou tardias (como radiografia ou drenagem).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (expansão torácica assimétrica, diminuição da expansibilidade e murmúrio vesicular diminuído em um hemitórax, após intubação) é altamente sugestivo de complicação imediata da via aérea, como tubo endotraqueal mal posicionado (ex: em esôfago ou traqueia principal, causando obstrução ou pneumotórax/pneumomediastino secundário). Antes de assumir um diagnóstico pulmonar (pneumotórax, derrame), a prioridade em um paciente instável pós-intubação é confirmar a correta posição do tubo, pois a má ventilação pode ser corrigida imediatamente, evitando intervenções desnecessárias ou tardias (como radiografia ou drenagem).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-63e02de2-c2b3-4350-a136-2cee258bff74",
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 351,
+    "total_tokens": 522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

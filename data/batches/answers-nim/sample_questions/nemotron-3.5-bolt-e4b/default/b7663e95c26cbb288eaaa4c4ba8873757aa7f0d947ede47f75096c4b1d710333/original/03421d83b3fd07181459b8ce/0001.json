@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:04:01.473470+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8de87e099beeb7d6e0fd4bfdabef70942c213637feb0c7af03df0425b03ea24c",
+  "elapsed_seconds": 3.939,
+  "text": "{\"answer\": \"C\", \"justification\": \"A presença de bacilo álcool ácido resistente (BAAR) em escarro, mesmo sem confirmação laboratorial (cultura pendente), não é suficiente para iniciar o tratamento de tuberculose (TB) imediatamente, pois pode ser um achado transitório ou falso positivo. No entanto, o paciente é HIV positivo e está em tratamento. A conduta correta é manter o tratamento antirretroviral (TARV) para HIV, pois a interrupção não é justificada sem confirmação de TB. Deve-se notificar o caso suspeito de TB, realizar investigação adicional (ex: testes rápidos, radiografia de tórax) e aguardar o resultado da cultura para confirmar o diagnóstico de TB antes de iniciar o tratamento específico para TB. As opções A e D sugerem suspender o TARV sem confirmação, o que é inadequado. A opção B sugere iniciar o tratamento de TB antes da confirmação laboratorial, o que também não é a conduta padrão sem critérios clínicos e laboratoriais robustos. Portanto, a conduta mais segura e baseada em protocolos é manter o tratamento do HIV e aguardar a confirmação laboratorial da TB.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A presença de bacilo álcool ácido resistente (BAAR) em escarro, mesmo sem confirmação laboratorial (cultura pendente), não é suficiente para iniciar o tratamento de tuberculose (TB) imediatamente, pois pode ser um achado transitório ou falso positivo. No entanto, o paciente é HIV positivo e está em tratamento. A conduta correta é manter o tratamento antirretroviral (TARV) para HIV, pois a interrupção não é justificada sem confirmação de TB. Deve-se notificar o caso suspeito de TB, realizar investigação adicional (ex: testes rápidos, radiografia de tórax) e aguardar o resultado da cultura para confirmar o diagnóstico de TB antes de iniciar o tratamento específico para TB. As opções A e D sugerem suspender o TARV sem confirmação, o que é inadequado. A opção B sugere iniciar o tratamento de TB antes da confirmação laboratorial, o que também não é a conduta padrão sem critérios clínicos e laboratoriais robustos. Portanto, a conduta mais segura e baseada em protocolos é manter o tratamento do HIV e aguardar a confirmação laboratorial da TB.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c0639f31-79b3-4746-941a-e629348867b5",
+  "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 358,
+    "total_tokens": 611,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

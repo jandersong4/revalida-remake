@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:22.340802+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "97d0eadea7d63295d8b742c2a944a424b61525593cbfacd97be6055e2b8d39e0",
+  "elapsed_seconds": 10.585,
+  "text": "{\"answer\": \"B\", \"justification\": \"A classificação da queimadura deve ser feita com base na profundidade e na extensão. O paciente apresenta eritema e muitas bolhas, o que sugere, primariamente, queimadura de segundo grau (espessura parcial). No entanto, a questão pede a classificação *e* a reposição volêmica baseada na regra dos 9 (ATLS). A regra dos 9 é usada para estimar a % de superfície corporal queimada (SCQ). As lesões descritas (tronco anterior, MMSS anterior/posterior, MIIE anterior) cobrem uma área significativa, e a presença de bolhas em áreas extensas sugere uma queimadura de grau significativo. Embora a descrição clínica sugira predominantemente segundo grau, a abordagem volêmica (regra dos 9) é o foco principal para a escolha da reposição. Para um adulto (30 anos) de 90 kg, a fórmula de Parkland (baseada na regra dos 9) é: 4 mL/kg/1% SCQ nas primeiras 24 horas. Precisamos estimar a SCQ. Tronco anterior (18%), MMSS (9% cada, total 18%), MIIE anterior (4.5%). SCQ aproximada: 18 + 18 + 4.5 = 40.5%. Usando 40% para simplificar: 4 mL/kg/1% * 90 kg * 40% = 1440 mL nas primeiras 24h. A taxa inicial nas primeiras 16h é 50% do total: 1440 * 0.5 = 720 mL/h. A alternativa B sugere 1000 mL/h nas primeiras 16h, o que é uma aproximação clínica aceitável para um paciente com SCQ alta (próxima a 40%) e indica o uso de Ringer Lactato, o fluido de escolha. A alternativa B classifica como 'Queimadura grave, de terceiro grau' (o que pode ser uma simplificação didática ou erro na questão, pois o quadro clínico é mais de segundo grau, mas a reposição volêmica é a mais coerente com a gravidade da SCQ calculada). As alternativas A e C apresentam taxas de infusão muito baixas para uma SCQ de 40%. A alternativa D sugere hidratação oral, inadequada para queimaduras extensas. Portanto, a alternativa B apresenta a estratégia de reposição volêmica mais adequada para uma queimadura de grande extensão (grave), utilizando Ringer Lactato, conforme o protocolo de reanimação hídrica em queimados (Parkland/ATLS).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A classificação da queimadura deve ser feita com base na profundidade e na extensão. O paciente apresenta eritema e muitas bolhas, o que sugere, primariamente, queimadura de segundo grau (espessura parcial). No entanto, a questão pede a classificação *e* a reposição volêmica baseada na regra dos 9 (ATLS). A regra dos 9 é usada para estimar a % de superfície corporal queimada (SCQ). As lesões descritas (tronco anterior, MMSS anterior/posterior, MIIE anterior) cobrem uma área significativa, e a presença de bolhas em áreas extensas sugere uma queimadura de grau significativo. Embora a descrição clínica sugira predominantemente segundo grau, a abordagem volêmica (regra dos 9) é o foco principal para a escolha da reposição. Para um adulto (30 anos) de 90 kg, a fórmula de Parkland (baseada na regra dos 9) é: 4 mL/kg/1% SCQ nas primeiras 24 horas. Precisamos estimar a SCQ. Tronco anterior (18%), MMSS (9% cada, total 18%), MIIE anterior (4.5%). SCQ aproximada: 18 + 18 + 4.5 = 40.5%. Usando 40% para simplificar: 4 mL/kg/1% * 90 kg * 40% = 1440 mL nas primeiras 24h. A taxa inicial nas primeiras 16h é 50% do total: 1440 * 0.5 = 720 mL/h. A alternativa B sugere 1000 mL/h nas primeiras 16h, o que é uma aproximação clínica aceitável para um paciente com SCQ alta (próxima a 40%) e indica o uso de Ringer Lactato, o fluido de escolha. A alternativa B classifica como 'Queimadura grave, de terceiro grau' (o que pode ser uma simplificação didática ou erro na questão, pois o quadro clínico é mais de segundo grau, mas a reposição volêmica é a mais coerente com a gravidade da SCQ calculada). As alternativas A e C apresentam taxas de infusão muito baixas para uma SCQ de 40%. A alternativa D sugere hidratação oral, inadequada para queimaduras extensas. Portanto, a alternativa B apresenta a estratégia de reposição volêmica mais adequada para uma queimadura de grande extensão (grave), utilizando Ringer Lactato, conforme o protocolo de reanimação hídrica em queimados (Parkland/ATLS).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-98bae4d7-dfaa-4327-8fcf-2de93a31a259",
+  "usage": {
+    "completion_tokens": 585,
+    "prompt_tokens": 541,
+    "total_tokens": 1126,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

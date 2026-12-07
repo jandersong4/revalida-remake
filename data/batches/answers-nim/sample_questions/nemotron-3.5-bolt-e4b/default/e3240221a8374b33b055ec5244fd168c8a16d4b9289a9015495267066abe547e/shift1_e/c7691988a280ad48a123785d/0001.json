@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:07.036627+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "710fa984510e3d2f220fa1a5e8570ab5f185a042160d2509a9125b71433ed59b",
+  "elapsed_seconds": 3.147,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta pH de 7,30 (acidemia) e bicarbonato de 14 mEq/L (baixo), indicando uma acidose metabólica primária. O pCO2 é de 28 mmHg (baixo), o que representa uma compensação respiratória (hiperventilação) para tentar elevar o pH. A compensação esperada para uma acidose metabólica é uma diminuição do pCO2. A fórmula de Winter sugere que o pCO2 esperado seria $\\text{pCO2}_{\\text{esperado}} = (1.5 \\times \\text{HCO}_3^-) + 8 \\rightarrow (1.5 \\times 14) + 8 = 21 + 8 = 29 \\text{ mmHg}$. O pCO2 real (28 mmHg) está próximo do esperado (29 mmHg), confirmando a compensação adequada. Portanto, o diagnóstico é acidose metabólica compensada por hiperventilação alveolar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta pH de 7,30 (acidemia) e bicarbonato de 14 mEq/L (baixo), indicando uma acidose metabólica primária. O pCO2 é de 28 mmHg (baixo), o que representa uma compensação respiratória (hiperventilação) para tentar elevar o pH. A compensação esperada para uma acidose metabólica é uma diminuição do pCO2. A fórmula de Winter sugere que o pCO2 esperado seria $\text{pCO2}_{\text{esperado}} = (1.5 \times \text{HCO}_3^-) + 8 \rightarrow (1.5 \times 14) + 8 = 21 + 8 = 29 \text{ mmHg}$. O pCO2 real (28 mmHg) está próximo do esperado (29 mmHg), confirmando a compensação adequada. Portanto, o diagnóstico é acidose metabólica compensada por hiperventilação alveolar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5bba1175-121c-4692-8036-852fbbf07682",
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 365,
+    "total_tokens": 588,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

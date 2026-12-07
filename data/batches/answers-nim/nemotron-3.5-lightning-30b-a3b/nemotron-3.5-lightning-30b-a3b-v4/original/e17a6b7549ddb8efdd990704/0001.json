@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:00:22.591563+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "8b37a25e38098fc409708d173f049ee44676b58c101e71cf28c8229cc1d609e1",
+  "elapsed_seconds": 4.696,
+  "text": "{\"answer\":\"B\",\"justification\":\"O caso descreve uma paciente com teste de gravidez positivo (beta-hCG 10.000 mIU/mL há 2 dias, subindo para 23.400 mIU/mL na consulta), sangramento vaginal e colo uterino fechado. A ausência de dilatação do colo uterino e a presença de colo fechado são sinais de que o processo não é um aborto em evolução. O aumento do beta-hCG indica que a gestação está se desenvolvendo, embora haja risco de aborto. O diagnóstico correto é 'ameaça de aborto' (aborto ameaçado), caracterizado por sangramento vaginal com colo uterino fechado e sinais de vida embrionária (beta-hCG em aumento). A conduta adequada para ameaça de aborto é o repouso relativo, observação clínica e controle dos sintomas, sem intervenção cirúrgica imediata, pois há possibilidade de manutenção da gestação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O caso descreve uma paciente com teste de gravidez positivo (beta-hCG 10.000 mIU/mL há 2 dias, subindo para 23.400 mIU/mL na consulta), sangramento vaginal e colo uterino fechado. A ausência de dilatação do colo uterino e a presença de colo fechado são sinais de que o processo não é um aborto em evolução. O aumento do beta-hCG indica que a gestação está se desenvolvendo, embora haja risco de aborto. O diagnóstico correto é 'ameaça de aborto' (aborto ameaçado), caracterizado por sangramento vaginal com colo uterino fechado e sinais de vida embrionária (beta-hCG em aumento). A conduta adequada para ameaça de aborto é o repouso relativo, observação clínica e controle dos sintomas, sem intervenção cirúrgica imediata, pois há possibilidade de manutenção da gestação.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a53ceac6-999e-4158-9853-e03c232d3d5c",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 385,
+    "total_tokens": 613,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

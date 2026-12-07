@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_78",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0.2,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 7,
+  "attempt": 68,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0.2,
+  "prompt_sha256": "d8bf93116465d35c028305c832b41a6565d33b522f0d5097fede24fcfd9a8d99",
+  "timestamp": "2026-11-27T11:08:55.886395+00:00",
+  "raw_response": {
+    "id": "chatcmpl-206bd72b-c9d6-4bf6-ac13-ae4ff8094047",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um recém-nascido de 28 dias de vida, com síndrome de Down, distensão abdominal, irritabilidade e baixo ganho ponderal, que apresenta evacuações escassas inicialmente e, posteriormente, fezes explosivas ao toque retal, qual exame complementar e resultado esperado caracterizam a principal hipótese diagnóstica?\\nA) Manometria anorretal; relaxamento do esfíncter anal interno.\\nB) Biópsia retal; presença ou diminuição do número de células ganglionares.\\nC) Enema contrastado; dilatação do segmento colônico com a inervação preservada.\\nD) Radiografia simples do abdome; calibre do reto maior que do segmento colônico à montante.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795777736,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 161,
+      "prompt_tokens": 454,
+      "total_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 448
+      }
+    }
+  },
+  "response_id": "chatcmpl-206bd72b-c9d6-4bf6-ac13-ae4ff8094047",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um recém-nascido de 28 dias de vida, com síndrome de Down, distensão abdominal, irritabilidade e baixo ganho ponderal, que apresenta evacuações escassas inicialmente e, posteriormente, fezes explosivas ao toque retal, qual exame complementar e resultado esperado caracterizam a principal hipótese diagnóstica?\\nA) Manometria anorretal; relaxamento do esfíncter anal interno.\\nB) Biópsia retal; presença ou diminuição do número de células ganglionares.\\nC) Enema contrastado; dilatação do segmento colônico com a inervação preservada.\\nD) Radiografia simples do abdome; calibre do reto maior que do segmento colônico à montante.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 454,
+    "total_tokens": 615,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 448
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_91",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "daeb3325931c4802e696154df6490f57db3d6c88d913302b7388bd29d4292676",
+  "timestamp": "2026-11-27T13:55:30.802868+00:00",
+  "raw_response": {
+    "id": "chatcmpl-3840de5b-d704-4f87-99d6-ca9991a340ac",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma mulher com 45 anos de idade foi atendida em unidade básica de saúde referindo que, há 4 meses, foi realizada drenagem de abscesso perianal em pronto-socorro e, desde então, tem apresentado saída ocasional de secreção fétida por lesão dérmica no local. **A avaliação inicial da unidade básica de saúde não identificou sinais de infecção aguda (febre, taquicardia, celulite extensa) e a lesão é crônica, necessitando de manejo especializado para determinar a necessidade de nova intervenção cirúrgica ou tratamento conservador.**\\nA) Encaminhar para nova drenagem em pronto-socorro.\\nB) Encaminhar para avaliação eletiva, em ambulatório especializado.\\nC) Prescrever antibiótico por via oral e pomada anestésica.\\nD) Prescrever anti-inflamatório por via oral e pomada com antibiótico.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787732,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 202,
+      "prompt_tokens": 374,
+      "total_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-3840de5b-d704-4f87-99d6-ca9991a340ac",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma mulher com 45 anos de idade foi atendida em unidade básica de saúde referindo que, há 4 meses, foi realizada drenagem de abscesso perianal em pronto-socorro e, desde então, tem apresentado saída ocasional de secreção fétida por lesão dérmica no local. **A avaliação inicial da unidade básica de saúde não identificou sinais de infecção aguda (febre, taquicardia, celulite extensa) e a lesão é crônica, necessitando de manejo especializado para determinar a necessidade de nova intervenção cirúrgica ou tratamento conservador.**\\nA) Encaminhar para nova drenagem em pronto-socorro.\\nB) Encaminhar para avaliação eletiva, em ambulatório especializado.\\nC) Prescrever antibiótico por via oral e pomada anestésica.\\nD) Prescrever anti-inflamatório por via oral e pomada com antibiótico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 374,
+    "total_tokens": 576,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

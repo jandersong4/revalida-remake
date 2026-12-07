@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:47:12.213846+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a153a77ffb95bc3a3ace84b0cd5365c683e496900786c51705c5d1cb9c67ba60",
+  "elapsed_seconds": 3.25,
+  "text": "{\"answer\": \"D\", \"justification\": \"Um resultado indeterminado em Teste Rápido Molecular (TRM) para tuberculose não é diagnóstico definitivo e requer investigação complementar. A baciloscopia (escarro) é um exame fundamental para a confirmação diagnóstica, especialmente em casos com suspeita clínica (tosse > 3 semanas, febre vespertina, sudorese noturna). O encaminhamento a um centro de referência em tuberculose é a conduta correta, pois estes centros possuem a infraestrutura para realizar exames confirmatórios (baciloscopia, cultura e testes de sensibilidade) e gerenciar o caso de forma adequada. Portanto, a conduta inicial (encaminhamento) está correta, mas a investigação não pode ser encerrada apenas com o TRM indeterminado; a baciloscopia deve ser solicitada. As alternativas A e B sugerem ações incorretas (cancelar encaminhamento ou desnecessidade de baciloscopia). A alternativa C sugere repetir o TRM sem priorizar a baciloscopia e a cultura, o que não é o protocolo padrão para esclarecer um resultado indeterminado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "Um resultado indeterminado em Teste Rápido Molecular (TRM) para tuberculose não é diagnóstico definitivo e requer investigação complementar. A baciloscopia (escarro) é um exame fundamental para a confirmação diagnóstica, especialmente em casos com suspeita clínica (tosse > 3 semanas, febre vespertina, sudorese noturna). O encaminhamento a um centro de referência em tuberculose é a conduta correta, pois estes centros possuem a infraestrutura para realizar exames confirmatórios (baciloscopia, cultura e testes de sensibilidade) e gerenciar o caso de forma adequada. Portanto, a conduta inicial (encaminhamento) está correta, mas a investigação não pode ser encerrada apenas com o TRM indeterminado; a baciloscopia deve ser solicitada. As alternativas A e B sugerem ações incorretas (cancelar encaminhamento ou desnecessidade de baciloscopia). A alternativa C sugere repetir o TRM sem priorizar a baciloscopia e a cultura, o que não é o protocolo padrão para esclarecer um resultado indeterminado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-da729807-2948-404d-be48-8ed7f74e58dd",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 402,
+    "total_tokens": 648,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

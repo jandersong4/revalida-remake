@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:31.689448+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "deba062fe95169a6937c6757f14f4e2e436a0e37a546903e0744bb4c28892f38",
+  "elapsed_seconds": 4.157,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta sinais de infecção pós-operatória (febre persistente, leucocitose com desvio à esquerda - 5% de bastonetes, PCR elevada) após apendicectomia por apendicite complicada (necrose/abscesso). Embora a incisão esteja íntegra, a persistência da febre e marcadores inflamatórios sugere uma infecção não controlada ou uma complicação intra-abdominal (como abscesso não drenado, fístula ou infecção do sítio cirúrgico mais profunda). A radiografia simples (A) é pouco sensível para avaliar tecidos moles e abscessos. A substituição imediata de antibióticos (B) ou a espera passiva (C) sem melhor caracterização da fonte da infecção é inadequada. A Tomografia Computadorizada (TC) do abdome (D) é o exame de imagem de escolha para identificar a localização exata da infecção, avaliar a presença de abscesso, coleções, ou outras complicações intra-abdominais, guiando a drenagem ou o ajuste terapêutico de forma mais precisa do que outros métodos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta sinais de infecção pós-operatória (febre persistente, leucocitose com desvio à esquerda - 5% de bastonetes, PCR elevada) após apendicectomia por apendicite complicada (necrose/abscesso). Embora a incisão esteja íntegra, a persistência da febre e marcadores inflamatórios sugere uma infecção não controlada ou uma complicação intra-abdominal (como abscesso não drenado, fístula ou infecção do sítio cirúrgico mais profunda). A radiografia simples (A) é pouco sensível para avaliar tecidos moles e abscessos. A substituição imediata de antibióticos (B) ou a espera passiva (C) sem melhor caracterização da fonte da infecção é inadequada. A Tomografia Computadorizada (TC) do abdome (D) é o exame de imagem de escolha para identificar a localização exata da infecção, avaliar a presença de abscesso, coleções, ou outras complicações intra-abdominais, guiando a drenagem ou o ajuste terapêutico de forma mais precisa do que outros métodos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d28edf02-ae37-457e-9cdf-67e0d031e856",
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 501,
+    "total_tokens": 755,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

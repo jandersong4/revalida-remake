@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T00:50:55.711340+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2025_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "bac19a5fafa66196536cd05e86e89e154f6d9dcec89740f5e74debfb15c57a31",
+  "elapsed_seconds": 2.308,
+  "text": "{\"answer\":\"D\",\"justification\":\"De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária ao chegada do paciente ao serviço de emergência é a avaliação e estabilização da via aérea com proteção da coluna cervical. O paciente apresenta rebaixamento do nível de consciência (GCS 7) e foi intubado no pré-hospitalar, o que já garante a proteção da via aérea, mas o protocolo inicia com a avaliação da coluna cervical para excluir lesão traumática da coluna, especialmente em casos de trauma por queda de altura. As outras alternativas referem-se a etapas posteriores (imagem diagnóstica e controle de hemorragia), que só são realizadas após a garantia da via aérea e imobilização cervical.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "De acordo com o protocolo ATLS (Advanced Trauma Life Support), a conduta prioritária ao chegada do paciente ao serviço de emergência é a avaliação e estabilização da via aérea com proteção da coluna cervical. O paciente apresenta rebaixamento do nível de consciência (GCS 7) e foi intubado no pré-hospitalar, o que já garante a proteção da via aérea, mas o protocolo inicia com a avaliação da coluna cervical para excluir lesão traumática da coluna, especialmente em casos de trauma por queda de altura. As outras alternativas referem-se a etapas posteriores (imagem diagnóstica e controle de hemorragia), que só são realizadas após a garantia da via aérea e imobilização cervical.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b57b682b-ae1e-4bbe-bd9d-d42c21a1fc32",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 369,
+    "total_tokens": 542,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "run_id": "d4c0149d61d246baa80426ea3aa6ae47"
+}

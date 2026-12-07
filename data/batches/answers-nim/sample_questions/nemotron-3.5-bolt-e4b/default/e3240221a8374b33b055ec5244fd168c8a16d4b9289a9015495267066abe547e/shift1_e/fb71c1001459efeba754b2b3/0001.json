@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:46.145560+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a5e2718574cf859d91ee05599e8206daa75ead8de634aa5f6a4fb6efc246dadf",
+  "elapsed_seconds": 3.305,
+  "text": "{\"answer\": \"C\", \"justification\": \"O exame considerado padrão-ouro moderno para o diagnóstico definitivo de tuberculose pulmonar, especialmente em pacientes imunocomprometidos (como HIV/AIDS), e que permite a confirmação bacteriológica e a realização de testes de sensibilidade aos antimicrobianos de forma rápida, é a amplificação automatizada de ácido nucleico (como o Xpert MTB/RIF). Embora a cultura (D) seja o padrão-ouro tradicional para isolamento e sensibilidade, o Xpert oferece rapidez diagnóstica crucial em casos suspeitos, detecta MTB e resistência à rifampicina simultaneamente, sendo o método preferencial e mais utilizado atualmente em diretrizes clínicas (como as do Ministério da Saúde do Brasil) para triagem e confirmação inicial, superando a lentidão da baciloscopia (A) e a especificidade limitada do IGRA (B) para diagnóstico ativo de doença pulmonar. A baciloscopia (A) é um exame de triagem, não o padrão-ouro definitivo para sensibilidade. A cultura (D) é lenta (semanas).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O exame considerado padrão-ouro moderno para o diagnóstico definitivo de tuberculose pulmonar, especialmente em pacientes imunocomprometidos (como HIV/AIDS), e que permite a confirmação bacteriológica e a realização de testes de sensibilidade aos antimicrobianos de forma rápida, é a amplificação automatizada de ácido nucleico (como o Xpert MTB/RIF). Embora a cultura (D) seja o padrão-ouro tradicional para isolamento e sensibilidade, o Xpert oferece rapidez diagnóstica crucial em casos suspeitos, detecta MTB e resistência à rifampicina simultaneamente, sendo o método preferencial e mais utilizado atualmente em diretrizes clínicas (como as do Ministério da Saúde do Brasil) para triagem e confirmação inicial, superando a lentidão da baciloscopia (A) e a especificidade limitada do IGRA (B) para diagnóstico ativo de doença pulmonar. A baciloscopia (A) é um exame de triagem, não o padrão-ouro definitivo para sensibilidade. A cultura (D) é lenta (semanas).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-13688762-890e-4183-b3a7-c589b2f348a5",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 345,
+    "total_tokens": 580,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

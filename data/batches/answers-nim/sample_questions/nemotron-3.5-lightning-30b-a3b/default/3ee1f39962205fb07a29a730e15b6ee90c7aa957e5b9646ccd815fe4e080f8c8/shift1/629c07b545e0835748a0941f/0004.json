@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:02.452593+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "855ed3d70d1ec41a4e8052a80f6ec15e10c6c3a7b8463f6b97a1b69fd5c1d102",
+  "elapsed_seconds": 1.189,
+  "text": "{\"answer\":\"C\",\"justification\":\"Neste caso, o paciente apresenta anatomia favorável para correção cirúrgica e já está em tratamento com prostaglandina E1 para manter a comunicação interatrial patente, garantindo a mistura sanguínea necessária para a sobrevivência. Diante da disponibilidade de anatomia favorável e da estabilidade clínica do recém-nascido, a conduta definitiva e imediata é a correção cirúrgica (arterial switch operation), que oferece cura definitiva, ao contrário das outras opções que são paliativas ou inadequadas para o cenário descrito. A atriosseptostomia por balão (A) é uma medida paliativa temporária, a administração de prostaglandina (B) já está em curso e a ventilação com alta FiO2 (D) não resolve a anatomia subjacente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Neste caso, o paciente apresenta anatomia favorável para correção cirúrgica e já está em tratamento com prostaglandina E1 para manter a comunicação interatrial patente, garantindo a mistura sanguínea necessária para a sobrevivência. Diante da disponibilidade de anatomia favorável e da estabilidade clínica do recém-nascido, a conduta definitiva e imediata é a correção cirúrgica (arterial switch operation), que oferece cura definitiva, ao contrário das outras opções que são paliativas ou inadequadas para o cenário descrito. A atriosseptostomia por balão (A) é uma medida paliativa temporária, a administração de prostaglandina (B) já está em curso e a ventilação com alta FiO2 (D) não resolve a anatomia subjacente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-1bbe75a0-e75b-4ef3-9ccf-592feb337275",
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 354,
+    "total_tokens": 539,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

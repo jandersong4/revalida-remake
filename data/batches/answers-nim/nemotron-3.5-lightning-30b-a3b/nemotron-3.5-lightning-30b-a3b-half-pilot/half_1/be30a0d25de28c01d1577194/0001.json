@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-13T19:03:48.746322+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2025_31",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "7ac26030b7dd15a68b781878b1f8de97248d9fdc5587ada5015af4e60111e794",
+  "elapsed_seconds": 2.19,
+  "text": "{\"answer\":\"D\",\"justification\":\"A alternativa D é a correta porque, embora o teste rápido molecular (TRM) tenha alta sensibilidade e especificidade, o paciente apresenta sintomas sugestivos de tuberculose (tosse produtiva há 3 meses, febre vespertina e emagrecimento) e nega história prévia da doença. Segundo as diretrizes do Ministério da Saúde para o Brasil, o encaminhamento para o serviço especializado deve ser mantido para a confirmação diagnóstica por meio de baciloscopia e/ou cultura, especialmente quando o TRM é negativo mas a clínica é sugestiva. O cancelamento do encaminhamento seria inadequado, pois o paciente necessita de avaliação especializada para excluir ou confirmar a tuberculose e iniciar o tratamento adequado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A alternativa D é a correta porque, embora o teste rápido molecular (TRM) tenha alta sensibilidade e especificidade, o paciente apresenta sintomas sugestivos de tuberculose (tosse produtiva há 3 meses, febre vespertina e emagrecimento) e nega história prévia da doença. Segundo as diretrizes do Ministério da Saúde para o Brasil, o encaminhamento para o serviço especializado deve ser mantido para a confirmação diagnóstica por meio de baciloscopia e/ou cultura, especialmente quando o TRM é negativo mas a clínica é sugestiva. O cancelamento do encaminhamento seria inadequado, pois o paciente necessita de avaliação especializada para excluir ou confirmar a tuberculose e iniciar o tratamento adequado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e4331a35-0596-4fae-9eac-d7d1178845ae",
+  "usage": {
+    "completion_tokens": 177,
+    "prompt_tokens": 432,
+    "total_tokens": 609,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

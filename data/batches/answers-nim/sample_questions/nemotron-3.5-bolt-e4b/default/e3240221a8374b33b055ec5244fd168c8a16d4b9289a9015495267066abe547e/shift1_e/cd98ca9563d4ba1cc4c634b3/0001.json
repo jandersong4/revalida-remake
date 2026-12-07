@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:23:11.337080+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f1d305ec2b800ba2367e6d46eccb25ed4bc59c1690272a7b102a575c50907c14",
+  "elapsed_seconds": 3.947,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta anemia grave (Hb 5,8 g/dL) em contexto de insuficiência renal crônica (Creatinina 3,2 mg/dL, Ureia 110 mg/dL) e sintomas de hipóxia/insuficiência cardíaca (dispneia, palpitações, taquicardia). A prioridade imediata em um paciente instável ou com sintomas significativos devido à anemia grave é a correção da anemia para otimizar o transporte de oxigênio. A hemotransfusão (2 concentrados de hemácias, visando elevar a Hb para um nível mais seguro, geralmente >7-8 g/dL em pacientes com comorbidades cardiovasculares) é a intervenção mais urgente para estabilizar a oxigenação tecidual e aliviar a dispneia. A terapia renal (A) é necessária, mas não é a prioridade imediata para estabilização hemodinâmica/respiratória. A reposição volêmica (B) não é a prioridade, pois não corrige a hipóxia da anemia. Glicocorticoides (D) não são indicados sem evidência de insuficiência adrenal. Portanto, a transfusão é a conduta prioritária para manejo agudo dos sintomas relacionados à anemia grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta anemia grave (Hb 5,8 g/dL) em contexto de insuficiência renal crônica (Creatinina 3,2 mg/dL, Ureia 110 mg/dL) e sintomas de hipóxia/insuficiência cardíaca (dispneia, palpitações, taquicardia). A prioridade imediata em um paciente instável ou com sintomas significativos devido à anemia grave é a correção da anemia para otimizar o transporte de oxigênio. A hemotransfusão (2 concentrados de hemácias, visando elevar a Hb para um nível mais seguro, geralmente >7-8 g/dL em pacientes com comorbidades cardiovasculares) é a intervenção mais urgente para estabilizar a oxigenação tecidual e aliviar a dispneia. A terapia renal (A) é necessária, mas não é a prioridade imediata para estabilização hemodinâmica/respiratória. A reposição volêmica (B) não é a prioridade, pois não corrige a hipóxia da anemia. Glicocorticoides (D) não são indicados sem evidência de insuficiência adrenal. Portanto, a transfusão é a conduta prioritária para manejo agudo dos sintomas relacionados à anemia grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-66e7cdac-db0d-45ba-9968-3fc9ee3b07e8",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 463,
+    "total_tokens": 745,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

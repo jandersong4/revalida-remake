@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:21.465012+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "085ff6847c3bb55a866cacc1631ef5e61061a0acb2951f70ffc6076833a50673",
+  "elapsed_seconds": 3.616,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (febre alta, mialgia intensa, cefaleia, dor abdominal, icterícia, urina escura) associado ao histórico de residência em área urbana com enchentes é altamente sugestivo de leptospirose. Laboratorialmente, a elevação acentuada das transaminases (TGO/ALT > 280 UI/L) e a icterícia (bilirrubinas totais = 8,5 mg/dL, com predomínio direto) são características da forma ictérica da leptospirose. O leucograma com leucopenia e linfocitose também é compatível. As outras opções são menos prováveis: A e C (hepatites virais) não têm forte correlação com o histórico de enchentes, e a leptospirose é uma causa infecciosa ambientalmente ligada a enchentes. B (hepatite autoimune) não é tipicamente associada a enchentes e o quadro agudo com febre alta e mialgia é mais sugestivo de infecção sistêmica como a leptospirose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (febre alta, mialgia intensa, cefaleia, dor abdominal, icterícia, urina escura) associado ao histórico de residência em área urbana com enchentes é altamente sugestivo de leptospirose. Laboratorialmente, a elevação acentuada das transaminases (TGO/ALT > 280 UI/L) e a icterícia (bilirrubinas totais = 8,5 mg/dL, com predomínio direto) são características da forma ictérica da leptospirose. O leucograma com leucopenia e linfocitose também é compatível. As outras opções são menos prováveis: A e C (hepatites virais) não têm forte correlação com o histórico de enchentes, e a leptospirose é uma causa infecciosa ambientalmente ligada a enchentes. B (hepatite autoimune) não é tipicamente associada a enchentes e o quadro agudo com febre alta e mialgia é mais sugestivo de infecção sistêmica como a leptospirose.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4a6895cd-d718-4305-bb34-ba39d2a6c35f",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 571,
+    "total_tokens": 817,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 480
+    }
+  }
+}

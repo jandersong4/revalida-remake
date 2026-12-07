@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:03.578571+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_17",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8117418ffbf4ca101316e59810d9249cf6407db2991fbdbabd48875e27ab21b4",
+  "elapsed_seconds": 4.885,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente tem 30 anos e 90 kg. As lesões envolvem face anterior do tronco, face anterior e posterior dos membros superiores e face anterior de membro inferior esquerdo. A avaliação da extensão da queimadura (regra dos 9s ou TBSA) é crucial. Tronco anterior (18% do TBSA), MMSS (9% + 9% = 18% do TBSA) e MIE anterior (9% do TBSA). Total aproximado: 18% + 18% + 9% = 45% do TBSA. Lesões com bolhas e superfície úmida indicam, primariamente, queimadura de segundo grau (espessura parcial), mas a extensão (45%) classifica-a como grave. A fórmula de Parkland (para queimaduras graves, >20% TBSA) é 4 mL/kg/%TBSA nas primeiras 24 horas. Cálculo: 4 mL/kg * 90 kg * 45% = 16.200 mL em 24 horas. Metade (8.100 mL) nas primeiras 8 horas, e a outra metade (8.100 mL) nas 16 horas seguintes. A alternativa B sugere 1.000 mL/h nas primeiras 16 horas (16.000 mL) e 500 mL/h nas 8 horas seguintes (4.000 mL), totalizando 20.000 mL em 24h, o que está muito próximo do cálculo de Parkland (16.200 mL) e é o manejo padrão para queimaduras graves. As outras alternativas estão incorretas: A e C subestimam a gravidade ou usam volumes/duração incorretos. D é incorreta pois queimaduras dessa extensão não são tratadas apenas por via oral e a classificação de grau está errada para o manejo inicial de grande extensão.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente tem 30 anos e 90 kg. As lesões envolvem face anterior do tronco, face anterior e posterior dos membros superiores e face anterior de membro inferior esquerdo. A avaliação da extensão da queimadura (regra dos 9s ou TBSA) é crucial. Tronco anterior (18% do TBSA), MMSS (9% + 9% = 18% do TBSA) e MIE anterior (9% do TBSA). Total aproximado: 18% + 18% + 9% = 45% do TBSA. Lesões com bolhas e superfície úmida indicam, primariamente, queimadura de segundo grau (espessura parcial), mas a extensão (45%) classifica-a como grave. A fórmula de Parkland (para queimaduras graves, >20% TBSA) é 4 mL/kg/%TBSA nas primeiras 24 horas. Cálculo: 4 mL/kg * 90 kg * 45% = 16.200 mL em 24 horas. Metade (8.100 mL) nas primeiras 8 horas, e a outra metade (8.100 mL) nas 16 horas seguintes. A alternativa B sugere 1.000 mL/h nas primeiras 16 horas (16.000 mL) e 500 mL/h nas 8 horas seguintes (4.000 mL), totalizando 20.000 mL em 24h, o que está muito próximo do cálculo de Parkland (16.200 mL) e é o manejo padrão para queimaduras graves. As outras alternativas estão incorretas: A e C subestimam a gravidade ou usam volumes/duração incorretos. D é incorreta pois queimaduras dessa extensão não são tratadas apenas por via oral e a classificação de grau está errada para o manejo inicial de grande extensão.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-faf01c7e-dc31-4c0a-bfbc-200f4f66328b",
+  "usage": {
+    "completion_tokens": 434,
+    "prompt_tokens": 491,
+    "total_tokens": 925,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

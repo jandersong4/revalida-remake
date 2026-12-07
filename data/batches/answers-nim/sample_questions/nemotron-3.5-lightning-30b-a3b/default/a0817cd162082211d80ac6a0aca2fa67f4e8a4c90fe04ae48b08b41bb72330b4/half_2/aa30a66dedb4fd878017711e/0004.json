@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:19:58.036479+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ae2aa9294dc306dc0ef3ae361e987005a5269d3185ce8c8084a765f502c9055e",
+  "elapsed_seconds": 1.636,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta um quadro de exacerbação aguda de asma, caracterizada por dispneia, chiado no peito e uso ineficaz de broncodilatador em casa. O exame físico mostra sibilos expiratórios e saturação de 95%, indicando comprometimento respiratório moderado. Segundo as diretrizes de manejo de exacerbação aguda de asma, o tratamento de primeira linha inclui administração repetida de broncodilatador (salbutamol) e uso de corticosteroide sistêmico para reduzir a inflamação brônquica. A alternativa B descreve o protocolo adequado: 4 jatos de salbutamol a cada 20 minutos (regime inicial de tratamento agudo) e 40 mg de prednisona oral, com reavaliação após 1 hora, o que corresponde ao padrão de conduta para este cenário de urgência. As outras alternativas são inadequadas por subestimar a gravidade (A e D) ou por prescrever doses/hidrocortisona endovenosa desproporcionais ao quadro apresentado (C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de exacerbação aguda de asma, caracterizada por dispneia, chiado no peito e uso ineficaz de broncodilatador em casa. O exame físico mostra sibilos expiratórios e saturação de 95%, indicando comprometimento respiratório moderado. Segundo as diretrizes de manejo de exacerbação aguda de asma, o tratamento de primeira linha inclui administração repetida de broncodilatador (salbutamol) e uso de corticosteroide sistêmico para reduzir a inflamação brônquica. A alternativa B descreve o protocolo adequado: 4 jatos de salbutamol a cada 20 minutos (regime inicial de tratamento agudo) e 40 mg de prednisona oral, com reavaliação após 1 hora, o que corresponde ao padrão de conduta para este cenário de urgência. As outras alternativas são inadequadas por subestimar a gravidade (A e D) ou por prescrever doses/hidrocortisona endovenosa desproporcionais ao quadro apresentado (C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-15bba3bb-d4c6-455f-8a20-e6f4882c4599",
+  "usage": {
+    "completion_tokens": 260,
+    "prompt_tokens": 534,
+    "total_tokens": 794,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

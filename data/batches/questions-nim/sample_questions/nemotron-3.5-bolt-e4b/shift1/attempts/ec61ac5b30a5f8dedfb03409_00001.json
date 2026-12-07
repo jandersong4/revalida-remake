@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_50",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "e2d38c4351e44d48483e2954e44dfeb8c365e5e492b1efd49d63b3093102529b",
+  "timestamp": "2026-11-27T04:11:56.179373+00:00",
+  "raw_response": {
+    "id": "chatcmpl-7196a2b0-64f5-4b42-9df7-133d60409666",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 35 anos, residente em área rural do sul do Brasil, apresenta quadro de dor abdominal difusa, náuseas e vômitos há 3 dias. O exame físico revela abdome distendido e leve dor à palpação. O exame parasitológico de fezes (Kato-Katz) inicial é negativo. Qual deve ser a conduta subsequente do médico assistente?\\nA) Se o resultado for positivo, tratar o paciente com metronidazol e notificar ao SINAN.\\nB) Se o resultado for positivo, solicitar ensaio imunoenzimático (ELISA) para detecção de anticorpos IgG e confirmação da atividade da doença.\\nC) Se o resultado for positivo, tratar o paciente com praziquantel e notificar no sistema de informação do programa específico da doença.\\nD) Se o resultado for negativo, solicitar método de sedimentação espontânea de fezes (Hoffman) para descartar a principal hipótese diagnóstica.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795752716,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 209,
+      "prompt_tokens": 492,
+      "total_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-7196a2b0-64f5-4b42-9df7-133d60409666",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 35 anos, residente em área rural do sul do Brasil, apresenta quadro de dor abdominal difusa, náuseas e vômitos há 3 dias. O exame físico revela abdome distendido e leve dor à palpação. O exame parasitológico de fezes (Kato-Katz) inicial é negativo. Qual deve ser a conduta subsequente do médico assistente?\\nA) Se o resultado for positivo, tratar o paciente com metronidazol e notificar ao SINAN.\\nB) Se o resultado for positivo, solicitar ensaio imunoenzimático (ELISA) para detecção de anticorpos IgG e confirmação da atividade da doença.\\nC) Se o resultado for positivo, tratar o paciente com praziquantel e notificar no sistema de informação do programa específico da doença.\\nD) Se o resultado for negativo, solicitar método de sedimentação espontânea de fezes (Hoffman) para descartar a principal hipótese diagnóstica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 209,
+    "prompt_tokens": 492,
+    "total_tokens": 701,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

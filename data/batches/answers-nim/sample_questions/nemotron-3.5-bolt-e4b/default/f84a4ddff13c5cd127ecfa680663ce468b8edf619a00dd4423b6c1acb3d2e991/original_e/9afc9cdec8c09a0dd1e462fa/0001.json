@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:00.074603+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_12",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2bf81f424e1e1b82bb9fc011bcf65f1b2e1dd736b7af9f14091edacfaeca0c46",
+  "elapsed_seconds": 3.624,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico da paciente (dor em hipocôndrio direito, febre, icterícia, colúria e acolia fecal) associado à ultrassonografia (cálculos na vesícula e dilatação das vias biliares/colédoco) é altamente sugestivo de obstrução biliar por cálculos (coledocolitíase). A presença de febre e sinais de infecção (febre alta, taquicardia implícita pelo quadro infeccioso) em um contexto de obstrução biliar define a Colangite Aguda (triade de Charcot: dor no quadrante superior direito, febre e icterícia). A colecistite aguda (A e C) é primariamente inflamatória da vesícula, sem a evidência clara de obstrução biliar significativa (dilatação das vias biliares) e icterícia franca. O tratamento inicial da Colangite Aguda é a estabilização hemodinâmica e o início imediato de antibioticoterapia venosa de amplo espectro, visando controlar a infecção, antes de se proceder à desobstrução (CPRE ou cirurgia), e não a colecistectomia de emergência isoladamente (C) ou drenagem cirúrgica imediata (D) como primeira linha de tratamento inicial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico da paciente (dor em hipocôndrio direito, febre, icterícia, colúria e acolia fecal) associado à ultrassonografia (cálculos na vesícula e dilatação das vias biliares/colédoco) é altamente sugestivo de obstrução biliar por cálculos (coledocolitíase). A presença de febre e sinais de infecção (febre alta, taquicardia implícita pelo quadro infeccioso) em um contexto de obstrução biliar define a Colangite Aguda (triade de Charcot: dor no quadrante superior direito, febre e icterícia). A colecistite aguda (A e C) é primariamente inflamatória da vesícula, sem a evidência clara de obstrução biliar significativa (dilatação das vias biliares) e icterícia franca. O tratamento inicial da Colangite Aguda é a estabilização hemodinâmica e o início imediato de antibioticoterapia venosa de amplo espectro, visando controlar a infecção, antes de se proceder à desobstrução (CPRE ou cirurgia), e não a colecistectomia de emergência isoladamente (C) ou drenagem cirúrgica imediata (D) como primeira linha de tratamento inicial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ce71832c-d6e5-41d8-96e7-c65038ba0f3c",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 415,
+    "total_tokens": 703,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

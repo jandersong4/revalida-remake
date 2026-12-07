@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:30.058960+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ed1bd9f5e2d7e102eddb7f7cc1783d41e10b2c527d2109a8cd4141d6f6ab8c50",
+  "elapsed_seconds": 2.562,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta pressão arterial (120/80 mmHg) e pulso (80 bpm) dentro dos limites considerados normais e estáveis para o período puerperal, sem sangramento vaginal anormal. Portanto, não há instabilidade hemodinâmica (eliminando A). Embora tenha antecedentes de distúrbios de coagulação e use anticoagulantes, os sinais vitais atuais são estáveis, não justificando monitorização imediata em UTI (eliminando B e D). O manejo adequado neste momento é o monitoramento mais frequente dos sinais vitais e da quantidade/característica do sangramento, conforme protocolo obstétrico padrão para puerpério sem sinais de complicação aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta pressão arterial (120/80 mmHg) e pulso (80 bpm) dentro dos limites considerados normais e estáveis para o período puerperal, sem sangramento vaginal anormal. Portanto, não há instabilidade hemodinâmica (eliminando A). Embora tenha antecedentes de distúrbios de coagulação e use anticoagulantes, os sinais vitais atuais são estáveis, não justificando monitorização imediata em UTI (eliminando B e D). O manejo adequado neste momento é o monitoramento mais frequente dos sinais vitais e da quantidade/característica do sangramento, conforme protocolo obstétrico padrão para puerpério sem sinais de complicação aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e44b6a92-6ef8-4a3b-8b4b-248e7f540e74",
+  "usage": {
+    "completion_tokens": 156,
+    "prompt_tokens": 375,
+    "total_tokens": 531,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

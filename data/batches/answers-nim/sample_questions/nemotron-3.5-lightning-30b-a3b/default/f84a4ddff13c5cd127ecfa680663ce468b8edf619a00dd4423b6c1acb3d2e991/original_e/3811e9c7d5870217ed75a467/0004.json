@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:37:36.320190+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_65",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "af669c21fa3f3793c797627d6ae77693f89d7035ff69f168e9633358ff91127b",
+  "elapsed_seconds": 1.644,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a mais completa e correta. Ela contempla os exames essenciais para o diagnóstico da tuberculose (baciloscopia, TMR-TB e cultura), o raio-X, o teste de HIV (importante devido ao risco de coinfecção e ao histórico familiar), e a orientação de uso de máscara cirúrgica. Além disso, inclui a investigação de contatos, que é fundamental dada a história de abandono do tratamento do pai e a exposição familiar, e o encaminhamento para o serviço de referência, necessário para o início do tratamento e notificação compulsória. As outras alternativas omitem o encaminhamento para serviço de referência ou apresentam falhas na quantidade de amostras ou no tipo de máscara recomendada para o contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a mais completa e correta. Ela contempla os exames essenciais para o diagnóstico da tuberculose (baciloscopia, TMR-TB e cultura), o raio-X, o teste de HIV (importante devido ao risco de coinfecção e ao histórico familiar), e a orientação de uso de máscara cirúrgica. Além disso, inclui a investigação de contatos, que é fundamental dada a história de abandono do tratamento do pai e a exposição familiar, e o encaminhamento para o serviço de referência, necessário para o início do tratamento e notificação compulsória. As outras alternativas omitem o encaminhamento para serviço de referência ou apresentam falhas na quantidade de amostras ou no tipo de máscara recomendada para o contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-4ae4cca0-1444-46a8-b6d5-212cafedd84d",
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 721,
+    "total_tokens": 901,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

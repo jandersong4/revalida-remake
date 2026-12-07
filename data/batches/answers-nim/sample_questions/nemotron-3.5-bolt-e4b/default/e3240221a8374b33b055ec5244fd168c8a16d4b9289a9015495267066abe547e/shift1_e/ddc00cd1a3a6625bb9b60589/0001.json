@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:19.831797+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_9",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "62c31808ae2f3aa8a3917ab69ea52693db9bc96f57d748db7bda317638ad5098",
+  "elapsed_seconds": 3.254,
+  "text": "{\"answer\": \"C\", \"justification\": \"O rastreio de Diabetes Mellitus Gestacional (DMG) é recomendado a partir da 24ª semana de gestação, ou antes, se houver fatores de risco (como ganho ponderal excessivo ou aumento do apetite, como relatado). A glicemia de jejum de 94 mg/dL (abaixo de 95 mg/dL) não é diagnóstica de DM prévio nem de DMG. O teste de tolerância à glicose oral (TTGO) com 75g é o padrão ouro para o diagnóstico de DMG, e deve ser realizado o mais cedo possível dentro do período de rastreio (a partir de 24 semanas), não sendo necessário esperar até 26 semanas (opção D). As opções A e B estão incorretas porque o diagnóstico de DMG só pode ser feito após o teste, e não apenas com base em sintomas ou glicemia basal normal. Portanto, a conduta imediata correta é solicitar o TTGO 75g para elucidar o diagnóstico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O rastreio de Diabetes Mellitus Gestacional (DMG) é recomendado a partir da 24ª semana de gestação, ou antes, se houver fatores de risco (como ganho ponderal excessivo ou aumento do apetite, como relatado). A glicemia de jejum de 94 mg/dL (abaixo de 95 mg/dL) não é diagnóstica de DM prévio nem de DMG. O teste de tolerância à glicose oral (TTGO) com 75g é o padrão ouro para o diagnóstico de DMG, e deve ser realizado o mais cedo possível dentro do período de rastreio (a partir de 24 semanas), não sendo necessário esperar até 26 semanas (opção D). As opções A e B estão incorretas porque o diagnóstico de DMG só pode ser feito após o teste, e não apenas com base em sintomas ou glicemia basal normal. Portanto, a conduta imediata correta é solicitar o TTGO 75g para elucidar o diagnóstico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-198db0c2-ee1b-4098-881a-8a8182147018",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 431,
+    "total_tokens": 661,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

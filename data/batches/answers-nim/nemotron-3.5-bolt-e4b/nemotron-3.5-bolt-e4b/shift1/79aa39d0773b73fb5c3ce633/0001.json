@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:41.842121+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b7c619d22302c8196e16fc73d5931c62f88730df60c7717e7e077f16d19082d2",
+  "elapsed_seconds": 4.053,
+  "text": "{\"answer\": \"C\", \"justification\": \"A Diretriz Brasileira de Hipertensão (e diretrizes internacionais) recomenda o tratamento inicial de primeira linha para hipertensão em pacientes sem comorbidades específicas (como diabetes, DRC ou IC) que não atingiram a meta com monoterapia de diurético (hidroclorotiazida) é a combinação de IECA/BRA com outro agente, ou o uso de IECA/BRA como monoterapia se a meta não for atingida. O paciente já usa hidroclorotiazida, mas a PA (158/96 mmHg) está acima da meta (<140/90 mmHg ou <130/80 mmHg, dependendo da diretriz específica adotada, mas claramente não controlada). Para este perfil (sem comorbidades de alto risco), o IECA (ou BRA) é uma das classes preferenciais de primeira linha, especialmente se a monoterapia com diurético falhou ou se a meta não foi atingida. Embora o diurético (B) seja parte do tratamento, a adição de um IECA (C) é a estratégia mais robusta e recomendada pelas diretrizes para otimizar o controle em pacientes sem contraindicações, superando a monoterapia com diurético.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A Diretriz Brasileira de Hipertensão (e diretrizes internacionais) recomenda o tratamento inicial de primeira linha para hipertensão em pacientes sem comorbidades específicas (como diabetes, DRC ou IC) que não atingiram a meta com monoterapia de diurético (hidroclorotiazida) é a combinação de IECA/BRA com outro agente, ou o uso de IECA/BRA como monoterapia se a meta não for atingida. O paciente já usa hidroclorotiazida, mas a PA (158/96 mmHg) está acima da meta (<140/90 mmHg ou <130/80 mmHg, dependendo da diretriz específica adotada, mas claramente não controlada). Para este perfil (sem comorbidades de alto risco), o IECA (ou BRA) é uma das classes preferenciais de primeira linha, especialmente se a monoterapia com diurético falhou ou se a meta não foi atingida. Embora o diurético (B) seja parte do tratamento, a adição de um IECA (C) é a estratégia mais robusta e recomendada pelas diretrizes para otimizar o controle em pacientes sem contraindicações, superando a monoterapia com diurético.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0f7cc1e1-8712-4066-bdb3-0e8a16f81fbb",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 329,
+    "total_tokens": 601,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

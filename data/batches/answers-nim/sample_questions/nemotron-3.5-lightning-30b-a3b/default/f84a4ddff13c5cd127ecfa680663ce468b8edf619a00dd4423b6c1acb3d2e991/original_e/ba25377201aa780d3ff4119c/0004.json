@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:38:01.814333+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c345830e25235f51957a1b562641aaa9d3a7e90d6b761f1424501e06c5ff1469",
+  "elapsed_seconds": 1.41,
+  "text": "{\"answer\":\"A\",\"justification\":\"A regra dos nove atribui 9% para o membro superior e 18% para o membro inferior. Em um paciente masculino, a queimadura total do membro superior direito (9%) e do membro inferior esquerdo (18%) resulta em 27% de superfície corporal queimada (SCQ). A fórmula de Parkland para reposição hídrica é 4 mL/kg/%SCQ nas primeiras 24 horas. Para um paciente de 50 kg com 27% de SCQ, o cálculo é 4 × 50 × 27 = 5400 mL. Metade desse volume (2700 mL) deve ser administrada nas primeiras 8 horas e a outra metade nas 16 horas seguintes. A alternativa A corresponde a essa estimativa de área e ao volume total administrado nas primeiras 24 horas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A regra dos nove atribui 9% para o membro superior e 18% para o membro inferior. Em um paciente masculino, a queimadura total do membro superior direito (9%) e do membro inferior esquerdo (18%) resulta em 27% de superfície corporal queimada (SCQ). A fórmula de Parkland para reposição hídrica é 4 mL/kg/%SCQ nas primeiras 24 horas. Para um paciente de 50 kg com 27% de SCQ, o cálculo é 4 × 50 × 27 = 5400 mL. Metade desse volume (2700 mL) deve ser administrada nas primeiras 8 horas e a outra metade nas 16 horas seguintes. A alternativa A corresponde a essa estimativa de área e ao volume total administrado nas primeiras 24 horas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f8dfb188-20d4-4f72-a9bb-f9341a25139f",
+  "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 483,
+    "total_tokens": 681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

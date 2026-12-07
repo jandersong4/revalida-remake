@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:18:40.747969+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fc99fc525dab22794ee6b4181324411a91b4dea78850ae0a90b1af5c0e40acc8",
+  "elapsed_seconds": 2.059,
+  "text": "{\"answer\":\"C\",\"justification\":\"O quadro clínico descreve um paciente com cetoacidose diabética em tratamento, que após 4 horas desenvolveu cefaleia intensa, vômitos em jato, redução do nível de consciência e bradicardia. Os exames mostram glicemia controlada (350 mg/dL) e correção parcial da acidose (pH 7,20). Esses sinais e sintomas, associados à melhora inicial da glicemia e da hidratação, são altamente sugestivos de edema cerebral (síndrome de osmolaridade cerebral), uma complicação rara, mas grave, que ocorre quando há correção rápida da hiperosmolaridade ou da glicemia. O manitol é o tratamento específico para reduzir a pressão intracraniana e tratar o edema cerebral, sendo a alternativa correta. As outras opções são inadequadas: bicarbonato não é o tratamento de primeira linha para edema cerebral; flush de glicose agravaria a hiperglicemia; e a suplementação de potássio, embora importante no manejo geral da DKA, não trata o quadro agudo de redução da consciência e bradicardia descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico descreve um paciente com cetoacidose diabética em tratamento, que após 4 horas desenvolveu cefaleia intensa, vômitos em jato, redução do nível de consciência e bradicardia. Os exames mostram glicemia controlada (350 mg/dL) e correção parcial da acidose (pH 7,20). Esses sinais e sintomas, associados à melhora inicial da glicemia e da hidratação, são altamente sugestivos de edema cerebral (síndrome de osmolaridade cerebral), uma complicação rara, mas grave, que ocorre quando há correção rápida da hiperosmolaridade ou da glicemia. O manitol é o tratamento específico para reduzir a pressão intracraniana e tratar o edema cerebral, sendo a alternativa correta. As outras opções são inadequadas: bicarbonato não é o tratamento de primeira linha para edema cerebral; flush de glicose agravaria a hiperglicemia; e a suplementação de potássio, embora importante no manejo geral da DKA, não trata o quadro agudo de redução da consciência e bradicardia descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-72a4b4a2-525e-4fc6-af0a-e17d8485136a",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 521,
+    "total_tokens": 786,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

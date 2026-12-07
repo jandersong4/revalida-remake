@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:44.115012+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_63",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c49d068ea3115ad80565f1de12caf5c91e52517a4ac1ee8198763bf53be4fbe9",
+  "elapsed_seconds": 4.359,
+  "text": "{\"answer\": \"D\", \"justification\": \"A ingestão de hipoclorito de sódio (produto de limpeza) é uma intoxicação por agente corrosivo/irritante. Em casos de ingestão recente (30 minutos) e assintomática, a prioridade inicial é a avaliação da extensão da lesão, especialmente da mucosa oral e esôfago. Não se deve induzir vômito (C) ou realizar lavagem gástrica (B), pois isso aumenta o risco de aspiração e lesão esofágica secundária. Agentes neutralizantes ou diluentes (A) são contraindicados, pois a reação exotérmica da neutralização pode exacerbar a lesão. A conduta correta é monitorar a criança, avaliando a integridade da mucosa oral e esofágica, e manter a observação por um período adequado (2 a 4 horas) para detectar sinais tardios de lesão, mesmo estando assintomática inicialmente. A hipotensão (80x50 mmHg) e taquicardia (120 bpm) são reações compensatórias à irritação/hipovolemia leve, mas não indicam urgência de intervenção agressiva imediata como lavagem ou indução de vômito, sendo o monitoramento da lesão primário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A ingestão de hipoclorito de sódio (produto de limpeza) é uma intoxicação por agente corrosivo/irritante. Em casos de ingestão recente (30 minutos) e assintomática, a prioridade inicial é a avaliação da extensão da lesão, especialmente da mucosa oral e esôfago. Não se deve induzir vômito (C) ou realizar lavagem gástrica (B), pois isso aumenta o risco de aspiração e lesão esofágica secundária. Agentes neutralizantes ou diluentes (A) são contraindicados, pois a reação exotérmica da neutralização pode exacerbar a lesão. A conduta correta é monitorar a criança, avaliando a integridade da mucosa oral e esofágica, e manter a observação por um período adequado (2 a 4 horas) para detectar sinais tardios de lesão, mesmo estando assintomática inicialmente. A hipotensão (80x50 mmHg) e taquicardia (120 bpm) são reações compensatórias à irritação/hipovolemia leve, mas não indicam urgência de intervenção agressiva imediata como lavagem ou indução de vômito, sendo o monitoramento da lesão primário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6af7c853-b122-436c-bccd-321c60443f01",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 441,
+    "total_tokens": 723,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:49.262007+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "89cf8f81b78b18e510fcd8367e202119dbb7844a09e48dbdff10152c1ac600f0",
+  "elapsed_seconds": 3.569,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta fatores de risco significativos para tuberculose (HIV/AIDS e imunossupressão) e um quadro clínico/radiológico sugestivo de tuberculose pulmonar. O exame mais indicado para diagnóstico rápido e, crucialmente, para detecção de resistência à rifampicina (um marcador de resistência multirresistente) é o ensaio molecular automatizado, como o Xpert MTB/RIF. Este método é rápido (horas), sensível, específico e fornece simultaneamente a detecção do bacilo e a resistência à rifampicina, o que é essencial para guiar o tratamento imediato em um paciente imunocomprometido, diferentemente da cultura (lenta) ou da pesquisa baciloscópica (menos sensível e não detecta resistência). O IGRA (opção B) é útil para infecção latente ou diagnóstico em pacientes com comprometimento da função pulmonar, mas não é o padrão ouro para confirmação de doença ativa e resistência no escarro.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta fatores de risco significativos para tuberculose (HIV/AIDS e imunossupressão) e um quadro clínico/radiológico sugestivo de tuberculose pulmonar. O exame mais indicado para diagnóstico rápido e, crucialmente, para detecção de resistência à rifampicina (um marcador de resistência multirresistente) é o ensaio molecular automatizado, como o Xpert MTB/RIF. Este método é rápido (horas), sensível, específico e fornece simultaneamente a detecção do bacilo e a resistência à rifampicina, o que é essencial para guiar o tratamento imediato em um paciente imunocomprometido, diferentemente da cultura (lenta) ou da pesquisa baciloscópica (menos sensível e não detecta resistência). O IGRA (opção B) é útil para infecção latente ou diagnóstico em pacientes com comprometimento da função pulmonar, mas não é o padrão ouro para confirmação de doença ativa e resistência no escarro.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-421437d1-f1a4-42df-9ca6-5dc5f493d384",
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 393,
+    "total_tokens": 612,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

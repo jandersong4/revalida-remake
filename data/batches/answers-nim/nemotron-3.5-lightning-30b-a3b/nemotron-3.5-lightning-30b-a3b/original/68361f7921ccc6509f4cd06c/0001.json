@@ -1,0 +1,36 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T00:43:23.893175+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_60",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b667da171e4f05ff8165d51bc5f80cd48dad2dd0d30c3dcedbbeec5499fae2bd",
+  "elapsed_seconds": 11.023,
+  "text": null,
+  "finish_reason": "length",
+  "refusal": null,
+  "answer": null,
+  "justification": null,
+  "accepted": false,
+  "error": {
+    "type": "ValueError",
+    "message": "conclusão não normal: length"
+  },
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-99dd3d0f-367a-4266-9b1d-e89279742723",
+  "usage": {
+    "completion_tokens": 912,
+    "prompt_tokens": 473,
+    "total_tokens": 1385,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 912,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

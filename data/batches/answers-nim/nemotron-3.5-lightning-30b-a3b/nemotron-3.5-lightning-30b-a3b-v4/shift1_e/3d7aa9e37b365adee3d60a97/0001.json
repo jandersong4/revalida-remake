@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:07:10.675434+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_26",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "70f863eab12d1559f56ca7d81f9579c44116f4ff76f80315688211313ef09e9e",
+  "elapsed_seconds": 3.868,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta um quadro de exacerbação leve de asma brônquica, caracterizado por tosse seca, dispneia leve e chiados expiratórios leves, sem sinais de gravidade (eupneico em repouso, bom estado geral). Segundo as diretrizes atuais de manejo da asma (GINA), o tratamento de primeira linha para exacerbações leves é a corticoterapia inalatória de baixa dose, associada ao uso de broncodilatador de ação rápida (salbutamol) conforme necessidade, com acompanhamento ambulatorial. A corticoterapia sistêmica (oral ou intravenosa) é reservada para exacerbações moderadas ou graves, ou quando há falha no tratamento inalatório. Portanto, a conduta correta é inalatória e acompanhamento ambulatorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de exacerbação leve de asma brônquica, caracterizado por tosse seca, dispneia leve e chiados expiratórios leves, sem sinais de gravidade (eupneico em repouso, bom estado geral). Segundo as diretrizes atuais de manejo da asma (GINA), o tratamento de primeira linha para exacerbações leves é a corticoterapia inalatória de baixa dose, associada ao uso de broncodilatador de ação rápida (salbutamol) conforme necessidade, com acompanhamento ambulatorial. A corticoterapia sistêmica (oral ou intravenosa) é reservada para exacerbações moderadas ou graves, ou quando há falha no tratamento inalatório. Portanto, a conduta correta é inalatória e acompanhamento ambulatorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-23df9570-a06d-4170-912d-6803aef6f286",
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 343,
+    "total_tokens": 540,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

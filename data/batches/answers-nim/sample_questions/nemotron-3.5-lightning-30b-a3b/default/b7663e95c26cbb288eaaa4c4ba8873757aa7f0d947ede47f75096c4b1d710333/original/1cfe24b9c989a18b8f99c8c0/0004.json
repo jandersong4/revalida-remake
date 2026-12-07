@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:25:55.047135+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_18",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "dd10febac25a7c1b47d8aaf264945500c05db770d282734d1410c11bbf416b7e",
+  "elapsed_seconds": 1.149,
+  "text": "{\"answer\":\"C\",\"justification\":\"O RN apresentou título de VDRL (1:32) significativamente maior que o título materno (1:4), configurando sífilis congênita. Segundo o protocolo do Ministério da Saúde, o diagnóstico de sífilis congênita é confirmado quando o título do RN é ≥ 4 vezes o título materno. Nesses casos, é obrigatória a notificação, a realização de exames complementares (líquor, radiografia de ossos longos e hemograma) e o início imediato do tratamento com penicilina cristalina endovenosa, sendo o esquema recomendado de 10 dias de vida para formas precoces.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O RN apresentou título de VDRL (1:32) significativamente maior que o título materno (1:4), configurando sífilis congênita. Segundo o protocolo do Ministério da Saúde, o diagnóstico de sífilis congênita é confirmado quando o título do RN é ≥ 4 vezes o título materno. Nesses casos, é obrigatória a notificação, a realização de exames complementares (líquor, radiografia de ossos longos e hemograma) e o início imediato do tratamento com penicilina cristalina endovenosa, sendo o esquema recomendado de 10 dias de vida para formas precoces.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-43d77860-74f1-4bbf-b45a-87439e1a4b64",
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 497,
+    "total_tokens": 652,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

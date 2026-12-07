@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:21.798740+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "58d397ad59d9d9eaf78950e1167096f1e463300e2e8239700b6ea4603ca79b70",
+  "elapsed_seconds": 2.395,
+  "text": "{\"answer\": \"D\", \"justification\": \"A presença de IgG e IgM reagentes para toxoplasmose em gestante, sem histórico prévio, sugere infecção ativa ou recente. O resultado de avidez baixa do IgG é um forte indicativo de infecção recente (adquirida durante a gestação ou muito próxima a ela), e não de imunidade remota (que teria avidez alta). A infecção congênita por toxoplasmose é grave, e o tratamento padrão para gestantes com infecção recente/ativa é a combinação de pirimetamina, sulfadiazina e ácido folínico. Além disso, o caso deve ser acompanhado em serviço de referência para gestação de risco devido à necessidade de monitoramento rigoroso e avaliação de risco de transmissão fetal.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A presença de IgG e IgM reagentes para toxoplasmose em gestante, sem histórico prévio, sugere infecção ativa ou recente. O resultado de avidez baixa do IgG é um forte indicativo de infecção recente (adquirida durante a gestação ou muito próxima a ela), e não de imunidade remota (que teria avidez alta). A infecção congênita por toxoplasmose é grave, e o tratamento padrão para gestantes com infecção recente/ativa é a combinação de pirimetamina, sulfadiazina e ácido folínico. Além disso, o caso deve ser acompanhado em serviço de referência para gestação de risco devido à necessidade de monitoramento rigoroso e avaliação de risco de transmissão fetal.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d5def006-ce43-41ec-9f3e-ce5b3178de98",
+  "usage": {
+    "completion_tokens": 165,
+    "prompt_tokens": 327,
+    "total_tokens": 492,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

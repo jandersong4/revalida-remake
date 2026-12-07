@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:30.036799+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_93",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "da77f1fa9e3306ff01ec2955c6343ca1b232215b4f8e466d2e31f2422dca6899",
+  "elapsed_seconds": 2.618,
+  "text": "{\"answer\":\"C\",\"justification\":\"Neste caso, o paciente apresenta TGA simples com comunicação interatrial ampla e saturação estável de 75% graças ao uso de prostaglandina E1, que mantém o ducto arterial patente. No entanto, a presença de uma comunicação interatrial ampla permite o shunt direito-esquerdo de sangue oxigenado, o que justifica a saturação observada. Diante de anatomia favorável para correção e estabilidade clínica, a conduta definitiva é a cirurgia corretiva (arterial switch), que deve ser realizada precocemente (geralmente nos primeiros dias de vida) para reestruturar a circulação e garantir a sobrevida a longo prazo. A atriosseptostomia por balão (Rashkind) seria uma alternativa paliativa em pacientes sem comunicação interatrial ou com anatomia desfavorável, mas neste caso, com comunicação interatrial ampla e anatomia favorável, a cirurgia corretiva é a conduta indicada. A administração de prostaglandina já está em curso e a ventilação com alta FiO2 não é a conduta definitiva para a correção anatômica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Neste caso, o paciente apresenta TGA simples com comunicação interatrial ampla e saturação estável de 75% graças ao uso de prostaglandina E1, que mantém o ducto arterial patente. No entanto, a presença de uma comunicação interatrial ampla permite o shunt direito-esquerdo de sangue oxigenado, o que justifica a saturação observada. Diante de anatomia favorável para correção e estabilidade clínica, a conduta definitiva é a cirurgia corretiva (arterial switch), que deve ser realizada precocemente (geralmente nos primeiros dias de vida) para reestruturar a circulação e garantir a sobrevida a longo prazo. A atriosseptostomia por balão (Rashkind) seria uma alternativa paliativa em pacientes sem comunicação interatrial ou com anatomia desfavorável, mas neste caso, com comunicação interatrial ampla e anatomia favorável, a cirurgia corretiva é a conduta indicada. A administração de prostaglandina já está em curso e a ventilação com alta FiO2 não é a conduta definitiva para a correção anatômica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-7b79d7a9-9431-4946-8cc7-c77d5eaf7144",
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 371,
+    "total_tokens": 626,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

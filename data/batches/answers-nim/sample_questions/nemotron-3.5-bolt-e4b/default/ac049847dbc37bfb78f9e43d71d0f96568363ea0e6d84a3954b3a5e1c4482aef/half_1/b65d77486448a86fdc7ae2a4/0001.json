@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:37:02.735152+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_91",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "76d604cfe82656d7366ed2314a74e3d88ed0f0f821d2916201016fea487e3f8b",
+  "elapsed_seconds": 4.259,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro de cefaleia crônica (histórico de enxaqueca) que evoluiu para um quadro agudo e grave, caracterizado por cefaleia diária de forte intensidade, vômitos, piora progressiva de escotomas visuais e confusão mental, além de papiledema bilateral. O papiledema é um sinal de aumento da pressão intracraniana (PIC). Antes de qualquer procedimento invasivo (como punção lombar) ou ajuste terapêutico (propranolol ou amitriptilina), é mandatório investigar a causa do aumento da PIC, descartando emergências neurológicas graves como massa, hemorragia, ou hidrocefalia, o que é feito primariamente por neuroimagem (Ressonância Magnética de encéfalo). A punção lombar só deve ser realizada após a exclusão de lesões de massa por imagem, para evitar complicações (como meningite ou hemorragia subaracnoidea).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro de cefaleia crônica (histórico de enxaqueca) que evoluiu para um quadro agudo e grave, caracterizado por cefaleia diária de forte intensidade, vômitos, piora progressiva de escotomas visuais e confusão mental, além de papiledema bilateral. O papiledema é um sinal de aumento da pressão intracraniana (PIC). Antes de qualquer procedimento invasivo (como punção lombar) ou ajuste terapêutico (propranolol ou amitriptilina), é mandatório investigar a causa do aumento da PIC, descartando emergências neurológicas graves como massa, hemorragia, ou hidrocefalia, o que é feito primariamente por neuroimagem (Ressonância Magnética de encéfalo). A punção lombar só deve ser realizada após a exclusão de lesões de massa por imagem, para evitar complicações (como meningite ou hemorragia subaracnoidea).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4e765bf1-5e16-4034-8ef6-e790e63d4dae",
+  "usage": {
+    "completion_tokens": 216,
+    "prompt_tokens": 375,
+    "total_tokens": 591,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

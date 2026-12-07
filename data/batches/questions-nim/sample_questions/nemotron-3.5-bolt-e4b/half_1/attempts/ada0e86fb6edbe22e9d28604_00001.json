@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_1",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "359eaa36451f7de67b4c9b7663003740e1dd5b0c52f98189f063537260c8e778",
+  "timestamp": "2026-11-27T13:51:04.362329+00:00",
+  "raw_response": {
+    "id": "chatcmpl-05659950-d906-4b87-981c-6a2a11efcbd2",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Primigesta, de 25 anos de idade, com 34 semanas de gestação. Vinha em uso de metildopa 1 g/dia e deu entrada na maternidade, com quadro de iminência de eclâmpsia e níveis pressóricos de 170 x 120 mmHg. Foi iniciado tratamento com sulfato de magnésio (dose de ataque de 6 g) e está em uso de infusão intravenosa contínua na dose de 1 g/hora. **A paciente apresenta sinais de toxicidade por sulfato de magnésio, como reflexos diminuídos e alteração do nível de consciência.**\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787465,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 223,
+      "prompt_tokens": 425,
+      "total_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-05659950-d906-4b87-981c-6a2a11efcbd2",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Primigesta, de 25 anos de idade, com 34 semanas de gestação. Vinha em uso de metildopa 1 g/dia e deu entrada na maternidade, com quadro de iminência de eclâmpsia e níveis pressóricos de 170 x 120 mmHg. Foi iniciado tratamento com sulfato de magnésio (dose de ataque de 6 g) e está em uso de infusão intravenosa contínua na dose de 1 g/hora. **A paciente apresenta sinais de toxicidade por sulfato de magnésio, como reflexos diminuídos e alteração do nível de consciência.**\\nA) aumentar dose de infusão do sulfato de magnésio para 2 g/hora.\\nB) administrar gluconato de cálcio, 1 g, via intravenosa, lentamente\\nC) aumentar infusão de cristaloides e associar furosemida, por via intravenosa.\\nD) administrar hidralazina, 5 mg, por via intravenosa.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 425,
+    "total_tokens": 648,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

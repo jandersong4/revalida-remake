@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:28.986757+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_41",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0808914f4759dec36b79f7bf6df1b4651d0804ac961039e57a851751c7b69d09",
+  "elapsed_seconds": 4.838,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sinais e sintomas de meningite (febre, cefaleia intensa, rigidez de nuca, Kernig e Brudzinski positivos). A punção lombar (coleta de líquor) é essencial para o diagnóstico etiológico. A análise bioquímica do líquor (glicose, proteínas, contagem celular) é fundamental para diferenciar meningite bacteriana (geralmente pleocitose neutrofílica, hipoglicorraquia) de meningite viral (geralmente pleocitose linfocitária, normoglicorraquia). Embora a suspeita de meningite bacteriana seja alta (devido à gravidade e sinais clássicos), a análise bioquímica inicial é o passo diagnóstico mais importante para guiar a terapia (antibioticoterapia imediata vs. suporte viral). A opção D está incorreta porque, na ausência de sinais de hipertensão intracraniana (como papiledema, alteração do nível de consciência grave ou história de trauma/neoplasia), a TC não é rotina antes da punção. A opção A está incorreta, pois a punção lombar é preferencialmente realizada na região lombar, e não suboccipital, exceto em casos específicos. A opção B está incorreta, pois a coloração de Gram é um exame rápido, mas não confirma o diagnóstico etiológico definitivo; a análise bioquímica e microbiológica completa é necessária para definir o tratamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sinais e sintomas de meningite (febre, cefaleia intensa, rigidez de nuca, Kernig e Brudzinski positivos). A punção lombar (coleta de líquor) é essencial para o diagnóstico etiológico. A análise bioquímica do líquor (glicose, proteínas, contagem celular) é fundamental para diferenciar meningite bacteriana (geralmente pleocitose neutrofílica, hipoglicorraquia) de meningite viral (geralmente pleocitose linfocitária, normoglicorraquia). Embora a suspeita de meningite bacteriana seja alta (devido à gravidade e sinais clássicos), a análise bioquímica inicial é o passo diagnóstico mais importante para guiar a terapia (antibioticoterapia imediata vs. suporte viral). A opção D está incorreta porque, na ausência de sinais de hipertensão intracraniana (como papiledema, alteração do nível de consciência grave ou história de trauma/neoplasia), a TC não é rotina antes da punção. A opção A está incorreta, pois a punção lombar é preferencialmente realizada na região lombar, e não suboccipital, exceto em casos específicos. A opção B está incorreta, pois a coloração de Gram é um exame rápido, mas não confirma o diagnóstico etiológico definitivo; a análise bioquímica e microbiológica completa é necessária para definir o tratamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0705a76c-bd9e-458a-8cd8-5ab510a06404",
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 699,
+    "total_tokens": 1010,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

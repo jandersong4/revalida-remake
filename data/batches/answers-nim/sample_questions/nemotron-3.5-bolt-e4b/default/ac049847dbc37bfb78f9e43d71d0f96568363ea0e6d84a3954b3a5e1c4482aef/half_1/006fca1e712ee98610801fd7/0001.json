@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:35:09.617920+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "26659d893bb547164148f7ded7acc154842fb42b90da5435e3b0126739ae72c3",
+  "elapsed_seconds": 3.494,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico da paciente (lombalgia, fraqueza em MMII, polievacuações, anestesia perineal, perda de sensibilidade em 'sela', diminuição de força e reflexos) é altamente sugestivo de Síndrome da Cauda Equina (SCE), uma emergência neurocirúrgica. A Ressonância Magnética (RM) da coluna lombar é o exame de imagem de escolha para confirmar a compressão medular/cauda equina (por hérnia de disco, tumor, estenose, etc.), avaliar o grau de compressão e guiar o tratamento imediato. Radiografias (A) são pouco sensíveis para lesões de partes moles ou compressão nervosa aguda. Punção lombar (B) é contraindicada até que a compressão grave seja excluída por imagem, pois pode piorar o quadro em casos de hérnia grande. EAS/Urocultura (D) investiga infecção do trato urinário, mas não a causa neurológica aguda apresentada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico da paciente (lombalgia, fraqueza em MMII, polievacuações, anestesia perineal, perda de sensibilidade em 'sela', diminuição de força e reflexos) é altamente sugestivo de Síndrome da Cauda Equina (SCE), uma emergência neurocirúrgica. A Ressonância Magnética (RM) da coluna lombar é o exame de imagem de escolha para confirmar a compressão medular/cauda equina (por hérnia de disco, tumor, estenose, etc.), avaliar o grau de compressão e guiar o tratamento imediato. Radiografias (A) são pouco sensíveis para lesões de partes moles ou compressão nervosa aguda. Punção lombar (B) é contraindicada até que a compressão grave seja excluída por imagem, pois pode piorar o quadro em casos de hérnia grande. EAS/Urocultura (D) investiga infecção do trato urinário, mas não a causa neurológica aguda apresentada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-33adc0d4-da1e-461e-a2ab-778c4919f9c4",
+  "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 331,
+    "total_tokens": 560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

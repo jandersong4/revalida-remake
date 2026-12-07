@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:29:08.918798+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_40",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "29a41c209dc62fbd0073ada51cc0ef8f4b1615a9db01b6e1866489f2916e7498",
+  "elapsed_seconds": 1.471,
+  "text": "{\"answer\":\"D\",\"justification\":\"O paciente apresenta o quadro clássico da doença de Parkinson. Os principais sinais e sintomas descritos são o tremor de repouso (que melhora com a atividade), a rigidez (dificuldade para levantar-se da posição sentada e iniciar o andar), a bradicinesia (lentidão dos movimentos) e os problemas posturais e de equilíbrio (instabilidade postural, quedas e dificuldade para parar de caminhar). O tremor essencial (A) geralmente não apresenta rigidez nem os sintomas posturais e de equilíbrio tão marcantes. A paralisia supranuclear progressiva (B) se caracteriza por rigidez, mas o tremor é menos proeminente e há dificuldade vertical de olhar. A doença de Huntington (C) apresenta coreia (movimentos involuntários rápidos e irregulares), não tremor de repouso, e geralmente história familiar. Portanto, o diagnóstico mais provável é a doença de Parkinson.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta o quadro clássico da doença de Parkinson. Os principais sinais e sintomas descritos são o tremor de repouso (que melhora com a atividade), a rigidez (dificuldade para levantar-se da posição sentada e iniciar o andar), a bradicinesia (lentidão dos movimentos) e os problemas posturais e de equilíbrio (instabilidade postural, quedas e dificuldade para parar de caminhar). O tremor essencial (A) geralmente não apresenta rigidez nem os sintomas posturais e de equilíbrio tão marcantes. A paralisia supranuclear progressiva (B) se caracteriza por rigidez, mas o tremor é menos proeminente e há dificuldade vertical de olhar. A doença de Huntington (C) apresenta coreia (movimentos involuntários rápidos e irregulares), não tremor de repouso, e geralmente história familiar. Portanto, o diagnóstico mais provável é a doença de Parkinson.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-768a36e1-0de6-4ef9-998e-6cd87fffe01b",
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 362,
+    "total_tokens": 572,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

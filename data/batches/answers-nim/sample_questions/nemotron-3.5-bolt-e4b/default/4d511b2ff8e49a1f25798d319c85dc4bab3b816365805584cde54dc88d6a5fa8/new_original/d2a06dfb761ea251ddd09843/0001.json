@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:19:08.729699+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "15fa6fada475a6d70b810de32534938b9c9d7c4f0ffac460a7c63e01c7e26488",
+  "elapsed_seconds": 3.719,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta múltiplos pólipos adenomatosos (5 tubulares e 2 túbulo-vilosos) e um adenocarcinoma de cólon, além de um forte histórico familiar de câncer colorretal em parentes de primeiro e segundo grau (pai, avô paterno, primo materno) com idades jovens (60 e 50 anos). A Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide) é caracterizada por um risco aumentado de câncer colorretal e outros tumores (endometrial, renal, etc.), frequentemente associado a adenomas e cânceres em idades mais jovens, sem a característica de polipose extensa como na APC. A Polipose Adenomatosa Familiar (C) exige um número muito maior de pólipos (geralmente >100) e a Síndrome de Polipose Recessiva (B) é rara e tipicamente associada a pólipos adenomatosos grandes e/ou serrilhados, mas o quadro clínico e familiar apresentado é mais sugestivo de Síndrome de Lynch, que é a mais comum entre as síndromes hereditárias associadas a câncer colorretal sem polipose maciça.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta múltiplos pólipos adenomatosos (5 tubulares e 2 túbulo-vilosos) e um adenocarcinoma de cólon, além de um forte histórico familiar de câncer colorretal em parentes de primeiro e segundo grau (pai, avô paterno, primo materno) com idades jovens (60 e 50 anos). A Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide) é caracterizada por um risco aumentado de câncer colorretal e outros tumores (endometrial, renal, etc.), frequentemente associado a adenomas e cânceres em idades mais jovens, sem a característica de polipose extensa como na APC. A Polipose Adenomatosa Familiar (C) exige um número muito maior de pólipos (geralmente >100) e a Síndrome de Polipose Recessiva (B) é rara e tipicamente associada a pólipos adenomatosos grandes e/ou serrilhados, mas o quadro clínico e familiar apresentado é mais sugestivo de Síndrome de Lynch, que é a mais comum entre as síndromes hereditárias associadas a câncer colorretal sem polipose maciça.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-fd1eaf23-27ec-407c-89a6-e26b6c0d00f3",
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 405,
+    "total_tokens": 673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

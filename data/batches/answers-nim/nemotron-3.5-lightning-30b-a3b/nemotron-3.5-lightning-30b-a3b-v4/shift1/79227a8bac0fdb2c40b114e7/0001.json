@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:39.757057+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_100",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "fafe5e1a646160add1cf456b6a3ef4f78dd7952cf56d0764e42fd76681d6ca22",
+  "elapsed_seconds": 2.767,
+  "text": "{\"answer\":\"A\",\"justification\":\"A sensibilidade de um teste diagnóstico é definida como a capacidade do teste de identificar corretamente os indivíduos doentes (verdadeiros positivos). Matematicamente, é calculada como o número de verdadeiros positivos dividido pelo total de indivíduos doentes (verdadeiros positivos + falsos negativos). Neste caso, entre 100 pessoas com hanseníase (doentes), 90 tiveram resultado positivo. Portanto, a sensibilidade é 90/100 = 90%. A alternativa A corresponde corretamente a esse cálculo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A sensibilidade de um teste diagnóstico é definida como a capacidade do teste de identificar corretamente os indivíduos doentes (verdadeiros positivos). Matematicamente, é calculada como o número de verdadeiros positivos dividido pelo total de indivíduos doentes (verdadeiros positivos + falsos negativos). Neste caso, entre 100 pessoas com hanseníase (doentes), 90 tiveram resultado positivo. Portanto, a sensibilidade é 90/100 = 90%. A alternativa A corresponde corretamente a esse cálculo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c041c153-f3b8-4a33-b2a4-00bbbe9b8e8d",
+  "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 281,
+    "total_tokens": 411,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:27.325958+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_94",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "06fdbe5957af36d0cdeb81f940b68ccaf051c17efe6b05865da2201b4240fbad",
+  "elapsed_seconds": 3.319,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta uma úlcera gástrica (5 mm no antro, região pré-pilórica) sintomática (dor epigástrica, irritação peritoneal) e com história de recorrência. O tratamento padrão para úlceras pépticas não complicadas é a terapia com inibidores de bomba de prótons (IBP) por 6 a 8 semanas. Após o tratamento, é crucial repetir a endoscopia para avaliar a cicatrização da úlcera e, concomitantemente, realizar a pesquisa de Helicobacter pylori (se não foi feita na primeira endoscopia ou se o tratamento não foi guiado por teste de erradicação) para garantir a cura e prevenir recidivas. A alternativa A é excessiva (biópsias seriadas não são rotina para úlcera pequena sem sinais de alarme); a alternativa B é inadequada, pois úlceras pequenas e estáveis não requerem cirurgia; a alternativa D é incorreta porque o tratamento de H. pylori deve ser guiado por testes (urease, cultura, PCR) e não apenas empiricamente, e a avaliação da cicatrização por endoscopia é essencial após o IBP.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta uma úlcera gástrica (5 mm no antro, região pré-pilórica) sintomática (dor epigástrica, irritação peritoneal) e com história de recorrência. O tratamento padrão para úlceras pépticas não complicadas é a terapia com inibidores de bomba de prótons (IBP) por 6 a 8 semanas. Após o tratamento, é crucial repetir a endoscopia para avaliar a cicatrização da úlcera e, concomitantemente, realizar a pesquisa de Helicobacter pylori (se não foi feita na primeira endoscopia ou se o tratamento não foi guiado por teste de erradicação) para garantir a cura e prevenir recidivas. A alternativa A é excessiva (biópsias seriadas não são rotina para úlcera pequena sem sinais de alarme); a alternativa B é inadequada, pois úlceras pequenas e estáveis não requerem cirurgia; a alternativa D é incorreta porque o tratamento de H. pylori deve ser guiado por testes (urease, cultura, PCR) e não apenas empiricamente, e a avaliação da cicatrização por endoscopia é essencial após o IBP.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-97569d98-50cc-4c53-9b70-3c741243bc91",
+  "usage": {
+    "completion_tokens": 264,
+    "prompt_tokens": 395,
+    "total_tokens": 659,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

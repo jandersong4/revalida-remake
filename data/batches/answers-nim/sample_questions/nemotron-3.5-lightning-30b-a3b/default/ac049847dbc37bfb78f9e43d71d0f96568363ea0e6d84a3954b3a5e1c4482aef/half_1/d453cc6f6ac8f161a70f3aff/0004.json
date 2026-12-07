@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:11:29.713914+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "33cc2c1af49f48083bc932c320b3fc4fd337c045636c44ef547338ba8a2c112b",
+  "elapsed_seconds": 2.212,
+  "text": "{\"answer\":\"D\",\"justification\":\"O diagnóstico espirométrico de DPOC, segundo as diretrizes internacionais (como a GOLD), é confirmado pela presença de fluxo aéreo obstrutivo persistente, definido como uma razão VEF1/CVF (Volume Forçado Expiratório no 1º segundo / Capacidade Vital Forçada) inferior a 0,7 (ou 70%), independentemente da presença de sintomas. A broncodilatação pode melhorar os valores, mas o diagnóstico se baseia nesse corte de 0,7. As outras alternativas estão incorretas: A descreve um padrão restritivo ou normal; B refere-se a reversibilidade, não ao diagnóstico de DPOC; e C descreve o estágio inicial ou o corte antes do tratamento, mas a confirmação diagnóstica padrão utiliza o limite de 0,7 após broncodilatador ou em situação estável.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O diagnóstico espirométrico de DPOC, segundo as diretrizes internacionais (como a GOLD), é confirmado pela presença de fluxo aéreo obstrutivo persistente, definido como uma razão VEF1/CVF (Volume Forçado Expiratório no 1º segundo / Capacidade Vital Forçada) inferior a 0,7 (ou 70%), independentemente da presença de sintomas. A broncodilatação pode melhorar os valores, mas o diagnóstico se baseia nesse corte de 0,7. As outras alternativas estão incorretas: A descreve um padrão restritivo ou normal; B refere-se a reversibilidade, não ao diagnóstico de DPOC; e C descreve o estágio inicial ou o corte antes do tratamento, mas a confirmação diagnóstica padrão utiliza o limite de 0,7 após broncodilatador ou em situação estável.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-2e8e610d-0b14-4b71-bcdd-f825eab0785b",
+  "usage": {
+    "completion_tokens": 203,
+    "prompt_tokens": 426,
+    "total_tokens": 629,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

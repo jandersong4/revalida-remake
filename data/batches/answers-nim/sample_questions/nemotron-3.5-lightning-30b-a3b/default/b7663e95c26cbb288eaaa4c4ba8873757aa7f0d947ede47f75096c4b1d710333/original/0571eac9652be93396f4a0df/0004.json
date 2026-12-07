@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:28:32.358383+00:00",
+  "version": "original",
+  "question_id": "revalida_2021_15",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "794e8cc6a1f46af1dc80fa00397badd00be461ac3f5287e33f0fc7f636a61a7f",
+  "elapsed_seconds": 1.63,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta quadro clínico de infecção respiratória aguda com sinais de bronquite ou pneumonia bacteriana de base (crepitações grosseiras, frêmito toracovocal com maciez). A tosse produtiva com secreção nasal espessa após 5 dias de coriza serosa sugere infecção bacteriana secundária. A amoxicilina é o tratamento de primeira linha recomendado para pneumonias e infecções respiratórias comunitárias em crianças, cobrindo os patógenos típicos como Streptococcus pneumoniae. As outras alternativas (azitromicina e claritromicina) são macrolídeos, geralmente reservadas para casos de infecção por Mycoplasma pneumoniae ou quando há alergia à penicilina, e a ceftriaxona é um cefalosporina de uso mais amplo, geralmente reservada para casos graves ou hospitalares, não sendo a escolha inicial para um paciente hemodinamicamente estável e hidratado em pronto atendimento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta quadro clínico de infecção respiratória aguda com sinais de bronquite ou pneumonia bacteriana de base (crepitações grosseiras, frêmito toracovocal com maciez). A tosse produtiva com secreção nasal espessa após 5 dias de coriza serosa sugere infecção bacteriana secundária. A amoxicilina é o tratamento de primeira linha recomendado para pneumonias e infecções respiratórias comunitárias em crianças, cobrindo os patógenos típicos como Streptococcus pneumoniae. As outras alternativas (azitromicina e claritromicina) são macrolídeos, geralmente reservadas para casos de infecção por Mycoplasma pneumoniae ou quando há alergia à penicilina, e a ceftriaxona é um cefalosporina de uso mais amplo, geralmente reservada para casos graves ou hospitalares, não sendo a escolha inicial para um paciente hemodinamicamente estável e hidratado em pronto atendimento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-859e1775-ab32-4389-b631-fa7d9dbf9407",
+  "usage": {
+    "completion_tokens": 230,
+    "prompt_tokens": 377,
+    "total_tokens": 607,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

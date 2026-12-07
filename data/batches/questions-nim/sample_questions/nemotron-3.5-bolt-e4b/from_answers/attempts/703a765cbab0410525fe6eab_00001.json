@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_21",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "df97823ff1fcc0cc8d6b45c6e6e866205eae9149f48ccf97af02c5df88e2b7f0",
+  "timestamp": "2026-11-27T05:06:29.026063+00:00",
+  "raw_response": {
+    "id": "chatcmpl-a41f3334-deaf-4c6c-9759-d026065998ac",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um protocolo de triagem epidemiológica de pacientes provenientes de áreas endêmicas no Brasil, qual exame laboratorial é fundamental para o diagnóstico da Doença de Chagas?\\nA) radiografia de tórax.\\nB) dosagem de CA 19-9.\\nC) ressonância magnética de tórax.\\nD) sorologia para doença de Chagas.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755989,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 85,
+      "prompt_tokens": 275,
+      "total_tokens": 360,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-a41f3334-deaf-4c6c-9759-d026065998ac",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um protocolo de triagem epidemiológica de pacientes provenientes de áreas endêmicas no Brasil, qual exame laboratorial é fundamental para o diagnóstico da Doença de Chagas?\\nA) radiografia de tórax.\\nB) dosagem de CA 19-9.\\nC) ressonância magnética de tórax.\\nD) sorologia para doença de Chagas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 275,
+    "total_tokens": 360,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

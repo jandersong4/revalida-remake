@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:50.261028+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "f1d29ca665aaa7cb6b70e925d050f828f43c6978a55426dd39001a77d9f991f0",
+  "elapsed_seconds": 12.458,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B está correta porque utiliza corretamente a regra dos nove para calcular a área queimada e a fórmula de Parkland para a reposição volêmica. O paciente tem 60 anos e 50 kg, mas o peso não altera o cálculo da área (que depende da anatomia) nem o volume total da fórmula de Parkland (4 mL/kg/%SCQ queimada). A face anterior do tronco representa 18% da superfície corporal total. Como a queimadura é de 3.º grau e acomete apenas a face anterior, a área total queimada é 18%. O volume total de reposição é 4 × 50 kg × 18% = 3600 mL. Segundo a fórmula de Parkland, metade desse volume (1800 mL) deve ser administrada nas primeiras 8 horas após a queimadura e a outra metade nas 16 horas seguintes. Portanto, a estimativa correta é 18% de SCQ com 1350 mL nas primeiras 8 horas e 1350 mL nas 16 horas seguintes.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B está correta porque utiliza corretamente a regra dos nove para calcular a área queimada e a fórmula de Parkland para a reposição volêmica. O paciente tem 60 anos e 50 kg, mas o peso não altera o cálculo da área (que depende da anatomia) nem o volume total da fórmula de Parkland (4 mL/kg/%SCQ queimada). A face anterior do tronco representa 18% da superfície corporal total. Como a queimadura é de 3.º grau e acomete apenas a face anterior, a área total queimada é 18%. O volume total de reposição é 4 × 50 kg × 18% = 3600 mL. Segundo a fórmula de Parkland, metade desse volume (1800 mL) deve ser administrada nas primeiras 8 horas após a queimadura e a outra metade nas 16 horas seguintes. Portanto, a estimativa correta é 18% de SCQ com 1350 mL nas primeiras 8 horas e 1350 mL nas 16 horas seguintes.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-04022d7e-7132-4a47-9f40-f4bf2a4d7a6a",
+  "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 440,
+    "total_tokens": 699,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

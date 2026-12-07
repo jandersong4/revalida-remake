@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:07:19.093701+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "37501c8e1478c62f7b84b42ed349929c2fc5a56bbfde5faf8d473f402574233d",
+  "elapsed_seconds": 2.241,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta quadro de sepse urológica (provável pneumonia por aspiração) com sinais de choque séptico (hipotensão arterial, taquicardia, taquipneia, desidratação e alteração do nível de consciência). A conduta inicial prioritária no manejo do choque séptico, segundo diretrizes internacionais (Surviving Sepsis Campaign), é a reposição de volume com cristaloides intravenosos para restabelecer a perfusão tecidual. A administração de antibióticos de amplo espectro e o suporte geral também são essenciais, mas entre as opções apresentadas, a reposição volêmica com cristaloides é a medida de suporte imediata e prioritária para corrigir a hipotensão e melhorar o débito cardíaco. As outras alternativas (hemodiálise, hemotransfusão e glicocorticoides) não são a conduta inicial de primeira linha neste cenário, a menos que haja indicações específicas não presentes neste caso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta quadro de sepse urológica (provável pneumonia por aspiração) com sinais de choque séptico (hipotensão arterial, taquicardia, taquipneia, desidratação e alteração do nível de consciência). A conduta inicial prioritária no manejo do choque séptico, segundo diretrizes internacionais (Surviving Sepsis Campaign), é a reposição de volume com cristaloides intravenosos para restabelecer a perfusão tecidual. A administração de antibióticos de amplo espectro e o suporte geral também são essenciais, mas entre as opções apresentadas, a reposição volêmica com cristaloides é a medida de suporte imediata e prioritária para corrigir a hipotensão e melhorar o débito cardíaco. As outras alternativas (hemodiálise, hemotransfusão e glicocorticoides) não são a conduta inicial de primeira linha neste cenário, a menos que haja indicações específicas não presentes neste caso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f482d3df-cfc6-41a7-ab26-3478f6b9815e",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 537,
+    "total_tokens": 772,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

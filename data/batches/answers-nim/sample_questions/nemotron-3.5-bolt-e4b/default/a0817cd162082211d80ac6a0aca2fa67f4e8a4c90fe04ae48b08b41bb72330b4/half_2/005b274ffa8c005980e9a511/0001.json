@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:32.159923+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_58",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fc99fc525dab22794ee6b4181324411a91b4dea78850ae0a90b1af5c0e40acc8",
+  "elapsed_seconds": 5.212,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente está em tratamento para cetoacidose diabética (CAD) com reposição hídrica e insulina. A CAD frequentemente causa depleção de potássio devido à acidose e à ação da insulina (que promove a translocação de K+ para dentro das células). Embora a glicemia ainda esteja elevada (350 mg/dL) e a acidose presente (pH 7,20, HCO3 10 mEq/L), a bradicardia e a redução do nível de consciência 4 horas após o início do tratamento são sinais de hipocalemia grave, que é uma complicação comum e potencialmente fatal no manejo da CAD. A reposição de potássio (geralmente 40 mEq/L em soluções de infusão) deve ser iniciada prontamente e monitorada, pois a hipocalemia pode causar arritmias e depressão neuromuscular, como as observadas (bradicardia e alteração do nível de consciência). As outras opções não são a causa mais provável da bradicardia e alteração do nível de consciência neste contexto agudo de tratamento de CAD: A) Bicarbonato é usado em acidose grave, mas não é a prioridade imediata para bradicardia; B) Flush de glicose é usado para corrigir hipoglicemia, não para CAD; C) Manitol é um diurético osmótico usado para edema cerebral, não é o tratamento primário para complicações metabólicas da CAD.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente está em tratamento para cetoacidose diabética (CAD) com reposição hídrica e insulina. A CAD frequentemente causa depleção de potássio devido à acidose e à ação da insulina (que promove a translocação de K+ para dentro das células). Embora a glicemia ainda esteja elevada (350 mg/dL) e a acidose presente (pH 7,20, HCO3 10 mEq/L), a bradicardia e a redução do nível de consciência 4 horas após o início do tratamento são sinais de hipocalemia grave, que é uma complicação comum e potencialmente fatal no manejo da CAD. A reposição de potássio (geralmente 40 mEq/L em soluções de infusão) deve ser iniciada prontamente e monitorada, pois a hipocalemia pode causar arritmias e depressão neuromuscular, como as observadas (bradicardia e alteração do nível de consciência). As outras opções não são a causa mais provável da bradicardia e alteração do nível de consciência neste contexto agudo de tratamento de CAD: A) Bicarbonato é usado em acidose grave, mas não é a prioridade imediata para bradicardia; B) Flush de glicose é usado para corrigir hipoglicemia, não para CAD; C) Manitol é um diurético osmótico usado para edema cerebral, não é o tratamento primário para complicações metabólicas da CAD.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5b1d338c-986b-449c-8d0d-25b7499e22a6",
+  "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 495,
+    "total_tokens": 814,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:43.996884+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7664fbda85539fa9aa3c3898bdae1e7e4a598418e3169c068e040e3656507062",
+  "elapsed_seconds": 4.287,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta sinais de sangramento digestivo alto (melena, epigastralgia) associado a erosões gástricas, provavelmente induzidas pelo uso de AINEs. Embora apresente hipocromia leve (Hb 13%), os parâmetros hemodinâmicos (PA 120/80 mmHg, FC 90 bpm, TEP 2s) estão estáveis, sem sinais de choque hipovolêmico grave. A prioridade inicial em sangramento digestivo alto estável é a estabilização hemodinâmica e a cessação da lesão. A reposição volêmica com cristaloides é fundamental para corrigir a perda de volume. O tratamento etiológico primário para erosões gástricas é o uso de Inibidores da Bomba Protônica (IBP). A transfusão de hemácias (opções B e D) só é indicada em instabilidade hemodinâmica, sinais de anemia grave (Hb < 7 g/dL ou queda rápida) ou instabilidade clínica, o que não é o caso. A opção A é inadequada, pois não há indicação de plaquetopenia grave ou coagulopatia (INR normal). Portanto, a conduta inicial mais adequada é reposição volêmica + IBP.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de sangramento digestivo alto (melena, epigastralgia) associado a erosões gástricas, provavelmente induzidas pelo uso de AINEs. Embora apresente hipocromia leve (Hb 13%), os parâmetros hemodinâmicos (PA 120/80 mmHg, FC 90 bpm, TEP 2s) estão estáveis, sem sinais de choque hipovolêmico grave. A prioridade inicial em sangramento digestivo alto estável é a estabilização hemodinâmica e a cessação da lesão. A reposição volêmica com cristaloides é fundamental para corrigir a perda de volume. O tratamento etiológico primário para erosões gástricas é o uso de Inibidores da Bomba Protônica (IBP). A transfusão de hemácias (opções B e D) só é indicada em instabilidade hemodinâmica, sinais de anemia grave (Hb < 7 g/dL ou queda rápida) ou instabilidade clínica, o que não é o caso. A opção A é inadequada, pois não há indicação de plaquetopenia grave ou coagulopatia (INR normal). Portanto, a conduta inicial mais adequada é reposição volêmica + IBP.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-75ec7620-f684-44f3-ac60-1c45b23de611",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 603,
+    "total_tokens": 882,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:29.098421+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_16",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c94ed99dae5702be0d358a9f0571cc553f3cc387abccdd722db686f0d9751e16",
+  "elapsed_seconds": 4.909,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta hipertensão arterial grave (220x120 mmHg) associada a sintomas neurológicos (cefaleia intensa, náuseas, vômitos, confusão mental/desorientação), sem sinais de meningite (rigidez de nuca) ou AVC focal. Este quadro é característico de Encefalopatia Hipertensiva. O Delirium Tremens (A e B) é uma síndrome de abstinência alcoólica, o que é descartado pela história clínica. A conduta inicial na encefalopatia hipertensiva grave é o controle rigoroso da pressão arterial, visando uma redução gradual e controlada (geralmente 10-20% nas primeiras horas), utilizando agentes intravenosos como nitroprussiato de sódio ou labetalol, para evitar isquemia cerebral. A opção D descreve corretamente o diagnóstico e a meta terapêutica inicial (redução da PAM entre 20 e 25% nas primeiras 2 horas), enquanto a opção C é incompleta, pois não aborda o tratamento da crise hipertensiva aguda.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta hipertensão arterial grave (220x120 mmHg) associada a sintomas neurológicos (cefaleia intensa, náuseas, vômitos, confusão mental/desorientação), sem sinais de meningite (rigidez de nuca) ou AVC focal. Este quadro é característico de Encefalopatia Hipertensiva. O Delirium Tremens (A e B) é uma síndrome de abstinência alcoólica, o que é descartado pela história clínica. A conduta inicial na encefalopatia hipertensiva grave é o controle rigoroso da pressão arterial, visando uma redução gradual e controlada (geralmente 10-20% nas primeiras horas), utilizando agentes intravenosos como nitroprussiato de sódio ou labetalol, para evitar isquemia cerebral. A opção D descreve corretamente o diagnóstico e a meta terapêutica inicial (redução da PAM entre 20 e 25% nas primeiras 2 horas), enquanto a opção C é incompleta, pois não aborda o tratamento da crise hipertensiva aguda.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a5220100-7325-42d3-a3df-a4b3e2dbb655",
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 419,
+    "total_tokens": 666,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

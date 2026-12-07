@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:29:59.454536+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2023_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7b84ff925edf678099932f2cf658f71f8edf9ce2c36f5d7d9ada537e97e0a22e",
+  "elapsed_seconds": 5.137,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta sinais e sintomas clássicos de choque hipovolêmico (hipotensão, taquicardia, extremidades frias, sudorese, tempo de enchimento capilar prolongado) após trauma (acidente automobilístico), sem sangramento externo evidente, sugerindo perda de volume (ex: lesão interna, extravasamento). A conduta inicial prioritária no choque não cardiogênico/séptico é a ressuscitação volêmica com cristaloides intravenosos (ex: Ringer Lactato ou SF 0,9%) para restaurar a perfusão tecidual. A hemodiálise (A) é para insuficiência renal; a transfusão (C) é indicada se houver instabilidade hemodinâmica associada a sangramento ativo ou anemia grave; e o glicocorticoide (D) é reservado para choque refratário ou suspeita de insuficiência adrenal, após a ressuscitação volêmica inicial falhar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais e sintomas clássicos de choque hipovolêmico (hipotensão, taquicardia, extremidades frias, sudorese, tempo de enchimento capilar prolongado) após trauma (acidente automobilístico), sem sangramento externo evidente, sugerindo perda de volume (ex: lesão interna, extravasamento). A conduta inicial prioritária no choque não cardiogênico/séptico é a ressuscitação volêmica com cristaloides intravenosos (ex: Ringer Lactato ou SF 0,9%) para restaurar a perfusão tecidual. A hemodiálise (A) é para insuficiência renal; a transfusão (C) é indicada se houver instabilidade hemodinâmica associada a sangramento ativo ou anemia grave; e o glicocorticoide (D) é reservado para choque refratário ou suspeita de insuficiência adrenal, após a ressuscitação volêmica inicial falhar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9b435d2a-9a0e-4ca2-8965-a46795cf12ee",
+  "usage": {
+    "completion_tokens": 217,
+    "prompt_tokens": 304,
+    "total_tokens": 521,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

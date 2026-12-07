@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:05:08.136867+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2024_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c3aec7147965b9f7e8c25c9b96c0b333ecee8d135316ae3ad91c086023ef202c",
+  "elapsed_seconds": 3.961,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico apresentado (febre, calafrios, dor local e nos flancos, epistaxe) em um paciente com anemia falciforme e em transfusão, sem sinais de choque, hipoxemia ou alterações pulmonares significativas (RxT normal), é altamente sugestivo de uma reação febril não hemolítica (RFNH). A RFNH é a complicação transfusional mais comum. A hemólise aguda (D) geralmente cursa com sinais de hemólise (icterícia, hemoglobinúria, reticulocitose) e queda mais acentuada da Hb, e a TRALI (B) tipicamente causa insuficiência respiratória aguda (hipoxemia, infiltrados pulmonares), o que não é o caso. A sobrecarga circulatória (A) geralmente se manifesta com sinais de congestão (dispneia, edema), e não primariamente com febre e dor localizada/flancos. Portanto, a RFNH é a hipótese mais provável neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico apresentado (febre, calafrios, dor local e nos flancos, epistaxe) em um paciente com anemia falciforme e em transfusão, sem sinais de choque, hipoxemia ou alterações pulmonares significativas (RxT normal), é altamente sugestivo de uma reação febril não hemolítica (RFNH). A RFNH é a complicação transfusional mais comum. A hemólise aguda (D) geralmente cursa com sinais de hemólise (icterícia, hemoglobinúria, reticulocitose) e queda mais acentuada da Hb, e a TRALI (B) tipicamente causa insuficiência respiratória aguda (hipoxemia, infiltrados pulmonares), o que não é o caso. A sobrecarga circulatória (A) geralmente se manifesta com sinais de congestão (dispneia, edema), e não primariamente com febre e dor localizada/flancos. Portanto, a RFNH é a hipótese mais provável neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-73f0c476-2673-4e52-9494-064bc21abb08",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 417,
+    "total_tokens": 641,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

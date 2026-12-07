@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:59.380172+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4f988f12efb35b1b24140f78ef06b3bbdac12a8b9925743323920b36427e2775",
+  "elapsed_seconds": 4.246,
+  "text": "{\"answer\": \"B\", \"justification\": \"A terapia de reposição hormonal (TRH) combinada de estrogênio e progestágeno é um fator de risco conhecido para câncer de mama, pois o estrogênio é um hormônio que estimula o crescimento de tumores dependentes de hormônio (como o carcinoma ductal invasivo com receptores positivos). A terapia de reposição hormonal (TRH) em si, quando usada corretamente e sob supervisão, não é inerentemente um fator de risco, mas a combinação estrogênio+progestágeno é mais associada ao risco em certas populações. As outras alternativas estão incorretas: A) Menarca tardia e gestações múltiplas são geralmente fatores de proteção ou neutros, não de risco. C) Em pacientes com fatores de risco e nódulo suspeito, a ressonância magnética (RM) é complementar à mamografia, não redundante, ajudando na caracterização local. D) A coexpressão de receptores hormonais positivos e HER2 positivo não aumenta a probabilidade de mutação BRCA1; mutações BRCA1 estão mais associadas a tumores tri-negativos ou HER2 positivos, mas a presença de receptores hormonais positivos sugere um perfil mais dependente de hormônio, e não necessariamente hereditário, embora o rastreio seja indicado pelo histórico familiar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A terapia de reposição hormonal (TRH) combinada de estrogênio e progestágeno é um fator de risco conhecido para câncer de mama, pois o estrogênio é um hormônio que estimula o crescimento de tumores dependentes de hormônio (como o carcinoma ductal invasivo com receptores positivos). A terapia de reposição hormonal (TRH) em si, quando usada corretamente e sob supervisão, não é inerentemente um fator de risco, mas a combinação estrogênio+progestágeno é mais associada ao risco em certas populações. As outras alternativas estão incorretas: A) Menarca tardia e gestações múltiplas são geralmente fatores de proteção ou neutros, não de risco. C) Em pacientes com fatores de risco e nódulo suspeito, a ressonância magnética (RM) é complementar à mamografia, não redundante, ajudando na caracterização local. D) A coexpressão de receptores hormonais positivos e HER2 positivo não aumenta a probabilidade de mutação BRCA1; mutações BRCA1 estão mais associadas a tumores tri-negativos ou HER2 positivos, mas a presença de receptores hormonais positivos sugere um perfil mais dependente de hormônio, e não necessariamente hereditário, embora o rastreio seja indicado pelo histórico familiar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-37dbad7e-abcc-4821-9208-30b8f235ed6e",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 435,
+    "total_tokens": 725,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

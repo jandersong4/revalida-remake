@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:45:26.901181+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_56",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "747a3e84c9aaf355b1c7ad25bee6a91feb9bfd6e5cb5fa7cf5819ec692725537",
+  "elapsed_seconds": 2.845,
+  "text": "{\"answer\": \"B\", \"justification\": \"A ultrassonografia de tireoide é o exame de imagem de primeira linha e mais indicado para caracterizar nódulos tireoidianos (tamanho, ecotextura, presença de microcalcificações, etc.), auxiliando na estratificação de risco e na decisão sobre a necessidade de biópsia (PAAF). A cintilografia (A) é útil para avaliar a funcionalidade (quente/frio) e não é o primeiro passo para caracterização morfológica. O encaminhamento cirúrgico (C) é prematuro sem mais investigação. A punção aspirativa por agulha fina (D) é indicada após a ultrassonografia, dependendo das características do nódulo e do risco, e não como primeiro passo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A ultrassonografia de tireoide é o exame de imagem de primeira linha e mais indicado para caracterizar nódulos tireoidianos (tamanho, ecotextura, presença de microcalcificações, etc.), auxiliando na estratificação de risco e na decisão sobre a necessidade de biópsia (PAAF). A cintilografia (A) é útil para avaliar a funcionalidade (quente/frio) e não é o primeiro passo para caracterização morfológica. O encaminhamento cirúrgico (C) é prematuro sem mais investigação. A punção aspirativa por agulha fina (D) é indicada após a ultrassonografia, dependendo das características do nódulo e do risco, e não como primeiro passo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1c0d555b-6c55-4633-9e45-8f281cd118bf",
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 333,
+    "total_tokens": 502,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

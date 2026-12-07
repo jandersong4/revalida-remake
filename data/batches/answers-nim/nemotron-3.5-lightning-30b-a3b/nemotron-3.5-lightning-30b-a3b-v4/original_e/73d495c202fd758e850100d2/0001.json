@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:24.185696+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_84",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1abd92ae5efa3b34d02291dc7c7d455dbf0140e6e9770ec643a2b31cad10f5b0",
+  "elapsed_seconds": 5.826,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro clínico sugestivo de gravidez ectópica. Os principais argumentos para o tratamento com metotrexato (alternativa B) são: 1) Os títulos de beta-hCG estão em ascensão (2.500 mUI/mL há dois dias para 3.500 mUI/mL no pronto-socorro), o que indica gravidez em evolução; 2) A ultrassonografia transvaginal não visualizou saco gestacional intrauterino (SGI) com o nível de beta-hCG encontrado (geralmente se espera SGI acima de 1.500-2.000 mUI/mL), sugerindo gravidez extrauterina; 3) A massa anexial de 3 cm com embrião sem batimentos cardíacos é compatível com gestação ectópica; 4) A paciente é estável hemodinamicamente (sinais vitais normais). O tratamento com metotrexato é a conduta de escolha para gravidez ectópica estável, com critérios de inclusão atendidos (beta-hCG geralmente <5.000 mUI/mL, massa adnexal <3-5 cm, ausência de batimentos cardíacos no embrião e estabilidade clínica). As opções de cirurgia imediata (A e C) não são indicadas primeiro linha em paciente estável. O monitoramento expectante (D) não é adequado diante da massa anexial com embrião e beta-hCG em ascensão, que indicam alto risco de ruptura. Portanto, a conduta mais adequada é o tratamento com metotrexato intramuscular.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro clínico sugestivo de gravidez ectópica. Os principais argumentos para o tratamento com metotrexato (alternativa B) são: 1) Os títulos de beta-hCG estão em ascensão (2.500 mUI/mL há dois dias para 3.500 mUI/mL no pronto-socorro), o que indica gravidez em evolução; 2) A ultrassonografia transvaginal não visualizou saco gestacional intrauterino (SGI) com o nível de beta-hCG encontrado (geralmente se espera SGI acima de 1.500-2.000 mUI/mL), sugerindo gravidez extrauterina; 3) A massa anexial de 3 cm com embrião sem batimentos cardíacos é compatível com gestação ectópica; 4) A paciente é estável hemodinamicamente (sinais vitais normais). O tratamento com metotrexato é a conduta de escolha para gravidez ectópica estável, com critérios de inclusão atendidos (beta-hCG geralmente <5.000 mUI/mL, massa adnexal <3-5 cm, ausência de batimentos cardíacos no embrião e estabilidade clínica). As opções de cirurgia imediata (A e C) não são indicadas primeiro linha em paciente estável. O monitoramento expectante (D) não é adequado diante da massa anexial com embrião e beta-hCG em ascensão, que indicam alto risco de ruptura. Portanto, a conduta mais adequada é o tratamento com metotrexato intramuscular.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d6817c9e-3000-47c2-b10e-1b788824e0ef",
+  "usage": {
+    "completion_tokens": 374,
+    "prompt_tokens": 542,
+    "total_tokens": 916,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

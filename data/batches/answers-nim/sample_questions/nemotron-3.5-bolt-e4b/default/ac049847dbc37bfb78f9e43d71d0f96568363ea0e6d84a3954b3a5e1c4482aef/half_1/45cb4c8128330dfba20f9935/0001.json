@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:40:21.757480+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_83",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1e999c50c3ef82fba7ebdd3a24770062e4087b7c9af98605f6bc2fca083d32e8",
+  "elapsed_seconds": 3.888,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta instabilidade hemodinâmica grave (PA 80x50 mmHg, FC 130 bpm) após ressuscitação inicial com cristaloides, sugerindo choque hipovolêmico, muito provavelmente por hemorragia interna (trauma pélvico/retroperitoneal). A prioridade absoluta no trauma instável é o controle da hemorragia e a reposição volêmica adequada. A estabilização pélvica (cinta/lençol) é crucial para prevenir lesões adicionais e controlar a perda sanguínea. Dada a instabilidade persistente e a suspeita de sangramento significativo (apesar do FAST negativo, que não exclui sangramento retroperitoneal ou pélvico), a reposição com hemocomponentes (ex: concentrado de hemácias) é mais eficaz que apenas cristaloides. A radiografia (A) e a avaliação ortopédica isolada (D) são secundárias à estabilização hemodinâmica. O tratamento operatório imediato (C) deve ser reservado após otimizar a ressuscitação inicial e confirmar a necessidade cirúrgica, mas a estabilização e a transfusão são a conduta inicial mais urgente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta instabilidade hemodinâmica grave (PA 80x50 mmHg, FC 130 bpm) após ressuscitação inicial com cristaloides, sugerindo choque hipovolêmico, muito provavelmente por hemorragia interna (trauma pélvico/retroperitoneal). A prioridade absoluta no trauma instável é o controle da hemorragia e a reposição volêmica adequada. A estabilização pélvica (cinta/lençol) é crucial para prevenir lesões adicionais e controlar a perda sanguínea. Dada a instabilidade persistente e a suspeita de sangramento significativo (apesar do FAST negativo, que não exclui sangramento retroperitoneal ou pélvico), a reposição com hemocomponentes (ex: concentrado de hemácias) é mais eficaz que apenas cristaloides. A radiografia (A) e a avaliação ortopédica isolada (D) são secundárias à estabilização hemodinâmica. O tratamento operatório imediato (C) deve ser reservado após otimizar a ressuscitação inicial e confirmar a necessidade cirúrgica, mas a estabilização e a transfusão são a conduta inicial mais urgente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-edc17815-6cb5-44ec-9619-b86ee9af83e2",
+  "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 417,
+    "total_tokens": 685,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

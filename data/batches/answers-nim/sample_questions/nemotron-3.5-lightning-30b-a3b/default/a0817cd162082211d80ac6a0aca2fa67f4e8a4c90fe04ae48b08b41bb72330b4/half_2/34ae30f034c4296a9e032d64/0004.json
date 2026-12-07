@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:14:00.042288+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_77",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a028a36b0d62aecc7c03b285430f81167cbe3c2271684c801ab390ee63324078",
+  "elapsed_seconds": 3.963,
+  "text": "{\"answer\":\"C\",\"justification\":\"O paciente apresenta sinais de choque hipovolêmico/tensional e respiração comprometida após trauma torácico. A ausência de murmúrio vesicular, hipertimpanismo e desvio traqueal para o lado oposto são sinais clássicos de pneumotórax tensional. A saturação de oxigênio de 70% e a instabilidade hemodinâmica indicam que o pneumotórax está comprimindo o coração e o pulmão contralateral, impedindo a oxigenação adequada. A conduta emergencial é a descompressão imediata com punção no 2º ou 5º espaço intercostal no clivagem axilar média, utilizando uma cânula sobre agulha, para liberar o ar acumulado e restabelecer a hemodinâmica. A tomografia (A) e a radiografia (D) atrasariam o tratamento. A intubação (B) pode piorar a situação ao aumentar a pressão intratorácica sem tratar a causa primária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta sinais de choque hipovolêmico/tensional e respiração comprometida após trauma torácico. A ausência de murmúrio vesicular, hipertimpanismo e desvio traqueal para o lado oposto são sinais clássicos de pneumotórax tensional. A saturação de oxigênio de 70% e a instabilidade hemodinâmica indicam que o pneumotórax está comprimindo o coração e o pulmão contralateral, impedindo a oxigenação adequada. A conduta emergencial é a descompressão imediata com punção no 2º ou 5º espaço intercostal no clivagem axilar média, utilizando uma cânula sobre agulha, para liberar o ar acumulado e restabelecer a hemodinâmica. A tomografia (A) e a radiografia (D) atrasariam o tratamento. A intubação (B) pode piorar a situação ao aumentar a pressão intratorácica sem tratar a causa primária.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-df76a3bf-3501-40dc-9a0a-0543a11609a2",
+  "usage": {
+    "completion_tokens": 234,
+    "prompt_tokens": 361,
+    "total_tokens": 595,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

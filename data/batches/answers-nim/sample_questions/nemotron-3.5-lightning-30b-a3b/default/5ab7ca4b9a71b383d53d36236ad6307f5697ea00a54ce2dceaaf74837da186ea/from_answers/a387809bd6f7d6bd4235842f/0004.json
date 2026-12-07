@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:03:11.829027+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2021_22",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "217b44d5221f504807f58f55be277d08977e2f6140cd9346693462a4628947cb",
+  "elapsed_seconds": 1.375,
+  "text": "{\"answer\":\"D\",\"justification\":\"A tomografia computadorizada do abdome é o exame de imagem de escolha para a avaliação de dor abdominal de origem incerta, especialmente quando há suspeita de patologias cirúrgicas como apendicite complicada ou diverticulite perfurada. Ela oferece alta sensibilidade e especificidade para diferenciar essas condições, visualizar a extensão da inflamação, presença de abscessos e complicações como perfuração, guiando a conduta terapêutica adequada. As outras opções são insuficientes: a radiografia simples tem baixa sensibilidade para essas condições; a troca ou manutenção de antibióticos sem confirmação diagnóstica atrasa o tratamento adequado; e a espera por novos exames após 24 horas pode comprometer a evolução do paciente em caso de patologia grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A tomografia computadorizada do abdome é o exame de imagem de escolha para a avaliação de dor abdominal de origem incerta, especialmente quando há suspeita de patologias cirúrgicas como apendicite complicada ou diverticulite perfurada. Ela oferece alta sensibilidade e especificidade para diferenciar essas condições, visualizar a extensão da inflamação, presença de abscessos e complicações como perfuração, guiando a conduta terapêutica adequada. As outras opções são insuficientes: a radiografia simples tem baixa sensibilidade para essas condições; a troca ou manutenção de antibióticos sem confirmação diagnóstica atrasa o tratamento adequado; e a espera por novos exames após 24 horas pode comprometer a evolução do paciente em caso de patologia grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-38cffd17-04b9-482a-8413-693404e94dce",
+  "usage": {
+    "completion_tokens": 185,
+    "prompt_tokens": 322,
+    "total_tokens": 507,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:42:49.113463+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_46",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "c394bc2195db44cae6c708bc20d93818a506da6eb86e09852a7f4faa4e13b7cb",
+  "elapsed_seconds": 3.404,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro inflamatório articular simétrico (MTPs, IFPs proximais, punhos e joelhos), com rigidez matinal prolongada (> 1 hora, aqui 2 horas), mal-estar e sinais inflamatórios (VHS e PCR elevados). Este padrão é altamente sugestivo de Artrite Reumatoide (AR). Embora o Fator Reumatoide (FR) esteja negativo, a AR pode ser FR-negativa. A Osteoartrite (A) é degenerativa, não inflamatória sistêmica, e a rigidez matinal é curta. Esclerose Sistêmica (C) e Lúpus Eritematoso Sistêmico (D) geralmente apresentam manifestações cutâneas ou serosites mais proeminentes, e o quadro descrito é mais clássico para AR. O tratamento de primeira linha para AR, especialmente em casos moderados a graves com inflamação sistêmica (PCR/VHS elevados), são os DMARDs sintéticos, sendo o Metotrexato o mais indicado e estudado. Prednisona (C) é usada como terapia ponte, mas não é o tratamento de manutenção primário. Portanto, o diagnóstico é Artrite Reumatoide e o tratamento medicamentoso adequado inicial é o Metotrexato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro inflamatório articular simétrico (MTPs, IFPs proximais, punhos e joelhos), com rigidez matinal prolongada (> 1 hora, aqui 2 horas), mal-estar e sinais inflamatórios (VHS e PCR elevados). Este padrão é altamente sugestivo de Artrite Reumatoide (AR). Embora o Fator Reumatoide (FR) esteja negativo, a AR pode ser FR-negativa. A Osteoartrite (A) é degenerativa, não inflamatória sistêmica, e a rigidez matinal é curta. Esclerose Sistêmica (C) e Lúpus Eritematoso Sistêmico (D) geralmente apresentam manifestações cutâneas ou serosites mais proeminentes, e o quadro descrito é mais clássico para AR. O tratamento de primeira linha para AR, especialmente em casos moderados a graves com inflamação sistêmica (PCR/VHS elevados), são os DMARDs sintéticos, sendo o Metotrexato o mais indicado e estudado. Prednisona (C) é usada como terapia ponte, mas não é o tratamento de manutenção primário. Portanto, o diagnóstico é Artrite Reumatoide e o tratamento medicamentoso adequado inicial é o Metotrexato.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-aa91256e-52c0-4206-8fc3-f68f9830ad80",
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 460,
+    "total_tokens": 743,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 352
+    }
+  }
+}

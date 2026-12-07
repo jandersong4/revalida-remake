@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:07:11.787665+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_80",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c7684fb1f2879df2d1420f7877099077c169bcd455b85f7ef9ea02c22d1dd930",
+  "elapsed_seconds": 1.57,
+  "text": "{\"answer\":\"C\",\"justification\":\"Segundo as diretrizes do Ministério da Saúde para áreas não endêmicas, a conduta recomendada é o tratamento dos casos positivos e de seus conviventes (família e moradores do mesmo domicílio). Isso ocorre porque a esquistossomose é uma doença de contato hídrico e a presença de ovos em um indivíduo pode indicar contaminação ambiental ou exposição compartilhada no domicílio, exigindo o tratamento de todos os moradores para interromper a cadeia de transmissão, mesmo que outros não apresentem sintomas ou resultados positivos no exame inicial. A opção A é insuficiente, B abrange a população geral de forma desnecessária e D adiciona um requisito de confirmação secundária que não é a conduta padrão para áreas não endêmicas neste contexto de inquérito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Segundo as diretrizes do Ministério da Saúde para áreas não endêmicas, a conduta recomendada é o tratamento dos casos positivos e de seus conviventes (família e moradores do mesmo domicílio). Isso ocorre porque a esquistossomose é uma doença de contato hídrico e a presença de ovos em um indivíduo pode indicar contaminação ambiental ou exposição compartilhada no domicílio, exigindo o tratamento de todos os moradores para interromper a cadeia de transmissão, mesmo que outros não apresentem sintomas ou resultados positivos no exame inicial. A opção A é insuficiente, B abrange a população geral de forma desnecessária e D adiciona um requisito de confirmação secundária que não é a conduta padrão para áreas não endêmicas neste contexto de inquérito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-0c0dbc6e-0e5b-4acb-9e1a-0f1fd713fa4a",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 287,
+    "total_tokens": 474,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

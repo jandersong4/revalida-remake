@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:03:49.062407+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2025_58",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "cae1d2ee2800abbbba42009c262eb93f4ae39e9c4508fc62ae2873e6e67fc6fe",
+  "elapsed_seconds": 3.268,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta asma brônquica com sintomas persistentes (tosse noturna, chiado intermitente, piora com exercício) e duas exacerbações recentes que exigiram atendimento de urgência. De acordo com as diretrizes atuais de manejo da asma (GINA), o tratamento de escolha para controle sintomático e prevenção de exacerbações em pacientes com sintomas frequentes é o uso de corticoide inalatório de baixa dose associado a um antagonista de receptores de leucotrienos via oral, ou a dose baixa de corticoide inalatório sozinho. A alternativa A descreve o uso de antileucotrieno oral diariamente e corticoide inalatório durante as exacerbações, o que se alinha ao esquema de tratamento de manutenção para controle de sintomas persistentes. As outras alternativas são inadequadas: a B sugere LABA apenas para alívio de sintomas (risco de mascarar inflamação sem controle base); a C e D utilizam corticoide oral, que não é a primeira linha para controle de asma persistente devido aos efeitos colaterais; e a D ainda associa ipratrópio, que não é o fármaco de escolha para asma alérgica/atópica neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta asma brônquica com sintomas persistentes (tosse noturna, chiado intermitente, piora com exercício) e duas exacerbações recentes que exigiram atendimento de urgência. De acordo com as diretrizes atuais de manejo da asma (GINA), o tratamento de escolha para controle sintomático e prevenção de exacerbações em pacientes com sintomas frequentes é o uso de corticoide inalatório de baixa dose associado a um antagonista de receptores de leucotrienos via oral, ou a dose baixa de corticoide inalatório sozinho. A alternativa A descreve o uso de antileucotrieno oral diariamente e corticoide inalatório durante as exacerbações, o que se alinha ao esquema de tratamento de manutenção para controle de sintomas persistentes. As outras alternativas são inadequadas: a B sugere LABA apenas para alívio de sintomas (risco de mascarar inflamação sem controle base); a C e D utilizam corticoide oral, que não é a primeira linha para controle de asma persistente devido aos efeitos colaterais; e a D ainda associa ipratrópio, que não é o fármaco de escolha para asma alérgica/atópica neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9cc762b6-8302-4c38-909c-12bd49511135",
+  "usage": {
+    "completion_tokens": 302,
+    "prompt_tokens": 509,
+    "total_tokens": 811,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

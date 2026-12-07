@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:16.103964+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bd776a0326ebe067c8ca38eb7f0e213810c5d0bb0956fd5aaee0af4ba9fb1122",
+  "elapsed_seconds": 5.479,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta exacerbação asmática moderada a grave, evidenciada por dispneia, taquipneia (FR=32, depois 28), taquicardia (FC=115, depois 100), hipoxemia (SpO2=91% em ar ambiente, 89% com O2) e baixo peak flow (<50%). O tratamento inicial (O2, Salbutamol, Prednisona) não foi suficiente para atingir a melhora clínica (sibilos persistentes, SpO2 baixa, peak flow baixo). O próximo passo na terapia de exacerbação asmática moderada/grave, após a resposta parcial ao broncodilatador de curta ação (SABA) e corticoide sistêmico, é a adição de um anticolinérgico (Ipratrópio) e, dependendo da gravidade e resposta, o Sulfato de Magnésio IV. A opção A combina Ipratrópio e Sulfato de Magnésio IV, que são adições terapêuticas apropriadas para otimizar o broncodilatação e reduzir a inflamação/broncoespasmo refratário, mantendo-a em observação no PA, o que é adequado antes de uma internação mais complexa (opção C) ou intubação (opção D), que só seria necessária em falência respiratória iminente ou estabelecida (ex: acidose respiratória grave, fadiga muscular).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta exacerbação asmática moderada a grave, evidenciada por dispneia, taquipneia (FR=32, depois 28), taquicardia (FC=115, depois 100), hipoxemia (SpO2=91% em ar ambiente, 89% com O2) e baixo peak flow (<50%). O tratamento inicial (O2, Salbutamol, Prednisona) não foi suficiente para atingir a melhora clínica (sibilos persistentes, SpO2 baixa, peak flow baixo). O próximo passo na terapia de exacerbação asmática moderada/grave, após a resposta parcial ao broncodilatador de curta ação (SABA) e corticoide sistêmico, é a adição de um anticolinérgico (Ipratrópio) e, dependendo da gravidade e resposta, o Sulfato de Magnésio IV. A opção A combina Ipratrópio e Sulfato de Magnésio IV, que são adições terapêuticas apropriadas para otimizar o broncodilatação e reduzir a inflamação/broncoespasmo refratário, mantendo-a em observação no PA, o que é adequado antes de uma internação mais complexa (opção C) ou intubação (opção D), que só seria necessária em falência respiratória iminente ou estabelecida (ex: acidose respiratória grave, fadiga muscular).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-845cf351-be5b-4471-9265-c93a794f04cd",
+  "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 641,
+    "total_tokens": 974,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

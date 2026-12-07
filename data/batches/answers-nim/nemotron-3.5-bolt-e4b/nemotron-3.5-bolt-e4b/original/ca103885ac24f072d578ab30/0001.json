@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:42:03.779881+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_97",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bb6f095ad108b9736c53157ed45d0cbc098515b58898d89637b3d5b45c3c1169",
+  "elapsed_seconds": 4.287,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta disfagia progressiva e perda de peso, mas a endoscopia não mostrou malignidade, apenas estenose esofágica no terço distal associada a esofagite crônica. A causa mais provável da estenose em um contexto de pirose e regurgitação crônicas é a doença do refluxo gastroesofágico (DRGE) crônica. A conduta inicial para estenose benigna secundária à DRGE é a dilatação endoscópica, seguida pelo tratamento da causa subjacente, que é o refluxo, com inibidores de bomba de prótons (IBP). A esofagectomia (A) é reservada para malignidade ou estenoses refratárias/obstrutivas graves. A toxina botulínica (B) é mais usada para disfagia neurológica ou em casos refratários de DRGE, não sendo a primeira linha para estenose mecânica. A fundoplicatura (C) é um tratamento cirúrgico para DRGE, mas a prioridade inicial é aliviar a obstrução (dilatação) e tratar a inflamação/refluxo (IBP), antes de um procedimento cirúrgico, especialmente porque a estenose é secundária à inflamação crônica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta disfagia progressiva e perda de peso, mas a endoscopia não mostrou malignidade, apenas estenose esofágica no terço distal associada a esofagite crônica. A causa mais provável da estenose em um contexto de pirose e regurgitação crônicas é a doença do refluxo gastroesofágico (DRGE) crônica. A conduta inicial para estenose benigna secundária à DRGE é a dilatação endoscópica, seguida pelo tratamento da causa subjacente, que é o refluxo, com inibidores de bomba de prótons (IBP). A esofagectomia (A) é reservada para malignidade ou estenoses refratárias/obstrutivas graves. A toxina botulínica (B) é mais usada para disfagia neurológica ou em casos refratários de DRGE, não sendo a primeira linha para estenose mecânica. A fundoplicatura (C) é um tratamento cirúrgico para DRGE, mas a prioridade inicial é aliviar a obstrução (dilatação) e tratar a inflamação/refluxo (IBP), antes de um procedimento cirúrgico, especialmente porque a estenose é secundária à inflamação crônica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5d45dc54-b999-4163-a004-4ee595e7e2bb",
+  "usage": {
+    "completion_tokens": 290,
+    "prompt_tokens": 355,
+    "total_tokens": 645,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

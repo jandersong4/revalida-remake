@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:06.738058+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_26",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0339032d78d329d3f4a4eec8996eb1b9f8ebaef729c5637450889a63190c0c67",
+  "elapsed_seconds": 2.453,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta um quadro de exacerbação de asma brônquica leve (tosse seca, dispneia leve, chiado expiratório leve, sem sinais de gravidade como febre ou taquipneia). O tratamento de primeira linha para exacerbações leves de asma é a corticoterapia inalatória (geralmente em dose curta ou conforme protocolo da unidade básica de saúde), associada ao acompanhamento ambulatorial para monitorar a resposta ao tratamento e ajustar a terapia de manutenção. A corticoterapia sistêmica (A e D) e a internação hospitalar (C e D) são reservadas para exacerbações moderadas a graves, com sinais de gravidade ou falha no tratamento inicial ambulatorial. A alternativa B reflete o manejo adequado para um quadro leve e estável na atenção primária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta um quadro de exacerbação de asma brônquica leve (tosse seca, dispneia leve, chiado expiratório leve, sem sinais de gravidade como febre ou taquipneia). O tratamento de primeira linha para exacerbações leves de asma é a corticoterapia inalatória (geralmente em dose curta ou conforme protocolo da unidade básica de saúde), associada ao acompanhamento ambulatorial para monitorar a resposta ao tratamento e ajustar a terapia de manutenção. A corticoterapia sistêmica (A e D) e a internação hospitalar (C e D) são reservadas para exacerbações moderadas a graves, com sinais de gravidade ou falha no tratamento inicial ambulatorial. A alternativa B reflete o manejo adequado para um quadro leve e estável na atenção primária.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7853082c-c8e6-4bf2-a6d1-c8300a2cd324",
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 309,
+    "total_tokens": 501,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

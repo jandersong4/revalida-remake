@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:49:34.192928+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_33",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "d57afb633d2ff935b7cc0c3e6b1a985a33f488b57492545bbd60d050a2d2c38a",
+  "elapsed_seconds": 1.858,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um recém-novo com sinais de meningite (febre, irritabilidade, fontanela abaulada, rigidez de nuca) e sepse (petéquias, letargia). O líquido cefalorraquidiano (LCR) mostra pleocitose, aumento de proteínas e diminuição de glicose, típico de meningite bacteriana. Em recém-nascidos, a meningite bacteriana mais comum é causada por *Escherichia coli* e outras enterobactérias, que são geralmente sensíveis a cefalosporinas de terceira geração. A ceftazidima é um antibiótico de amplo espectro, frequentemente usado em protocolo de meningite neonatal, cobrindo os patógenos mais comuns neste grupo etário. A penicilina sozinha (A) tem cobertura limitada contra algumas causas neonatais; a gentamicina (B) é usada em associação, mas não como monoterapia para meningite; a vancomicina (D) é reservada para casos de resistência a meticilina ou como cobertura adicional em situações específicas, não sendo a primeira escolha isolada neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um recém-novo com sinais de meningite (febre, irritabilidade, fontanela abaulada, rigidez de nuca) e sepse (petéquias, letargia). O líquido cefalorraquidiano (LCR) mostra pleocitose, aumento de proteínas e diminuição de glicose, típico de meningite bacteriana. Em recém-nascidos, a meningite bacteriana mais comum é causada por *Escherichia coli* e outras enterobactérias, que são geralmente sensíveis a cefalosporinas de terceira geração. A ceftazidima é um antibiótico de amplo espectro, frequentemente usado em protocolo de meningite neonatal, cobrindo os patógenos mais comuns neste grupo etário. A penicilina sozinha (A) tem cobertura limitada contra algumas causas neonatais; a gentamicina (B) é usada em associação, mas não como monoterapia para meningite; a vancomicina (D) é reservada para casos de resistência a meticilina ou como cobertura adicional em situações específicas, não sendo a primeira escolha isolada neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-a10f1391-556e-4ae3-bd8b-c55ba0d4464b",
+  "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 371,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

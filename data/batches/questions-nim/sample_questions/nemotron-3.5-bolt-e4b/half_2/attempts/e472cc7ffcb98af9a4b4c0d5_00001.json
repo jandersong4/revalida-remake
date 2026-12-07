@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_76",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "08e14c1edb4772f0c5ee46f23fdc2be321289d35a853577b8d729556d9fafadc",
+  "timestamp": "2026-11-27T14:10:21.143522+00:00",
+  "raw_response": {
+    "id": "chatcmpl-0d5a9368-e5f6-4980-b499-b3f2973d4dcd",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão é uma jovem de 28 anos, previamente hígida, que procurou atendimento médico devido a sintomas de nervosismo, perda de peso e palpitações, sem histórico de tireoidite ou nódulos tireoidianos. No exame físico, apresenta fácies basedowniana, pele aveludada e com sudorese profusa, frequência cardíaca de 120 batimentos por minuto, tremores de extremidades, pressão arterial de 140 × 70 mmHg e tireoide aumentada cerca de 3 vezes o tamanho normal, com superfície lisa e presença de frêmito. Nos exames complementares, observou-se T4 livre: 5,6 ng/dL (valor de referência [VR]: 0,9-1,8), TSH < 0,01 mU/L (VR: 0,4 - 4,5). Diante do diagnóstico de hipertiroidismo, qual seria a melhor terapêutica para esse caso?\\nA) Levotiroxina 75 mg ao dia e Atenolol 25 mg de 12/12 horas.\\nB) Metimazol (tiamazol) 30 mg ao dia e Propanolol 40 mg de 12/12 horas.\\nC) Atenolol 25 mg de 12/12 horas e Radioiodoterapia com I131.\\nD) Propanolol 40 mg de 12/12 horas e Radioiodoterapia com I131.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788621,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 337,
+      "prompt_tokens": 516,
+      "total_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-0d5a9368-e5f6-4980-b499-b3f2973d4dcd",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão é uma jovem de 28 anos, previamente hígida, que procurou atendimento médico devido a sintomas de nervosismo, perda de peso e palpitações, sem histórico de tireoidite ou nódulos tireoidianos. No exame físico, apresenta fácies basedowniana, pele aveludada e com sudorese profusa, frequência cardíaca de 120 batimentos por minuto, tremores de extremidades, pressão arterial de 140 × 70 mmHg e tireoide aumentada cerca de 3 vezes o tamanho normal, com superfície lisa e presença de frêmito. Nos exames complementares, observou-se T4 livre: 5,6 ng/dL (valor de referência [VR]: 0,9-1,8), TSH < 0,01 mU/L (VR: 0,4 - 4,5). Diante do diagnóstico de hipertiroidismo, qual seria a melhor terapêutica para esse caso?\\nA) Levotiroxina 75 mg ao dia e Atenolol 25 mg de 12/12 horas.\\nB) Metimazol (tiamazol) 30 mg ao dia e Propanolol 40 mg de 12/12 horas.\\nC) Atenolol 25 mg de 12/12 horas e Radioiodoterapia com I131.\\nD) Propanolol 40 mg de 12/12 horas e Radioiodoterapia com I131.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 337,
+    "prompt_tokens": 516,
+    "total_tokens": 853,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

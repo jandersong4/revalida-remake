@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:48:19.623752+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_77",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "59c9e000e3004dc9ed7ece3c1dc9d7418c4c710927989006f1edae43627be38d",
+  "elapsed_seconds": 2.122,
+  "text": "{\"answer\": \"C\", \"justification\": \"O protocolo de atendimento inicial ao trauma segue a sequência ABCDE (Airway/Vias Aéreas, Breathing/Respiração, Circulation/Circulação, Disability/Déficit Neurológico e Exposure/Exposição). A primeira prioridade absoluta é garantir a permeabilidade das vias aéreas (A), pois a obstrução aérea leva rapidamente à hipóxia e morte. A estabilização da coluna cervical (D) é feita concomitantemente à avaliação das vias aéreas, mas a prioridade primária é a via aérea. A realização de exames de imagem (A) e a administração de medicamentos/fluidos (B) são condutas subsequentes, após a estabilização das funções vitais primárias.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O protocolo de atendimento inicial ao trauma segue a sequência ABCDE (Airway/Vias Aéreas, Breathing/Respiração, Circulation/Circulação, Disability/Déficit Neurológico e Exposure/Exposição). A primeira prioridade absoluta é garantir a permeabilidade das vias aéreas (A), pois a obstrução aérea leva rapidamente à hipóxia e morte. A estabilização da coluna cervical (D) é feita concomitantemente à avaliação das vias aéreas, mas a prioridade primária é a via aérea. A realização de exames de imagem (A) e a administração de medicamentos/fluidos (B) são condutas subsequentes, após a estabilização das funções vitais primárias.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4e00990f-6b51-4596-90f0-84225b78ad83",
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 249,
+    "total_tokens": 409,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

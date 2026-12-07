@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:56.906790+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_35",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0b5d75e4823d3baf5d858e536835600513c66904c8efabacb07f48c5ae8d5dee",
+  "elapsed_seconds": 2.794,
+  "text": "{\"answer\": \"B\", \"justification\": \"Em pacientes com idade avançada (76 anos), com comorbidades importantes e expectativa de vida limitada, e com níveis de PSA historicamente baixos (0,8 e 0,78 ng/mL), o rastreamento de câncer de próstata (incluindo PSA e toque retal) não é mais recomendado de rotina, pois os benefícios do rastreamento não superam os riscos (sobretratamento, mortalidade por procedimentos invasivos) em pacientes com prognóstico limitado. A conduta deve ser individualizada, priorizando a qualidade de vida e a expectativa de vida, e não o rastreamento oncológico agressivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "Em pacientes com idade avançada (76 anos), com comorbidades importantes e expectativa de vida limitada, e com níveis de PSA historicamente baixos (0,8 e 0,78 ng/mL), o rastreamento de câncer de próstata (incluindo PSA e toque retal) não é mais recomendado de rotina, pois os benefícios do rastreamento não superam os riscos (sobretratamento, mortalidade por procedimentos invasivos) em pacientes com prognóstico limitado. A conduta deve ser individualizada, priorizando a qualidade de vida e a expectativa de vida, e não o rastreamento oncológico agressivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5eb19835-e5d3-4cec-a779-c9e430b8dd47",
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 287,
+    "total_tokens": 436,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:24:39.783528+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "29fb5f6eaee91fab923de79216a03b75e7854b615c26f02e266f63bf842855f0",
+  "elapsed_seconds": 2.704,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente está assintomático, o que desprioriza o início imediato de antibióticos (B), que deve ser guiado pelo antibiograma e contexto clínico. O encaminhamento a centro de trauma (A) é inadequado, pois o problema é infeccioso, não traumático. A transmissão de Acinetobacter baumannii multirresistente (ABMR) é primariamente por contato, não por gotículas (D). Portanto, a conduta inicial correta é monitorar o quadro clínico (já está internado há 10 dias) e, crucialmente, instituir precauções de contato para prevenir a disseminação do surto no setor. O banho com clorexidina é uma medida de higiene, mas a precaução de contato é a medida de controle de infecção mais importante neste cenário de surto assintomático/portador.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente está assintomático, o que desprioriza o início imediato de antibióticos (B), que deve ser guiado pelo antibiograma e contexto clínico. O encaminhamento a centro de trauma (A) é inadequado, pois o problema é infeccioso, não traumático. A transmissão de Acinetobacter baumannii multirresistente (ABMR) é primariamente por contato, não por gotículas (D). Portanto, a conduta inicial correta é monitorar o quadro clínico (já está internado há 10 dias) e, crucialmente, instituir precauções de contato para prevenir a disseminação do surto no setor. O banho com clorexidina é uma medida de higiene, mas a precaução de contato é a medida de controle de infecção mais importante neste cenário de surto assintomático/portador.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ffde755c-bb1c-4e69-97e8-be0905f840c7",
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 321,
+    "total_tokens": 517,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

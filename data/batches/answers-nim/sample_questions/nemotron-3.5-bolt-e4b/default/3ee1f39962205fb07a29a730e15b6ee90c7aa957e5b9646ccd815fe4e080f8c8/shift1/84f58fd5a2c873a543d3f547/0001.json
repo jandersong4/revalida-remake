@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:23.948923+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8a48f014163a912bc532a2d6ac762eee408a067e3e8daccbdb66ffad3e1d5586",
+  "elapsed_seconds": 2.091,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico de diarreia aquosa intensa leva à perda de bicarbonato ($\\text{HCO}_3^-$) no trato gastrointestinal, o que causa uma acidose metabólica. A acidose metabólica é caracterizada por bicarbonato reduzido e pH arterial baixo. A perda de bicarbonato, que é um íon cloreto ($\\text{Cl}^-$) que acompanha a diarreia, resulta em um aumento do cloro sérico (hiperclorêmica). Portanto, o distúrbio esperado é acidose metabólica hiperclorêmica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico de diarreia aquosa intensa leva à perda de bicarbonato ($\text{HCO}_3^-$) no trato gastrointestinal, o que causa uma acidose metabólica. A acidose metabólica é caracterizada por bicarbonato reduzido e pH arterial baixo. A perda de bicarbonato, que é um íon cloreto ($\text{Cl}^-$) que acompanha a diarreia, resulta em um aumento do cloro sérico (hiperclorêmica). Portanto, o distúrbio esperado é acidose metabólica hiperclorêmica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a67c9e2c-d1b0-4331-8f2b-fbe597b347d1",
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 293,
+    "total_tokens": 424,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

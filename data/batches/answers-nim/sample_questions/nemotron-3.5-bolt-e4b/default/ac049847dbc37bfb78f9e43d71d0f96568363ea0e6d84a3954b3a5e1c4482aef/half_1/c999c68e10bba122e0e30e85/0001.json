@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:16.791783+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_66",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "545fc5f12ca0b6941e57e4f73571f0ffd01a128ba5f3a8c32e416c0db41ea597",
+  "elapsed_seconds": 2.72,
+  "text": "{\"answer\": \"C\", \"justification\": \"O caso descreve dermatofitose (infecção fúngica superficial), confirmada pelo exame direto com KOH (hifas septadas). No entanto, a alternativa C sugere a investigação fúngica (KOH ou cultura), o que é o procedimento diagnóstico correto. As alternativas A e B são incorretas porque A propõe tratamento sistêmico (fluconazol) sem confirmação laboratorial completa e ignora a alergia conhecida do paciente a antifúngicos tópicos. B é incorreta porque, embora as lesões sejam sugestivas, o diagnóstico definitivo requer confirmação laboratorial (KOH/cultura), e o tratamento tópico deve ser guiado por isso, especialmente considerando a alergia. A alternativa D é incorreta porque o uso de betametasona (corticosteroide) em dermatofitose é contraindicado, pois pode mascarar a infecção e piorar o quadro fúngico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve dermatofitose (infecção fúngica superficial), confirmada pelo exame direto com KOH (hifas septadas). No entanto, a alternativa C sugere a investigação fúngica (KOH ou cultura), o que é o procedimento diagnóstico correto. As alternativas A e B são incorretas porque A propõe tratamento sistêmico (fluconazol) sem confirmação laboratorial completa e ignora a alergia conhecida do paciente a antifúngicos tópicos. B é incorreta porque, embora as lesões sejam sugestivas, o diagnóstico definitivo requer confirmação laboratorial (KOH/cultura), e o tratamento tópico deve ser guiado por isso, especialmente considerando a alergia. A alternativa D é incorreta porque o uso de betametasona (corticosteroide) em dermatofitose é contraindicado, pois pode mascarar a infecção e piorar o quadro fúngico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1d351678-dc50-4951-b3cb-55ba6f3fa1e8",
+  "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 401,
+    "total_tokens": 606,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

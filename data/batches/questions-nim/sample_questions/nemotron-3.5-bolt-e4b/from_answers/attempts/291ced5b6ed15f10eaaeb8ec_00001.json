@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2024_9",
+  "Revalida ID": "2024",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "9726c1cfd136c2aeb53146e1945260688567ce0564d4dd5e96afd0286d0c55f9",
+  "timestamp": "2026-11-27T05:06:03.826397+00:00",
+  "raw_response": {
+    "id": "chatcmpl-5ad4a1b7-e9bf-4998-8e23-48b5c416a995",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente pós-menopausa, sem histórico de câncer de mama ou endometrial, apresenta osteoporose diagnosticada e não possui indicação para terapia hormonal combinada devido à histerectomia prévia. Qual a conduta terapêutica mais adequada para manejo da osteoporose neste cenário?\\nA) Orientar a TH isolada com raloxifeno por via oral, devido aos seus benefícios para a cognição.\\nB) Indicar o uso de estradiol por via transdérmica, para a redução do risco de osteoporose.\\nC) Receitar a TH combinada, estradiol e progesterona, via oral, para proteção endometrial.\\nD) Prescrever tratamentos não hormonais, pois ela é histerectomizada e usuária crônica de anti-inflamatórios.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755963,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 171,
+      "prompt_tokens": 337,
+      "total_tokens": 508,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-5ad4a1b7-e9bf-4998-8e23-48b5c416a995",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente pós-menopausa, sem histórico de câncer de mama ou endometrial, apresenta osteoporose diagnosticada e não possui indicação para terapia hormonal combinada devido à histerectomia prévia. Qual a conduta terapêutica mais adequada para manejo da osteoporose neste cenário?\\nA) Orientar a TH isolada com raloxifeno por via oral, devido aos seus benefícios para a cognição.\\nB) Indicar o uso de estradiol por via transdérmica, para a redução do risco de osteoporose.\\nC) Receitar a TH combinada, estradiol e progesterona, via oral, para proteção endometrial.\\nD) Prescrever tratamentos não hormonais, pois ela é histerectomizada e usuária crônica de anti-inflamatórios.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 171,
+    "prompt_tokens": 337,
+    "total_tokens": 508,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

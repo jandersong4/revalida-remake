@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:01:57.909489+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_73",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "27bd770cde8e641e17582ba283d393fd557a2bfae40d7c1d1cdfa162494c09fb",
+  "elapsed_seconds": 3.498,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B é a correta porque o paciente tem menos de 1 ano (10 meses) e apresenta febre alta e exantema maculopapular, sendo o sarampo uma das principais doenças a serem descartadas neste perfil epidemiológico e clínico. A anamnese e o exame físico sozinhos não são suficientes para confirmar o diagnóstico de sarampo, exigindo a confirmação laboratorial (pesquisa de IgM anti-vírus do sarampo) para o diagnóstico definitivo e notificação. As outras alternativas estão incorretas: A) A síndrome mão-pé-boca geralmente apresenta vesículas nas mãos, pés e boca; C) O diagnóstico de exantema súbito (roseola) é clínico, mas a febre alta persistente e o exantema após a afebrilização são característicos; D) A escarlatina apresenta exantema finamente papular com aspecto de lixa e febre, mas o quadro descrito não tem as características típicas e a febre alta sozinha não torna o quadro bacteriano mais provável sem outros sinais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B é a correta porque o paciente tem menos de 1 ano (10 meses) e apresenta febre alta e exantema maculopapular, sendo o sarampo uma das principais doenças a serem descartadas neste perfil epidemiológico e clínico. A anamnese e o exame físico sozinhos não são suficientes para confirmar o diagnóstico de sarampo, exigindo a confirmação laboratorial (pesquisa de IgM anti-vírus do sarampo) para o diagnóstico definitivo e notificação. As outras alternativas estão incorretas: A) A síndrome mão-pé-boca geralmente apresenta vesículas nas mãos, pés e boca; C) O diagnóstico de exantema súbito (roseola) é clínico, mas a febre alta persistente e o exantema após a afebrilização são característicos; D) A escarlatina apresenta exantema finamente papular com aspecto de lixa e febre, mas o quadro descrito não tem as características típicas e a febre alta sozinha não torna o quadro bacteriano mais provável sem outros sinais.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5da84699-7ce1-47f7-b604-e5edef7c10c5",
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 411,
+    "total_tokens": 657,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

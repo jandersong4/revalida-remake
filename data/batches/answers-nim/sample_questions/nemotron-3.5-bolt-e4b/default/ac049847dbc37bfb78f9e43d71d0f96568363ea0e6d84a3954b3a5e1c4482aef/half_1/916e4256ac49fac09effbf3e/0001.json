@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:38:34.609399+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4d1a5f0be8c13b1370f8af3c133fe04ff408dc3b5faaee823b79c945669de881",
+  "elapsed_seconds": 2.378,
+  "text": "{\"answer\": \"C\", \"justification\": \"Feridas são classificadas com base no seu grau de contaminação. Feridas limpas são cirúrgicas, sem infecção ou contaminação. Feridas infectadas apresentam sinais claros de infecção (ex: pus, eritema, calor, dor intensa). Feridas contaminadas são aquelas que tiveram contato com material estranho, sujeira ou detritos (como no caso descrito, com pequenos detritos e sujeira visíveis), mas ainda não apresentam sinais estabelecidos de infecção. A opção 'potencialmente contaminada' não é uma classificação padrão clínica para este cenário específico, onde a contaminação (detritos/sujeira) é visível.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Feridas são classificadas com base no seu grau de contaminação. Feridas limpas são cirúrgicas, sem infecção ou contaminação. Feridas infectadas apresentam sinais claros de infecção (ex: pus, eritema, calor, dor intensa). Feridas contaminadas são aquelas que tiveram contato com material estranho, sujeira ou detritos (como no caso descrito, com pequenos detritos e sujeira visíveis), mas ainda não apresentam sinais estabelecidos de infecção. A opção 'potencialmente contaminada' não é uma classificação padrão clínica para este cenário específico, onde a contaminação (detritos/sujeira) é visível.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-afd63a1f-e662-468b-995b-86016a5484cc",
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 267,
+    "total_tokens": 419,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

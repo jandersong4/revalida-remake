@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_14",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "a31b8744ace66271bf1327f9a2550e4fe56cccd5102f7f7408e796203c216390",
+  "timestamp": "2026-11-27T13:32:30.461961+00:00",
+  "raw_response": {
+    "id": "chatcmpl-b8fe351c-3138-4738-b71e-179b37a25c1d",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 49 anos procura atendimento médico relatando que, há 1 mês, não consegue dormir adequadamente por causa de intensas ondas de calor, o que a deixa cansada, irritada e deprimida. Relata dispareunia de penetração e vagina seca. Adicionalmente, a paciente possui diagnóstico prévio de endometriose, mas não foi submetida a histerectomia. Qual a conduta terapêutica mais adequada para o quadro sintomático apresentado?\\nA) fitoterápicos, pelo histórico de adenomiose e endometriose.\\nB) antidepressivos tricíclicos, já que a hormonioterapia é contraindicada.\\nC) estrogenioterapia exclusiva, uma vez que a paciente passou por histerectomia.\\nD) tratamento hormonal estro-progestativo, considerando que a paciente apresentou quadro de endometriose.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786351,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 186,
+      "prompt_tokens": 376,
+      "total_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-b8fe351c-3138-4738-b71e-179b37a25c1d",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 49 anos procura atendimento médico relatando que, há 1 mês, não consegue dormir adequadamente por causa de intensas ondas de calor, o que a deixa cansada, irritada e deprimida. Relata dispareunia de penetração e vagina seca. Adicionalmente, a paciente possui diagnóstico prévio de endometriose, mas não foi submetida a histerectomia. Qual a conduta terapêutica mais adequada para o quadro sintomático apresentado?\\nA) fitoterápicos, pelo histórico de adenomiose e endometriose.\\nB) antidepressivos tricíclicos, já que a hormonioterapia é contraindicada.\\nC) estrogenioterapia exclusiva, uma vez que a paciente passou por histerectomia.\\nD) tratamento hormonal estro-progestativo, considerando que a paciente apresentou quadro de endometriose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 376,
+    "total_tokens": 562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

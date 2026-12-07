@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:39.547225+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_53",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d559e4584e5be0651a2ca39cab368fea31bb8779481c36b05c6101f24ec39d1c",
+  "elapsed_seconds": 4.255,
+  "text": "{\"answer\": \"B\", \"justification\": \"A gestante tem 35 anos e IG de 33 semanas com rotura de membranas há 18 horas, indicando um parto prematuro (pré-termo). O manejo do recém-nascido (RN) depende da sua vitalidade. A opção B descreve corretamente o manejo do RN ativo (boa vitalidade): secagem rápida, envolvimento em campo estéril aquecido para prevenção de hipotermia (prioridade no pré-termo) e posicionamento no tórax/abdome materno para termorregulação e estabilidade. A opção A está incorreta, pois o clampeamento imediato não é a medida primária para prevenir HIC ou NEC em RNs viáveis; o manejo inicial foca na estabilização. A opção C está incorreta, pois em RNs não viáveis, o clampeamento é feito, mas o foco não é manter T axilar > 37,5°C para proteção cerebral, e o manejo é diferente do descrito. A opção D está incorreta, pois a aspiração de vias aéreas em RNs ativos deve ser feita de forma *delicada* e *suave*, nunca sob pressão máxima de 100 mmHg, pois isso pode causar lesões barotraumáticas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A gestante tem 35 anos e IG de 33 semanas com rotura de membranas há 18 horas, indicando um parto prematuro (pré-termo). O manejo do recém-nascido (RN) depende da sua vitalidade. A opção B descreve corretamente o manejo do RN ativo (boa vitalidade): secagem rápida, envolvimento em campo estéril aquecido para prevenção de hipotermia (prioridade no pré-termo) e posicionamento no tórax/abdome materno para termorregulação e estabilidade. A opção A está incorreta, pois o clampeamento imediato não é a medida primária para prevenir HIC ou NEC em RNs viáveis; o manejo inicial foca na estabilização. A opção C está incorreta, pois em RNs não viáveis, o clampeamento é feito, mas o foco não é manter T axilar > 37,5°C para proteção cerebral, e o manejo é diferente do descrito. A opção D está incorreta, pois a aspiração de vias aéreas em RNs ativos deve ser feita de forma *delicada* e *suave*, nunca sob pressão máxima de 100 mmHg, pois isso pode causar lesões barotraumáticas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f2235a3e-a051-489b-91ea-68ce4aba2c91",
+  "usage": {
+    "completion_tokens": 283,
+    "prompt_tokens": 467,
+    "total_tokens": 750,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

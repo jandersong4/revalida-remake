@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:05.214335+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_73",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "3c34ab8f34e2284100d42ed1d6a171ddd2ef81eb35446395631d3d0d830903df",
+  "elapsed_seconds": 2.704,
+  "text": "{\"answer\": \"A\", \"justification\": \"O Fast-Track para Síndrome Gripal, no contexto das recomendações durante a pandemia, visava um fluxo rápido de avaliação, mas não substituía a avaliação clínica de risco. A alternativa A descreve corretamente o cerne da conduta: classificar a gravidade e identificar sinais de risco que demandam encaminhamento imediato para centros de referência, enquanto as outras alternativas apresentam incorreções: B sugere que o foco é apenas a indicação de UTI, ignorando a avaliação inicial; C está incorreta ao afirmar que substitui o Protocolo de Manchester (que é um sistema de classificação de risco amplamente utilizado); e D restringe o uso apenas a médicos e enfermeiros, e não define o escopo completo do protocolo, que é a avaliação de risco e encaminhamento, não apenas o isolamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O Fast-Track para Síndrome Gripal, no contexto das recomendações durante a pandemia, visava um fluxo rápido de avaliação, mas não substituía a avaliação clínica de risco. A alternativa A descreve corretamente o cerne da conduta: classificar a gravidade e identificar sinais de risco que demandam encaminhamento imediato para centros de referência, enquanto as outras alternativas apresentam incorreções: B sugere que o foco é apenas a indicação de UTI, ignorando a avaliação inicial; C está incorreta ao afirmar que substitui o Protocolo de Manchester (que é um sistema de classificação de risco amplamente utilizado); e D restringe o uso apenas a médicos e enfermeiros, e não define o escopo completo do protocolo, que é a avaliação de risco e encaminhamento, não apenas o isolamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-8f5cf2cf-8f6b-4ff7-aa68-7105a3c8d9e6",
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 390,
+    "total_tokens": 571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

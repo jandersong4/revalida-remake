@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:38.082284+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "b91d4e10e9519070b8e97730009ce073160d47ebd8fbb280d35f1fcfff3c111a",
+  "elapsed_seconds": 2.587,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (diarreia crônica com muco e sangue, tenesmo, prolapso retal em criança desnutrida de área rural sem saneamento) é sugestivo de infecção por helminto intestinal. O exame parasitológico de fezes descreve ovos com formato de barril e tampões polares, o que é característico do *Trichuris trichiura* (tricuríase). O tratamento de escolha para *T. trichiura* é o mebendazol (ou albendazol), e não os medicamentos listados nas outras opções (pamoato de pirantel é mais usado para *Enterobius vermicularis*; metronidazol e secnidazol são primariamente usados para protozoários, como amebíase ou giardíase, e não são o tratamento de primeira linha para tricuríase).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (diarreia crônica com muco e sangue, tenesmo, prolapso retal em criança desnutrida de área rural sem saneamento) é sugestivo de infecção por helminto intestinal. O exame parasitológico de fezes descreve ovos com formato de barril e tampões polares, o que é característico do *Trichuris trichiura* (tricuríase). O tratamento de escolha para *T. trichiura* é o mebendazol (ou albendazol), e não os medicamentos listados nas outras opções (pamoato de pirantel é mais usado para *Enterobius vermicularis*; metronidazol e secnidazol são primariamente usados para protozoários, como amebíase ou giardíase, e não são o tratamento de primeira linha para tricuríase).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-b7496d3d-e74f-4a21-a217-4ff8bf94c69c",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 328,
+    "total_tokens": 522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

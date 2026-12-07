@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_5",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "c9a4d030e89c74b80adb2b70efc5bfd4d3d82f5cd76d6339b51e1ec4a7d68fa1",
+  "timestamp": "2026-11-27T13:51:16.629080+00:00",
+  "raw_response": {
+    "id": "chatcmpl-4b5b6ab8-424f-4e0d-829b-bece24389429",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Paciente de 68 anos de idade, do sexo masculino, hipertenso, vem em consulta devido à queixa de diminuição da acuidade auditiva e sensação de plenitude auditiva à direita. Paciente nega história de perfuração timpânica ou de cirurgia otológica. Ao realizar a otoscopia, o médico de família visualiza a membrana timpânica translúcida à esquerda e identifica uma rolha de cerume no conduto auditivo direito. Considerando as técnicas seguras e recomendadas para a remoção de cerume por irrigação, assinale a alternativa correta:\\nA) O soro fisiológico para irrigação deve estar em temperatura ambiente, o scalp cortado de 4 cm deve ter a extremidade introduzida com a concavidade voltada para trás e para baixo, o soro deve ser instilado sob alta pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, após a retirada completa da rolha de cerume.\\nB) O soro fisiológico para irrigação deve estar aquecido, o scalp cortado de 4 cm deve ter a extremidade introduzida com a concavidade voltada para frente e para cima, o soro deve ser instilado sob leve pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, algumas vezes durante o procedimento.\\nC) O soro fisiológico para irrigação deve estar aquecido, o scalp cortado de 10 cm deve ter a extremidade introduzida com a concavidade voltada para trás e para cima, o soro deve ser instilado sob leve pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, algumas vezes durante o procedimento.\\nD) O soro fisiológico para irrigação deve estar aquecido, o scalp cortado de 10 cm deve ter a extremidade introduzida com a concavidade voltada para frente e para cima, o soro deve ser instilado sob leve pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, após a retirada completa da rolha de cerume.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787477,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 483,
+      "prompt_tokens": 700,
+      "total_tokens": 1183,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-4b5b6ab8-424f-4e0d-829b-bece24389429",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Paciente de 68 anos de idade, do sexo masculino, hipertenso, vem em consulta devido à queixa de diminuição da acuidade auditiva e sensação de plenitude auditiva à direita. Paciente nega história de perfuração timpânica ou de cirurgia otológica. Ao realizar a otoscopia, o médico de família visualiza a membrana timpânica translúcida à esquerda e identifica uma rolha de cerume no conduto auditivo direito. Considerando as técnicas seguras e recomendadas para a remoção de cerume por irrigação, assinale a alternativa correta:\\nA) O soro fisiológico para irrigação deve estar em temperatura ambiente, o scalp cortado de 4 cm deve ter a extremidade introduzida com a concavidade voltada para trás e para baixo, o soro deve ser instilado sob alta pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, após a retirada completa da rolha de cerume.\\nB) O soro fisiológico para irrigação deve estar aquecido, o scalp cortado de 4 cm deve ter a extremidade introduzida com a concavidade voltada para frente e para cima, o soro deve ser instilado sob leve pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, algumas vezes durante o procedimento.\\nC) O soro fisiológico para irrigação deve estar aquecido, o scalp cortado de 10 cm deve ter a extremidade introduzida com a concavidade voltada para trás e para cima, o soro deve ser instilado sob leve pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, algumas vezes durante o procedimento.\\nD) O soro fisiológico para irrigação deve estar aquecido, o scalp cortado de 10 cm deve ter a extremidade introduzida com a concavidade voltada para frente e para cima, o soro deve ser instilado sob leve pressão e escoado na cuba rim, e o médico deve avaliar o conduto, por meio da otoscopia, após a retirada completa da rolha de cerume.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 483,
+    "prompt_tokens": 700,
+    "total_tokens": 1183,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

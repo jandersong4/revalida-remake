@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:34:12.177396+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2024_31",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "ace2037228959a4a98de86de3c938fae40d253f59adc3d1d18ed729009197f4d",
+  "elapsed_seconds": 2.733,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente é um tabagista de alto risco (39 anos/maço) e apresenta um nódulo pulmonar sólido de 18 mm. Nódulos com diâmetro $\\\\ge 8 \\\\text{ mm}$ em pacientes de alto risco requerem melhor caracterização. A tomografia de tórax com contraste (TC com contraste) é essencial para avaliar a vascularização do nódulo, a invasão de estruturas adjacentes e a natureza da lesão, o que é crucial antes de decidir entre vigilância, broncoscopia ou biópsia. A TC sem contraste já foi realizada e foi insuficiente para caracterização. A vigilância anual (A) é geralmente reservada para nódulos menores ou de baixo risco. A broncoscopia (B) e a biópsia guiada (D) são procedimentos invasivos que devem ser considerados após uma melhor caracterização radiológica, que a TC com contraste pode fornecer.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente é um tabagista de alto risco (39 anos/maço) e apresenta um nódulo pulmonar sólido de 18 mm. Nódulos com diâmetro $\\ge 8 \\text{ mm}$ em pacientes de alto risco requerem melhor caracterização. A tomografia de tórax com contraste (TC com contraste) é essencial para avaliar a vascularização do nódulo, a invasão de estruturas adjacentes e a natureza da lesão, o que é crucial antes de decidir entre vigilância, broncoscopia ou biópsia. A TC sem contraste já foi realizada e foi insuficiente para caracterização. A vigilância anual (A) é geralmente reservada para nódulos menores ou de baixo risco. A broncoscopia (B) e a biópsia guiada (D) são procedimentos invasivos que devem ser considerados após uma melhor caracterização radiológica, que a TC com contraste pode fornecer.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d82c5b20-4b2e-4cf7-8646-6a4bc4b6c303",
+  "usage": {
+    "completion_tokens": 211,
+    "prompt_tokens": 373,
+    "total_tokens": 584,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

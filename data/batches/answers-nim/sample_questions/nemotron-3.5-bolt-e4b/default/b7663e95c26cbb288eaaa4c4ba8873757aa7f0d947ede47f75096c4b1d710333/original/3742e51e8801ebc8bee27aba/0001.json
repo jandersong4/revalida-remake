@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:24.093699+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_39",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "489aff5e8170973a16e4742e49667610ced99f172e185b36a5d6921aaa0077e4",
+  "elapsed_seconds": 4.36,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente é secundigesta, 27 anos, com histórico de pré-eclâmpsia leve e descolamento prematuro de placenta. No momento da consulta (16 semanas), a pressão arterial (135x83 mmHg) está limítrofe/levemente elevada, mas não configura hipertensão gestacional ou pré-eclâmpsia estabelecida (que geralmente exige PA $\\\\ge$ 140/90 mmHg ou proteinúria). O fator de risco mais relevante é o histórico de pré-eclâmpsia. A conduta profilática padrão ouro para gestações de alto risco com histórico prévio de pré-eclâmpsia (ou com fatores de risco associados) é a suplementação com Ácido Acetilsalicílico (AAS) em dose baixa (geralmente 81 mg ou 100 mg/dia), iniciando preferencialmente no 12º semana de gestação, para reduzir o risco de pré-eclâmpsia e descolamento prematuro de placenta. As opções A e B (Hidralazina e Metildopa) são anti-hipertensivos usados no controle da hipertensão estabelecida, não como profilaxia inicial. A opção D (Enoxaparina) é usada para prevenção de trombose, mas não é a primeira linha de tratamento profilático para risco de pré-eclâmpsia neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente é secundigesta, 27 anos, com histórico de pré-eclâmpsia leve e descolamento prematuro de placenta. No momento da consulta (16 semanas), a pressão arterial (135x83 mmHg) está limítrofe/levemente elevada, mas não configura hipertensão gestacional ou pré-eclâmpsia estabelecida (que geralmente exige PA $\\ge$ 140/90 mmHg ou proteinúria). O fator de risco mais relevante é o histórico de pré-eclâmpsia. A conduta profilática padrão ouro para gestações de alto risco com histórico prévio de pré-eclâmpsia (ou com fatores de risco associados) é a suplementação com Ácido Acetilsalicílico (AAS) em dose baixa (geralmente 81 mg ou 100 mg/dia), iniciando preferencialmente no 12º semana de gestação, para reduzir o risco de pré-eclâmpsia e descolamento prematuro de placenta. As opções A e B (Hidralazina e Metildopa) são anti-hipertensivos usados no controle da hipertensão estabelecida, não como profilaxia inicial. A opção D (Enoxaparina) é usada para prevenção de trombose, mas não é a primeira linha de tratamento profilático para risco de pré-eclâmpsia neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ac0290ab-f36d-47f2-bcf3-681193c87725",
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 382,
+    "total_tokens": 691,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

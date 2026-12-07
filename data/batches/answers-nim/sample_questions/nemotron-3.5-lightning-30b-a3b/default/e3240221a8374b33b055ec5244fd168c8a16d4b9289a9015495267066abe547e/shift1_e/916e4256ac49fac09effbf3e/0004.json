@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:52:14.919524+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "1adc7a596775fc63875c19886befd27ec2de1bfa34139b9275884d8cc4acae9c",
+  "elapsed_seconds": 2.672,
+  "text": "{\"answer\":\"D\",\"justification\":\"A ferida ocorreu há 1 hora em ambiente domiciliar com uso de faca de cozinha, o que caracteriza uma ferida contaminada ou potencialmente contaminada. No contexto da classificação de feridas cirúrgicas e traumáticas, feridas causadas por objetos domésticos e com tempo de ocorrência recente (1 hora) são consideradas 'potencialmente contaminadas', pois apresentam risco de infecção devido ao ambiente e ao objeto, mas ainda não demonstram sinais de infecção estabelecida. A alternativa 'contaminada' (C) refere-se geralmente a feridas com presença de microrganismos, mas sem sinais de infecção, enquanto 'potencialmente contaminada' (D) é o termo mais adequado para feridas agudas recentes em ambiente não esterilizado, sem sinais de infecção ao exame. A alternativa 'infectada' (B) está incorreta pois não há sinais de infecção local. A alternativa 'limpa' (A) não se aplica a feridas traumáticas domésticas.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A ferida ocorreu há 1 hora em ambiente domiciliar com uso de faca de cozinha, o que caracteriza uma ferida contaminada ou potencialmente contaminada. No contexto da classificação de feridas cirúrgicas e traumáticas, feridas causadas por objetos domésticos e com tempo de ocorrência recente (1 hora) são consideradas 'potencialmente contaminadas', pois apresentam risco de infecção devido ao ambiente e ao objeto, mas ainda não demonstram sinais de infecção estabelecida. A alternativa 'contaminada' (C) refere-se geralmente a feridas com presença de microrganismos, mas sem sinais de infecção, enquanto 'potencialmente contaminada' (D) é o termo mais adequado para feridas agudas recentes em ambiente não esterilizado, sem sinais de infecção ao exame. A alternativa 'infectada' (B) está incorreta pois não há sinais de infecção local. A alternativa 'limpa' (A) não se aplica a feridas traumáticas domésticas.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9d597c30-525c-4de4-a6d2-603aef13b705",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 279,
+    "total_tokens": 519,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

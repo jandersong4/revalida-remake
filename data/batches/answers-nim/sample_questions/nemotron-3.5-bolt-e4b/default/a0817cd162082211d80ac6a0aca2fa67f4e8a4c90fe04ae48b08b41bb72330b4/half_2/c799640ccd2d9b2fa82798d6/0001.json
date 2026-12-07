@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:41.090725+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_73",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "754c6da4d0ddc198a5b399fbcdae6493124d950cd64b5b8c8d6eb69d4c33459d",
+  "elapsed_seconds": 3.631,
+  "text": "{\"answer\": \"A\", \"justification\": \"O protocolo de manejo clínico para síndromes gripais, alinhado às diretrizes do Ministério da Saúde, visa a estratificação de risco. O profissional de saúde na Atenção Primária (UBS) deve classificar a gravidade dos sintomas e identificar sinais de alarme ou condições clínicas de risco (ex: dispneia grave, sinais de desidratação, comorbidades descompensadas) que justifiquem o encaminhamento imediato para um centro de referência ou atenção especializada, e não apenas focar na internação em UTI (opção B), substituir protocolos de classificação de risco como o Manchester (opção C), nem ser de uso exclusivo de médicos e enfermeiros sem considerar a avaliação clínica completa (opção D). A classificação de risco e a identificação de sinais de gravidade são o cerne da conduta inicial na UBS.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O protocolo de manejo clínico para síndromes gripais, alinhado às diretrizes do Ministério da Saúde, visa a estratificação de risco. O profissional de saúde na Atenção Primária (UBS) deve classificar a gravidade dos sintomas e identificar sinais de alarme ou condições clínicas de risco (ex: dispneia grave, sinais de desidratação, comorbidades descompensadas) que justifiquem o encaminhamento imediato para um centro de referência ou atenção especializada, e não apenas focar na internação em UTI (opção B), substituir protocolos de classificação de risco como o Manchester (opção C), nem ser de uso exclusivo de médicos e enfermeiros sem considerar a avaliação clínica completa (opção D). A classificação de risco e a identificação de sinais de gravidade são o cerne da conduta inicial na UBS.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f1b3def7-d989-4bdb-8f67-d711237250d1",
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 409,
+    "total_tokens": 599,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

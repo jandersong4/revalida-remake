@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:40.891595+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "42bdb7e568bb75ecad0388645be9155cc65609c6a69529b3f16ac1f80dbc07ce",
+  "elapsed_seconds": 4.859,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta múltiplos pólipos adenomatosos (5 tubulares e 2 túbulo-vilosos) e um adenocarcinoma de cólon, além de um forte histórico familiar de câncer colorretal (avô paterno e primo materno com câncer de cólon em idades jovens: 60 e 50 anos). A Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide) é caracterizada por um risco aumentado de câncer colorretal e outros tumores (como câncer de endométrio e de colo de útero, presente na mãe), sem a presença de polipose adenomatosa extensa. A presença de câncer e histórico familiar sugestivo, sem a característica de polipose adenomatosa familiar (que exige um número muito maior de pólipos, tipicamente >100), aponta mais fortemente para a Síndrome de Lynch. A Polipose Adenomatosa Familiar (C) exige um número muito maior de pólipos (geralmente >100) e a Síndrome de Polipose Recessiva (B) é uma condição rara e distinta. O quadro não se encaixa no padrão clássico de Câncer Colorretal Esporádico (D) devido à forte carga familiar. A presença de câncer de colo de útero na mãe e histórico familiar de cânceres em idades jovens reforça a suspeita de Síndrome de Lynch.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta múltiplos pólipos adenomatosos (5 tubulares e 2 túbulo-vilosos) e um adenocarcinoma de cólon, além de um forte histórico familiar de câncer colorretal (avô paterno e primo materno com câncer de cólon em idades jovens: 60 e 50 anos). A Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide) é caracterizada por um risco aumentado de câncer colorretal e outros tumores (como câncer de endométrio e de colo de útero, presente na mãe), sem a presença de polipose adenomatosa extensa. A presença de câncer e histórico familiar sugestivo, sem a característica de polipose adenomatosa familiar (que exige um número muito maior de pólipos, tipicamente >100), aponta mais fortemente para a Síndrome de Lynch. A Polipose Adenomatosa Familiar (C) exige um número muito maior de pólipos (geralmente >100) e a Síndrome de Polipose Recessiva (B) é uma condição rara e distinta. O quadro não se encaixa no padrão clássico de Câncer Colorretal Esporádico (D) devido à forte carga familiar. A presença de câncer de colo de útero na mãe e histórico familiar de cânceres em idades jovens reforça a suspeita de Síndrome de Lynch.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-49cb9b7f-c1fc-4a1b-9903-4a15c9dc7e86",
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 423,
+    "total_tokens": 734,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

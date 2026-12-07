@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:07:50.651739+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_57",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "02a9696356a99139c1050a987f36cfc847bcba7425f4cd7ad92a4d2cb6165d46",
+  "elapsed_seconds": 4.57,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente apresenta neoplasia de esôfago cervical avançada, com disfagia progressiva (sólidos para líquidos), tosse, rouquidão e perda ponderal significativa, indicando doença localmente avançada e com comprometimento das vias aéreas superiores (paralisia das cordas vocais e invasão traqueobrônquica). Em estágios avançados e com comprometimento respiratório/nutricional grave, o tratamento curativo (como esofagectomia trans-hiatal ou tunelização) não é mais o foco, sendo o manejo paliativo prioritário. A disfagia e a desnutrição são os principais problemas a serem resolvidos. A gastrostomia (ou jejunostomia, dependendo da necessidade) é o procedimento paliativo mais adequado para garantir nutrição enteral segura, evitando a necessidade de deglutição e reduzindo o risco de aspiração pulmonar, que é exacerbado pela doença avançada e comprometimento laríngeo. Esofagostomia (C) pode ser usada para desobstrução, mas a gastrostomia aborda diretamente a nutrição. As opções A e B são tratamentos curativos, inadequados neste estágio avançado. A gastrostomia é o pilar do suporte nutricional paliativo neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente apresenta neoplasia de esôfago cervical avançada, com disfagia progressiva (sólidos para líquidos), tosse, rouquidão e perda ponderal significativa, indicando doença localmente avançada e com comprometimento das vias aéreas superiores (paralisia das cordas vocais e invasão traqueobrônquica). Em estágios avançados e com comprometimento respiratório/nutricional grave, o tratamento curativo (como esofagectomia trans-hiatal ou tunelização) não é mais o foco, sendo o manejo paliativo prioritário. A disfagia e a desnutrição são os principais problemas a serem resolvidos. A gastrostomia (ou jejunostomia, dependendo da necessidade) é o procedimento paliativo mais adequado para garantir nutrição enteral segura, evitando a necessidade de deglutição e reduzindo o risco de aspiração pulmonar, que é exacerbado pela doença avançada e comprometimento laríngeo. Esofagostomia (C) pode ser usada para desobstrução, mas a gastrostomia aborda diretamente a nutrição. As opções A e B são tratamentos curativos, inadequados neste estágio avançado. A gastrostomia é o pilar do suporte nutricional paliativo neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c389d2a7-97dd-4438-bbd4-963c524a3796",
+  "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 373,
+    "total_tokens": 655,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

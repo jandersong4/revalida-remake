@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_76",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 5,
+  "attempt_in_pass": 5,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "fde6a0bf0722065e2cd7c99047ed2f5a3676432fbd949224cda1e987cfaecaf0",
+  "timestamp": "2026-11-27T14:22:00.108114+00:00",
+  "raw_response": {
+    "id": "chatcmpl-a90844ff-bb4a-4aa0-9e09-38582c2543e8",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente de 35 anos, assintomática, comparece ao serviço de saúde para rastreamento de sífilis. O resultado do teste rápido foi positivo (reagente). Com relação a esse caso, a conduta a ser adotada é solicitar\\nA) tratamento da paciente com esquema para sífilis secundária, não havendo necessidade de realização de outro teste.\\nB) teste treponêmico e aguardar o resultado antes de iniciar tratamento da paciente.\\nC) teste não treponêmico e tratar a paciente com esquema de sífilis latente tardia.\\nD) teste de rastreamento para HIV e tratar a paciente com esquema para sífilis primária.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795789320,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 357,
+      "total_tokens": 509,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-a90844ff-bb4a-4aa0-9e09-38582c2543e8",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente de 35 anos, assintomática, comparece ao serviço de saúde para rastreamento de sífilis. O resultado do teste rápido foi positivo (reagente). Com relação a esse caso, a conduta a ser adotada é solicitar\\nA) tratamento da paciente com esquema para sífilis secundária, não havendo necessidade de realização de outro teste.\\nB) teste treponêmico e aguardar o resultado antes de iniciar tratamento da paciente.\\nC) teste não treponêmico e tratar a paciente com esquema de sífilis latente tardia.\\nD) teste de rastreamento para HIV e tratar a paciente com esquema para sífilis primária.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 357,
+    "total_tokens": 509,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

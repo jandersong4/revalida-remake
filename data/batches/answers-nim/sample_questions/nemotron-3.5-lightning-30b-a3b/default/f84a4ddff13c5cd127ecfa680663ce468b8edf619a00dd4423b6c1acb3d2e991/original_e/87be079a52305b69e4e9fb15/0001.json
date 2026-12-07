@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T12:48:50.206544+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_35",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "5079bc8e9c5a792e5f02a841517062ab4954af60d6160954ed405dccc5743638",
+  "elapsed_seconds": 0.883,
+  "text": "{\"answer\":\"B\",\"justification\":\"De acordo com as diretrizes atuais de rastreamento de câncer de próstata, a realização de PSA em homens idosos (acima de 70-75 anos) não é recomendada rotineiramente, pois os benefícios do diagnóstico precoce são superados pelos riscos de tratamento excessivo e complicações, especialmente quando o paciente já tem histórico de valores estáveis e baixos ao longo do tempo. O PSA de 0,8 e 0,78 ng/mL são valores baixos e estáveis, indicando baixo risco de câncer significativo. Portanto, a recomendação é a interrupção do rastreamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "De acordo com as diretrizes atuais de rastreamento de câncer de próstata, a realização de PSA em homens idosos (acima de 70-75 anos) não é recomendada rotineiramente, pois os benefícios do diagnóstico precoce são superados pelos riscos de tratamento excessivo e complicações, especialmente quando o paciente já tem histórico de valores estáveis e baixos ao longo do tempo. O PSA de 0,8 e 0,78 ng/mL são valores baixos e estáveis, indicando baixo risco de câncer significativo. Portanto, a recomendação é a interrupção do rastreamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-45a7be2b-d86e-489f-8cc7-ec9020534407",
+  "usage": {
+    "completion_tokens": 151,
+    "prompt_tokens": 329,
+    "total_tokens": 480,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

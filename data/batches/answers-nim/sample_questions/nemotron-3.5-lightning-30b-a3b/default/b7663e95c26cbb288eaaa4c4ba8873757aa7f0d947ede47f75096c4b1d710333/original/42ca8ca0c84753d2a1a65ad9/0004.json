@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:24:38.223060+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_66",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "91abb493d91cbc0226cae6e4c0e5e0a44ccc97e9bd5f03431909a5319fdfe6bd",
+  "elapsed_seconds": 2.486,
+  "text": "{\"answer\":\"C\",\"justification\":\"A indicação da terapia de substituição renal (TSR) neste caso foi baseada na presença de acidose metabólica refratária. Apesar da administração inicial de bicarbonato de sódio via intravenosa, o paciente apresentou persistência da acidose (bicarbonato de 20 mmol/L) algumas horas depois, com melhora parcial, mas ainda abaixo do normal. A TSR é indicada quando a acidose metabólica é grave e não responde adequadamente ao tratamento médico convencional, permitindo a correção rápida do pH sanguíneo e da eletrólese. As outras opções (hipercalemia refratária, elevação refratária da ureia e elevação refratária da creatinina) não foram as principais justificativas para o início da TSR neste cenário, pois o potássio, embora elevado, estava sendo manejado com o tratamento inicial e as creatinina e ureia, embora aumentadas, não apresentaram a refratariedade que justificou a troca renal imediata comparável à persistência da acidose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A indicação da terapia de substituição renal (TSR) neste caso foi baseada na presença de acidose metabólica refratária. Apesar da administração inicial de bicarbonato de sódio via intravenosa, o paciente apresentou persistência da acidose (bicarbonato de 20 mmol/L) algumas horas depois, com melhora parcial, mas ainda abaixo do normal. A TSR é indicada quando a acidose metabólica é grave e não responde adequadamente ao tratamento médico convencional, permitindo a correção rápida do pH sanguíneo e da eletrólese. As outras opções (hipercalemia refratária, elevação refratária da ureia e elevação refratária da creatinina) não foram as principais justificativas para o início da TSR neste cenário, pois o potássio, embora elevado, estava sendo manejado com o tratamento inicial e as creatinina e ureia, embora aumentadas, não apresentaram a refratariedade que justificou a troca renal imediata comparável à persistência da acidose.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-f830eb73-b590-4afa-87f8-7474e26d7854",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 681,
+    "total_tokens": 923,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

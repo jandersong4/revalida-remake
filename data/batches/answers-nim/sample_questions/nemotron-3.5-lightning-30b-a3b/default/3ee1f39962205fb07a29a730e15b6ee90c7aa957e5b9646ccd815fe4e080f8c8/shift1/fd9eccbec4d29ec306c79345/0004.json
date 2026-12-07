@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:40:53.522944+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_98",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "6a5679c4e04f89bdad80f39d9a4aec1eb827b56c0d90abd1d582dde394010c3d",
+  "elapsed_seconds": 1.469,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta dor abdominal periumbilical, distensão e vômitos biliosos três semanas após uma cirurgia bariátrica (gastrectomia vertical). O exame físico revela abaulamento discreto na região da incisão cirúrgica. Esses achados são altamente sugestivos de hérnia incisional, uma complicação conhecida após cirurgias abdominais, onde uma parte do conteúdo abdominal projeta-se através da cicatriz. A radiografia de abdome é o exame complementar inicial de escolha para avaliar a obstrução intestinal e a presença de hérnia, embora a ultrassonografia ou TC possam ser usadas em casos específicos. As outras alternativas são menos prováveis: colelitíase não se correlaciona com abaulamento na cicatriz; síndrome de dumping ocorre geralmente durante ou imediatamente após a refeição, sem abaulamento; e a dilatação esofágica não se encaixa no quadro de obstrução recente pós-bariátrica.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta dor abdominal periumbilical, distensão e vômitos biliosos três semanas após uma cirurgia bariátrica (gastrectomia vertical). O exame físico revela abaulamento discreto na região da incisão cirúrgica. Esses achados são altamente sugestivos de hérnia incisional, uma complicação conhecida após cirurgias abdominais, onde uma parte do conteúdo abdominal projeta-se através da cicatriz. A radiografia de abdome é o exame complementar inicial de escolha para avaliar a obstrução intestinal e a presença de hérnia, embora a ultrassonografia ou TC possam ser usadas em casos específicos. As outras alternativas são menos prováveis: colelitíase não se correlaciona com abaulamento na cicatriz; síndrome de dumping ocorre geralmente durante ou imediatamente após a refeição, sem abaulamento; e a dilatação esofágica não se encaixa no quadro de obstrução recente pós-bariátrica.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-e075ae96-a793-46c6-a22c-ec9a3aeeab81",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 364,
+    "total_tokens": 588,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

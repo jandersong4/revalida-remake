@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:45:14.656259+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_8",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fa212fc667ba030f6581af12e89685665dde058a606340ebcf275e8d2e4cfba8",
+  "elapsed_seconds": 2.173,
+  "text": "{\"answer\": \"C\", \"justification\": \"A dor abdominal associada a vômitos em um paciente pediátrico é um sintoma cardinal de patologia gastrointestinal (como apendicite incipiente, gastroenterite, obstrução intestinal, etc.). As outras opções não se encaixam no quadro descrito: A) Dor difusa não é o achado (dor em QSD); B) Descompressão brusca dolorosa indica irritação peritoneal (peritonite), ausente no exame; D) Massa palpável não foi descrita. Portanto, a associação dor + vômitos é a principal pista clínica para investigação gastrointestinal neste cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A dor abdominal associada a vômitos em um paciente pediátrico é um sintoma cardinal de patologia gastrointestinal (como apendicite incipiente, gastroenterite, obstrução intestinal, etc.). As outras opções não se encaixam no quadro descrito: A) Dor difusa não é o achado (dor em QSD); B) Descompressão brusca dolorosa indica irritação peritoneal (peritonite), ausente no exame; D) Massa palpável não foi descrita. Portanto, a associação dor + vômitos é a principal pista clínica para investigação gastrointestinal neste cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-ee1e38ab-a892-4bea-a1c8-b135cc6e969c",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 297,
+    "total_tokens": 436,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

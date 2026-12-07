@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:04:53.676606+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_12",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "ea25674660b00b69908cd97bc98c64490161a6e0606133d970fabd76c18e65f7",
+  "elapsed_seconds": 2.451,
+  "text": "{\"answer\":\"B\",\"justification\":\"O caso descreve um recém-nascido com obstrução alta do trato gastrointestinal, caracterizada por vômitos em jato, distensão abdominal e ausência de eliminação de mecônio. A radiografia mostra grande distensão gástrica com ausência de gás abaixo do nível da obstrução. A atresia gástrica é a causa mais provável de obstrução no nível gástrico, resultando nesses achados. As outras opções (atresia esofágica, intestinal e pancreática) não se encaixam no padrão radiográfico e clínico descrito, que destaca a distensão gástrica isolada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O caso descreve um recém-nascido com obstrução alta do trato gastrointestinal, caracterizada por vômitos em jato, distensão abdominal e ausência de eliminação de mecônio. A radiografia mostra grande distensão gástrica com ausência de gás abaixo do nível da obstrução. A atresia gástrica é a causa mais provável de obstrução no nível gástrico, resultando nesses achados. As outras opções (atresia esofágica, intestinal e pancreática) não se encaixam no padrão radiográfico e clínico descrito, que destaca a distensão gástrica isolada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-5994eedc-e4a0-4ad4-b4b9-deade9779703",
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 304,
+    "total_tokens": 454,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

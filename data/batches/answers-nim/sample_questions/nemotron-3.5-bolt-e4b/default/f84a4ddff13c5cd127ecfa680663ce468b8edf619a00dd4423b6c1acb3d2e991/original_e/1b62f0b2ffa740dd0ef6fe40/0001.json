@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:11:53.833123+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "10206182cff0653b7c04d61fb6fc6d61ec30816a95826cd0403b475b28452a81",
+  "elapsed_seconds": 4.518,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico descrito (diarreia crônica com muco e sangue, tenesmo, prolapso retal em criança desnutrida de zona rural) é altamente sugestivo de infecção por *Trichuris trichiura* (tricuríase). O parasita é um nematoide com hábitos intestinais, e o tratamento padrão para tricuríase é o uso de anti-helmínticos como mebendazol ou albendazol. A alternativa B associa corretamente o parasita (*Trichuris trichiura*) ao tratamento adequado (mebendazol). As outras opções estão incorretas: Ascaris lumbricoides (A e C) geralmente causa obstrução ou má absorção, e o tratamento padrão é albendazol ou mebendazol, não primariamente pamoato de pirantel (embora este possa ser usado para alguns nematódeos, não é o mais específico para *Ascaris* neste contexto, e a descrição clínica aponta mais para *Trichuris*). As opções C e D associam *Trichuris* a tratamentos inadequados (metronidazol e secnidazol, que são primariamente usados contra protozoários anaeróbios, não nematódeos).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico descrito (diarreia crônica com muco e sangue, tenesmo, prolapso retal em criança desnutrida de zona rural) é altamente sugestivo de infecção por *Trichuris trichiura* (tricuríase). O parasita é um nematoide com hábitos intestinais, e o tratamento padrão para tricuríase é o uso de anti-helmínticos como mebendazol ou albendazol. A alternativa B associa corretamente o parasita (*Trichuris trichiura*) ao tratamento adequado (mebendazol). As outras opções estão incorretas: Ascaris lumbricoides (A e C) geralmente causa obstrução ou má absorção, e o tratamento padrão é albendazol ou mebendazol, não primariamente pamoato de pirantel (embora este possa ser usado para alguns nematódeos, não é o mais específico para *Ascaris* neste contexto, e a descrição clínica aponta mais para *Trichuris*). As opções C e D associam *Trichuris* a tratamentos inadequados (metronidazol e secnidazol, que são primariamente usados contra protozoários anaeróbios, não nematódeos).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f3fc7ead-615a-4206-8fd0-edc36f2bc138",
+  "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 356,
+    "total_tokens": 622,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

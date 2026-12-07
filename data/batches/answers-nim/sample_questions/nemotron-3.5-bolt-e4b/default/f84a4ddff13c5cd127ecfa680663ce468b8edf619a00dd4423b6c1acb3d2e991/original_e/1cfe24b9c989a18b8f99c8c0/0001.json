@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:07.430776+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_18",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6eef70bb90d68948a671667ff74ab9c666f4cc61604a87bbf6f4a955e39edd6e",
+  "elapsed_seconds": 4.527,
+  "text": "{\"answer\": \"D\", \"justification\": \"A infecção materna por sífilis (VDRL materno 1:4) em gestação, mesmo tratada com penicilina benzatina, requer vigilância rigorosa do recém-nascido (RN). O título do VDRL do RN (1:32) é significativamente mais alto que o materno, indicando possível transmissão vertical. De acordo com as diretrizes clínicas (como as do Ministério da Saúde do Brasil), quando há suspeita ou confirmação de sífilis congênita (títulos elevados no RN), a conduta imediata é a notificação compulsória e o início do tratamento com penicilina cristalina intravenosa por 10 dias, independentemente da ausência de sinais clínicos no RN assintomático. Exames complementares (líquor, radiografias, hemograma) são indicados em casos de suspeita clínica ou se o tratamento não for eficaz, mas o tratamento imediato é prioritário neste cenário de título elevado no RN.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A infecção materna por sífilis (VDRL materno 1:4) em gestação, mesmo tratada com penicilina benzatina, requer vigilância rigorosa do recém-nascido (RN). O título do VDRL do RN (1:32) é significativamente mais alto que o materno, indicando possível transmissão vertical. De acordo com as diretrizes clínicas (como as do Ministério da Saúde do Brasil), quando há suspeita ou confirmação de sífilis congênita (títulos elevados no RN), a conduta imediata é a notificação compulsória e o início do tratamento com penicilina cristalina intravenosa por 10 dias, independentemente da ausência de sinais clínicos no RN assintomático. Exames complementares (líquor, radiografias, hemograma) são indicados em casos de suspeita clínica ou se o tratamento não for eficaz, mas o tratamento imediato é prioritário neste cenário de título elevado no RN.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-20dbbfca-224e-42eb-bf20-18df5b3058a0",
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 492,
+    "total_tokens": 715,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 384
+    }
+  }
+}

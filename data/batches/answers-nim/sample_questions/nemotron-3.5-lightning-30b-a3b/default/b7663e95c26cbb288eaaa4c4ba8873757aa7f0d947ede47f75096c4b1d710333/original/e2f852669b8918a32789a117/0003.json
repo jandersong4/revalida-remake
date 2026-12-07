@@ -1,0 +1,33 @@
+{
+  "attempt": 3,
+  "timestamp": "2026-11-24T13:05:27.451337+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "14da8b2e121d12abc2c308adc55783f32ed64aff01a5e4b9643bb2996aa8f4f5",
+  "elapsed_seconds": 1.327,
+  "text": "{\"answer\":\"A\",\"justification\":\"O exame citopatológico com classificação Bethesda V indica um risco de malignidade de aproximadamente 50% a 75%. Nesse cenário, a conduta padrão recomendada é a ressecção cirúrgica da tireoide (lobectomia ou tireoidectomia), geralmente do lobo afetado, para obtenção de diagnóstico histopatológico definitivo e tratamento. As outras opções são inadequadas: a repetição da punção tem baixo rendimento diagnóstico; a cintilografia não é o exame de escolha para nódulos sólidos com suspeita de malignidade; e o acompanhamento observacional não é recomendado quando há alto risco de câncer.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O exame citopatológico com classificação Bethesda V indica um risco de malignidade de aproximadamente 50% a 75%. Nesse cenário, a conduta padrão recomendada é a ressecção cirúrgica da tireoide (lobectomia ou tireoidectomia), geralmente do lobo afetado, para obtenção de diagnóstico histopatológico definitivo e tratamento. As outras opções são inadequadas: a repetição da punção tem baixo rendimento diagnóstico; a cintilografia não é o exame de escolha para nódulos sólidos com suspeita de malignidade; e o acompanhamento observacional não é recomendado quando há alto risco de câncer.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-314300e8-83c6-4df0-81bb-24d4ae0974cf",
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 366,
+    "total_tokens": 521,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

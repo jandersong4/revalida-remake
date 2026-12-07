@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:44:49.351678+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_19",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "20038f56632811ca9515f26bc8eda620558edd5e0d87793a1fb785e9d8ee7f8e",
+  "elapsed_seconds": 3.128,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta um quadro clínico altamente sugestivo de gravidez (atraso menstrual de 7 semanas) associado a dor abdominal intensa, sinais de instabilidade hemodinâmica (PA 100x55 mmHg, FC 110 bpm, palidez, sudorese fria) e sinais de irritação peritoneal (descompressão brusca em fossa ilíaca direita). O exame especular não mostra sangramento ativo, mas a dor à palpação de fundo de saco e a história clínica são clássicas de gestação ectópica, especialmente quando evolui para ruptura, causando hemorragia interna e choque hipovolêmico. A instabilidade hemodinâmica exige intervenção imediata, sendo a cirurgia (laparoscopia/laparotomia) o tratamento definitivo para gestação ectópica rota.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro clínico altamente sugestivo de gravidez (atraso menstrual de 7 semanas) associado a dor abdominal intensa, sinais de instabilidade hemodinâmica (PA 100x55 mmHg, FC 110 bpm, palidez, sudorese fria) e sinais de irritação peritoneal (descompressão brusca em fossa ilíaca direita). O exame especular não mostra sangramento ativo, mas a dor à palpação de fundo de saco e a história clínica são clássicas de gestação ectópica, especialmente quando evolui para ruptura, causando hemorragia interna e choque hipovolêmico. A instabilidade hemodinâmica exige intervenção imediata, sendo a cirurgia (laparoscopia/laparotomia) o tratamento definitivo para gestação ectópica rota.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f06d4022-019c-48be-a6e1-c91bc34e963f",
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 498,
+    "total_tokens": 685,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

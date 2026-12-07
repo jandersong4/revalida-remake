@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:59:35.086830+00:00",
+  "version": "original",
+  "question_id": "revalida_2023_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "698ca158f29e82998c415d25f9209f86c5e35bd27227b9ee0e544eae95d500a5",
+  "elapsed_seconds": 2.972,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta sintomas clássicos de infecção do trato urinário (disúria e polaciúria) com agravamento e hematúria. Embora o tratamento empírico com antibiótico (B) seja comum em casos típicos, a presença de hematúria e a necessidade de confirmar a etiologia (especialmente em um quadro agudizado) exigem a coleta de urina para urocultura e exame de urina (uroanálise). A urocultura é essencial para identificar o agente etiológico e guiar o tratamento específico, evitando resistência. A bacterioscopia vaginal (D) é inadequada, pois o foco é o trato urinário, e o antifúngico (C) é menos provável como causa primária de disúria/polaciúria com hematúria aguda sem outros sinais (como corrimento vaginal). Portanto, a solicitação da urocultura (A) é o passo diagnóstico mais adequado inicial antes de iniciar o tratamento definitivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta sintomas clássicos de infecção do trato urinário (disúria e polaciúria) com agravamento e hematúria. Embora o tratamento empírico com antibiótico (B) seja comum em casos típicos, a presença de hematúria e a necessidade de confirmar a etiologia (especialmente em um quadro agudizado) exigem a coleta de urina para urocultura e exame de urina (uroanálise). A urocultura é essencial para identificar o agente etiológico e guiar o tratamento específico, evitando resistência. A bacterioscopia vaginal (D) é inadequada, pois o foco é o trato urinário, e o antifúngico (C) é menos provável como causa primária de disúria/polaciúria com hematúria aguda sem outros sinais (como corrimento vaginal). Portanto, a solicitação da urocultura (A) é o passo diagnóstico mais adequado inicial antes de iniciar o tratamento definitivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-26b4086d-3539-4e6f-be9a-8a4860f0cec3",
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 303,
+    "total_tokens": 522,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

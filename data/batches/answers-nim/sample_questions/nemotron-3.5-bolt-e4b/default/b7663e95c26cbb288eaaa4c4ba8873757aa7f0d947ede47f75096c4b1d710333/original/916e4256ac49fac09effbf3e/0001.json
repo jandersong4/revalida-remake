@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:02:06.580505+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "79fedf6a726acc9b9f7316b8b67c984028c715793bd6ae5722f97468fde061f0",
+  "elapsed_seconds": 2.389,
+  "text": "{\"answer\": \"D\", \"justification\": \"A classificação de feridas (limpa, limpa-contaminada, contaminada, suja/infectada) depende da natureza da lesão e do ambiente em que ocorreu. Um ferimento por queda de skate no asfalto, mesmo que não apresente sinais visíveis de infecção (como pus, eritema intenso ou odor fétido) no momento do exame (90 minutos após), está exposto a sujidades ambientais (poeira, detritos do asfalto). Portanto, é classificado como potencialmente contaminado, exigindo cuidados rigorosos de limpeza e avaliação de risco de infecção, mas não se enquadra como definitivamente contaminado ou infectado sem mais dados.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A classificação de feridas (limpa, limpa-contaminada, contaminada, suja/infectada) depende da natureza da lesão e do ambiente em que ocorreu. Um ferimento por queda de skate no asfalto, mesmo que não apresente sinais visíveis de infecção (como pus, eritema intenso ou odor fétido) no momento do exame (90 minutos após), está exposto a sujidades ambientais (poeira, detritos do asfalto). Portanto, é classificado como potencialmente contaminado, exigindo cuidados rigorosos de limpeza e avaliação de risco de infecção, mas não se enquadra como definitivamente contaminado ou infectado sem mais dados.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0c38e121-56cd-4818-9f51-19cebf034fa6",
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 266,
+    "total_tokens": 426,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

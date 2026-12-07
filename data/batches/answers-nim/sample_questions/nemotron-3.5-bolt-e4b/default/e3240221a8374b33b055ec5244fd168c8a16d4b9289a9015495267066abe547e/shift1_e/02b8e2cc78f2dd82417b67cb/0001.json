@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:37.461701+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_1",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bd2c172dde7fa40d3192a4e80e37aae6a219469c823f76ac98fc8d4efea597ea",
+  "elapsed_seconds": 3.935,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sintomas clássicos de cistite/infecção do trato urinário inferior (disúria, frequência e urgência miccional) sem sinais de infecção alta (febre, dor lombar, vômitos). Os exames laboratoriais confirmam inflamação/infecção do trato urinário: urina turva, piúria (leucócitos 20.000/mL) e hematúria (5.000/mL). A ausência de nitritos não exclui infecção, especialmente se o agente não for Gram-negativo produtor de nitrito. O diagnóstico é Infecção Urinária. O tratamento padrão para ITU não complicada em mulheres jovens e saudáveis é a antibioticoterapia, após coleta de urocultura (que é um exame de confirmação, não o tratamento inicial isolado). As opções A e C (Litíase renal) são improváveis dada a ausência de dor lombar intensa e a presença de piúria/sintomas de cistite. A opção D sugere apenas analgesia e urocultura, o que é insuficiente, pois a infecção requer tratamento antibiótico. Portanto, Infecção Urinária tratada com antibioticoterapia é a conduta mais adequada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sintomas clássicos de cistite/infecção do trato urinário inferior (disúria, frequência e urgência miccional) sem sinais de infecção alta (febre, dor lombar, vômitos). Os exames laboratoriais confirmam inflamação/infecção do trato urinário: urina turva, piúria (leucócitos 20.000/mL) e hematúria (5.000/mL). A ausência de nitritos não exclui infecção, especialmente se o agente não for Gram-negativo produtor de nitrito. O diagnóstico é Infecção Urinária. O tratamento padrão para ITU não complicada em mulheres jovens e saudáveis é a antibioticoterapia, após coleta de urocultura (que é um exame de confirmação, não o tratamento inicial isolado). As opções A e C (Litíase renal) são improváveis dada a ausência de dor lombar intensa e a presença de piúria/sintomas de cistite. A opção D sugere apenas analgesia e urocultura, o que é insuficiente, pois a infecção requer tratamento antibiótico. Portanto, Infecção Urinária tratada com antibioticoterapia é a conduta mais adequada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e38c2710-a863-4e3f-9ad9-35fb087c412c",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 399,
+    "total_tokens": 678,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

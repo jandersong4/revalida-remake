@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:48:02.902493+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_87",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "fbb6bb31e1c8df51cb5c00d03ffe5d83c4c57f5b696c2c4eaa6c0f8aef5f2eed",
+  "elapsed_seconds": 3.0,
+  "text": "{\"answer\": \"A\", \"justification\": \"A presença de IgG positivo e IgM negativo indica imunidade prévia à toxoplasmose. O teste de avidez forte (ou alta avidez) confirma que a resposta imune (produção de anticorpos IgG) foi estabelecida antes da gestação, pois anticorpos de alta avidez são tipicamente gerados por infecções antigas ou estabelecidas. Em gestantes, a infecção primária (adquirida durante a gestação) é caracterizada por IgM positivo e/ou avidez fraca/baixa. Portanto, a conduta correta é monitorar a gestação sem iniciar tratamento antiparasitário, que só é indicado em casos de infecção recente/ativa durante a gestação (IgM positivo ou avidez fraca/baixa).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A presença de IgG positivo e IgM negativo indica imunidade prévia à toxoplasmose. O teste de avidez forte (ou alta avidez) confirma que a resposta imune (produção de anticorpos IgG) foi estabelecida antes da gestação, pois anticorpos de alta avidez são tipicamente gerados por infecções antigas ou estabelecidas. Em gestantes, a infecção primária (adquirida durante a gestação) é caracterizada por IgM positivo e/ou avidez fraca/baixa. Portanto, a conduta correta é monitorar a gestação sem iniciar tratamento antiparasitário, que só é indicado em casos de infecção recente/ativa durante a gestação (IgM positivo ou avidez fraca/baixa).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-06a40efa-afca-4849-a4db-31268e4ff2ea",
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 317,
+    "total_tokens": 489,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

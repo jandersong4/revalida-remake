@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:26:07.335670+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_13",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e93e049d2841e3e5eee3b4ac8fd2ecf9c45e92ea6f0b65713925e323ffa5d8a8",
+  "elapsed_seconds": 3.622,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de acidente vascular cerebral (AVC) isquêmico agudo, como o causado por trombose da artéria basilar, o controle pressórico é crucial, mas deve ser feito de forma gradual e controlada para evitar isquemia cerebral secundária. O alvo pressórico inicial em pacientes com AVC isquêmico não é a normalização rápida (A), mas sim a redução controlada. A opção B é irrelevante, pois o quadro é de trombose, não de tumor adrenal. A opção D está incorreta; a anticoagulação plena (como heparina de baixo peso molecular) é geralmente contraindicada em AVC isquêmico agudo, a menos que haja indicação específica e sob estrito protocolo, pois aumenta o risco de hemorragia. A opção C é correta porque nicardipina (bloqueador de canal de cálcio) e labetalol (alfa e beta bloqueador) são agentes intravenosos de primeira linha, eficazes e utilizados para redução controlada da pressão arterial em emergências neurológicas, como a trombose basilar, respeitando os protocolos de controle pressórico em AVC.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de acidente vascular cerebral (AVC) isquêmico agudo, como o causado por trombose da artéria basilar, o controle pressórico é crucial, mas deve ser feito de forma gradual e controlada para evitar isquemia cerebral secundária. O alvo pressórico inicial em pacientes com AVC isquêmico não é a normalização rápida (A), mas sim a redução controlada. A opção B é irrelevante, pois o quadro é de trombose, não de tumor adrenal. A opção D está incorreta; a anticoagulação plena (como heparina de baixo peso molecular) é geralmente contraindicada em AVC isquêmico agudo, a menos que haja indicação específica e sob estrito protocolo, pois aumenta o risco de hemorragia. A opção C é correta porque nicardipina (bloqueador de canal de cálcio) e labetalol (alfa e beta bloqueador) são agentes intravenosos de primeira linha, eficazes e utilizados para redução controlada da pressão arterial em emergências neurológicas, como a trombose basilar, respeitando os protocolos de controle pressórico em AVC.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a462e06f-1a3e-4c55-8043-3d32f5d1ba29",
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 415,
+    "total_tokens": 666,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

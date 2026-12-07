@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:14:31.931445+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_77",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8d00a4f03cd15bfa8998a8deb8bc9f912171d22c6943d186f6e151f0d730d6a3",
+  "elapsed_seconds": 3.961,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente está hemodinamicamente estável, com saturação de oxigênio adequada (97%) e sem sinais de insuficiência respiratória (ausência de desvio de traqueia). A dor torácica leve e a crepitação à palpação em um contexto de trauma por queda moderada sugerem a necessidade de avaliar lesões pulmonares ou pneumotórax, mas não há indicação imediata de intervenção invasiva ou avançada. A radiografia de tórax (PA e perfil) é o exame de imagem inicial, rápido e custo-efetivo, padrão ouro para triagem de pneumotórax, hemotórax e contusão pulmonar em pacientes estáveis após trauma. A TC (A) é reservada para casos mais complexos ou quando a radiografia é inconclusiva. A intubação (B) e a punção torácica (C) são procedimentos invasivos indicados apenas em casos de instabilidade hemodinâmica, hipoxemia refratária ou pneumotórax hipertensivo, o que não é o caso aqui.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente está hemodinamicamente estável, com saturação de oxigênio adequada (97%) e sem sinais de insuficiência respiratória (ausência de desvio de traqueia). A dor torácica leve e a crepitação à palpação em um contexto de trauma por queda moderada sugerem a necessidade de avaliar lesões pulmonares ou pneumotórax, mas não há indicação imediata de intervenção invasiva ou avançada. A radiografia de tórax (PA e perfil) é o exame de imagem inicial, rápido e custo-efetivo, padrão ouro para triagem de pneumotórax, hemotórax e contusão pulmonar em pacientes estáveis após trauma. A TC (A) é reservada para casos mais complexos ou quando a radiografia é inconclusiva. A intubação (B) e a punção torácica (C) são procedimentos invasivos indicados apenas em casos de instabilidade hemodinâmica, hipoxemia refratária ou pneumotórax hipertensivo, o que não é o caso aqui.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cd306f1f-15ae-4896-a0ee-1403f3177cd0",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 310,
+    "total_tokens": 554,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

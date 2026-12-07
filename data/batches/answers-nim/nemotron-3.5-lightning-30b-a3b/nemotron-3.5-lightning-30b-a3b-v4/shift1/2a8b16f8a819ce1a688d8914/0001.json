@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:06:16.009212+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_75",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9ade73dcdff679c1af365cdb9352562ab81fba49e12a74a37561c45e1e42bfdd",
+  "elapsed_seconds": 13.138,
+  "text": "{\"answer\":\"C\",\"justification\":\"A conduta correta é a solicitação de ultrassonografia mamária com mamografia de rotina, utilizando proteção abdominal para proteger o feto. O nódulo descrito (móvel, bem delimitado, sem sinais inflamatórios) tem alta probabilidade de ser benigno, mas a investigação é necessária para diagnóstico definitivo. A mamografia é segura na gestação quando associada a proteção abdominal (aplicação de chumbo), e o segundo trimestre é o período ideal para exames de imagem, evitando o primeiro trimestre (risco de organogênese) e o terceiro trimestre (conforto e possibilidade de trabalho de parto). A biópsia (A) não é a primeira conduta sem imagem prévia. O encaminhamento para alto risco (B) não é indicado isoladamente para nódulo mamário isolado. A espera até o final da gestação (D) atrasa o diagnóstico e tratamento caso seja maligno.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A conduta correta é a solicitação de ultrassonografia mamária com mamografia de rotina, utilizando proteção abdominal para proteger o feto. O nódulo descrito (móvel, bem delimitado, sem sinais inflamatórios) tem alta probabilidade de ser benigno, mas a investigação é necessária para diagnóstico definitivo. A mamografia é segura na gestação quando associada a proteção abdominal (aplicação de chumbo), e o segundo trimestre é o período ideal para exames de imagem, evitando o primeiro trimestre (risco de organogênese) e o terceiro trimestre (conforto e possibilidade de trabalho de parto). A biópsia (A) não é a primeira conduta sem imagem prévia. O encaminhamento para alto risco (B) não é indicado isoladamente para nódulo mamário isolado. A espera até o final da gestação (D) atrasa o diagnóstico e tratamento caso seja maligno.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-c8466968-4ac5-40de-b7d2-3f44e4085c60",
+  "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 362,
+    "total_tokens": 584,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

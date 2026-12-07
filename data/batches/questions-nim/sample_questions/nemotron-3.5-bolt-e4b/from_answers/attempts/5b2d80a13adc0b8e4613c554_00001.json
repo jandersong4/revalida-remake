@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_19",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "82f6c880ab19aee18fc93065273df79c32cfb7aea30aafe9c62399a574dce00e",
+  "timestamp": "2026-11-27T05:14:28.498010+00:00",
+  "raw_response": {
+    "id": "chatcmpl-32a2888f-136e-4a69-ab76-56c684658f09",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um caso de gestação ectópica com sinais de ruptura e instabilidade hemodinâmica materna, qual é a conduta terapêutica mais adequada e urgente?\\nA) Apendicite aguda; cirurgia.\\nB) Gestação ectópica rota; cirurgia.\\nC) Doença inflamatória pélvica; antibioticoterapia parenteral.\\nD) Aborto ou ameaça de aborto; internação para observação.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756468,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 99,
+      "prompt_tokens": 291,
+      "total_tokens": 390,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-32a2888f-136e-4a69-ab76-56c684658f09",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um caso de gestação ectópica com sinais de ruptura e instabilidade hemodinâmica materna, qual é a conduta terapêutica mais adequada e urgente?\\nA) Apendicite aguda; cirurgia.\\nB) Gestação ectópica rota; cirurgia.\\nC) Doença inflamatória pélvica; antibioticoterapia parenteral.\\nD) Aborto ou ameaça de aborto; internação para observação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 291,
+    "total_tokens": 390,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

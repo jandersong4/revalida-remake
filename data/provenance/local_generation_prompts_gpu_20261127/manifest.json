@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-27",
+  "status": "both_remote_notebooks_updated_and_readback_equal",
+  "changes": [
+    "literal input XLSX prompt column; removed all embedded instruction templates",
+    "response prompts from original proof XLSX with question-only substitution",
+    "GPU profiles T4=1,L4=4,G4=32,A100=16; fixed windows and per-item retry rounds",
+    "preserved remote selected google/gemma-2-9b-it checkpoint in Shift 1"
+  ],
+  "drive_files": {
+    "shift1": "16OIMsjtDnf3662hIydMlaQioYmofoE6t",
+    "from_answers": "1t_Iuy-JkU6fvrSgDnCkIMO-uIxCskHfj"
+  },
+  "verification": "18 offline tests passed; code cells compiled; both Drive files fetched and compared byte for byte",
+  "model_calls": 0,
+  "gpu_execution": "not performed; profile compatibility/performance remains to be checked on runtime",
+  "clinical_review": "pending",
+  "before_manifest": "before.json",
+  "files": {
+    "Build New Question Local.ipynb": {
+      "sha256": "fb86bcbde4cd790fc38191a65a80ea85d4de480f5b471e16717daab00155d594",
+      "bytes": 42545
+    },
+    "Build From Answers Local.ipynb": {
+      "sha256": "4f6b953fccabeb7bc10377dca8dd07e3c5cc6186c0ba39c297224e8590075b06",
+      "bytes": 42601
+    },
+    "src/local_question_generation.py": {
+      "sha256": "cfc678fe5e368ddcd07d6046b41dabd688922da01c51a23fcf66700d0126f3d8",
+      "bytes": 20419
+    },
+    "src/local_from_answers.py": {
+      "sha256": "2c8dff15419ade3c47658945cfd2b6ba56da048edcd4055fcac713f8dafa6d27",
+      "bytes": 20357
+    },
+    "src/local_generation_gpu.py": {
+      "sha256": "35d733e3a2db811faea885add412973de428ca2c9b3e717d5fbe822af82fbf08",
+      "bytes": 4593
+    },
+    "scripts/local_generation_notebook.py": {
+      "sha256": "d607c48733bc3668f84867372453caa09a3878d45c1f6806b3dd8d3ddbbedc79",
+      "bytes": 10677
+    },
+    "scripts/build_local_question_notebook.py": {
+      "sha256": "e5be840e54082ffc3e9d3aae09f69e45fc4ca215aa779ee57a0162c06cbb39d3",
+      "bytes": 92
+    },
+    "scripts/build_from_answers_local_notebook.py": {
+      "sha256": "a39d54445dd61d330a1e90da7eb1f0ac5b5bf09d13557500aeb92a79c4b4321f",
+      "bytes": 98
+    },
+    "Specs/Build New Question Local.md": {
+      "sha256": "729fbfcd6d92b5d3780ba76ba55e12577f9a29205eebd5d84179809f6ab908fc",
+      "bytes": 15966
+    },
+    "Specs/Build From Answers Local.md": {
+      "sha256": "e6a0e9201f871e946a60d6946275f2f6d6c5bbc97b35dad2e432f6988f3e0082",
+      "bytes": 15385
+    },
+    "tests/local_generation_cases.py": {
+      "sha256": "89d5fbb293cf1ece883619e0d23b6b117162aa0139c4320ea1c421c425184bc2",
+      "bytes": 9465
+    },
+    "tests/test_local_from_answers.py": {
+      "sha256": "558b162769402b125a2d1559331492a344ee76f24fe9dcd14c0e549141eb3012",
+      "bytes": 252
+    },
+    "tests/test_local_question_generation.py": {
+      "sha256": "0b05dd44b6d672f18daa3dd4b5e3bd3e6df99784344b2ec9eec4c9511e14cd1a",
+      "bytes": 254
+    },
+    "tests/test_local_generation_gpu.py": {
+      "sha256": "1b7289a6891e8acd34e7660e0362922b8046a995c9e1ec375903018cee1baac5",
+      "bytes": 2788
+    }
+  },
+  "remote_snapshots": {
+    "remote_after_shift1.ipynb": {
+      "sha256": "fb86bcbde4cd790fc38191a65a80ea85d4de480f5b471e16717daab00155d594",
+      "bytes": 42545
+    },
+    "remote_after_from_answers.ipynb": {
+      "sha256": "4f6b953fccabeb7bc10377dca8dd07e3c5cc6186c0ba39c297224e8590075b06",
+      "bytes": 42601
+    },
+    "remote_before_shift1.ipynb": {
+      "sha256": "814d0964da86b53d6023525d17e527318445985b93f25d2bd797d483981060c2",
+      "bytes": 39719
+    },
+    "remote_before_from_answers.ipynb": {
+      "sha256": "42eb61ecee0d91e128de5aedf0680f3df1dbcbb8de2136a6f88bfb0bf825e5fb",
+      "bytes": 35024
+    }
+  }
+}

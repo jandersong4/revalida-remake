@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:23.463730+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_23",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "1136a58589d08dbc70b26e4a55b03f349a2e8ad61b918c5290473ae6187d476f",
+  "elapsed_seconds": 7.633,
+  "text": "{\"answer\": \"B\", \"justification\": \"A descrição clínica (queda para frente com mãos espalmadas, hiperextensão do punho, dor na região dorsal e radial do punho, e achado de dor na tabaqueira anatômica) é clássica de uma fratura de Colles. A fratura de Colles é tipicamente uma fratura distal do rádio com desvio dorsal (hiperextensão) do fragmento distal, o que corresponde ao mecanismo de lesão descrito. Fraturas de escafoide (A) geralmente não apresentam esse padrão de desvio dorsal agudo. Fratura de Barton (C) é uma fratura intra-articular com desvio dorsal ou palmar, mas o quadro clássico de hiperextensão dorsal aponta mais para Colles. Fratura de Smith (D) é uma fratura distal do rádio com desvio palmar (flexão), o oposto do que foi descrito.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A descrição clínica (queda para frente com mãos espalmadas, hiperextensão do punho, dor na região dorsal e radial do punho, e achado de dor na tabaqueira anatômica) é clássica de uma fratura de Colles. A fratura de Colles é tipicamente uma fratura distal do rádio com desvio dorsal (hiperextensão) do fragmento distal, o que corresponde ao mecanismo de lesão descrito. Fraturas de escafoide (A) geralmente não apresentam esse padrão de desvio dorsal agudo. Fratura de Barton (C) é uma fratura intra-articular com desvio dorsal ou palmar, mas o quadro clássico de hiperextensão dorsal aponta mais para Colles. Fratura de Smith (D) é uma fratura distal do rádio com desvio palmar (flexão), o oposto do que foi descrito.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-442978a0-b733-4b04-a8a0-ab2d5f9c6983",
+  "usage": {
+    "completion_tokens": 204,
+    "prompt_tokens": 284,
+    "total_tokens": 488,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

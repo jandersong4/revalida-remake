@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:39:23.462385+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_27",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "af7277c15b54030a3687aaf635bbc31b7d07310678b37223637de5e16882384d",
+  "elapsed_seconds": 3.638,
+  "text": "{\"answer\": \"C\", \"justification\": \"O quadro clínico (febre, mal-estar, icterícia, hepatomegalia dolorosa, elevação acentuada de transaminases) é compatível com hepatite aguda. O fator de risco mais relevante apresentado é o uso de drogas ilícitas injetáveis, que é uma via de transmissão clássica para o vírus da Hepatite B (HBV). Os resultados sorológicos confirmam a infecção aguda pelo HBV (HBsAg positivo e anti-HBc IgM positivo). Embora a hepatite C seja comum em usuários de drogas, os marcadores sorológicos apresentados são específicos para HBV. A hepatite autoimune (B) não é tipicamente associada a este perfil de risco e apresentação aguda. A leptospirose (D) geralmente cursa com febre, mialgias e pode causar icterícia, mas o perfil sorológico aponta inequivocamente para HBV, e o leucograma não é altamente sugestivo de leptospirose neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O quadro clínico (febre, mal-estar, icterícia, hepatomegalia dolorosa, elevação acentuada de transaminases) é compatível com hepatite aguda. O fator de risco mais relevante apresentado é o uso de drogas ilícitas injetáveis, que é uma via de transmissão clássica para o vírus da Hepatite B (HBV). Os resultados sorológicos confirmam a infecção aguda pelo HBV (HBsAg positivo e anti-HBc IgM positivo). Embora a hepatite C seja comum em usuários de drogas, os marcadores sorológicos apresentados são específicos para HBV. A hepatite autoimune (B) não é tipicamente associada a este perfil de risco e apresentação aguda. A leptospirose (D) geralmente cursa com febre, mialgias e pode causar icterícia, mas o perfil sorológico aponta inequivocamente para HBV, e o leucograma não é altamente sugestivo de leptospirose neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-131f5cfd-6854-48f8-9623-82361bf63fc2",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 619,
+    "total_tokens": 839,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

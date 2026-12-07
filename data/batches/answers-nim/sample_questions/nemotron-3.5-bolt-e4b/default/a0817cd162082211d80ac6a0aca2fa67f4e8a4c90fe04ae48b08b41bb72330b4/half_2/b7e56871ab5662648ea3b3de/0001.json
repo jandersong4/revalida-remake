@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:43:58.655419+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_74",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e51599fc34e58cb0d091a523ba0102d67e1ecfcb1ebb80eae268bf214ac155b4",
+  "elapsed_seconds": 4.257,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta um quadro sugestivo de gravidez ectópica (atraso menstrual, dor abdominal leve, sangramento discreto, ausência de saco gestacional intrauterino em USG e massa anexial), com um nível de BHCG de 1.500 mUI/mL (medido há 3 dias). Para gravidezes ectópicas não rotas, estáveis e com níveis de BHCG abaixo de 5000-10000 mUI/mL (dependendo do protocolo local, mas 1500 é baixo), a terapia medicamentosa com metotrexato é o tratamento de primeira linha, sendo preferível à cirurgia, especialmente porque a paciente deseja gestar no futuro (evitando cirurgias invasivas). A cirurgia (aberta ou laparoscópica) é reservada para casos de instabilidade hemodinâmica, ruptura, falha do tratamento medicamentoso ou gravidez ectópica em local não tratável medicamente. A conduta expectante (B) é inadequada, pois a gravidez ectópica requer tratamento ativo. A salpingoplastia (D) é um procedimento cirúrgico mais invasivo e não é o tratamento inicial para este nível de BHCG.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta um quadro sugestivo de gravidez ectópica (atraso menstrual, dor abdominal leve, sangramento discreto, ausência de saco gestacional intrauterino em USG e massa anexial), com um nível de BHCG de 1.500 mUI/mL (medido há 3 dias). Para gravidezes ectópicas não rotas, estáveis e com níveis de BHCG abaixo de 5000-10000 mUI/mL (dependendo do protocolo local, mas 1500 é baixo), a terapia medicamentosa com metotrexato é o tratamento de primeira linha, sendo preferível à cirurgia, especialmente porque a paciente deseja gestar no futuro (evitando cirurgias invasivas). A cirurgia (aberta ou laparoscópica) é reservada para casos de instabilidade hemodinâmica, ruptura, falha do tratamento medicamentoso ou gravidez ectópica em local não tratável medicamente. A conduta expectante (B) é inadequada, pois a gravidez ectópica requer tratamento ativo. A salpingoplastia (D) é um procedimento cirúrgico mais invasivo e não é o tratamento inicial para este nível de BHCG.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-0eab4440-bff8-44a3-b085-5fe9cdc6655b",
+  "usage": {
+    "completion_tokens": 276,
+    "prompt_tokens": 349,
+    "total_tokens": 625,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

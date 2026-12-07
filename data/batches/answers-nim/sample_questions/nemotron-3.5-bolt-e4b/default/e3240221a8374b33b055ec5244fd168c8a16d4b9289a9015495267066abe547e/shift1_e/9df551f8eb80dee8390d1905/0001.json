@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:33.051141+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_52",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4efc74ff06e430cb14bf6c33447382e6e027e5e90d11d6993f9501d1947d2566",
+  "elapsed_seconds": 3.033,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de suspeita de fratura acetabular, especialmente com possível comprometimento ósseo complexo, a Tomografia Computadorizada (TC) é o exame de imagem de escolha. A TC oferece excelente detalhamento ósseo, permitindo a classificação precisa do tipo de fratura (ex: tipo de fratura pélvica/acetabular) e a avaliação da extensão do dano ósseo, o que é crucial para o planejamento cirúrgico. A radiografia simples (A) pode ser inicial, mas é insuficiente para avaliar complexidades. A Ressonância Magnética (B) é melhor para tecidos moles (ligamentos, cartilagem, edema), mas a TC é superior para a anatomia óssea complexa. A Cintilografia (D) é um exame funcional, não estrutural, e não é o padrão ouro para diagnóstico de fraturas complexas. Portanto, a TC é o exame mais indicado para o diagnóstico detalhado e planejamento terapêutico.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de suspeita de fratura acetabular, especialmente com possível comprometimento ósseo complexo, a Tomografia Computadorizada (TC) é o exame de imagem de escolha. A TC oferece excelente detalhamento ósseo, permitindo a classificação precisa do tipo de fratura (ex: tipo de fratura pélvica/acetabular) e a avaliação da extensão do dano ósseo, o que é crucial para o planejamento cirúrgico. A radiografia simples (A) pode ser inicial, mas é insuficiente para avaliar complexidades. A Ressonância Magnética (B) é melhor para tecidos moles (ligamentos, cartilagem, edema), mas a TC é superior para a anatomia óssea complexa. A Cintilografia (D) é um exame funcional, não estrutural, e não é o padrão ouro para diagnóstico de fraturas complexas. Portanto, a TC é o exame mais indicado para o diagnóstico detalhado e planejamento terapêutico.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-7c96fb29-a55f-4114-a8fd-2cd4fc209a4d",
+  "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 296,
+    "total_tokens": 516,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

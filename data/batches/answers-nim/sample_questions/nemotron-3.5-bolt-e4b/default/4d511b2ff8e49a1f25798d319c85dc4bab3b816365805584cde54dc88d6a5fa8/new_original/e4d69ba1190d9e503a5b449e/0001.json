@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:20:03.718722+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_71",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "cbceee68534bfe4e637e778b5145cbe0ba228c993894f8ac6bf9d133850a71be",
+  "elapsed_seconds": 3.63,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente está em uso de contraceptivo oral combinado (15 mcg de etinilestradiol e 60 mcg de gestodeno) e apresenta sangramento irregular há 6 meses, com o objetivo de regularizar o ciclo e prevenir gestação. A troca imediata para um injetável trimestral (A) ou a troca para pílula de desogestrel (B) sem uma avaliação completa e um plano de manejo adequado não é a conduta inicial ideal. A interrupção por 3 meses (C) não é uma recomendação padrão para resolver sangramento irregular em uso de COCs, pois o sangramento pode ser efeito colateral ou sinal de outra condição. O manejo inicial deve incluir: 1) Avaliação completa (exames laboratoriais, histórico detalhado); 2) Tentativa de otimizar o uso do método atual (ajuste de dose ou esquema, se clinicamente indicado); 3) Se o sangramento persistir ou houver outras queixas, considerar a troca para outro método (ex: DIU, implante, ou outro COC) após investigação. Portanto, nenhuma das opções A, B ou C representa a conduta mais segura e completa sem mais dados clínicos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente está em uso de contraceptivo oral combinado (15 mcg de etinilestradiol e 60 mcg de gestodeno) e apresenta sangramento irregular há 6 meses, com o objetivo de regularizar o ciclo e prevenir gestação. A troca imediata para um injetável trimestral (A) ou a troca para pílula de desogestrel (B) sem uma avaliação completa e um plano de manejo adequado não é a conduta inicial ideal. A interrupção por 3 meses (C) não é uma recomendação padrão para resolver sangramento irregular em uso de COCs, pois o sangramento pode ser efeito colateral ou sinal de outra condição. O manejo inicial deve incluir: 1) Avaliação completa (exames laboratoriais, histórico detalhado); 2) Tentativa de otimizar o uso do método atual (ajuste de dose ou esquema, se clinicamente indicado); 3) Se o sangramento persistir ou houver outras queixas, considerar a troca para outro método (ex: DIU, implante, ou outro COC) após investigação. Portanto, nenhuma das opções A, B ou C representa a conduta mais segura e completa sem mais dados clínicos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5e1e3f43-045f-421f-95a0-e44f935a68fe",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 331,
+    "total_tokens": 598,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

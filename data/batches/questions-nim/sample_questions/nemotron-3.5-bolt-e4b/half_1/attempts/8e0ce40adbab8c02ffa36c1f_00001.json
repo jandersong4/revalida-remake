@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_16",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "062aae7d3f9ea55c4cb09e283529fb6f3b4751f00dde0c789a930cfef4953ac7",
+  "timestamp": "2026-11-27T13:41:34.878111+00:00",
+  "raw_response": {
+    "id": "chatcmpl-e4d2e2b5-7f50-4368-944e-64e887c14c79",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente com 40 anos, branca, encaminhada da unidade básica de saúde, é atendida para investigação de trombose venosa profunda (TVP). Conta que apresentou um segundo episódio de TVP do membro inferior esquerdo há 30 dias. Informa que faz uso de anticoncepcional oral desde os 18 anos e que a primeira TVP ocorreu aos 36 anos, quando foi tratada com varfarina por 6 meses, sem intercorrências. **Considerando a história de trombose venosa profunda recorrente, qual exame laboratorial é prioritário para investigar um fator de risco trombofílico hereditário comum associado a este quadro?**\\nA) anticorpos anti-beta-2 glicoproteina 1 IgG e IgM.\\nB) anticorpos anticardiolipina IgG e IgM.\\nC) proteína C e proteína S livre.\\nD) PCR para fator V Leiden.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795786896,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 198,
+      "prompt_tokens": 389,
+      "total_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-e4d2e2b5-7f50-4368-944e-64e887c14c79",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente com 40 anos, branca, encaminhada da unidade básica de saúde, é atendida para investigação de trombose venosa profunda (TVP). Conta que apresentou um segundo episódio de TVP do membro inferior esquerdo há 30 dias. Informa que faz uso de anticoncepcional oral desde os 18 anos e que a primeira TVP ocorreu aos 36 anos, quando foi tratada com varfarina por 6 meses, sem intercorrências. **Considerando a história de trombose venosa profunda recorrente, qual exame laboratorial é prioritário para investigar um fator de risco trombofílico hereditário comum associado a este quadro?**\\nA) anticorpos anti-beta-2 glicoproteina 1 IgG e IgM.\\nB) anticorpos anticardiolipina IgG e IgM.\\nC) proteína C e proteína S livre.\\nD) PCR para fator V Leiden.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 389,
+    "total_tokens": 587,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

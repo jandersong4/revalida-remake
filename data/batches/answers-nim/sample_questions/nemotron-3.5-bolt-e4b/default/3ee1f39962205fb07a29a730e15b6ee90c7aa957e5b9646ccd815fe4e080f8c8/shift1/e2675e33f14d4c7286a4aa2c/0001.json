@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:17:57.155133+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_50",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "d3ea04c0592ae6689f516d51bb648d017a4c401334afc3a90d266bc3b971fee1",
+  "elapsed_seconds": 2.719,
+  "text": "{\"answer\": \"D\", \"justification\": \"As diretrizes atuais de rastreamento de câncer de próstata (como as da SBC/SBM ou diretrizes internacionais) enfatizam a individualização da decisão, especialmente em homens sem fatores de risco significativos (como histórico familiar ou comorbidades). O rastreamento deve ser uma conversa informada entre médico e paciente, ponderando os riscos (diagnóstico falso-positivo, sobretratamento) e os benefícios. A conduta correta não é um protocolo rígido (como PSA + toque imediato), mas sim um diálogo compartilhado, respeitando a preferência inicial do paciente por exames laboratoriais, mas sempre contextualizando os riscos e benefícios de ambos os métodos (PSA e toque retal) antes de prosseguir com qualquer exame.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "As diretrizes atuais de rastreamento de câncer de próstata (como as da SBC/SBM ou diretrizes internacionais) enfatizam a individualização da decisão, especialmente em homens sem fatores de risco significativos (como histórico familiar ou comorbidades). O rastreamento deve ser uma conversa informada entre médico e paciente, ponderando os riscos (diagnóstico falso-positivo, sobretratamento) e os benefícios. A conduta correta não é um protocolo rígido (como PSA + toque imediato), mas sim um diálogo compartilhado, respeitando a preferência inicial do paciente por exames laboratoriais, mas sempre contextualizando os riscos e benefícios de ambos os métodos (PSA e toque retal) antes de prosseguir com qualquer exame.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-2a3d21ca-6e89-4ae0-94e8-82e4b6e01ff7",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 336,
+    "total_tokens": 503,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

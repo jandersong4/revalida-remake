@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:10.577426+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_62",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "377aad3975a6489a41d2b2998e4a47cef141cc4df05cb9f2d21efd590928bd15",
+  "elapsed_seconds": 2.695,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de morte domiciliar, sem histórico de assistência médica recente e com sintomas prévios (febre e mal-estar), a conduta correta não é simplesmente emitir um atestado de óbito pela equipe médica, pois há necessidade de investigação da causa da morte. O Serviço de Verificação de Óbito (SVO) é o órgão responsável por verificar a causa da morte em casos não claros ou suspeitos, realizando a avaliação clínica e, se necessário, a necrópsia, e emitindo o atestado de óbito. O IML (alternativa B) é acionado em casos de suspeita de violência, acidentes ou quando o SVO não é suficiente, mas o SVO é a porta de entrada primária para mortes não esclarecidas em ambiente domiciliar.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de morte domiciliar, sem histórico de assistência médica recente e com sintomas prévios (febre e mal-estar), a conduta correta não é simplesmente emitir um atestado de óbito pela equipe médica, pois há necessidade de investigação da causa da morte. O Serviço de Verificação de Óbito (SVO) é o órgão responsável por verificar a causa da morte em casos não claros ou suspeitos, realizando a avaliação clínica e, se necessário, a necrópsia, e emitindo o atestado de óbito. O IML (alternativa B) é acionado em casos de suspeita de violência, acidentes ou quando o SVO não é suficiente, mas o SVO é a porta de entrada primária para mortes não esclarecidas em ambiente domiciliar.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-51b9ec48-0536-47d4-b318-59e15130d734",
+  "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 374,
+    "total_tokens": 555,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

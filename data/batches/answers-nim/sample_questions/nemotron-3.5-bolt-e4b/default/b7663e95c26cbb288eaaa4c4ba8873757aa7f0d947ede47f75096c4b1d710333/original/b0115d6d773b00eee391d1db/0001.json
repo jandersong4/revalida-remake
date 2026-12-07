@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T10:57:54.368983+00:00",
+  "version": "original",
+  "question_id": "revalida_2024_51",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9cc8a10f3270e610f3511625156bbe8a83ec5f5dda08bea7e36e7948674072e6",
+  "elapsed_seconds": 4.026,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (parada cardiorrespiratória, dessaturação, apneia, turgência jugular, ausência de expansibilidade em hemitórax direito e timpanismo à percussão) é altamente sugestivo de pneumotórax hipertensivo. O pneumotórax hipertensivo é uma emergência médica que causa colapso pulmonar e impede o retorno venoso ao coração, levando à instabilidade hemodinâmica e parada cardiorrespiratória, mesmo em FA com alta resposta ventricular. A conduta imediata e salvadora de vidas é a descompressão imediata, que é realizada por toracocentese de alívio (geralmente no 2º espaço intercostal na linha hemiclavicular ou, conforme a descrição, no 5º espaço intercostal direito, se for o local de acesso escolhido para descompressão). A cardioversão (A) é inadequada pois a causa da parada não é primariamente a FA, mas sim o pneumotórax hipertensivo. A amiodarona (C) não é a prioridade imediata, e a esternotomia (D) é um procedimento invasivo reservado para falha de outras medidas, não sendo a primeira linha para pneumotórax hipertensivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (parada cardiorrespiratória, dessaturação, apneia, turgência jugular, ausência de expansibilidade em hemitórax direito e timpanismo à percussão) é altamente sugestivo de pneumotórax hipertensivo. O pneumotórax hipertensivo é uma emergência médica que causa colapso pulmonar e impede o retorno venoso ao coração, levando à instabilidade hemodinâmica e parada cardiorrespiratória, mesmo em FA com alta resposta ventricular. A conduta imediata e salvadora de vidas é a descompressão imediata, que é realizada por toracocentese de alívio (geralmente no 2º espaço intercostal na linha hemiclavicular ou, conforme a descrição, no 5º espaço intercostal direito, se for o local de acesso escolhido para descompressão). A cardioversão (A) é inadequada pois a causa da parada não é primariamente a FA, mas sim o pneumotórax hipertensivo. A amiodarona (C) não é a prioridade imediata, e a esternotomia (D) é um procedimento invasivo reservado para falha de outras medidas, não sendo a primeira linha para pneumotórax hipertensivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d4ce621c-1425-4d9d-9e05-037fc4c86855",
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 418,
+    "total_tokens": 702,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

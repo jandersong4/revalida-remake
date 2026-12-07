@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:40:55.112629+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_20",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "0faec7978e2561f565645123325f7850430c58dfc2115c9b52d91395fe16e310",
+  "elapsed_seconds": 2.076,
+  "text": "{\"answer\": \"B\", \"justification\": \"O modelo de mudança de comportamento (Prochaska e DiClemente) descreve estágios: Pré-contemplação (não vê problema), Contemplação (reconhece o problema, mas está ambivalente), Preparação (planeja a mudança), Ação (está mudando) e Manutenção. O paciente relata que a prática começou como distração, admite dificuldades de controle e reconhece as consequências (impacto familiar e financeiro), mas ainda não demonstra um plano concreto ou um compromisso firme de mudança imediata, indicando ambivalência. A opção B ('Contemplação') se encaixa melhor, pois ele admite o problema, mas a descrição não aponta para um planejamento ativo (A ou D) nem para a negação (C).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O modelo de mudança de comportamento (Prochaska e DiClemente) descreve estágios: Pré-contemplação (não vê problema), Contemplação (reconhece o problema, mas está ambivalente), Preparação (planeja a mudança), Ação (está mudando) e Manutenção. O paciente relata que a prática começou como distração, admite dificuldades de controle e reconhece as consequências (impacto familiar e financeiro), mas ainda não demonstra um plano concreto ou um compromisso firme de mudança imediata, indicando ambivalência. A opção B ('Contemplação') se encaixa melhor, pois ele admite o problema, mas a descrição não aponta para um planejamento ativo (A ou D) nem para a negação (C).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-e4b46234-3c6d-406a-8d96-5ac9bf0d3ce7",
+  "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 406,
+    "total_tokens": 579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

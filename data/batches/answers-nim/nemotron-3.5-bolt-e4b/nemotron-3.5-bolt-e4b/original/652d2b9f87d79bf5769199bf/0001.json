@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:41:16.172638+00:00",
+  "version": "original",
+  "question_id": "revalida_2025_44",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "60adff69028e8091c3dd41e6f0d471443232f808fd100ae93c2a5cbacb9a64a0",
+  "elapsed_seconds": 3.159,
+  "text": "{\"answer\": \"D\", \"justification\": \"O paciente é Rh negativo (A negativo) e o teste de Coombs indireto é positivo, indicando sensibilização ou aloimunização materna (presença de anticorpos anti-Rh circulantes). O sangramento vaginal em gestação de 13 semanas, com colo fechado, requer avaliação obstétrica, mas o achado laboratorial positivo exige manejo profilático. A conduta correta não é apenas tratar a gestação (o sangramento deve ser investigado, mas não é a prioridade imediata do Coombs positivo), nem apenas administrar imunoglobulina imediatamente (a profilaxia com anti-D é geralmente indicada após eventos de risco ou em gestações com evidência de aloimunização, mas o manejo geral é o acompanhamento especializado). A opção D, encaminhar ao pré-natal de alto risco e indicar monitoramento por aloimunização, é a mais completa e segura, pois reconhece a necessidade de acompanhamento especializado para monitorar a evolução da aloimunização fetal e definir a necessidade de intervenções futuras, em vez de tomar uma medida terapêutica isolada (B) ou apenas repetir exames sem plano de manejo (C). A opção A é incorreta, pois sangramento leve em 13 semanas não implica inviabilidade imediata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O paciente é Rh negativo (A negativo) e o teste de Coombs indireto é positivo, indicando sensibilização ou aloimunização materna (presença de anticorpos anti-Rh circulantes). O sangramento vaginal em gestação de 13 semanas, com colo fechado, requer avaliação obstétrica, mas o achado laboratorial positivo exige manejo profilático. A conduta correta não é apenas tratar a gestação (o sangramento deve ser investigado, mas não é a prioridade imediata do Coombs positivo), nem apenas administrar imunoglobulina imediatamente (a profilaxia com anti-D é geralmente indicada após eventos de risco ou em gestações com evidência de aloimunização, mas o manejo geral é o acompanhamento especializado). A opção D, encaminhar ao pré-natal de alto risco e indicar monitoramento por aloimunização, é a mais completa e segura, pois reconhece a necessidade de acompanhamento especializado para monitorar a evolução da aloimunização fetal e definir a necessidade de intervenções futuras, em vez de tomar uma medida terapêutica isolada (B) ou apenas repetir exames sem plano de manejo (C). A opção A é incorreta, pois sangramento leve em 13 semanas não implica inviabilidade imediata.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-c0a54a9b-f57b-4000-8d8f-1ac957a87721",
+  "usage": {
+    "completion_tokens": 278,
+    "prompt_tokens": 354,
+    "total_tokens": 632,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

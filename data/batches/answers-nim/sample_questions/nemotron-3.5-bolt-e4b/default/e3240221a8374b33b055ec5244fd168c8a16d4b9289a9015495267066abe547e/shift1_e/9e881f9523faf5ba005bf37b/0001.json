@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:38.732619+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2023_14",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8101179c6b9a25726a63492b98ba70e0bb447e578aacbc9fb182315b57e1d17a",
+  "elapsed_seconds": 2.988,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico descrito (úlcera genital indolor, seguida por linfadenopatia inguinal dolorosa e supurativa, com sinais de fistulização, após relação sexual desprotegida) é altamente sugestivo de Linfogranuloma Venéreo (LGV), causado por *Chlamydia trachomatis* (serovares L1, L2, L3). A sífilis primária (A) apresenta úlcera indolor (cancro duro), mas a evolução para linfadenopatia supurativa e fistulização é mais característica do LGV. A vulvite herpética (B) é tipicamente vesicular/ulcerativa, mas não evolui primariamente para linfadenopatia supurativa inguinal desta forma. A hidradenite supurativa (C) é uma doença inflamatória crônica, não primariamente associada a infecção sexual recente. Portanto, o LGV (D) é o diagnóstico mais compatível com a evolução clínica apresentada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico descrito (úlcera genital indolor, seguida por linfadenopatia inguinal dolorosa e supurativa, com sinais de fistulização, após relação sexual desprotegida) é altamente sugestivo de Linfogranuloma Venéreo (LGV), causado por *Chlamydia trachomatis* (serovares L1, L2, L3). A sífilis primária (A) apresenta úlcera indolor (cancro duro), mas a evolução para linfadenopatia supurativa e fistulização é mais característica do LGV. A vulvite herpética (B) é tipicamente vesicular/ulcerativa, mas não evolui primariamente para linfadenopatia supurativa inguinal desta forma. A hidradenite supurativa (C) é uma doença inflamatória crônica, não primariamente associada a infecção sexual recente. Portanto, o LGV (D) é o diagnóstico mais compatível com a evolução clínica apresentada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5dcbc3ff-7a2b-431f-a30d-94c64ea00cf1",
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 313,
+    "total_tokens": 534,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

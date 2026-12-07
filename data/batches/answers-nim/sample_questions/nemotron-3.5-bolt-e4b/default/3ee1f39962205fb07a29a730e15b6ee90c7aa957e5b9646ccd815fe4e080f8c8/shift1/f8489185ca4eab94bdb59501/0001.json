@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:13:45.839108+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2024_36",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "9ad21a3d384fba8f7c8ed0f4cd898123e87b026a159d766e1c1febbdac8d5eba",
+  "elapsed_seconds": 4.267,
+  "text": "{\"answer\": \"C\", \"justification\": \"O escore de 32/40 no AUDIT indica um consumo de álcool grave e dependência. Os sintomas de abstinência (tremores, sudorese) e histórico de convulsões em abstinência são sinais de síndrome de abstinência alcoólica grave, que requer manejo médico imediato, frequentemente com benzodiazepínicos (para controle da abstinência e prevenir convulsões). O rastreamento é positivo. A abordagem deve incluir aconselhamento sobre riscos (como dirigir embriagado) e tratamento farmacológico. O dissulfiram é uma opção de tratamento de manutenção para dependência alcoólica, assim como os benzodiazepínicos são cruciais na fase de desintoxicação. As opções B e C diferem no uso de benzodiazepínicos. Embora naltrexona e acamprosato sejam usados na manutenção, os benzodiazepínicos são essenciais no contexto de abstinência com risco convulsivo. Portanto, a opção C abrange melhor a necessidade de manejo agudo (benzodiazepínicos) e tratamento de manutenção (dissulfiram) em um quadro grave.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O escore de 32/40 no AUDIT indica um consumo de álcool grave e dependência. Os sintomas de abstinência (tremores, sudorese) e histórico de convulsões em abstinência são sinais de síndrome de abstinência alcoólica grave, que requer manejo médico imediato, frequentemente com benzodiazepínicos (para controle da abstinência e prevenir convulsões). O rastreamento é positivo. A abordagem deve incluir aconselhamento sobre riscos (como dirigir embriagado) e tratamento farmacológico. O dissulfiram é uma opção de tratamento de manutenção para dependência alcoólica, assim como os benzodiazepínicos são cruciais na fase de desintoxicação. As opções B e C diferem no uso de benzodiazepínicos. Embora naltrexona e acamprosato sejam usados na manutenção, os benzodiazepínicos são essenciais no contexto de abstinência com risco convulsivo. Portanto, a opção C abrange melhor a necessidade de manejo agudo (benzodiazepínicos) e tratamento de manutenção (dissulfiram) em um quadro grave.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-1c2d20a1-03d6-447a-a163-9ed116125319",
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 400,
+    "total_tokens": 642,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

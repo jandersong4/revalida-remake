@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:22:06.530190+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_82",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "4bd39271c7f917483a5135826fcd8fd4627b25cbe980e53d1e821eb1e8331abb",
+  "elapsed_seconds": 6.109,
+  "text": "{\"answer\": \"E\", \"justification\": \"O caso descreve uma úlcera péptica gástrica tipo 2 (sangramento maciço refratário ao tratamento endoscópico inicial, incluindo injeção de adrenalina e eletrocoagulação). Quando o sangramento é maciço, instável hemodinamicamente e refratário a múltiplas tentativas endoscópicas, o manejo subsequente deve ser guiado pela estabilização hemodinâmica (transfusões, suporte intensivo) e, se persistir o risco de morte, por intervenções mais avançadas, como terapia endoscópica avançada (ex: clipagem, coagulação avançada) ou, em último caso, cirurgia (ex: clipagem cirúrgica, hemostasia cirúrgica). A gastrectomia total (A) é um procedimento radical e não é o tratamento de primeira linha para sangramento refratário. A antrectomia e vagotomia (B) são procedimentos mais complexos e não são o padrão imediato. O tratamento clínico com IBP venoso (C) é insuficiente para um sangramento maciço e instável. O tratamento endoscópico (D) já foi tentado repetidamente sem sucesso. Portanto, a conduta correta não se limita a uma única opção listada, mas sim a uma abordagem escalonada que pode incluir reavaliação endoscópica avançada, terapia medicamentosa de resgate (ex: somatostatina, octreotida) e, se falhar, intervenção cirúrgica de controle de sangramento, e não necessariamente uma gastrectomia total.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "E",
+  "justification": "O caso descreve uma úlcera péptica gástrica tipo 2 (sangramento maciço refratário ao tratamento endoscópico inicial, incluindo injeção de adrenalina e eletrocoagulação). Quando o sangramento é maciço, instável hemodinamicamente e refratário a múltiplas tentativas endoscópicas, o manejo subsequente deve ser guiado pela estabilização hemodinâmica (transfusões, suporte intensivo) e, se persistir o risco de morte, por intervenções mais avançadas, como terapia endoscópica avançada (ex: clipagem, coagulação avançada) ou, em último caso, cirurgia (ex: clipagem cirúrgica, hemostasia cirúrgica). A gastrectomia total (A) é um procedimento radical e não é o tratamento de primeira linha para sangramento refratário. A antrectomia e vagotomia (B) são procedimentos mais complexos e não são o padrão imediato. O tratamento clínico com IBP venoso (C) é insuficiente para um sangramento maciço e instável. O tratamento endoscópico (D) já foi tentado repetidamente sem sucesso. Portanto, a conduta correta não se limita a uma única opção listada, mas sim a uma abordagem escalonada que pode incluir reavaliação endoscópica avançada, terapia medicamentosa de resgate (ex: somatostatina, octreotida) e, se falhar, intervenção cirúrgica de controle de sangramento, e não necessariamente uma gastrectomia total.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-88d2e4d3-176c-4b8b-9c99-8171164f60de",
+  "usage": {
+    "completion_tokens": 353,
+    "prompt_tokens": 345,
+    "total_tokens": 698,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:13.499573+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_28",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5e1aa5fd5f23093bc99412adafa3956310981d6e09b24e3d6c0ab54d6d38a531",
+  "elapsed_seconds": 1.793,
+  "text": "{\"answer\": \"D\", \"justification\": \"As curvas de crescimento da OMS definem categorias de desnutrição com base em percentis. Um peso abaixo do percentil 3 para a idade é classificado como peso muito baixo para a idade, indicando desnutrição grave ou moderada, dependendo da avaliação completa (como altura/comprimento para idade). As outras opções (A, B e C) não correspondem à gravidade indicada pelo percentil 3.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "As curvas de crescimento da OMS definem categorias de desnutrição com base em percentis. Um peso abaixo do percentil 3 para a idade é classificado como peso muito baixo para a idade, indicando desnutrição grave ou moderada, dependendo da avaliação completa (como altura/comprimento para idade). As outras opções (A, B e C) não correspondem à gravidade indicada pelo percentil 3.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-445963fe-a100-420e-837b-2d5e5b00441f",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 232,
+    "total_tokens": 334,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2021_85",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "e9d8cab74a44d264f8a09af2a79f44631bbbb64075d0faf6d4a4261b7170c7a8",
+  "timestamp": "2026-11-27T13:55:11.043202+00:00",
+  "raw_response": {
+    "id": "chatcmpl-ec643952-e13f-4004-a6dc-9581e449f756",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Mulher, 28 anos de idade, professora, com 2 gestações anteriores, sendo um parto normal e um aborto espontâneo anteriormente. Tem um filho de 7 anos de idade de outro relacionamento. Há 2 anos está casada com homem de 35 anos, sem filhos. Ambos sem antecedentes patológicos significativos. Referem que há vários anos não procuram assistência com a equipe de saúde. Considerando o rastreamento preventivo adequado para esta paciente no contexto da atenção primária à saúde, qual conduta é prioritária?\\nA) coleta de exame citopatológico cervicovaginal para prevenção do câncer de colo uterino.\\nB) dosagem sérica de folato para prevenção de defeitos de fechamento do tubo neural.\\nC) teste oral de tolerância à glicose para descartar diabetes mellitus prévio à gestação.\\nD) dosagens hormonais de progesterona e estradiol para avaliação do ciclo menstrual e ovulação.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787712,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 207,
+      "prompt_tokens": 413,
+      "total_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-ec643952-e13f-4004-a6dc-9581e449f756",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Mulher, 28 anos de idade, professora, com 2 gestações anteriores, sendo um parto normal e um aborto espontâneo anteriormente. Tem um filho de 7 anos de idade de outro relacionamento. Há 2 anos está casada com homem de 35 anos, sem filhos. Ambos sem antecedentes patológicos significativos. Referem que há vários anos não procuram assistência com a equipe de saúde. Considerando o rastreamento preventivo adequado para esta paciente no contexto da atenção primária à saúde, qual conduta é prioritária?\\nA) coleta de exame citopatológico cervicovaginal para prevenção do câncer de colo uterino.\\nB) dosagem sérica de folato para prevenção de defeitos de fechamento do tubo neural.\\nC) teste oral de tolerância à glicose para descartar diabetes mellitus prévio à gestação.\\nD) dosagens hormonais de progesterona e estradiol para avaliação do ciclo menstrual e ovulação.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 413,
+    "total_tokens": 620,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

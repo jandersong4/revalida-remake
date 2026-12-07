@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:46:10.663201+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_38",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "3b5d82d8631f2a9776d077996c342ee996f3e71cb2aa1783e42da5cf7066b95e",
+  "elapsed_seconds": 3.717,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um adolescente com quadro clássico de mononucleose infecciosa (febre, fadiga, exsudato amigdaliano, linfadenopatia cervical, petéquias no palato e aumento discreto do baço). A complicação descrita — urina escura (sugestão de rabdomiólise) associada a fraqueza muscular progressiva nos membros inferiores — é consistente com a síndrome de Guillain-Barré, que pode ser desencadeada por infecções virais, incluindo o vírus da mononucleose. As outras alternativas são incorretas: a escarlatina não causa fraqueza muscular progressiva; a doença de Kawasaki afeta principalmente crianças menores e apresenta febre prolongada com exantema e alterações mucosas, sem linfadenopatia cervical posterior predominante; o sarampo pode causar panencefalite esclerosante subaguda, mas o quadro agudo com linfadenopatia e exsudato amigdalino é típico de mononucleose.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um adolescente com quadro clássico de mononucleose infecciosa (febre, fadiga, exsudato amigdaliano, linfadenopatia cervical, petéquias no palato e aumento discreto do baço). A complicação descrita — urina escura (sugestão de rabdomiólise) associada a fraqueza muscular progressiva nos membros inferiores — é consistente com a síndrome de Guillain-Barré, que pode ser desencadeada por infecções virais, incluindo o vírus da mononucleose. As outras alternativas são incorretas: a escarlatina não causa fraqueza muscular progressiva; a doença de Kawasaki afeta principalmente crianças menores e apresenta febre prolongada com exantema e alterações mucosas, sem linfadenopatia cervical posterior predominante; o sarampo pode causar panencefalite esclerosante subaguda, mas o quadro agudo com linfadenopatia e exsudato amigdalino é típico de mononucleose.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-d6474400-4345-406c-80f6-db8c311519e6",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 371,
+    "total_tokens": 606,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

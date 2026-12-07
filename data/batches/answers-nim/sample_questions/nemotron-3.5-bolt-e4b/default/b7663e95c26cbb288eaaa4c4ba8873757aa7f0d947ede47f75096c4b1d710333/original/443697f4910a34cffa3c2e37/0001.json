@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:01:19.271687+00:00",
+  "version": "original",
+  "question_id": "revalida_2022_38",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "080b4f0ee5e0ad8daa282f0a8319febb9ed20c08ddf3c0f5fe8e6e31a0c13d8a",
+  "elapsed_seconds": 4.198,
+  "text": "{\"answer\": \"D\", \"justification\": \"O protocolo de tratamento de mal epiléptico, após a falha da primeira linha (benzodiazepínicos, como diazepam), segue com agentes de segunda linha. A fenitoína (hidantoína) foi iniciada, mas se não houver reversão, o próximo passo geralmente envolve outros anticonvulsivantes de segunda linha, como o fenobarbital. O fenobarbital sódico é uma opção nesse contexto. O principal risco associado ao uso de fenobarbital é a depressão respiratória, devido aos seus efeitos sedativos e depressores do SNC. As outras opções estão incorretas: Tiopental (A) é um barbitúrico de indução, não a segunda linha padrão para mal epiléptico; Midazolam (B) é um benzodiazepínico, já utilizado; Propofol (C) é um agente anestésico/sedativo potente, e a instabilidade hemodinâmica é um risco, mas o fenobarbital é mais classicamente associado à depressão respiratória como risco primário em protocolos de segunda linha, e não o propofol em um cenário de mal epiléptico não responsivo a benzodiazepínicos. Portanto, Fenobarbital sódico com risco de depressão respiratória é a sequência mais adequada no contexto do protocolo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O protocolo de tratamento de mal epiléptico, após a falha da primeira linha (benzodiazepínicos, como diazepam), segue com agentes de segunda linha. A fenitoína (hidantoína) foi iniciada, mas se não houver reversão, o próximo passo geralmente envolve outros anticonvulsivantes de segunda linha, como o fenobarbital. O fenobarbital sódico é uma opção nesse contexto. O principal risco associado ao uso de fenobarbital é a depressão respiratória, devido aos seus efeitos sedativos e depressores do SNC. As outras opções estão incorretas: Tiopental (A) é um barbitúrico de indução, não a segunda linha padrão para mal epiléptico; Midazolam (B) é um benzodiazepínico, já utilizado; Propofol (C) é um agente anestésico/sedativo potente, e a instabilidade hemodinâmica é um risco, mas o fenobarbital é mais classicamente associado à depressão respiratória como risco primário em protocolos de segunda linha, e não o propofol em um cenário de mal epiléptico não responsivo a benzodiazepínicos. Portanto, Fenobarbital sódico com risco de depressão respiratória é a sequência mais adequada no contexto do protocolo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3a9808a9-25dd-44da-8b19-69ecbc0bed2e",
+  "usage": {
+    "completion_tokens": 280,
+    "prompt_tokens": 474,
+    "total_tokens": 754,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

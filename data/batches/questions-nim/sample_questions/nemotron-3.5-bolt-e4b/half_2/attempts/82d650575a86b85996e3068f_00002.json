@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_44",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 2,
+  "attempt_in_pass": 2,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "329267b447ed29d6b062c7638aa78e9cd47119003409327f93bd4ef1196f7216",
+  "timestamp": "2026-11-27T14:15:21.758901+00:00",
+  "raw_response": {
+    "id": "chatcmpl-dccdce67-2b98-4c2e-9f12-f3ba900ca673",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"A paciente em questão também relata histórico de trombose venosa profunda (TVP) em membro inferior esquerdo há 5 anos, sem recorrência. Ela tem como antecedentes relevantes ser multigesta (2 partos normais, o último há 3 anos) e apresenta quadro de convulsões tônico-cônicas controladas com o uso de anticonvulsivante fenitoína 300 mg ao dia. Diante desse quadro clínico, a orientação que deve ser dada à paciente para corrigir o problema é\\nA) usar fármacos que reduzam o sangramento na fase dos sangramentos intermenstruais, por exemplo, anti-inflamatórios e/ou antifibrinolíticos.\\nB) voltar a fazer uso de CHO de dose maior, podendo ser o mesmo que usava antes (etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg).\\nC) inserir o Dispositivo Intrauterino (DIU), pois existe contraindicação ao uso de métodos hormonais estroprogestativos por via oral.\\nD) usar outro CHO com o progestógeno acetato de ciproterona, pois o gestodeno frequentemente se associa com maior risco de sangramentos intermenstruais.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795788921,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 269,
+      "prompt_tokens": 468,
+      "total_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-dccdce67-2b98-4c2e-9f12-f3ba900ca673",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"A paciente em questão também relata histórico de trombose venosa profunda (TVP) em membro inferior esquerdo há 5 anos, sem recorrência. Ela tem como antecedentes relevantes ser multigesta (2 partos normais, o último há 3 anos) e apresenta quadro de convulsões tônico-cônicas controladas com o uso de anticonvulsivante fenitoína 300 mg ao dia. Diante desse quadro clínico, a orientação que deve ser dada à paciente para corrigir o problema é\\nA) usar fármacos que reduzam o sangramento na fase dos sangramentos intermenstruais, por exemplo, anti-inflamatórios e/ou antifibrinolíticos.\\nB) voltar a fazer uso de CHO de dose maior, podendo ser o mesmo que usava antes (etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg).\\nC) inserir o Dispositivo Intrauterino (DIU), pois existe contraindicação ao uso de métodos hormonais estroprogestativos por via oral.\\nD) usar outro CHO com o progestógeno acetato de ciproterona, pois o gestodeno frequentemente se associa com maior risco de sangramentos intermenstruais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 269,
+    "prompt_tokens": 468,
+    "total_tokens": 737,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:42:43.701311+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2023_10",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "a6d1fe68e83473d80dc8c395af3d7df33981e2a71b4e5aad44500adb17cf55e5",
+  "elapsed_seconds": 3.342,
+  "text": "{\"answer\": \"A\", \"justification\": \"O tratamento padrão ouro para sífilis em gestantes, independentemente do estágio (primária, secundária ou latente, incluindo tardia), é a penicilina benzatina. Para sífilis latente tardia ou desconhecida em gestantes, a recomendação é administrar 1.200.000 UI de benzilpenicilina benzatina por via intramuscular, em dose única, a cada semana, totalizando 3 doses (ou 3 semanas de intervalo). O monitoramento do VDRL deve ser feito mensalmente. O critério de cura é a redução do título do VDRL em pelo menos uma diluição em relação ao título inicial (ex: de 1:32 para 1:16 ou inferior). As opções B, C e D apresentam esquemas de dosagem ou critérios de cura incorretos para o manejo obstétrico da sífilis.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O tratamento padrão ouro para sífilis em gestantes, independentemente do estágio (primária, secundária ou latente, incluindo tardia), é a penicilina benzatina. Para sífilis latente tardia ou desconhecida em gestantes, a recomendação é administrar 1.200.000 UI de benzilpenicilina benzatina por via intramuscular, em dose única, a cada semana, totalizando 3 doses (ou 3 semanas de intervalo). O monitoramento do VDRL deve ser feito mensalmente. O critério de cura é a redução do título do VDRL em pelo menos uma diluição em relação ao título inicial (ex: de 1:32 para 1:16 ou inferior). As opções B, C e D apresentam esquemas de dosagem ou critérios de cura incorretos para o manejo obstétrico da sífilis.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5f443f20-83ec-4abc-933b-0d0e8857b3ac",
+  "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 704,
+    "total_tokens": 906,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

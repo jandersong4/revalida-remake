@@ -1,0 +1,48 @@
+{
+  "provider": "maritaca",
+  "model": "sabiazinho-4",
+  "temperature": 0,
+  "completed": [
+    {
+      "version": "original_e",
+      "input": "data/tests/2025/original question_E.xlsx",
+      "input_sha256": "4643fb2d6be0d2cfe4aebc4b91152a7ab58a875be155217bfcb8980b72de7895",
+      "result": "data/results/2025/Sabiazinho 4/sabiazinho-4_original_e.xlsx",
+      "result_sha256": "87980e216baa608f5fe65c27efc1098c03d095db03c74affdccbe1d8350ca7b5",
+      "rows": 85
+    },
+    {
+      "version": "shift1",
+      "input": "data/tests/2025/GPT-4.1_shift_1.xlsx",
+      "input_sha256": "2d5a17676b7f772a49c6ffc7e85a5bb8a73054c7726cc130e8b68ffa6643191a",
+      "result": "data/results/2025/Sabiazinho 4/sabiazinho-4_shift1.xlsx",
+      "result_sha256": "a552b569b3f2a9c2a312ba97626b8e39ec97c6cdcd305652af3b7613abde88ab",
+      "rows": 85
+    },
+    {
+      "version": "from_answers",
+      "input": "data/tests/2025/GPT-4.1_from_answers.xlsx",
+      "input_sha256": "38cc76c2b81082073afe99ca88e8d08def4c1ee2e2906c7d7f702057eda116c9",
+      "result": "data/results/2025/Sabiazinho 4/sabiazinho-4_from_answers.xlsx",
+      "result_sha256": "4f229c4566f00a2194b697eb86d2b9963ad300d6c3a9199e53caef7f15e0ab8f",
+      "rows": 85
+    },
+    {
+      "version": "original",
+      "input": "data/tests/2025/original question.xlsx",
+      "input_sha256": "8e92cefe8c31e17da9f248217271e0b00bb2fbe83d82aae099fc40a09989d38f",
+      "result": "data/results/2025/Sabiazinho 4/sabiazinho-4_original.xlsx",
+      "result_sha256": "f688ade63e0751fe15b811fff0e4e7005443c250232d2fdc5d23476d8d15494a",
+      "rows": 85
+    },
+    {
+      "version": "shift1_e",
+      "input": "data/tests/2025/GPT-4.1_shift_1_E.xlsx",
+      "input_sha256": "de2fcb69a5f5ce8e06f7a497828952b2a5050855ccb6c6ad58a3093a47c83d23",
+      "result": "data/results/2025/Sabiazinho 4/sabiazinho-4_shift1_e.xlsx",
+      "result_sha256": "04beb5bcd1cddc66e28b754646475253753b36999c4c3b451c42811ed06198ba",
+      "rows": 85
+    }
+  ],
+  "failures": {}
+}

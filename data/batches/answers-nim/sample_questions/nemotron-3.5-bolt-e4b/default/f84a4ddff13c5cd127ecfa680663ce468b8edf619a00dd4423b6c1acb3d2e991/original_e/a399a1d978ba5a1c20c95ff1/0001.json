@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:10:42.727826+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_89",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "624e2d6fede36a5f2edf2c3b85ef76cef0c82ca5bb28c1b22ec0945d46241e70",
+  "elapsed_seconds": 8.867,
+  "text": "{\"answer\": \"C\", \"justification\": \"A paciente apresenta sangramento menstrual aumentado (menorragia), com ciclos de 10 dias, há 8 meses, e está gestante (embora o sangramento seja um sintoma que precisa ser avaliado no contexto gestacional, a questão pede a terapêutica a longo prazo para a alteração menstrual). No entanto, a questão contém uma contradição: 'considerando a maior redução de sangramento', mas o relato descreve *aumento* progressivo do volume e número de dias de sangramento (menorragia). Assumindo que a intenção da questão é tratar a **menorragia** (sangramento excessivo), as opções A, B e D são tratamentos sintomáticos ou para causas específicas (como disfunção endometrial ou miomas, não descritos). O anticoncepcional oral combinado (COC) é o tratamento de primeira linha a longo prazo para a maioria das causas de menorragia em mulheres em idade reprodutiva, pois regulariza o ciclo e reduz o fluxo. O SIU com levonorgestrel (D) também é eficaz, mas o COC é frequentemente preferido inicialmente, dependendo da necessidade de contracepção. A opção C é a mais robusta para controle a longo prazo da menorragia. É crucial notar que, estando gestante (G2P2), qualquer terapia hormonal (C ou D) deve ser **contraindicada** durante a gestação. Se a paciente está *atualmente* gestante (G2P2), o sangramento deve ser investigado como ameaça de aborto ou complicação gestacional, e não tratado com contraceptivos. Contudo, se a pergunta se refere ao manejo da **menorragia crônica** *fora* da gestação ou se a gestação é um dado clínico que não anula a necessidade de tratamento da menorragia a longo prazo (o que é clinicamente incorreto), o COC é o padrão ouro para controle a longo prazo da menorragia. Dada a ambiguidade e a contradição (gestação vs. terapia a longo prazo para menorragia), e assumindo que a questão foca no manejo da menorragia crônica, o COC é a resposta mais provável em um contexto de prova, apesar da contraindicação gestacional. Se a gestação for o estado atual, nenhuma terapia hormonal é indicada. Se a questão pressupõe que a menorragia é o foco principal e a gestação é um dado secundário ou incorreto no contexto da pergunta terapêutica, C é a melhor opção de longo prazo para menorragia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A paciente apresenta sangramento menstrual aumentado (menorragia), com ciclos de 10 dias, há 8 meses, e está gestante (embora o sangramento seja um sintoma que precisa ser avaliado no contexto gestacional, a questão pede a terapêutica a longo prazo para a alteração menstrual). No entanto, a questão contém uma contradição: 'considerando a maior redução de sangramento', mas o relato descreve *aumento* progressivo do volume e número de dias de sangramento (menorragia). Assumindo que a intenção da questão é tratar a **menorragia** (sangramento excessivo), as opções A, B e D são tratamentos sintomáticos ou para causas específicas (como disfunção endometrial ou miomas, não descritos). O anticoncepcional oral combinado (COC) é o tratamento de primeira linha a longo prazo para a maioria das causas de menorragia em mulheres em idade reprodutiva, pois regulariza o ciclo e reduz o fluxo. O SIU com levonorgestrel (D) também é eficaz, mas o COC é frequentemente preferido inicialmente, dependendo da necessidade de contracepção. A opção C é a mais robusta para controle a longo prazo da menorragia. É crucial notar que, estando gestante (G2P2), qualquer terapia hormonal (C ou D) deve ser **contraindicada** durante a gestação. Se a paciente está *atualmente* gestante (G2P2), o sangramento deve ser investigado como ameaça de aborto ou complicação gestacional, e não tratado com contraceptivos. Contudo, se a pergunta se refere ao manejo da **menorragia crônica** *fora* da gestação ou se a gestação é um dado clínico que não anula a necessidade de tratamento da menorragia a longo prazo (o que é clinicamente incorreto), o COC é o padrão ouro para controle a longo prazo da menorragia. Dada a ambiguidade e a contradição (gestação vs. terapia a longo prazo para menorragia), e assumindo que a questão foca no manejo da menorragia crônica, o COC é a resposta mais provável em um contexto de prova, apesar da contraindicação gestacional. Se a gestação for o estado atual, nenhuma terapia hormonal é indicada. Se a questão pressupõe que a menorragia é o foco principal e a gestação é um dado secundário ou incorreto no contexto da pergunta terapêutica, C é a melhor opção de longo prazo para menorragia.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-f20d8894-3e73-447a-9cd2-73ad6a45e9db",
+  "usage": {
+    "completion_tokens": 550,
+    "prompt_tokens": 396,
+    "total_tokens": 946,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 288
+    }
+  }
+}

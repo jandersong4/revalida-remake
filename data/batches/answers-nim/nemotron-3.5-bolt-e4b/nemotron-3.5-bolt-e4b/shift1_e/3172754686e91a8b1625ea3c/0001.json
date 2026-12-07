@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:29.324350+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_78",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "23505d325a2501c2f81b52b19af82654d285fcdfd4d41469a75253147239ad70",
+  "elapsed_seconds": 4.017,
+  "text": "{\"answer\": \"A\", \"justification\": \"O quadro clínico apresentado (febre alta persistente por 6 dias, conjuntivite não purulenta, lábios rachados e hiperemiados, língua em 'framboesa', linfadenopatia cervical, descamação periungueal nas mãos e pés, edema e artralgia em grandes articulações, sem púrpura palpável) é altamente sugestivo de Doença de Kawasaki. A Doença de Kawasaki é caracterizada por febre prolongada (>5 dias) e pelo envolvimento de pelo menos quatro dos cinco critérios principais: conjuntivite, alteração oral (lábios/língua), linfadenopatia cervical, rash/descamação e envolvimento articular/extremidades. A alternativa A justifica corretamente a hipótese pela presença de febre e envolvimento articular, sendo o diagnóstico mais provável entre as opções apresentadas, diferentemente da Artrite Reumatoide Juvenil (que não explica a febre alta persistente e os achados mucocutâneos típicos), Lúpus (que geralmente apresenta púrpura e envolvimento renal/sistêmico mais grave) e Vasculite por IgA (que tipicamente cursa com púrpura palpável, dor abdominal e envolvimento renal, ausentes no caso).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O quadro clínico apresentado (febre alta persistente por 6 dias, conjuntivite não purulenta, lábios rachados e hiperemiados, língua em 'framboesa', linfadenopatia cervical, descamação periungueal nas mãos e pés, edema e artralgia em grandes articulações, sem púrpura palpável) é altamente sugestivo de Doença de Kawasaki. A Doença de Kawasaki é caracterizada por febre prolongada (>5 dias) e pelo envolvimento de pelo menos quatro dos cinco critérios principais: conjuntivite, alteração oral (lábios/língua), linfadenopatia cervical, rash/descamação e envolvimento articular/extremidades. A alternativa A justifica corretamente a hipótese pela presença de febre e envolvimento articular, sendo o diagnóstico mais provável entre as opções apresentadas, diferentemente da Artrite Reumatoide Juvenil (que não explica a febre alta persistente e os achados mucocutâneos típicos), Lúpus (que geralmente apresenta púrpura e envolvimento renal/sistêmico mais grave) e Vasculite por IgA (que tipicamente cursa com púrpura palpável, dor abdominal e envolvimento renal, ausentes no caso).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-a4e22a9d-317c-4cfc-8efd-973f4610e735",
+  "usage": {
+    "completion_tokens": 279,
+    "prompt_tokens": 372,
+    "total_tokens": 651,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

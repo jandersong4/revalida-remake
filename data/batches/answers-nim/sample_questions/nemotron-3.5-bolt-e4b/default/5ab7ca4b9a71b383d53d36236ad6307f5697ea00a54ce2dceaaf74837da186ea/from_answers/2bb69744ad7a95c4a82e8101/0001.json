@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:31:04.598377+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2022_16",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "e067f59a999c3f2ba0359973ea42d85d70bfa7f82aeb57d271e34233ed643cd9",
+  "elapsed_seconds": 3.889,
+  "text": "{\"answer\": \"D\", \"justification\": \"O quadro clínico (icterícia, astenia, náuseas, vômitos, dor abdominal difusa, hepatomegalia dolorosa) associado aos achados laboratoriais (elevação importante de transaminases e bilirrubina total de 8 mg/dL) e, crucialmente, à sorologia positiva para anticorpos IgM contra o vírus da hepatite A, confirma o diagnóstico de hepatite aguda viral (especificamente Hepatite A). A leptospirose (A) pode causar icterícia e hepatite, mas o diagnóstico é baseado em sorologia específica e não em IgM anti-HAV. A mononucleose (B) geralmente causa linfadenopatia e febre, e não é primariamente caracterizada por elevação tão acentuada de transaminases como na hepatite viral. A colecistite aguda (C) tipicamente causa dor no quadrante superior direito, sinais de irritação peritoneal e elevação de enzimas pancreáticas/bilirrubinas, mas não é o diagnóstico primário quando há confirmação sorológica de hepatite A.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "O quadro clínico (icterícia, astenia, náuseas, vômitos, dor abdominal difusa, hepatomegalia dolorosa) associado aos achados laboratoriais (elevação importante de transaminases e bilirrubina total de 8 mg/dL) e, crucialmente, à sorologia positiva para anticorpos IgM contra o vírus da hepatite A, confirma o diagnóstico de hepatite aguda viral (especificamente Hepatite A). A leptospirose (A) pode causar icterícia e hepatite, mas o diagnóstico é baseado em sorologia específica e não em IgM anti-HAV. A mononucleose (B) geralmente causa linfadenopatia e febre, e não é primariamente caracterizada por elevação tão acentuada de transaminases como na hepatite viral. A colecistite aguda (C) tipicamente causa dor no quadrante superior direito, sinais de irritação peritoneal e elevação de enzimas pancreáticas/bilirrubinas, mas não é o diagnóstico primário quando há confirmação sorológica de hepatite A.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6f0fb3c0-706f-4ca4-be82-1959f8f82e5e",
+  "usage": {
+    "completion_tokens": 237,
+    "prompt_tokens": 283,
+    "total_tokens": 520,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-12-02T01:20:29.216779+00:00",
+  "version": "new_original",
+  "question_id": "revalida_2021_86",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "5860e616452205e755075f8780c73e464d77e014a110b398c603b8e3fd0f9211",
+  "elapsed_seconds": 3.498,
+  "text": "{\"answer\": \"A\", \"justification\": \"A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica (febre intermitente, mal-estar, artralgias, sinovite, alopecia). Os exames laboratoriais confirmam a presença de atividade lúpica (FAN 1:640, anti-DNAds 1:240, hipocomplementemia C3 33 mg/dL) e manifestações orgânicas (anemia, plaquetopenia, envolvimento renal com hematúria e proteinúria, e tireoidite subclínica/hipotireoidismo leve - TSH 8 UI/mL). Além disso, há evidência de Síndrome do Anticorpo Antifosfolipídio (SAAF) devido à positividade para IgG anticardiolipina (12 GPL > 10 GPL). A combinação de Lúpus Eritematoso Sistêmico (LES) com critérios para SAAF é a melhor explicação diagnóstica, superando as outras opções. A opção C é incompleta, pois o LES é a doença primária, e não apenas o hipotireoidismo. A opção D é incorreta, pois o quadro é predominantemente autoimune (LES) e não primariamente infeccioso (sífilis, VDRL 1:4 é um título baixo e não confirma infecção ativa no contexto de LES).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "A paciente apresenta um quadro clínico sugestivo de doença autoimune sistêmica (febre intermitente, mal-estar, artralgias, sinovite, alopecia). Os exames laboratoriais confirmam a presença de atividade lúpica (FAN 1:640, anti-DNAds 1:240, hipocomplementemia C3 33 mg/dL) e manifestações orgânicas (anemia, plaquetopenia, envolvimento renal com hematúria e proteinúria, e tireoidite subclínica/hipotireoidismo leve - TSH 8 UI/mL). Além disso, há evidência de Síndrome do Anticorpo Antifosfolipídio (SAAF) devido à positividade para IgG anticardiolipina (12 GPL > 10 GPL). A combinação de Lúpus Eritematoso Sistêmico (LES) com critérios para SAAF é a melhor explicação diagnóstica, superando as outras opções. A opção C é incompleta, pois o LES é a doença primária, e não apenas o hipotireoidismo. A opção D é incorreta, pois o quadro é predominantemente autoimune (LES) e não primariamente infeccioso (sífilis, VDRL 1:4 é um título baixo e não confirma infecção ativa no contexto de LES).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-661c5188-76b0-4282-be4d-557a297afa57",
+  "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 785,
+    "total_tokens": 1086,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  },
+  "run_id": "d29e38162ecd442f8d141ba0c894f6ce"
+}

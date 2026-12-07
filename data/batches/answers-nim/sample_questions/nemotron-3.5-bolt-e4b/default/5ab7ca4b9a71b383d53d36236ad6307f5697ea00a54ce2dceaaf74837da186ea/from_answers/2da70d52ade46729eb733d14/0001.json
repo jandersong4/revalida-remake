@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:28:23.559851+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2024_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6e57c0402dc234d0d9801528df88120e451e63d6a3ba8ed706ebbb15c75ea3b9",
+  "elapsed_seconds": 2.81,
+  "text": "{\"answer\": \"D\", \"justification\": \"A ressonância magnética (RM) da pelve é o exame de imagem não invasivo mais indicado para o mapeamento das lesões profundas de endometriose, pois oferece excelente detalhamento tecidual, é altamente sensível para identificar endometriomas e implantes profundos (que não são bem visualizados por TC ou HSG) e não utiliza radiação ionizante, sendo mais segura para acompanhamento e diagnóstico inicial não cirúrgico. A laparoscopia (B) é um procedimento cirúrgico, não um exame de imagem não invasivo. A TC (A) tem menor sensibilidade para lesões profundas e utiliza radiação. A histerossonossalpingografia (C) avalia primariamente a cavidade uterina e as tubas, mas não é o método de escolha para mapeamento detalhado de lesões profundas extra-cavidade.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "D",
+  "justification": "A ressonância magnética (RM) da pelve é o exame de imagem não invasivo mais indicado para o mapeamento das lesões profundas de endometriose, pois oferece excelente detalhamento tecidual, é altamente sensível para identificar endometriomas e implantes profundos (que não são bem visualizados por TC ou HSG) e não utiliza radiação ionizante, sendo mais segura para acompanhamento e diagnóstico inicial não cirúrgico. A laparoscopia (B) é um procedimento cirúrgico, não um exame de imagem não invasivo. A TC (A) tem menor sensibilidade para lesões profundas e utiliza radiação. A histerossonossalpingografia (C) avalia primariamente a cavidade uterina e as tubas, mas não é o método de escolha para mapeamento detalhado de lesões profundas extra-cavidade.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-cd7310cf-bec0-4e89-a057-eb82b84123d8",
+  "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 292,
+    "total_tokens": 485,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

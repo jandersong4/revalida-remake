@@ -1,0 +1,105 @@
+{
+  "migration": "remove_nim_replicate_from_result_filenames",
+  "timestamp_utc": "2026-11-13T21:54:45.329602+00:00",
+  "rule": "NIM XLSX: <model-id>_<exam-version>.xlsx; replicate_id remains in campaign registry and attempts.",
+  "files": [
+    {
+      "old_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers.xlsx",
+      "old_sha256": "bc0cb88ccaa4f6229fadfec7b5531ed05f79843aa195b856f49c5a4a17fe6b39",
+      "new_sha256": "bc0cb88ccaa4f6229fadfec7b5531ed05f79843aa195b856f49c5a4a17fe6b39",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_from_answers__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1__nemotron-3.5-bolt-e4b-half.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1.xlsx",
+      "old_sha256": "b3495d3863aa5d100fda4a900e44343ebcd34156b905da84b327198c928558d6",
+      "new_sha256": "b3495d3863aa5d100fda4a900e44343ebcd34156b905da84b327198c928558d6",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_1__nemotron-3.5-bolt-e4b-half.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2__nemotron-3.5-bolt-e4b-half.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2.xlsx",
+      "old_sha256": "a11e51f4a49cd8cfdebc84f596fb00b75edb6f6888d7befad78ba723cddf0561",
+      "new_sha256": "a11e51f4a49cd8cfdebc84f596fb00b75edb6f6888d7befad78ba723cddf0561",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_half_2__nemotron-3.5-bolt-e4b-half.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original.xlsx",
+      "old_sha256": "afa73b1e2b9db1401e0a1cc366a508529ce86877e479f4972480a27ae3a5af01",
+      "new_sha256": "afa73b1e2b9db1401e0a1cc366a508529ce86877e479f4972480a27ae3a5af01",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e.xlsx",
+      "old_sha256": "8237e8ffcd2d68f9c41773800689213e8934ec32ed096a0eaea0401ce72f5f7d",
+      "new_sha256": "8237e8ffcd2d68f9c41773800689213e8934ec32ed096a0eaea0401ce72f5f7d",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_original_e__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1.xlsx",
+      "old_sha256": "000792291c723f4fc9a0252f2382f69fcf7d2f1a8962b4b03d2871a04a745f6b",
+      "new_sha256": "000792291c723f4fc9a0252f2382f69fcf7d2f1a8962b4b03d2871a04a745f6b",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e__nemotron-3.5-bolt-e4b.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e.xlsx",
+      "old_sha256": "045a4248980a416c168e4cf05a078a1d40231f5a84e0c647831d5f9db87bfeaf",
+      "new_sha256": "045a4248980a416c168e4cf05a078a1d40231f5a84e0c647831d5f9db87bfeaf",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-bolt-e4b/nemotron-3.5-bolt-e4b_shift1_e__nemotron-3.5-bolt-e4b.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers.xlsx",
+      "old_sha256": "298de1b40fd0f0be0036fef7c1e4748a7abed8c11b4056d22a5d9fe7b3511e3d",
+      "new_sha256": "298de1b40fd0f0be0036fef7c1e4748a7abed8c11b4056d22a5d9fe7b3511e3d",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_from_answers__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1.xlsx",
+      "old_sha256": "b04088f447e24c50994ecec633b31c3bec3b75bf1119201148d531b430b5cf42",
+      "new_sha256": "b04088f447e24c50994ecec633b31c3bec3b75bf1119201148d531b430b5cf42",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_1__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2.xlsx",
+      "old_sha256": "b890efdfdf93a5be1dbd630034ca3ffa316108472223fb52c35a3c7a273c83f1",
+      "new_sha256": "b890efdfdf93a5be1dbd630034ca3ffa316108472223fb52c35a3c7a273c83f1",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_half_2__nemotron-3.5-lightning-30b-a3b-half-pilot.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original.xlsx",
+      "old_sha256": "e1a972980a817fbd37d0cefe9a36d4f90934bb24d100d068bb31277fd023fba6",
+      "new_sha256": "e1a972980a817fbd37d0cefe9a36d4f90934bb24d100d068bb31277fd023fba6",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e.xlsx",
+      "old_sha256": "4f88bb43b12594dbf942ca97aa588e851f52f9006ec11da9fbd63407f482791f",
+      "new_sha256": "4f88bb43b12594dbf942ca97aa588e851f52f9006ec11da9fbd63407f482791f",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_original_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1.xlsx",
+      "old_sha256": "1fdc5b4da027964780f7f7c955e86c6ebc84c4d2f1760c4f01afb5f7be8bd712",
+      "new_sha256": "1fdc5b4da027964780f7f7c955e86c6ebc84c4d2f1760c4f01afb5f7be8bd712",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    },
+    {
+      "old_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx",
+      "new_path": "data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e.xlsx",
+      "old_sha256": "6a491f21633a7de73ba1195570c9f550e72bd4a858638edd259b12551dd9c22d",
+      "new_sha256": "6a491f21633a7de73ba1195570c9f550e72bd4a858638edd259b12551dd9c22d",
+      "archive_path": "data/provenance/nim_result_names_20261113/originals/data/results/2025/nemotron-3.5-lightning-30b-a3b/nemotron-3.5-lightning-30b-a3b_shift1_e__nemotron-3.5-lightning-30b-a3b-v4.xlsx"
+    }
+  ]
+}

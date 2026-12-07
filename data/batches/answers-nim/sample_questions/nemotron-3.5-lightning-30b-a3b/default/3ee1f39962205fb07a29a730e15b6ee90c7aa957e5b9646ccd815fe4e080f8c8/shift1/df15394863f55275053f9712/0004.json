@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:45:19.966823+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_4",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "57290b717407001fbd1153484b2051ca421b51102c2b9bcc88d7ff5a4c35d923",
+  "elapsed_seconds": 1.974,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta quadro de puerpério precoce (8 dias pós-parto) com sinais de infecção puerperal de baixo grau (febre baixa, loquiação diminuída com odor alterado, útero doloroso). O ultrassom e o hemograma não sugerem complicações graves como endometrite avançada ou abscesso. O quadro clínico é compatível com endometrite puerperal inicial ou infecção do trato genital inferior. A mastite unilateral com fissura mamilar é um fator de risco, mas não contraindica a amamentação. O tratamento adequado para endometrite puerperal inicial, sem sinais de sepse ou comprometimento geral significativo, é o uso de antibióticos orais (clindamicina) associados ao mantenimento da amamentação, pois o leite materno não é prejudicado e a continuação da amamentação ajuda na involução uterina. A internação e a curetagem são indicadas apenas em casos de falha do tratamento clínico, abscessos ou sepse. Portanto, a conduta é manter a amamentação e iniciar antibioticoterapia oral ambulatorial.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta quadro de puerpério precoce (8 dias pós-parto) com sinais de infecção puerperal de baixo grau (febre baixa, loquiação diminuída com odor alterado, útero doloroso). O ultrassom e o hemograma não sugerem complicações graves como endometrite avançada ou abscesso. O quadro clínico é compatível com endometrite puerperal inicial ou infecção do trato genital inferior. A mastite unilateral com fissura mamilar é um fator de risco, mas não contraindica a amamentação. O tratamento adequado para endometrite puerperal inicial, sem sinais de sepse ou comprometimento geral significativo, é o uso de antibióticos orais (clindamicina) associados ao mantenimento da amamentação, pois o leite materno não é prejudicado e a continuação da amamentação ajuda na involução uterina. A internação e a curetagem são indicadas apenas em casos de falha do tratamento clínico, abscessos ou sepse. Portanto, a conduta é manter a amamentação e iniciar antibioticoterapia oral ambulatorial.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-fa4e6efd-c64d-451d-9961-8690955c99ff",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 495,
+    "total_tokens": 762,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

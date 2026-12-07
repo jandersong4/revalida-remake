@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:54:11.139666+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2021_62",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "a259f9f96e8b0b2b6f2838a8414837df610ed4406082b9e46e767c3c6354bcca",
+  "elapsed_seconds": 1.674,
+  "text": "{\"answer\":\"C\",\"justification\":\"O caso descreve um paciente jovem com sintomas crônicos de dor abdominal, diarreia com muco e sangue, emagrecimento, febre baixa, aftas orais e afecção articular. O exame físico revela lesões perianais com fístulas e abscessos, além de um estrito concêntrico retal. Esses achados são altamente sugestivos de Doença de Crohn, que frequentemente afeta o trato gastrointestinal e pode apresentar manifestações perianais. O diagnóstico definitivo da Doença de Crohn é estabelecido através da colonoscopia com biópsia das lesões, sendo a pesquisa de anticorpos anti-Saccharomyces cerevisiae (ASCAs) um marcador sorológico auxiliar frequentemente solicitado nesses casos. As outras alternativas não se encaixam no quadro clínico descrito: o carcinoma escamoso de ânus (A) não explica o quadro gastrointestinal sistêmico; o linfogranuloma venéreo (B) é uma IST e não causa estrito retal; e o sarcoma de Kaposi (D) está associado a imunossupressão e HHV-8, não sendo o diagnóstico mais provável para este cenário.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O caso descreve um paciente jovem com sintomas crônicos de dor abdominal, diarreia com muco e sangue, emagrecimento, febre baixa, aftas orais e afecção articular. O exame físico revela lesões perianais com fístulas e abscessos, além de um estrito concêntrico retal. Esses achados são altamente sugestivos de Doença de Crohn, que frequentemente afeta o trato gastrointestinal e pode apresentar manifestações perianais. O diagnóstico definitivo da Doença de Crohn é estabelecido através da colonoscopia com biópsia das lesões, sendo a pesquisa de anticorpos anti-Saccharomyces cerevisiae (ASCAs) um marcador sorológico auxiliar frequentemente solicitado nesses casos. As outras alternativas não se encaixam no quadro clínico descrito: o carcinoma escamoso de ânus (A) não explica o quadro gastrointestinal sistêmico; o linfogranuloma venéreo (B) é uma IST e não causa estrito retal; e o sarcoma de Kaposi (D) está associado a imunossupressão e HHV-8, não sendo o diagnóstico mais provável para este cenário.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-adf46ac8-f984-4808-88db-ba456364819a",
+  "usage": {
+    "completion_tokens": 267,
+    "prompt_tokens": 485,
+    "total_tokens": 752,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

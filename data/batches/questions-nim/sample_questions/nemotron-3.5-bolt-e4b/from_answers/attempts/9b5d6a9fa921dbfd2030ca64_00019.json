@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2023_22",
+  "Revalida ID": "2023",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 3,
+  "attempt": 19,
+  "attempt_in_pass": 8,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "62864986b1d5541737ba9b5213c0e908229f7718b26aaf1d469d0558490ff0b2",
+  "timestamp": "2026-11-27T11:13:52.617451+00:00",
+  "raw_response": {
+    "id": "chatcmpl-a6176919-6ac4-4e1a-9dbc-b0153861978e",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Qual das seguintes condições oculares é caracterizada por um nódulo inflamatório localizado na pálpebra, geralmente próximo à borda palpebral, e é comumente confundido com outras inflamações lacrimais?\\nA) Calázio\\nB) Hordéolo\\nC) Canaliculite\\nD) Dacriocistite\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795778032,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 83,
+      "prompt_tokens": 261,
+      "total_tokens": 344,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 256
+      }
+    }
+  },
+  "response_id": "chatcmpl-a6176919-6ac4-4e1a-9dbc-b0153861978e",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Qual das seguintes condições oculares é caracterizada por um nódulo inflamatório localizado na pálpebra, geralmente próximo à borda palpebral, e é comumente confundido com outras inflamações lacrimais?\\nA) Calázio\\nB) Hordéolo\\nC) Canaliculite\\nD) Dacriocistite\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 261,
+    "total_tokens": 344,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 256
+    }
+  }
+}

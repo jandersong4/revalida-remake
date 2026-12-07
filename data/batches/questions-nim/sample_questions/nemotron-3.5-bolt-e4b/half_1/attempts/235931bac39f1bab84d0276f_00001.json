@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_74",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "aa70a526dae4a23140edabfc4b23e953a34c109def45232e53ef1e196f1d457d",
+  "timestamp": "2026-11-27T13:49:32.789205+00:00",
+  "raw_response": {
+    "id": "chatcmpl-9b2510e5-1bd0-41d2-9c2d-9caeb9b3cadd",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente com 26 anos de idade, gesta: 2, para: 2, aborto:0, utilizando contraceptivo oral combinado regularmente, comparece à Unidade Básica de Saúde para verificação do resultado de exame de citologia oncótica cérvico-vaginal realizado há 1 mês. Não há queixas ou alterações descritas no prontuário do atendimento anterior quando do exame ginecológico. **Considerando que o resultado do exame anterior foi normal (negativo para lesões ou alterações citológicas), qual o protocolo de seguimento recomendado para esta faixa etária e histórico?**\\nA) Repetir a coleta para exame da citologia em 6 meses.\\nB) Realizar nova coleta da citologia em 1 ano.\\nC) Solicitar pesquisa do tipo e da classe viral.\\nD) Encaminhar para colposcopia e biópsia.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787374,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 196,
+      "prompt_tokens": 390,
+      "total_tokens": 586,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-9b2510e5-1bd0-41d2-9c2d-9caeb9b3cadd",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente com 26 anos de idade, gesta: 2, para: 2, aborto:0, utilizando contraceptivo oral combinado regularmente, comparece à Unidade Básica de Saúde para verificação do resultado de exame de citologia oncótica cérvico-vaginal realizado há 1 mês. Não há queixas ou alterações descritas no prontuário do atendimento anterior quando do exame ginecológico. **Considerando que o resultado do exame anterior foi normal (negativo para lesões ou alterações citológicas), qual o protocolo de seguimento recomendado para esta faixa etária e histórico?**\\nA) Repetir a coleta para exame da citologia em 6 meses.\\nB) Realizar nova coleta da citologia em 1 ano.\\nC) Solicitar pesquisa do tipo e da classe viral.\\nD) Encaminhar para colposcopia e biópsia.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 390,
+    "total_tokens": 586,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

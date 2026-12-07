@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:20:41.761111+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_2",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "34717ecedd5322dd649f03fa16a7889a4d924cb0dc1b66643fed38f83ff3f356",
+  "elapsed_seconds": 8.232,
+  "text": "{\"answer\": \"B\", \"justification\": \"O paciente apresenta uma úlcera crônica em membro inferior, associada a comorbidades (diabetes e hipertensão), o que sugere um quadro de doença vascular periférica ou neuropatia diabética. O quadro clínico descrito (tecido de granulação, bordas bem definidas, exsudato moderado, edema leve e ausência de infecção) indica uma fase proliferativa/remodelação, não uma infecção aguda. O tratamento primário para úlceras venosas ou neuropáticas em membros inferiores é o controle do edema e a otimização do fluxo venoso. Meias de média compressão são o pilar do tratamento para úlceras venosas, ajudando a reduzir o edema e promover a cicatrização. A elevação das pernas auxilia no retorno venoso. A deambulação (A) é importante, mas a compressão é mais específica para o manejo do edema crônico. A bota de Unna (C) é mais indicada para edema mais severo ou insuficiência venosa crônica avançada, e atividade física intensa pode ser contraindicada inicialmente. Desbridamento (D) não é necessário, pois o tecido de granulação está presente e não há sinais de infecção. Portanto, a combinação de média compressão e elevação (B) é a conduta mais apropriada para otimizar a cicatrização neste contexto.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta uma úlcera crônica em membro inferior, associada a comorbidades (diabetes e hipertensão), o que sugere um quadro de doença vascular periférica ou neuropatia diabética. O quadro clínico descrito (tecido de granulação, bordas bem definidas, exsudato moderado, edema leve e ausência de infecção) indica uma fase proliferativa/remodelação, não uma infecção aguda. O tratamento primário para úlceras venosas ou neuropáticas em membros inferiores é o controle do edema e a otimização do fluxo venoso. Meias de média compressão são o pilar do tratamento para úlceras venosas, ajudando a reduzir o edema e promover a cicatrização. A elevação das pernas auxilia no retorno venoso. A deambulação (A) é importante, mas a compressão é mais específica para o manejo do edema crônico. A bota de Unna (C) é mais indicada para edema mais severo ou insuficiência venosa crônica avançada, e atividade física intensa pode ser contraindicada inicialmente. Desbridamento (D) não é necessário, pois o tecido de granulação está presente e não há sinais de infecção. Portanto, a combinação de média compressão e elevação (B) é a conduta mais apropriada para otimizar a cicatrização neste contexto.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-de8cce95-a5fd-4099-9549-45185be38387",
+  "usage": {
+    "completion_tokens": 302,
+    "prompt_tokens": 337,
+    "total_tokens": 639,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 224
+    }
+  }
+}

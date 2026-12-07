@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:06:50.256350+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2023_6",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "f674f69eb9e4d8533d2c3780cd9a579a9de3e5f3b081a913c18d053a946c9290",
+  "elapsed_seconds": 2.81,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente já possui diagnóstico de Doença de Parkinson (DP), evidenciado por rigidez muscular, sinal da roda dentada e tremores. Os sintomas adicionais (sonolência diurna excessiva, anosmia, fadiga e apatia) são manifestações não motoras e neuropsiquiátricas bem conhecidas e comuns na progressão da DP, e não necessariamente indicam uma nova patologia (A ou B) ou um efeito colateral medicamentoso (D), visto que os exames laboratoriais estão normais e a apresentação clínica é clássica da DP avançada. A apatia e a sonolência diurna excessiva são sintomas neuropsiquiátricos da DP. Portanto, a provável evolução está relacionada às manifestações não motoras da própria doença de Parkinson.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente já possui diagnóstico de Doença de Parkinson (DP), evidenciado por rigidez muscular, sinal da roda dentada e tremores. Os sintomas adicionais (sonolência diurna excessiva, anosmia, fadiga e apatia) são manifestações não motoras e neuropsiquiátricas bem conhecidas e comuns na progressão da DP, e não necessariamente indicam uma nova patologia (A ou B) ou um efeito colateral medicamentoso (D), visto que os exames laboratoriais estão normais e a apresentação clínica é clássica da DP avançada. A apatia e a sonolência diurna excessiva são sintomas neuropsiquiátricos da DP. Portanto, a provável evolução está relacionada às manifestações não motoras da própria doença de Parkinson.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-3093e223-95f7-42bb-bc84-745d6e0d0b3e",
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 418,
+    "total_tokens": 594,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:44:35.133264+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2025_62",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "6dd90079d0e129803fd1cc7a6b6cf5215fbcbf9f9e195b29c1383d6c95c0f3e7",
+  "elapsed_seconds": 1.987,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de óbito domiciliar sem histórico médico recente e sem sinais evidentes de violência, a conduta inicial deve ser a notificação e encaminhamento ao Serviço de Verificação de Óbito (SVO). O SVO é o órgão responsável por verificar a causa da morte em ambiente não hospitalar, determinando se o óbito foi natural ou se há necessidade de investigação mais aprofundada (como necrópsia). A emissão do atestado de óbito, neste contexto, é realizada pelo SVO após a verificação, e não diretamente pela equipe médica, a menos que o óbito seja claramente esperado e documentado em contexto assistencial (o que não é o caso aqui, pois não havia assistência recente).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de óbito domiciliar sem histórico médico recente e sem sinais evidentes de violência, a conduta inicial deve ser a notificação e encaminhamento ao Serviço de Verificação de Óbito (SVO). O SVO é o órgão responsável por verificar a causa da morte em ambiente não hospitalar, determinando se o óbito foi natural ou se há necessidade de investigação mais aprofundada (como necrópsia). A emissão do atestado de óbito, neste contexto, é realizada pelo SVO após a verificação, e não diretamente pela equipe médica, a menos que o óbito seja claramente esperado e documentado em contexto assistencial (o que não é o caso aqui, pois não havia assistência recente).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4c5692c5-2610-4b89-aabc-06b80a224e7f",
+  "usage": {
+    "completion_tokens": 167,
+    "prompt_tokens": 358,
+    "total_tokens": 525,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

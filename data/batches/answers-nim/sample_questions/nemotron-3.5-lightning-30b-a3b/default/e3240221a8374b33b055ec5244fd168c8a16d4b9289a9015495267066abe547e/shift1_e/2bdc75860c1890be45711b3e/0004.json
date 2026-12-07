@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:47:59.731503+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_18",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "9c1a46ddc4286d3cbace7c6aa057456074d8fa7d499c6cb50ae9889ec08f27da",
+  "elapsed_seconds": 1.048,
+  "text": "{\"answer\":\"B\",\"justification\":\"A alternativa B descreve corretamente o teste do laço (tourniquet test) para suspeita de dengue. O procedimento consiste em aferir a pressão arterial sistólica, insuflar o manguito até esse valor por 3 minutos e contar as petéquias que surgem no antebraço. O teste é considerado positivo se houver mais de 20 petéquias, o que indica aumento da permeabilidade capilar, característica da dengue hemorrágica. As outras alternativas contêm erros quanto ao tipo de pressão aferida (máx. ou diastólica), à duração da insuflação (10 minutos em vez de 3) ou ao número de petéquias para considerar o teste positivo.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A alternativa B descreve corretamente o teste do laço (tourniquet test) para suspeita de dengue. O procedimento consiste em aferir a pressão arterial sistólica, insuflar o manguito até esse valor por 3 minutos e contar as petéquias que surgem no antebraço. O teste é considerado positivo se houver mais de 20 petéquias, o que indica aumento da permeabilidade capilar, característica da dengue hemorrágica. As outras alternativas contêm erros quanto ao tipo de pressão aferida (máx. ou diastólica), à duração da insuflação (10 minutos em vez de 3) ou ao número de petéquias para considerar o teste positivo.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-b7b3da42-6316-41c0-8445-4daec0e3fdd6",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 521,
+    "total_tokens": 689,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

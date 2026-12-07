@@ -1,0 +1,33 @@
+{
+  "attempt": 2,
+  "timestamp": "2026-11-13T20:08:00.675202+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2025_43",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e7c270bb53ebc921d6dc1b7a41c89f9ea376c943dd07dbba96bb724cf646145a",
+  "elapsed_seconds": 2.463,
+  "text": "{\"answer\":\"A\",\"justification\":\"O paciente apresenta um quadro de exacerbação aguda de DPOC com sinais de gravidade: saturação de oxigênio abaixo de 90% (87%), taquipneia e febre alta. Esses achados indicam necessidade de internação hospitalar para monitoramento e tratamento intensivo. A oxigenoterapia é urgente para corrigir a hipoxemia. A presença de febre e expectoração purulenta sugere infecção bacteriana, justificando o uso de antibioticoterapia intravenosa de amplo espectro. A solicitação de cultura de escarro é essencial para identificar o agente etiológico e guiar o tratamento antibiótico específico. As outras opções são inadequadas: a B foca em bronquite crônica com obstrução (não o quadro agudo infeccioso); a C subestima a gravidade (saturação 87% requer internação, não domiciliar); e a D atrasa o tratamento necessário de forma segura.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta um quadro de exacerbação aguda de DPOC com sinais de gravidade: saturação de oxigênio abaixo de 90% (87%), taquipneia e febre alta. Esses achados indicam necessidade de internação hospitalar para monitoramento e tratamento intensivo. A oxigenoterapia é urgente para corrigir a hipoxemia. A presença de febre e expectoração purulenta sugere infecção bacteriana, justificando o uso de antibioticoterapia intravenosa de amplo espectro. A solicitação de cultura de escarro é essencial para identificar o agente etiológico e guiar o tratamento antibiótico específico. As outras opções são inadequadas: a B foca em bronquite crônica com obstrução (não o quadro agudo infeccioso); a C subestima a gravidade (saturação 87% requer internação, não domiciliar); e a D atrasa o tratamento necessário de forma segura.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-9fd50694-d920-4c00-a3e0-846e2edf468f",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 441,
+    "total_tokens": 669,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

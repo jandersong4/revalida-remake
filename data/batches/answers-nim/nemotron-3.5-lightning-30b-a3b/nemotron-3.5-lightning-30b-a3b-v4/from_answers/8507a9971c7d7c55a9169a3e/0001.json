@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:09:01.872401+00:00",
+  "version": "from_answers",
+  "question_id": "revalida_2025_32",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "2e7b603a1e71567ed16e084a9517c9fb8ba2aafdcf707eda6cafb66023fd3c93",
+  "elapsed_seconds": 2.883,
+  "text": "{\"answer\":\"C\",\"justification\":\"A alternativa C é a correta porque o médico tem o dever de estabilizar o paciente antes do transporte, especialmente em casos de choque hemodinâmico (hipotensão e taquicardia). A conduta de solicitar o transporte sem realizar medidas de estabilização clínica prévias configura negligência, pois coloca a vida da paciente em risco desnecessário durante o deslocamento. As outras alternativas são incorretas: A e B focam na escolha do local ou procedimento, não na conduta de emergência; D é falsa porque a conduta descrita não é diligente, mas negligente.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A alternativa C é a correta porque o médico tem o dever de estabilizar o paciente antes do transporte, especialmente em casos de choque hemodinâmico (hipotensão e taquicardia). A conduta de solicitar o transporte sem realizar medidas de estabilização clínica prévias configura negligência, pois coloca a vida da paciente em risco desnecessário durante o deslocamento. As outras alternativas são incorretas: A e B focam na escolha do local ou procedimento, não na conduta de emergência; D é falsa porque a conduta descrita não é diligente, mas negligente.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-145f8931-03ba-4eb0-896d-3f236b1c3078",
+  "usage": {
+    "completion_tokens": 144,
+    "prompt_tokens": 337,
+    "total_tokens": 481,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

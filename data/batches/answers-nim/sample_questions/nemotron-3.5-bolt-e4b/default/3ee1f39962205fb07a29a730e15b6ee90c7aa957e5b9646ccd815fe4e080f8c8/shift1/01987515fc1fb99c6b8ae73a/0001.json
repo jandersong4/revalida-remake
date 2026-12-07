@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:18:48.749180+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "804931361f950d6aa021cf411060d387182d3702e563524352496489ebc33b6f",
+  "elapsed_seconds": 3.635,
+  "text": "{\"answer\": \"C\", \"justification\": \"O paciente apresenta Hiperplasia Prostática Benigna (HPB) presumida (aumento prostático sem sintomas urinários) e um PSA limítrofe (4,2 U/L, acima do corte de referência de < 3 U/L, mas não francamente elevado). A biópsia foi inconclusiva por amostra insuficiente. Em casos de PSA limítrofe ou levemente elevado, sem sintomas obstrutivos e com biópsia inconclusiva, a conduta padrão não é a investigação imediata invasiva (tomografia ou nova biópsia), mas sim a vigilância ativa. A repetição do PSA em 6 meses permite avaliar a tendência (se está aumentando ou está estável), o que é crucial para estratificar o risco de câncer de próstata, evitando sobretratamento e ansiedade desnecessária. A opção D (12 meses) é muito longa para monitoramento de PSA limítrofe, e as opções A e B são prematuras sem mais dados de acompanhamento.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "O paciente apresenta Hiperplasia Prostática Benigna (HPB) presumida (aumento prostático sem sintomas urinários) e um PSA limítrofe (4,2 U/L, acima do corte de referência de < 3 U/L, mas não francamente elevado). A biópsia foi inconclusiva por amostra insuficiente. Em casos de PSA limítrofe ou levemente elevado, sem sintomas obstrutivos e com biópsia inconclusiva, a conduta padrão não é a investigação imediata invasiva (tomografia ou nova biópsia), mas sim a vigilância ativa. A repetição do PSA em 6 meses permite avaliar a tendência (se está aumentando ou está estável), o que é crucial para estratificar o risco de câncer de próstata, evitando sobretratamento e ansiedade desnecessária. A opção D (12 meses) é muito longa para monitoramento de PSA limítrofe, e as opções A e B são prematuras sem mais dados de acompanhamento.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-bccf21de-b970-49ce-bc4c-dcbcab827316",
+  "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 316,
+    "total_tokens": 544,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

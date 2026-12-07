@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:08.073854+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_43",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "97306a8f90a8456bdd231fa08dd9e79895e180841400f8d1e60d0cbdde022e15",
+  "elapsed_seconds": 5.024,
+  "text": "{\"answer\": \"A\", \"justification\": \"Os sintomas (dor abdominal crônica, emagrecimento, diarreia pastosa, palidez, prolapso retal) e a descrição parasitológica (vermes cilíndricos de 4 cm de comprimento na mucosa retal, eliminação de vermes) são altamente sugestivos de infecção por *Ascaris lumbricoides*. O *Ascaris lumbricoides* é um nematoide intestinal grande e cilíndrico. O tratamento padrão para as parasitoses por nematódeos, incluindo *Ascaris*, é o uso de anti-helmínticos como o pamoato de pirantel, albendazol ou mebendazol. Embora o mebendazol seja eficaz, o pamoato de pirantel é uma opção clássica e correta para *Ascaris*. As opções B e D referem-se a *Trichuris trichiura* (tricuríase), que possui um formato diferente (cabeça e cauda estreitas) e não se encaixa na descrição de vermes cilíndricos de 4 cm encontrados na mucosa retal com essas características clínicas. A opção C está incorreta porque o metronidazol é um antibiótico/antiprotozoário, não o tratamento primário para nematódeos como *Ascaris*.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "Os sintomas (dor abdominal crônica, emagrecimento, diarreia pastosa, palidez, prolapso retal) e a descrição parasitológica (vermes cilíndricos de 4 cm de comprimento na mucosa retal, eliminação de vermes) são altamente sugestivos de infecção por *Ascaris lumbricoides*. O *Ascaris lumbricoides* é um nematoide intestinal grande e cilíndrico. O tratamento padrão para as parasitoses por nematódeos, incluindo *Ascaris*, é o uso de anti-helmínticos como o pamoato de pirantel, albendazol ou mebendazol. Embora o mebendazol seja eficaz, o pamoato de pirantel é uma opção clássica e correta para *Ascaris*. As opções B e D referem-se a *Trichuris trichiura* (tricuríase), que possui um formato diferente (cabeça e cauda estreitas) e não se encaixa na descrição de vermes cilíndricos de 4 cm encontrados na mucosa retal com essas características clínicas. A opção C está incorreta porque o metronidazol é um antibiótico/antiprotozoário, não o tratamento primário para nematódeos como *Ascaris*.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-6f84d7d6-447c-4d45-93b4-d395546d33f5",
+  "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 351,
+    "total_tokens": 639,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

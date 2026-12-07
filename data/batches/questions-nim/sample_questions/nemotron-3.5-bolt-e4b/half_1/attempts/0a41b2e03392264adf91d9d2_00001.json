@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2022_13",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "9623d5bdfa25a7ca949b06669cdcc70cdd1d2495def43095b5e756fe03563a62",
+  "timestamp": "2026-11-27T13:46:53.227292+00:00",
+  "raw_response": {
+    "id": "chatcmpl-3a422fda-95b6-43a7-9de2-2c040598f965",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma menina com 11 meses de idade comparece à consulta de puericultura na Unidade Básica de Saúde. Considerando o Calendário Nacional de Vacinação do Ministério da Saúde, qual o esquema vacinal esperado para esta criança em relação às próximas doses?\\nA) tríplice viral aos 12 meses e uma dose da vacina tetraviral aos 15 meses.\\nB) tríplice viral aos 12 meses e uma dose da vacina tetraviral aos 18 meses.\\nC) antissarampo aos 12 meses e uma dose da vacina tríplice viral aos 15 meses.\\nD) antissarampo aos 18 meses e outra dose da vacina tetraviral aos 18 meses.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787214,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 165,
+      "prompt_tokens": 372,
+      "total_tokens": 537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-3a422fda-95b6-43a7-9de2-2c040598f965",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma menina com 11 meses de idade comparece à consulta de puericultura na Unidade Básica de Saúde. Considerando o Calendário Nacional de Vacinação do Ministério da Saúde, qual o esquema vacinal esperado para esta criança em relação às próximas doses?\\nA) tríplice viral aos 12 meses e uma dose da vacina tetraviral aos 15 meses.\\nB) tríplice viral aos 12 meses e uma dose da vacina tetraviral aos 18 meses.\\nC) antissarampo aos 12 meses e uma dose da vacina tríplice viral aos 15 meses.\\nD) antissarampo aos 18 meses e outra dose da vacina tetraviral aos 18 meses.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 165,
+    "prompt_tokens": 372,
+    "total_tokens": 537,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

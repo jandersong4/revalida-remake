@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:10:56.536043+00:00",
+  "version": "half_1",
+  "question_id": "revalida_2021_52",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "b3e68b6ce728e5f7ec45c07e0dbcac212774372bee1a7600bfdfa0af5937c24e",
+  "elapsed_seconds": 1.308,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente apresenta sinais de inalação de fumaça e queimadura de via aérea (fuligem em narinas/orofaringe, rouquidão e estridor respiratório progressivo), o que indica risco imediato de obstrução aérea e insuficiência respiratória. No protocolo de queimaduras, a manutenção da via aérea é a prioridade absoluta (ABC), especialmente quando há comprometimento respiratório, exigindo intubação traqueal para garantir a oxigenação e proteção da via aérea, antes de procedimentos como hidratação ou controle de dor.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente apresenta sinais de inalação de fumaça e queimadura de via aérea (fuligem em narinas/orofaringe, rouquidão e estridor respiratório progressivo), o que indica risco imediato de obstrução aérea e insuficiência respiratória. No protocolo de queimaduras, a manutenção da via aérea é a prioridade absoluta (ABC), especialmente quando há comprometimento respiratório, exigindo intubação traqueal para garantir a oxigenação e proteção da via aérea, antes de procedimentos como hidratação ou controle de dor.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-8b8e96e0-4dc6-40c1-b70c-7bef9ca626b1",
+  "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 339,
+    "total_tokens": 476,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

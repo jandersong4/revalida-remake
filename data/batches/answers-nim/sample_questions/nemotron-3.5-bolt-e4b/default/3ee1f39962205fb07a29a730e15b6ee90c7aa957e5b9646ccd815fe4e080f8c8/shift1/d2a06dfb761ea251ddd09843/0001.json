@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:19:26.827353+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_30",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "7de7190fb8ee8646ab266948c14dd30be729ea254180800d7e974d2ce913dce0",
+  "elapsed_seconds": 4.862,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta histórico familiar forte de câncer colorretal (pai aos 52 anos) e câncer ginecológico (irmã aos 48 anos), além de um adenocarcinoma em idade relativamente jovem (45 anos). A ausência de múltiplos pólipos em exames anteriores e a presença de um câncer colorretal em um contexto familiar sugestivo apontam fortemente para a Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide). A Síndrome de Polipose Recessiva e a Polipose Adenomatosa Familiar são caracterizadas por múltiplos pólipos (centenas ou milhares), o que não é o caso. O câncer colorretal esporádico não explica a forte carga de risco familiar observada.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta histórico familiar forte de câncer colorretal (pai aos 52 anos) e câncer ginecológico (irmã aos 48 anos), além de um adenocarcinoma em idade relativamente jovem (45 anos). A ausência de múltiplos pólipos em exames anteriores e a presença de um câncer colorretal em um contexto familiar sugestivo apontam fortemente para a Síndrome de Lynch (Câncer Colorretal Hereditário Não Polipoide). A Síndrome de Polipose Recessiva e a Polipose Adenomatosa Familiar são caracterizadas por múltiplos pólipos (centenas ou milhares), o que não é o caso. O câncer colorretal esporádico não explica a forte carga de risco familiar observada.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-5f468615-9481-4420-98b9-013aff500cd7",
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 328,
+    "total_tokens": 497,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

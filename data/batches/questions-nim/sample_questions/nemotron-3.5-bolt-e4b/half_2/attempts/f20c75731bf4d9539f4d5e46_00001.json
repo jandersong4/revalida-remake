@@ -1,0 +1,105 @@
+{
+  "question ID": "revalida_2025_39",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "half_2",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "temperature": 0,
+  "prompt_sha256": "b7b598ac6cbc1e490a883cfc5fb95862cb0655dcb667d82d22d239bc1ae34e57",
+  "timestamp": "2026-11-27T13:57:19.592045+00:00",
+  "raw_response": {
+    "id": "chatcmpl-13d642c2-62a0-4a2a-b0de-b7972ad94c02",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente ginecológica, em consulta de rotina, apresenta histórico de corrimento vaginal com odor característico e alteração do pH vaginal. O teste de Whiff é positivo, e a análise laboratorial revela pH > 4,5, presença de células guia (clue cells) e predominância de bacilos anaeróbios. Teste com hidróxido de potássio, realizado na secreção vaginal, com a percepção de odor fétido e pH superior a 5,0. No exame a fresco da secreção vaginal, observam-se células guia (clue cells) no microscópio. Nesse caso, quais são, respectivamente, o diagnóstico e o tratamento a serem prescritos?\\nA) Vaginose citolítica; tratamento com banho de assento com bicarbonato de sódio.\\nB) Tricomoníase; tratamento com metronidazol por via oral, ou em forma de creme vaginal.\\nC) Candidíase; tratamento com miconazol creme vaginal, ou com fluconazol por via oral.\\nD) Vaginose bacteriana; tratamento com metronidazol por via oral, ou em forma de creme vaginal, ou com clindamicina creme.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795787840,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 257,
+      "prompt_tokens": 419,
+      "total_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-13d642c2-62a0-4a2a-b0de-b7972ad94c02",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente ginecológica, em consulta de rotina, apresenta histórico de corrimento vaginal com odor característico e alteração do pH vaginal. O teste de Whiff é positivo, e a análise laboratorial revela pH > 4,5, presença de células guia (clue cells) e predominância de bacilos anaeróbios. Teste com hidróxido de potássio, realizado na secreção vaginal, com a percepção de odor fétido e pH superior a 5,0. No exame a fresco da secreção vaginal, observam-se células guia (clue cells) no microscópio. Nesse caso, quais são, respectivamente, o diagnóstico e o tratamento a serem prescritos?\\nA) Vaginose citolítica; tratamento com banho de assento com bicarbonato de sódio.\\nB) Tricomoníase; tratamento com metronidazol por via oral, ou em forma de creme vaginal.\\nC) Candidíase; tratamento com miconazol creme vaginal, ou com fluconazol por via oral.\\nD) Vaginose bacteriana; tratamento com metronidazol por via oral, ou em forma de creme vaginal, ou com clindamicina creme.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 419,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

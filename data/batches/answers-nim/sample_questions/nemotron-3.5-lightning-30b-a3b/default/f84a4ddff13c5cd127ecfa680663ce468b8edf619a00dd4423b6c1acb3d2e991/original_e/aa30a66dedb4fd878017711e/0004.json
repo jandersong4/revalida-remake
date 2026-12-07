@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:36:54.855590+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2021_8",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "c4929cf217648f706e1cc6bf7b78fc5dbd600555f16f96b7b82c56d300c2efed",
+  "elapsed_seconds": 2.61,
+  "text": "{\"answer\":\"B\",\"justification\":\"A paciente apresenta um quadro de exacerbação aguda de asma. Segundo as diretrizes atuais (GINA), o tratamento inicial para exacerbação moderada a grave inclui administração de broncodilatador de ação rápida (salbutamol) e terapia de corticosteroide sistêmica. A saturação de 95%, frequência cardíaca de 102 bpm e uso de musculatura acessória (implicado pela preferência por permanecer sentada) indicam gravidade moderada. O esquema de 4 jatos de salbutamol a cada 20 minutos é o padrão inicial, e a administração de prednisona oral (40 mg) é indicada para reduzir a inflamação brônquica. As outras alternativas são incorretas por subestimar a gravidade (liberação precoce), utilizar esquema posológico inadequado (hidrocortisona em dose baixa e intervalos longos de salbutamol) ou não seguir o protocolo padrão de reavaliação precoce.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta um quadro de exacerbação aguda de asma. Segundo as diretrizes atuais (GINA), o tratamento inicial para exacerbação moderada a grave inclui administração de broncodilatador de ação rápida (salbutamol) e terapia de corticosteroide sistêmica. A saturação de 95%, frequência cardíaca de 102 bpm e uso de musculatura acessória (implicado pela preferência por permanecer sentada) indicam gravidade moderada. O esquema de 4 jatos de salbutamol a cada 20 minutos é o padrão inicial, e a administração de prednisona oral (40 mg) é indicada para reduzir a inflamação brônquica. As outras alternativas são incorretas por subestimar a gravidade (liberação precoce), utilizar esquema posológico inadequado (hidrocortisona em dose baixa e intervalos longos de salbutamol) ou não seguir o protocolo padrão de reavaliação precoce.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-3ccf1d04-64ae-466c-a177-3e922322df6a",
+  "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 581,
+    "total_tokens": 821,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

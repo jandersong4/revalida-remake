@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:46:13.589605+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2022_96",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "bb713cf88c14c0332b3e5bb4ec1765eebc240b73aa32eeac11c170751538dbc9",
+  "elapsed_seconds": 3.023,
+  "text": "{\"answer\": \"A\", \"justification\": \"O paciente apresenta um diagnóstico de adenocarcinoma de próstata de alto risco (Gleason 8, padrão 5+3) e PSA muito elevado (17 U/L). Embora o diagnóstico histológico seja claro, a avaliação de estadiamento é crucial para definir o tratamento. A tomografia de pelve e abdome (ou, mais modernamente, ressonância magnética multiparamétrica da próstata, seguida de PET/CT, dependendo do protocolo local) é necessária para avaliar a extensão local da doença (invasão capsular, linfonodos regionais e metástases distantes), o que é fundamental antes de iniciar qualquer terapia definitiva (cirurgia, radioterapia ou terapia hormonal). As opções B, C e D sugerem vigilância ou repetição de exames sem estadiamento, o que é inadequado para um câncer de alto risco já diagnosticado.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "A",
+  "justification": "O paciente apresenta um diagnóstico de adenocarcinoma de próstata de alto risco (Gleason 8, padrão 5+3) e PSA muito elevado (17 U/L). Embora o diagnóstico histológico seja claro, a avaliação de estadiamento é crucial para definir o tratamento. A tomografia de pelve e abdome (ou, mais modernamente, ressonância magnética multiparamétrica da próstata, seguida de PET/CT, dependendo do protocolo local) é necessária para avaliar a extensão local da doença (invasão capsular, linfonodos regionais e metástases distantes), o que é fundamental antes de iniciar qualquer terapia definitiva (cirurgia, radioterapia ou terapia hormonal). As opções B, C e D sugerem vigilância ou repetição de exames sem estadiamento, o que é inadequado para um câncer de alto risco já diagnosticado.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-4728d00c-6d38-45d8-ae99-964a8e8ec4c5",
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 375,
+    "total_tokens": 572,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

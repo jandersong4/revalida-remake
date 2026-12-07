@@ -1,0 +1,31 @@
+# Requested exclusion
+/paper-orchestra/
+
+# Local secrets and Python environments
+.env
+.env.*
+!.env.example
+.venv*/
+venv/
+
+# Generated caches and temporary data
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+poster/.cache/
+data/tmp/
+
+# Local Claude skill links (these point into paper-orchestra)
+.claude/skills/
+
+# Large Rasch sample runs exceed GitHub's per-file limit
+data/plots/rasch_*/sample_questions/
+
+# Folders requested for exclusion
+/Analises/
+/Specs/
+/docs/
+/poster/
+/slides/

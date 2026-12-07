@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2021_83",
+  "Revalida ID": "2021",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "shift1",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 1,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "ac251a79c3170b8e28fc72b91f198cf0d4c6e29e8568a237c8457fcd8f77ecb7",
+  "timestamp": "2026-11-27T04:33:50.608702+00:00",
+  "raw_response": {
+    "id": "chatcmpl-fdb4323a-1b00-44db-951d-398c6bd1c29f",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente politraumatizado com instabilidade pélvica evidente, sinais de choque hipovolêmico refratário à ressuscitação inicial com cristaloides, e suspeita clínica forte de hemorragia retroperitoneal maciça, qual conduta terapêutica é prioritária e definitiva para controle da fonte hemorrágica?\\nA) Radiografia de pelve anteroposterior na sala de emergência.\\nB) Cinta ou lençol para estabilização pélvica e indicação precoce de infusão de hemocomponentes.\\nC) Tratamento operatório para controle de danos em hemorragia retroperitoneal volumosa.\\nD) Soluções cristaloides por acessos venosos periféricos e avaliação de ortopedista.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795754030,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 166,
+      "prompt_tokens": 497,
+      "total_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-fdb4323a-1b00-44db-951d-398c6bd1c29f",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente politraumatizado com instabilidade pélvica evidente, sinais de choque hipovolêmico refratário à ressuscitação inicial com cristaloides, e suspeita clínica forte de hemorragia retroperitoneal maciça, qual conduta terapêutica é prioritária e definitiva para controle da fonte hemorrágica?\\nA) Radiografia de pelve anteroposterior na sala de emergência.\\nB) Cinta ou lençol para estabilização pélvica e indicação precoce de infusão de hemocomponentes.\\nC) Tratamento operatório para controle de danos em hemorragia retroperitoneal volumosa.\\nD) Soluções cristaloides por acessos venosos periféricos e avaliação de ortopedista.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 497,
+    "total_tokens": 663,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

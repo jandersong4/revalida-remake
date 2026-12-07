@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-12T13:46:08.873490+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2025_61",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "8cbb93a33d5c96e4f533351394dd47865056c7a05962e64633535640e1aae9e1",
+  "elapsed_seconds": 2.277,
+  "text": "{\"answer\": \"B\", \"justification\": \"O quadro clínico (fadiga, palidez, febre, perda de peso) associado aos achados laboratoriais (anemia, trombocitopenia, leucocitose com presença de blastos) e ao exame físico (hepatoesplenomegalia e petéquias) é altamente sugestivo de uma neoplasia hematológica aguda. A presença de blastos no hemograma é o critério diagnóstico chave para leucemias agudas. Entre as opções, a leucemia mieloide aguda (LMA) se encaixa perfeitamente neste perfil, diferentemente da endocardite infecciosa (que causaria manifestações infecciosas e em endórgãos), vasculite leucocitoclástica (que causa lesões vasculares, mas não tipicamente blastos) e lúpus (que causa manifestações autoimunes, sem blastos).\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O quadro clínico (fadiga, palidez, febre, perda de peso) associado aos achados laboratoriais (anemia, trombocitopenia, leucocitose com presença de blastos) e ao exame físico (hepatoesplenomegalia e petéquias) é altamente sugestivo de uma neoplasia hematológica aguda. A presença de blastos no hemograma é o critério diagnóstico chave para leucemias agudas. Entre as opções, a leucemia mieloide aguda (LMA) se encaixa perfeitamente neste perfil, diferentemente da endocardite infecciosa (que causaria manifestações infecciosas e em endórgãos), vasculite leucocitoclástica (que causa lesões vasculares, mas não tipicamente blastos) e lúpus (que causa manifestações autoimunes, sem blastos).",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-9bca8afd-86a6-45fd-9496-4dab543296b7",
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 305,
+    "total_tokens": 499,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 192
+    }
+  }
+}

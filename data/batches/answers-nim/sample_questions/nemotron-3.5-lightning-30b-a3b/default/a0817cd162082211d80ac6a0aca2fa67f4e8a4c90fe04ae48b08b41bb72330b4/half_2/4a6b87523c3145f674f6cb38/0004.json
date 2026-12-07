@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T14:14:19.439923+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2024_89",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "0ea0754d159c73e77c44ae3369a4b8988ca6858f3b2e87ca4e13445bab6cc808",
+  "elapsed_seconds": 2.029,
+  "text": "{\"answer\":\"C\",\"justification\":\"A conduta mais adequada é a C. O teste rápido de sífilis é um teste de triagem e pode apresentar resultados falsos-positivos, especialmente em pacientes assintomáticas sem fatores de risco claros. No entanto, o protocolo padrão para confirmação e tratamento não exige a realização de testes confirmatórios (como VDRL ou FTA-ABS) antes de iniciar o tratamento se o teste rápido for positivo, especialmente em cenários de saúde pública onde a sensibilidade do teste rápido é alta e o custo/benefício de adiar o tratamento pesa. O tratamento da sífilis primária ou secundária (que se encaixa no perfil de paciente assintomática com teste positivo recente) é feito com penicilina benzatina em dose única (2,4 milhões de unidades). O controle de cura é feito posteriormente com a sorologia (VDRL), e não se inicia o tratamento baseando-se apenas no VDRL inicial, pois este pode permanecer positivo por anos após o tratamento adequado. A alternativa D (regime de 3 semanas) é indicada para sífilis terciária ou neurosífilis, não para o estágio inicial provável neste caso. A alternativa B (FTA-ABS) é um teste de confirmação, mas a conduta padrão em saúde básica para positivo no rápido é o tratamento imediato.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "A conduta mais adequada é a C. O teste rápido de sífilis é um teste de triagem e pode apresentar resultados falsos-positivos, especialmente em pacientes assintomáticas sem fatores de risco claros. No entanto, o protocolo padrão para confirmação e tratamento não exige a realização de testes confirmatórios (como VDRL ou FTA-ABS) antes de iniciar o tratamento se o teste rápido for positivo, especialmente em cenários de saúde pública onde a sensibilidade do teste rápido é alta e o custo/benefício de adiar o tratamento pesa. O tratamento da sífilis primária ou secundária (que se encaixa no perfil de paciente assintomática com teste positivo recente) é feito com penicilina benzatina em dose única (2,4 milhões de unidades). O controle de cura é feito posteriormente com a sorologia (VDRL), e não se inicia o tratamento baseando-se apenas no VDRL inicial, pois este pode permanecer positivo por anos após o tratamento adequado. A alternativa D (regime de 3 semanas) é indicada para sífilis terciária ou neurosífilis, não para o estágio inicial provável neste caso. A alternativa B (FTA-ABS) é um teste de confirmação, mas a conduta padrão em saúde básica para positivo no rápido é o tratamento imediato.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-303ece99-c539-422d-a5e2-d66fad75266c",
+  "usage": {
+    "completion_tokens": 302,
+    "prompt_tokens": 389,
+    "total_tokens": 691,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

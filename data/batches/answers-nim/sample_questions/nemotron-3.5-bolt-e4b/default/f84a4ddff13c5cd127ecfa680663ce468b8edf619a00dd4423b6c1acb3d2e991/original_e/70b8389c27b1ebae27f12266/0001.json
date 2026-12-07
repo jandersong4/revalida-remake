@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:09:48.112450+00:00",
+  "version": "original_e",
+  "question_id": "revalida_2022_49",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "981e67b41da25c976919ed04b4149fb52b5886f5fc5125eba318eb4e41949b8f",
+  "elapsed_seconds": 4.231,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente é soropositiva, está em tratamento antirretroviral eficaz (carga viral indetectável e CD4 > 500), o que a coloca em situação de baixa transmissibilidade (Indetectável = Intransmissível - I=I). O casal não deseja ter filhos. A principal preocupação na contracepção para pessoas vivendo com HIV é a prevenção da transmissão sexual (ISTs e HIV) e a eficácia contraceptiva. O uso de preservativo é fundamental em qualquer relação sexual, especialmente com parceiro soropositivo, para prevenir outras ISTs e garantir a segurança sexual. O uso de anticoncepcional hormonal (ou outro método hormonal) associado ao preservativo oferece dupla proteção (hormonal + barreira), sendo a opção mais completa e segura neste contexto, considerando o risco residual de transmissão e a necessidade de contracepção eficaz. A laqueadura (A) e a vasectomia (D) são métodos definitivos, mas a paciente ainda está em fase de planejamento e pode querer métodos reversíveis. O DIU de cobre (C) é um método de longa duração, mas não oferece proteção contra ISTs/HIV, sendo insuficiente isoladamente. Portanto, a combinação de hormonal + preservativo (B) é a mais indicada para garantir a contracepção e a segurança sexual.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente é soropositiva, está em tratamento antirretroviral eficaz (carga viral indetectável e CD4 > 500), o que a coloca em situação de baixa transmissibilidade (Indetectável = Intransmissível - I=I). O casal não deseja ter filhos. A principal preocupação na contracepção para pessoas vivendo com HIV é a prevenção da transmissão sexual (ISTs e HIV) e a eficácia contraceptiva. O uso de preservativo é fundamental em qualquer relação sexual, especialmente com parceiro soropositivo, para prevenir outras ISTs e garantir a segurança sexual. O uso de anticoncepcional hormonal (ou outro método hormonal) associado ao preservativo oferece dupla proteção (hormonal + barreira), sendo a opção mais completa e segura neste contexto, considerando o risco residual de transmissão e a necessidade de contracepção eficaz. A laqueadura (A) e a vasectomia (D) são métodos definitivos, mas a paciente ainda está em fase de planejamento e pode querer métodos reversíveis. O DIU de cobre (C) é um método de longa duração, mas não oferece proteção contra ISTs/HIV, sendo insuficiente isoladamente. Portanto, a combinação de hormonal + preservativo (B) é a mais indicada para garantir a contracepção e a segurança sexual.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d2dddbe2-2f13-4908-a130-a9c91237df58",
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 433,
+    "total_tokens": 722,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 320
+    }
+  }
+}

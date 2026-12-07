@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:21:02.237352+00:00",
+  "version": "shift1_e",
+  "question_id": "revalida_2024_25",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "2f924f143253b1bf8be19f34948761d52778c6002cfc362919c9c1025efb93f8",
+  "elapsed_seconds": 3.551,
+  "text": "{\"answer\": \"C\", \"justification\": \"Em casos de óbito sem sinais de violência ou trauma evidente, e quando o médico assistente (médico de família) é o responsável pelo cuidado e constatou o óbito, ele é quem deve preencher o atestado de óbito, conforme a legislação médica brasileira. A determinação das causas deve seguir a sequência lógica: a causa imediata da morte é a broncopneumonia (ou pneumonia/exacerbação infecciosa), que levou à falência orgânica. A DPOC é a condição crônica que predispôs e agravou a infecção (causa antecedente). As condições crônicas pré-existentes (HAS, hemiplegia e AVC) são consideradas fatores contribuintes para a morbidade e mortalidade. As opções A e B sugerem o legista, o que só é necessário em casos de morte violenta, suspeita ou indeterminada. As opções D sugere parada cardiorrespiratória como causa básica, o que é um evento, não a causa primária da morte neste contexto infeccioso.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "C",
+  "justification": "Em casos de óbito sem sinais de violência ou trauma evidente, e quando o médico assistente (médico de família) é o responsável pelo cuidado e constatou o óbito, ele é quem deve preencher o atestado de óbito, conforme a legislação médica brasileira. A determinação das causas deve seguir a sequência lógica: a causa imediata da morte é a broncopneumonia (ou pneumonia/exacerbação infecciosa), que levou à falência orgânica. A DPOC é a condição crônica que predispôs e agravou a infecção (causa antecedente). As condições crônicas pré-existentes (HAS, hemiplegia e AVC) são consideradas fatores contribuintes para a morbidade e mortalidade. As opções A e B sugerem o legista, o que só é necessário em casos de morte violenta, suspeita ou indeterminada. As opções D sugere parada cardiorrespiratória como causa básica, o que é um evento, não a causa primária da morte neste contexto infeccioso.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-79993671-a83c-4a45-b550-1900a0ba351d",
+  "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 579,
+    "total_tokens": 814,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 480
+    }
+  }
+}

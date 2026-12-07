@@ -1,0 +1,33 @@
+{
+  "attempt": 4,
+  "timestamp": "2026-11-24T13:46:59.291584+00:00",
+  "version": "shift1",
+  "question_id": "revalida_2021_74",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "prompt_sha256": "e3d948031632c11e7946f80556f378805b1b0e9f29f8b31a41136f7e0bdf894a",
+  "elapsed_seconds": 1.387,
+  "text": "{\"answer\":\"B\",\"justification\":\"O paciente tem HIV com carga viral indetectável e boa aderência ao tratamento, o que indica imunossupressão controlada. A ausência de bacilo álcool ácido no escarro (resultado negativo) reduz, mas não elimina, a probabilidade de tuberculose ativa, especialmente em um paciente imunossuprimido. A cultura de micobactéria é o padrão-ouro para diagnóstico definitivo, mas pode demorar semanas. Iniciar o tratamento antituberculoso precocemente é crucial para evitar progressão da doença e transmissão, especialmente quando há alta suspeita clínica ou resultados de exame sugerindo infecção, mesmo que preliminares. Suspender o tratamento antirretroviral seria prejudicial ao controle da infecção por HIV. Portanto, a conduta adequada é manter o tratamento do HIV e iniciar o tratamento da tuberculose de forma empírica, aguardando o resultado da cultura para ajustes terapêuticos.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "O paciente tem HIV com carga viral indetectável e boa aderência ao tratamento, o que indica imunossupressão controlada. A ausência de bacilo álcool ácido no escarro (resultado negativo) reduz, mas não elimina, a probabilidade de tuberculose ativa, especialmente em um paciente imunossuprimido. A cultura de micobactéria é o padrão-ouro para diagnóstico definitivo, mas pode demorar semanas. Iniciar o tratamento antituberculoso precocemente é crucial para evitar progressão da doença e transmissão, especialmente quando há alta suspeita clínica ou resultados de exame sugerindo infecção, mesmo que preliminares. Suspender o tratamento antirretroviral seria prejudicial ao controle da infecção por HIV. Portanto, a conduta adequada é manter o tratamento do HIV e iniciar o tratamento da tuberculose de forma empírica, aguardando o resultado da cultura para ajustes terapêuticos.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "response_id": "chatcmpl-841906da-7ada-4a59-952a-121f4037e85b",
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 383,
+    "total_tokens": 602,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

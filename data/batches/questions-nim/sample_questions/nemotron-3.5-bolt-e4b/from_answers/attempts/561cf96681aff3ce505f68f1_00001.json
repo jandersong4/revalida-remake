@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2025_92",
+  "Revalida ID": "2025",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "8dbaf87d95ec13a4e22227edc409179551025f3e2a7a7576e365b1b4a486c759",
+  "timestamp": "2026-11-27T05:05:25.521695+00:00",
+  "raw_response": {
+    "id": "chatcmpl-b3a31232-935b-4d12-b95b-db77a1501cd0",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Em um paciente com diagnóstico confirmado de carcinoma prostático localmente avançado, qual é o próximo passo terapêutico mais indicado, considerando a necessidade de tratamento definitivo e a ausência de contraindicações cirúrgicas?\\nA) Solicitar biópsia prostática.\\nB) Iniciar tratamento empírico com antibióticos.\\nC) Repetir o exame de ultrassonografia da próstata.\\nD) Encaminhar para ressecção transuretral da próstata.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795755925,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 109,
+      "prompt_tokens": 290,
+      "total_tokens": 399,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-b3a31232-935b-4d12-b95b-db77a1501cd0",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Em um paciente com diagnóstico confirmado de carcinoma prostático localmente avançado, qual é o próximo passo terapêutico mais indicado, considerando a necessidade de tratamento definitivo e a ausência de contraindicações cirúrgicas?\\nA) Solicitar biópsia prostática.\\nB) Iniciar tratamento empírico com antibióticos.\\nC) Repetir o exame de ultrassonografia da próstata.\\nD) Encaminhar para ressecção transuretral da próstata.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 290,
+    "total_tokens": 399,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

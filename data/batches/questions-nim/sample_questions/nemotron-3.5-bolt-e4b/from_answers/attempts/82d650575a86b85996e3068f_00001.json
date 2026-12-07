@@ -1,0 +1,104 @@
+{
+  "question ID": "revalida_2022_44",
+  "Revalida ID": "2022",
+  "config": {
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "nvidia_nim",
+    "version": "from_answers",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "temperature": 0,
+    "seed": null,
+    "enable_thinking": false,
+    "max_workers": 1,
+    "initial_max_tokens": 1200,
+    "token_increment": 400,
+    "max_tokens_ceiling": 3200,
+    "max_retries_per_pass": 10,
+    "total_attempts_per_pass": 11,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "new_question",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "prompt_source": "literal XLSX prompt column"
+  },
+  "pass_id": 2,
+  "attempt": 1,
+  "attempt_in_pass": 1,
+  "max_tokens": 1200,
+  "prompt_sha256": "83d038a4abc13b8ac52611be4f6c545e204725edfceb97c1561792a98dbfb122",
+  "timestamp": "2026-11-27T05:15:19.806148+00:00",
+  "raw_response": {
+    "id": "chatcmpl-e230b9cf-4398-4fdd-b4b9-b377b28a29fa",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"question\": \"Uma paciente com histórico de gestodeno e sangramentos intermenstruais persistentes, que não respondeu adequadamente à terapia com etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg, apresenta contraindicação absoluta ao uso contínuo de métodos hormonais estroprogestativos por via oral. Qual a conduta terapêutica mais apropriada neste cenário clínico?\\nA) usar fármacos que reduzam o sangramento na fase dos sangramentos intermenstruais, por exemplo, anti-inflamatórios e/ou antifibrinolíticos.\\nB) voltar a fazer uso de CHO de dose maior, podendo ser o mesmo que usava antes (etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg).\\nC) inserir o Dispositivo Intrauterino (DIU), pois existe contraindicação ao uso de métodos hormonais estroprogestativos por via oral.\\nD) usar outro CHO com o progestógeno acetato de ciproterona, pois o gestodeno frequentemente se associa com maior risco de sangramentos intermenstruais.\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1795756520,
+    "model": "nvidia/nemotron-3.5-bolt-e4b",
+    "object": "chat.completion",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 249,
+      "prompt_tokens": 387,
+      "total_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64
+      }
+    }
+  },
+  "response_id": "chatcmpl-e230b9cf-4398-4fdd-b4b9-b377b28a29fa",
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "text": "{\"question\": \"Uma paciente com histórico de gestodeno e sangramentos intermenstruais persistentes, que não respondeu adequadamente à terapia com etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg, apresenta contraindicação absoluta ao uso contínuo de métodos hormonais estroprogestativos por via oral. Qual a conduta terapêutica mais apropriada neste cenário clínico?\\nA) usar fármacos que reduzam o sangramento na fase dos sangramentos intermenstruais, por exemplo, anti-inflamatórios e/ou antifibrinolíticos.\\nB) voltar a fazer uso de CHO de dose maior, podendo ser o mesmo que usava antes (etinilestradiol 35 mcg em associação com acetato de ciproterona 2 mg).\\nC) inserir o Dispositivo Intrauterino (DIU), pois existe contraindicação ao uso de métodos hormonais estroprogestativos por via oral.\\nD) usar outro CHO com o progestógeno acetato de ciproterona, pois o gestodeno frequentemente se associa com maior risco de sangramentos intermenstruais.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "usage": {
+    "completion_tokens": 249,
+    "prompt_tokens": 387,
+    "total_tokens": 636,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}

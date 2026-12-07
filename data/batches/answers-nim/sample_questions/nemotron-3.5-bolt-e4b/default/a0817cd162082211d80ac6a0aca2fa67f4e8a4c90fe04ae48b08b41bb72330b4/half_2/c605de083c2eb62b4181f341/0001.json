@@ -1,0 +1,33 @@
+{
+  "attempt": 1,
+  "timestamp": "2026-11-24T11:47:49.385149+00:00",
+  "version": "half_2",
+  "question_id": "revalida_2021_79",
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "prompt_sha256": "32f91dd9b65ff43b75a6dcd42db9723546b9769af5792429801b62b2223c1a80",
+  "elapsed_seconds": 4.242,
+  "text": "{\"answer\": \"B\", \"justification\": \"A paciente apresenta sintomas clássicos de insuficiência cardíaca (dispneia aos esforços, ortopneia), associados a um histórico de febre reumática na infância. O exame físico é crucial: presença de sopro diastólico (2+/6+) em ponta, melhor em semi-decúbito lateral esquerdo, e um ruído protodiastólico curto e de alta frequência no foco mitral, são achados típicos de estenose mitral. O ritmo irregular (fibrilação atrial) é uma complicação comum da estenose mitral crônica. A ausência de sinais de congestão sistêmica grave (turgência jugular, edema de MMII, congestão hepática) e exames iniciais normais (VHS, ASLO negativo) excluem quadros agudos como cardite reumática ou endocardite infecciosa. A estenose mitral reumática é a causa mais provável, explicando a cardiopatia crônica e as manifestações de insuficiência cardíaca.\"}",
+  "finish_reason": "stop",
+  "refusal": null,
+  "answer": "B",
+  "justification": "A paciente apresenta sintomas clássicos de insuficiência cardíaca (dispneia aos esforços, ortopneia), associados a um histórico de febre reumática na infância. O exame físico é crucial: presença de sopro diastólico (2+/6+) em ponta, melhor em semi-decúbito lateral esquerdo, e um ruído protodiastólico curto e de alta frequência no foco mitral, são achados típicos de estenose mitral. O ritmo irregular (fibrilação atrial) é uma complicação comum da estenose mitral crônica. A ausência de sinais de congestão sistêmica grave (turgência jugular, edema de MMII, congestão hepática) e exames iniciais normais (VHS, ASLO negativo) excluem quadros agudos como cardite reumática ou endocardite infecciosa. A estenose mitral reumática é a causa mais provável, explicando a cardiopatia crônica e as manifestações de insuficiência cardíaca.",
+  "accepted": true,
+  "error": null,
+  "response_model": "nvidia/nemotron-3.5-bolt-e4b",
+  "response_id": "chatcmpl-d965a8cb-207d-4a31-a285-3b88f1b8f418",
+  "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 508,
+    "total_tokens": 732,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 64
+    }
+  }
+}
